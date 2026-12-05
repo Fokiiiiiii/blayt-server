@@ -1,0 +1,362 @@
+[
+  {
+    "Level": 1,
+    "Exp": 0,
+    "MaxEnergy": 200,
+    "RewardEnergy": 0
+  },
+  {
+    "Level": 2,
+    "Exp": 100,
+    "MaxEnergy": 205,
+    "RewardEnergy": 60
+  },
+  {
+    "Level": 3,
+    "Exp": 200,
+    "MaxEnergy": 210,
+    "RewardEnergy": 60
+  },
+  {
+    "Level": 4,
+    "Exp": 290,
+    "MaxEnergy": 215,
+    "RewardEnergy": 60
+  },
+  {
+    "Level": 5,
+    "Exp": 390,
+    "MaxEnergy": 220,
+    "RewardEnergy": 60
+  },
+  {
+    "Level": 6,
+    "Exp": 480,
+    "MaxEnergy": 225,
+    "RewardEnergy": 60
+  },
+  {
+    "Level": 7,
+    "Exp": 580,
+    "MaxEnergy": 230,
+    "RewardEnergy": 60
+  },
+  {
+    "Level": 8,
+    "Exp": 670,
+    "MaxEnergy": 235,
+    "RewardEnergy": 60
+  },
+  {
+    "Level": 9,
+    "Exp": 770,
+    "MaxEnergy": 240,
+    "RewardEnergy": 60
+  },
+  {
+    "Level": 10,
+    "Exp": 860,
+    "MaxEnergy": 245,
+    "RewardEnergy": 60
+  },
+  {
+    "Level": 11,
+    "Exp": 960,
+    "MaxEnergy": 250,
+    "RewardEnergy": 60
+  },
+  {
+    "Level": 12,
+    "Exp": 1050,
+    "MaxEnergy": 255,
+    "RewardEnergy": 60
+  },
+  {
+    "Level": 13,
+    "Exp": 1210,
+    "MaxEnergy": 260,
+    "RewardEnergy": 60
+  },
+  {
+    "Level": 14,
+    "Exp": 1340,
+    "MaxEnergy": 265,
+    "RewardEnergy": 60
+  },
+  {
+    "Level": 15,
+    "Exp": 1480,
+    "MaxEnergy": 270,
+    "RewardEnergy": 60
+  },
+  {
+    "Level": 16,
+    "Exp": 1610,
+    "MaxEnergy": 275,
+    "RewardEnergy": 60
+  },
+  {
+    "Level": 17,
+    "Exp": 1740,
+    "MaxEnergy": 280,
+    "RewardEnergy": 60
+  },
+  {
+    "Level": 18,
+    "Exp": 1880,
+    "MaxEnergy": 285,
+    "RewardEnergy": 60
+  },
+  {
+    "Level": 19,
+    "Exp": 2010,
+    "MaxEnergy": 290,
+    "RewardEnergy": 60
+  },
+  {
+    "Level": 20,
+    "Exp": 2140,
+    "MaxEnergy": 295,
+    "RewardEnergy": 60
+  },
+  {
+    "Level": 21,
+    "Exp": 2280,
+    "MaxEnergy": 300,
+    "RewardEnergy": 60
+  },
+  {
+    "Level": 22,
+    "Exp": 2410,
+    "MaxEnergy": 305,
+    "RewardEnergy": 60
+  },
+  {
+    "Level": 23,
+    "Exp": 2570,
+    "MaxEnergy": 310,
+    "RewardEnergy": 60
+  },
+  {
+    "Level": 24,
+    "Exp": 2730,
+    "MaxEnergy": 315,
+    "RewardEnergy": 60
+  },
+  {
+    "Level": 25,
+    "Exp": 2890,
+    "MaxEnergy": 320,
+    "RewardEnergy": 60
+  },
+  {
+    "Level": 26,
+    "Exp": 3050,
+    "MaxEnergy": 325,
+    "RewardEnergy": 60
+  },
+  {
+    "Level": 27,
+    "Exp": 3210,
+    "MaxEnergy": 330,
+    "RewardEnergy": 60
+  },
+  {
+    "Level": 28,
+    "Exp": 3370,
+    "MaxEnergy": 335,
+    "RewardEnergy": 60
+  },
+  {
+    "Level": 29,
+    "Exp": 3530,
+    "MaxEnergy": 340,
+    "RewardEnergy": 60
+  },
+  {
+    "Level": 30,
+    "Exp": 3690,
+    "MaxEnergy": 345,
+    "RewardEnergy": 60
+  },
+  {
+    "Level": 31,
+    "Exp": 3850,
+    "MaxEnergy": 350,
+    "RewardEnergy": 60
+  },
+  {
+    "Level": 32,
+    "Exp": 4010,
+    "MaxEnergy": 355,
+    "RewardEnergy": 60
+  },
+  {
+    "Level": 33,
+    "Exp": 5280,
+    "MaxEnergy": 360,
+    "RewardEnergy": 60
+  },
+  {
+    "Level": 34,
+    "Exp": 6550,
+    "MaxEnergy": 365,
+    "RewardEnergy": 60
+  },
+  {
+    "Level": 35,
+    "Exp": 7820,
+    "MaxEnergy": 370,
+    "RewardEnergy": 60
+  },
+  {
+    "Level": 36,
+    "Exp": 9090,
+    "MaxEnergy": 375,
+    "RewardEnergy": 60
+  },
+  {
+    "Level": 37,
+    "Exp": 10360,
+    "MaxEnergy": 380,
+    "RewardEnergy": 60
+  },
+  {
+    "Level": 38,
+    "Exp": 11630,
+    "MaxEnergy": 385,
+    "RewardEnergy": 60
+  },
+  {
+    "Level": 39,
+    "Exp": 12900,
+    "MaxEnergy": 390,
+    "RewardEnergy": 60
+  },
+  {
+    "Level": 40,
+    "Exp": 14170,
+    "MaxEnergy": 395,
+    "RewardEnergy": 60
+  },
+  {
+    "Level": 41,
+    "Exp": 15440,
+    "MaxEnergy": 400,
+    "RewardEnergy": 60
+  },
+  {
+    "Level": 42,
+    "Exp": 16710,
+    "MaxEnergy": 405,
+    "RewardEnergy": 60
+  },
+  {
+    "Level": 43,
+    "Exp": 18670,
+    "MaxEnergy": 410,
+    "RewardEnergy": 60
+  },
+  {
+    "Level": 44,
+    "Exp": 20620,
+    "MaxEnergy": 415,
+    "RewardEnergy": 60
+  },
+  {
+    "Level": 45,
+    "Exp": 22580,
+    "MaxEnergy": 420,
+    "RewardEnergy": 60
+  },
+  {
+    "Level": 46,
+    "Exp": 24540,
+    "MaxEnergy": 425,
+    "RewardEnergy": 60
+  },
+  {
+    "Level": 47,
+    "Exp": 26490,
+    "MaxEnergy": 430,
+    "RewardEnergy": 60
+  },
+  {
+    "Level": 48,
+    "Exp": 28450,
+    "MaxEnergy": 435,
+    "RewardEnergy": 60
+  },
+  {
+    "Level": 49,
+    "Exp": 30410,
+    "MaxEnergy": 440,
+    "RewardEnergy": 60
+  },
+  {
+    "Level": 50,
+    "Exp": 32370,
+    "MaxEnergy": 445,
+    "RewardEnergy": 60
+  },
+  {
+    "Level": 51,
+    "Exp": 34320,
+    "MaxEnergy": 450,
+    "RewardEnergy": 60
+  },
+  {
+    "Level": 52,
+    "Exp": 36280,
+    "MaxEnergy": 455,
+    "RewardEnergy": 60
+  },
+  {
+    "Level": 53,
+    "Exp": 39010,
+    "MaxEnergy": 460,
+    "RewardEnergy": 60
+  },
+  {
+    "Level": 54,
+    "Exp": 41730,
+    "MaxEnergy": 465,
+    "RewardEnergy": 60
+  },
+  {
+    "Level": 55,
+    "Exp": 44450,
+    "MaxEnergy": 470,
+    "RewardEnergy": 60
+  },
+  {
+    "Level": 56,
+    "Exp": 47180,
+    "MaxEnergy": 475,
+    "RewardEnergy": 60
+  },
+  {
+    "Level": 57,
+    "Exp": 49900,
+    "MaxEnergy": 480,
+    "RewardEnergy": 60
+  },
+  {
+    "Level": 58,
+    "Exp": 52630,
+    "MaxEnergy": 485,
+    "RewardEnergy": 60
+  },
+  {
+    "Level": 59,
+    "Exp": 55350,
+    "MaxEnergy": 490,
+    "RewardEnergy": 60
+  },
+  {
+    "Level": 60,
+    "Exp": 58070,
+    "MaxEnergy": 500,
+    "RewardEnergy": 60
+  }
+]

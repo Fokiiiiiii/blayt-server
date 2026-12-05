@@ -1,0 +1,10627 @@
+[
+  {
+    "ID": 300056,
+    "VehicleType": 1,
+    "VehicleLevel": 1,
+    "Name": "BRDM-1",
+    "AIType": 1,
+    "WeaponId": 3000000100,
+    "SecondaryWeaponId": [],
+    "DeadBulletToContainer": 800006,
+    "HeadToCenterDistance": 2,
+    "DownHeightInWater": -0.6,
+    "AttributeGroup": [
+      [
+        3,
+        7490
+      ],
+      [
+        1,
+        310
+      ],
+      [
+        46,
+        310
+      ],
+      [
+        47,
+        155
+      ],
+      [
+        48,
+        155
+      ],
+      [
+        49,
+        155
+      ],
+      [
+        50,
+        155
+      ],
+      [
+        44,
+        7
+      ],
+      [
+        51,
+        7
+      ],
+      [
+        52,
+        4
+      ],
+      [
+        53,
+        4
+      ],
+      [
+        54,
+        4
+      ],
+      [
+        55,
+        4
+      ],
+      [
+        7,
+        3.7
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        4.8
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        30,
+        200
+      ],
+      [
+        71,
+        -0.6
+      ],
+      [
+        72,
+        -0.6
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        35,
+        4
+      ],
+      [
+        56,
+        2.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        43,
+        5
+      ]
+    ],
+    "PowerScore": 6160,
+    "MalaAdjustTerrain": [
+      4
+    ],
+    "SupperAdjustTerrain": [
+      0,
+      1
+    ],
+    "OpenTree": true,
+    "HideInTree": false,
+    "UnlockType": 1,
+    "UnlockCost": [
+      {
+        "Id": 12,
+        "Count": 480
+      }
+    ],
+    "CurrencyShopID": 0,
+    "Unlocks": "",
+    "Front": "",
+    "DefaultPaintID": [],
+    "Icon": "Assets/Art_Out/UI/SplitTexture/Poster/Poster_Vehicle/Poster_Vehicle_C00056.png",
+    "UIHeadPath": "Icon_Vehicle_C00056.png",
+    "PrefabPath": "P_C00056_01",
+    "ReadyAudioId": "SE_armoredcar_dieselcar",
+    "IdleLoopAudioId": "ev_5",
+    "WalkStopAudioId": "SE_armoredcar_stop",
+    "WalkLoopAudioId": "SE_armoredcar_dieselcar",
+    "DeadAudioId": "SE_armoredcar_broken1",
+    "DeadEffectId": 138,
+    "unit_height": 2.5,
+    "CrossTag": 3,
+    "Category": 0,
+    "MoveType": 1,
+    "TypeIcon": "Icon_VehicleType_01",
+    "TypeIconInFight": "Icon_VehicleBig_01",
+    "CounterattackType": [],
+    "Job": 5,
+    "InvestigateRange": 6,
+    "InvestigateStrength": "1:300",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 199,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05,
+    "VehicleLevelNormalRewardUp": 0,
+    "AttackType": [
+      1,
+      2
+    ],
+    "IsHighThreat": false,
+    "IsInTree": true
+  },
+  {
+    "ID": 300011,
+    "VehicleType": 1,
+    "VehicleLevel": 2,
+    "Name": "BTR-60",
+    "AIType": 1,
+    "WeaponId": 3000110100,
+    "SecondaryWeaponId": [],
+    "DeadBulletToContainer": 800006,
+    "HeadToCenterDistance": 2,
+    "DownHeightInWater": -0.6,
+    "AttributeGroup": [
+      [
+        3,
+        10210
+      ],
+      [
+        1,
+        320
+      ],
+      [
+        46,
+        320
+      ],
+      [
+        47,
+        160
+      ],
+      [
+        48,
+        160
+      ],
+      [
+        49,
+        160
+      ],
+      [
+        50,
+        160
+      ],
+      [
+        44,
+        8
+      ],
+      [
+        51,
+        8
+      ],
+      [
+        52,
+        4
+      ],
+      [
+        53,
+        4
+      ],
+      [
+        54,
+        4
+      ],
+      [
+        55,
+        4
+      ],
+      [
+        7,
+        3.2
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        4.8
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        30,
+        200
+      ],
+      [
+        71,
+        -0.6
+      ],
+      [
+        72,
+        -0.6
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        35,
+        6
+      ],
+      [
+        56,
+        2.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        43,
+        5
+      ]
+    ],
+    "PowerScore": 9016,
+    "MalaAdjustTerrain": [],
+    "SupperAdjustTerrain": [
+      1
+    ],
+    "OpenTree": true,
+    "HideInTree": false,
+    "UnlockType": 1,
+    "UnlockCost": [
+      {
+        "Id": 12,
+        "Count": 3290
+      }
+    ],
+    "CurrencyShopID": 0,
+    "Unlocks": "VehicleComponent(3000000501)",
+    "Front": "VehicleComponent(3000000501)",
+    "DefaultPaintID": [],
+    "Icon": "Assets/Art_Out/UI/SplitTexture/Poster/Poster_Vehicle/Poster_Vehicle_C00011.png",
+    "UIHeadPath": "Icon_Vehicle_C00011.png",
+    "PrefabPath": "P_C00011_01",
+    "ReadyAudioId": "SE_armoredcar_dieselcar",
+    "IdleLoopAudioId": "ev_5",
+    "WalkStopAudioId": "SE_armoredcar_stop",
+    "WalkLoopAudioId": "SE_armoredcar_dieselcar",
+    "DeadAudioId": "SE_armoredcar_broken2",
+    "DeadEffectId": 138,
+    "unit_height": 2.5,
+    "CrossTag": 3,
+    "Category": 0,
+    "MoveType": 2,
+    "TypeIcon": "Icon_VehicleType_02",
+    "TypeIconInFight": "Icon_VehicleBig_02",
+    "CounterattackType": [],
+    "Job": 5,
+    "InvestigateRange": 4,
+    "InvestigateStrength": "1:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 199,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05,
+    "VehicleLevelNormalRewardUp": 0,
+    "AttackType": [
+      1
+    ],
+    "IsHighThreat": false,
+    "IsInTree": true
+  },
+  {
+    "ID": 300001,
+    "VehicleType": 1,
+    "VehicleLevel": 3,
+    "Name": "RAZ-59037 Skylark",
+    "AIType": 1,
+    "WeaponId": 3000010100,
+    "SecondaryWeaponId": [],
+    "DeadBulletToContainer": 800006,
+    "HeadToCenterDistance": 2,
+    "DownHeightInWater": -0.6,
+    "AttributeGroup": [
+      [
+        3,
+        12400
+      ],
+      [
+        1,
+        430
+      ],
+      [
+        46,
+        430
+      ],
+      [
+        47,
+        215
+      ],
+      [
+        48,
+        215
+      ],
+      [
+        49,
+        215
+      ],
+      [
+        50,
+        215
+      ],
+      [
+        44,
+        18
+      ],
+      [
+        51,
+        18
+      ],
+      [
+        52,
+        9
+      ],
+      [
+        53,
+        9
+      ],
+      [
+        54,
+        9
+      ],
+      [
+        55,
+        9
+      ],
+      [
+        7,
+        3.2
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        4.8
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        30,
+        300
+      ],
+      [
+        71,
+        -0.6
+      ],
+      [
+        72,
+        -0.6
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        35,
+        6
+      ],
+      [
+        56,
+        2.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        43,
+        6
+      ]
+    ],
+    "PowerScore": 11816,
+    "MalaAdjustTerrain": [],
+    "SupperAdjustTerrain": [
+      3
+    ],
+    "OpenTree": true,
+    "HideInTree": false,
+    "UnlockType": 1,
+    "UnlockCost": [
+      {
+        "Id": 12,
+        "Count": 10620
+      }
+    ],
+    "CurrencyShopID": 0,
+    "Unlocks": "VehicleComponent(3000000501)",
+    "Front": "VehicleComponent(3000000501)",
+    "DefaultPaintID": [],
+    "Icon": "Assets/Art_Out/UI/SplitTexture/Poster/Poster_Vehicle/Poster_Vehicle_C00001.png",
+    "UIHeadPath": "Icon_Vehicle_C00001.png",
+    "PrefabPath": "P_C00001_01",
+    "ReadyAudioId": "SE_armoredcar_dieselcar",
+    "IdleLoopAudioId": "ev_5",
+    "WalkStopAudioId": "SE_armoredcar_stop",
+    "WalkLoopAudioId": "SE_armoredcar_dieselcar",
+    "DeadAudioId": "SE_armoredcar_broken1",
+    "DeadEffectId": 138,
+    "unit_height": 2.5,
+    "CrossTag": 3,
+    "Category": 1,
+    "MoveType": 2,
+    "TypeIcon": "Icon_VehicleType_02",
+    "TypeIconInFight": "Icon_VehicleBig_02",
+    "CounterattackType": [],
+    "Job": 5,
+    "InvestigateRange": 6,
+    "InvestigateStrength": "1:300",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 199,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05,
+    "VehicleLevelNormalRewardUp": 0,
+    "AttackType": [
+      1
+    ],
+    "IsHighThreat": false,
+    "IsInTree": true
+  },
+  {
+    "ID": 300004,
+    "VehicleType": 1,
+    "VehicleLevel": 3,
+    "Name": "RAZ-50 Sukhov",
+    "AIType": 1,
+    "WeaponId": 3000040100,
+    "SecondaryWeaponId": [
+      3000040201
+    ],
+    "DeadBulletToContainer": 800006,
+    "HeadToCenterDistance": 2,
+    "DownHeightInWater": -0.6,
+    "AttributeGroup": [
+      [
+        3,
+        7000
+      ],
+      [
+        1,
+        430
+      ],
+      [
+        46,
+        430
+      ],
+      [
+        47,
+        215
+      ],
+      [
+        48,
+        215
+      ],
+      [
+        49,
+        215
+      ],
+      [
+        50,
+        215
+      ],
+      [
+        44,
+        18
+      ],
+      [
+        51,
+        18
+      ],
+      [
+        52,
+        9
+      ],
+      [
+        53,
+        9
+      ],
+      [
+        54,
+        9
+      ],
+      [
+        55,
+        9
+      ],
+      [
+        7,
+        3.2
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        4.8
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        30,
+        300
+      ],
+      [
+        71,
+        -0.6
+      ],
+      [
+        72,
+        -0.6
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        35,
+        6
+      ],
+      [
+        56,
+        2.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        43,
+        7
+      ]
+    ],
+    "PowerScore": 13944,
+    "MalaAdjustTerrain": [],
+    "SupperAdjustTerrain": [
+      3
+    ],
+    "OpenTree": true,
+    "HideInTree": false,
+    "UnlockType": 1,
+    "UnlockCost": [
+      {
+        "Id": 12,
+        "Count": 10620
+      }
+    ],
+    "CurrencyShopID": 0,
+    "Unlocks": "",
+    "Front": "",
+    "DefaultPaintID": [
+      1001,
+      2001,
+      3001,
+      1002,
+      2002,
+      3002
+    ],
+    "Icon": "Assets/Art_Out/UI/SplitTexture/Poster/Poster_Vehicle/Poster_Vehicle_C00004.png",
+    "UIHeadPath": "Icon_Vehicle_C00004.png",
+    "PrefabPath": "P_C00004_01",
+    "ReadyAudioId": "SE_armoredcar_dieselcar",
+    "IdleLoopAudioId": "ev_5",
+    "WalkStopAudioId": "SE_armoredcar_stop",
+    "WalkLoopAudioId": "SE_armoredcar_dieselcar",
+    "DeadAudioId": "SE_armoredcar_broken1",
+    "DeadEffectId": 138,
+    "unit_height": 2.5,
+    "CrossTag": 3,
+    "Category": 1,
+    "MoveType": 3,
+    "TypeIcon": "Icon_VehicleType_03",
+    "TypeIconInFight": "Icon_VehicleBig_03",
+    "CounterattackType": [],
+    "Job": 5,
+    "InvestigateRange": 5,
+    "InvestigateStrength": "1:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 199,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05,
+    "VehicleLevelNormalRewardUp": 0,
+    "AttackType": [
+      1
+    ],
+    "IsHighThreat": false,
+    "IsInTree": false
+  },
+  {
+    "ID": 300053,
+    "VehicleType": 6,
+    "VehicleLevel": 1,
+    "Name": "GAZ-49",
+    "AIType": 1,
+    "WeaponId": 3000600100,
+    "SecondaryWeaponId": [],
+    "DeadBulletToContainer": 800006,
+    "HeadToCenterDistance": 2,
+    "DownHeightInWater": -0.6,
+    "AttributeGroup": [
+      [
+        3,
+        6030
+      ],
+      [
+        1,
+        310
+      ],
+      [
+        46,
+        310
+      ],
+      [
+        47,
+        155
+      ],
+      [
+        48,
+        155
+      ],
+      [
+        49,
+        155
+      ],
+      [
+        50,
+        155
+      ],
+      [
+        44,
+        7
+      ],
+      [
+        51,
+        7
+      ],
+      [
+        52,
+        4
+      ],
+      [
+        53,
+        4
+      ],
+      [
+        54,
+        4
+      ],
+      [
+        55,
+        4
+      ],
+      [
+        7,
+        3.2
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        4.8
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        30,
+        200
+      ],
+      [
+        71,
+        -0.6
+      ],
+      [
+        72,
+        -0.6
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        35,
+        6
+      ],
+      [
+        56,
+        2.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        43,
+        5
+      ]
+    ],
+    "PowerScore": 6160,
+    "MalaAdjustTerrain": [],
+    "SupperAdjustTerrain": [
+      3
+    ],
+    "OpenTree": true,
+    "HideInTree": false,
+    "UnlockType": 1,
+    "UnlockCost": [
+      {
+        "Id": 12,
+        "Count": 480
+      }
+    ],
+    "CurrencyShopID": 0,
+    "Unlocks": "",
+    "Front": "",
+    "DefaultPaintID": [
+      1030,
+      2030,
+      3030
+    ],
+    "Icon": "Assets/Art_Out/UI/SplitTexture/Poster/Poster_Vehicle/Poster_Vehicle_C00053.png",
+    "UIHeadPath": "Icon_Vehicle_C00053.png",
+    "PrefabPath": "P_C00053_01",
+    "ReadyAudioId": "SE_armoredcar_dieselcar",
+    "IdleLoopAudioId": "ev_5",
+    "WalkStopAudioId": "SE_armoredcar_stop",
+    "WalkLoopAudioId": "SE_armoredcar_dieselcar",
+    "DeadAudioId": "SE_armoredcar_broken1",
+    "DeadEffectId": 138,
+    "unit_height": 2.5,
+    "CrossTag": 3,
+    "Category": 0,
+    "MoveType": 2,
+    "TypeIcon": "Icon_VehicleType_02",
+    "TypeIconInFight": "Icon_VehicleBig_02",
+    "CounterattackType": [],
+    "Job": 5,
+    "InvestigateRange": 4,
+    "InvestigateStrength": "1:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 199,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05,
+    "VehicleLevelNormalRewardUp": 0,
+    "AttackType": [
+      1
+    ],
+    "IsHighThreat": false,
+    "IsInTree": true
+  },
+  {
+    "ID": 300026,
+    "VehicleType": 6,
+    "VehicleLevel": 2,
+    "Name": "BTR-60PA",
+    "AIType": 1,
+    "WeaponId": 3000260100,
+    "SecondaryWeaponId": [],
+    "DeadBulletToContainer": 800006,
+    "HeadToCenterDistance": 2,
+    "DownHeightInWater": -0.6,
+    "AttributeGroup": [
+      [
+        3,
+        9010
+      ],
+      [
+        1,
+        320
+      ],
+      [
+        46,
+        320
+      ],
+      [
+        47,
+        160
+      ],
+      [
+        48,
+        160
+      ],
+      [
+        49,
+        160
+      ],
+      [
+        50,
+        160
+      ],
+      [
+        44,
+        8
+      ],
+      [
+        51,
+        8
+      ],
+      [
+        52,
+        4
+      ],
+      [
+        53,
+        4
+      ],
+      [
+        54,
+        4
+      ],
+      [
+        55,
+        4
+      ],
+      [
+        7,
+        3.2
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        4.8
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        30,
+        200
+      ],
+      [
+        71,
+        -0.6
+      ],
+      [
+        72,
+        -0.6
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        35,
+        6
+      ],
+      [
+        56,
+        2.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        43,
+        5
+      ]
+    ],
+    "PowerScore": 9016,
+    "MalaAdjustTerrain": [],
+    "SupperAdjustTerrain": [
+      0
+    ],
+    "OpenTree": true,
+    "HideInTree": false,
+    "UnlockType": 1,
+    "UnlockCost": [
+      {
+        "Id": 12,
+        "Count": 3290
+      }
+    ],
+    "CurrencyShopID": 0,
+    "Unlocks": "VehicleComponent(3000600101)",
+    "Front": "VehicleComponent(3000600101)",
+    "DefaultPaintID": [],
+    "Icon": "Assets/Art_Out/UI/SplitTexture/Poster/Poster_Vehicle/Poster_Vehicle_C00026.png",
+    "UIHeadPath": "Icon_Vehicle_C00026.png",
+    "PrefabPath": "P_C00026_01",
+    "ReadyAudioId": "SE_armoredcar_dieselcar",
+    "IdleLoopAudioId": "ev_5",
+    "WalkStopAudioId": "SE_armoredcar_stop",
+    "WalkLoopAudioId": "SE_armoredcar_dieselcar",
+    "DeadAudioId": "SE_armoredcar_broken2",
+    "DeadEffectId": 138,
+    "unit_height": 2.5,
+    "CrossTag": 3,
+    "Category": 0,
+    "MoveType": 2,
+    "TypeIcon": "Icon_VehicleType_02",
+    "TypeIconInFight": "Icon_VehicleBig_02",
+    "CounterattackType": [],
+    "Job": 5,
+    "InvestigateRange": 4,
+    "InvestigateStrength": "1:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 199,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05,
+    "VehicleLevelNormalRewardUp": 0,
+    "AttackType": [
+      1
+    ],
+    "IsHighThreat": false,
+    "IsInTree": true
+  },
+  {
+    "ID": 300039,
+    "VehicleType": 6,
+    "VehicleLevel": 3,
+    "Name": "BTR-60 1В18 Клен",
+    "AIType": 1,
+    "WeaponId": 3000390100,
+    "SecondaryWeaponId": [],
+    "DeadBulletToContainer": 800006,
+    "HeadToCenterDistance": 2,
+    "DownHeightInWater": -0.6,
+    "AttributeGroup": [
+      [
+        3,
+        11620
+      ],
+      [
+        1,
+        430
+      ],
+      [
+        46,
+        430
+      ],
+      [
+        47,
+        215
+      ],
+      [
+        48,
+        215
+      ],
+      [
+        49,
+        215
+      ],
+      [
+        50,
+        215
+      ],
+      [
+        44,
+        18
+      ],
+      [
+        51,
+        18
+      ],
+      [
+        52,
+        9
+      ],
+      [
+        53,
+        9
+      ],
+      [
+        54,
+        9
+      ],
+      [
+        55,
+        9
+      ],
+      [
+        7,
+        3.2
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        4.8
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        30,
+        300
+      ],
+      [
+        71,
+        -0.6
+      ],
+      [
+        72,
+        -0.6
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        35,
+        0
+      ],
+      [
+        56,
+        2.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        43,
+        5
+      ]
+    ],
+    "PowerScore": 11816,
+    "MalaAdjustTerrain": [],
+    "SupperAdjustTerrain": [
+      3
+    ],
+    "OpenTree": true,
+    "HideInTree": false,
+    "UnlockType": 1,
+    "UnlockCost": [
+      {
+        "Id": 12,
+        "Count": 9040
+      }
+    ],
+    "CurrencyShopID": 0,
+    "Unlocks": "VehicleComponent(3000260101)",
+    "Front": "VehicleComponent(3000260101)",
+    "DefaultPaintID": [
+      1029,
+      2029,
+      3029
+    ],
+    "Icon": "Assets/Art_Out/UI/SplitTexture/Poster/Poster_Vehicle/Poster_Vehicle_C00039.png",
+    "UIHeadPath": "Icon_Vehicle_C00039.png",
+    "PrefabPath": "P_C00039_01",
+    "ReadyAudioId": "SE_armoredcar_dieselcar",
+    "IdleLoopAudioId": "ev_5",
+    "WalkStopAudioId": "SE_armoredcar_stop",
+    "WalkLoopAudioId": "SE_armoredcar_dieselcar",
+    "DeadAudioId": "SE_armoredcar_broken1",
+    "DeadEffectId": 138,
+    "unit_height": 2.5,
+    "CrossTag": 3,
+    "Category": 1,
+    "MoveType": 5,
+    "TypeIcon": "Icon_VehicleType_05",
+    "TypeIconInFight": "Icon_VehicleBig_05",
+    "CounterattackType": [],
+    "Job": 5,
+    "InvestigateRange": 4,
+    "InvestigateStrength": "1:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 199,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05,
+    "VehicleLevelNormalRewardUp": 0,
+    "AttackType": [
+      1,
+      2
+    ],
+    "IsHighThreat": false,
+    "IsInTree": true
+  },
+  {
+    "ID": 300035,
+    "VehicleType": 6,
+    "VehicleLevel": 3,
+    "Name": "BTR-70KShM",
+    "AIType": 1,
+    "WeaponId": 3000350100,
+    "SecondaryWeaponId": [],
+    "DeadBulletToContainer": 800006,
+    "HeadToCenterDistance": 2,
+    "DownHeightInWater": -0.6,
+    "AttributeGroup": [
+      [
+        3,
+        11620
+      ],
+      [
+        1,
+        430
+      ],
+      [
+        46,
+        430
+      ],
+      [
+        47,
+        215
+      ],
+      [
+        48,
+        215
+      ],
+      [
+        49,
+        215
+      ],
+      [
+        50,
+        215
+      ],
+      [
+        44,
+        18
+      ],
+      [
+        51,
+        18
+      ],
+      [
+        52,
+        9
+      ],
+      [
+        53,
+        9
+      ],
+      [
+        54,
+        9
+      ],
+      [
+        55,
+        9
+      ],
+      [
+        7,
+        3.2
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        4.8
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        30,
+        300
+      ],
+      [
+        71,
+        -0.6
+      ],
+      [
+        72,
+        -0.6
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        35,
+        6
+      ],
+      [
+        56,
+        2.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        43,
+        5
+      ]
+    ],
+    "PowerScore": 13944,
+    "MalaAdjustTerrain": [],
+    "SupperAdjustTerrain": [
+      0
+    ],
+    "OpenTree": true,
+    "HideInTree": false,
+    "UnlockType": 1,
+    "UnlockCost": [
+      {
+        "Id": 12,
+        "Count": 9040
+      }
+    ],
+    "CurrencyShopID": 0,
+    "Unlocks": "VehicleComponent(3000260101)",
+    "Front": "VehicleComponent(3000260101)",
+    "DefaultPaintID": [],
+    "Icon": "Assets/Art_Out/UI/SplitTexture/Poster/Poster_Vehicle/Poster_Vehicle_C00035.png",
+    "UIHeadPath": "Icon_Vehicle_C00035.png",
+    "PrefabPath": "P_C00035_01",
+    "ReadyAudioId": "SE_armoredcar_dieselcar",
+    "IdleLoopAudioId": "ev_5",
+    "WalkStopAudioId": "SE_armoredcar_stop",
+    "WalkLoopAudioId": "SE_armoredcar_dieselcar",
+    "DeadAudioId": "SE_armoredcar_broken1",
+    "DeadEffectId": 138,
+    "unit_height": 2.5,
+    "CrossTag": 3,
+    "Category": 1,
+    "MoveType": 2,
+    "TypeIcon": "Icon_VehicleType_02",
+    "TypeIconInFight": "Icon_VehicleBig_02",
+    "CounterattackType": [],
+    "Job": 5,
+    "InvestigateRange": 6,
+    "InvestigateStrength": "1:300",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 199,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05,
+    "VehicleLevelNormalRewardUp": 0,
+    "AttackType": [
+      1
+    ],
+    "IsHighThreat": false,
+    "IsInTree": true
+  },
+  {
+    "ID": 300029,
+    "VehicleType": 6,
+    "VehicleLevel": 4,
+    "Name": "BTR-60P M1961/1",
+    "AIType": 1,
+    "WeaponId": 3000290100,
+    "SecondaryWeaponId": [
+      3000290201
+    ],
+    "DeadBulletToContainer": 800006,
+    "HeadToCenterDistance": 2,
+    "DownHeightInWater": -0.6,
+    "AttributeGroup": [
+      [
+        3,
+        14970
+      ],
+      [
+        1,
+        440
+      ],
+      [
+        46,
+        440
+      ],
+      [
+        47,
+        220
+      ],
+      [
+        48,
+        220
+      ],
+      [
+        49,
+        220
+      ],
+      [
+        50,
+        220
+      ],
+      [
+        44,
+        19
+      ],
+      [
+        51,
+        19
+      ],
+      [
+        52,
+        10
+      ],
+      [
+        53,
+        10
+      ],
+      [
+        54,
+        10
+      ],
+      [
+        55,
+        10
+      ],
+      [
+        7,
+        3.8
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        4.8
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        30,
+        300
+      ],
+      [
+        71,
+        -0.6
+      ],
+      [
+        72,
+        -0.6
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        35,
+        0
+      ],
+      [
+        56,
+        2.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        43,
+        7
+      ]
+    ],
+    "PowerScore": 16464,
+    "MalaAdjustTerrain": [],
+    "SupperAdjustTerrain": [
+      0
+    ],
+    "OpenTree": true,
+    "HideInTree": false,
+    "UnlockType": 1,
+    "UnlockCost": [
+      {
+        "Id": 12,
+        "Count": 16170
+      }
+    ],
+    "CurrencyShopID": 0,
+    "Unlocks": "VehicleComponent(3000390402)",
+    "Front": "VehicleComponent(3000390402)",
+    "DefaultPaintID": [],
+    "Icon": "Assets/Art_Out/UI/SplitTexture/Poster/Poster_Vehicle/Poster_Vehicle_C00029.png",
+    "UIHeadPath": "Icon_Vehicle_C00029.png",
+    "PrefabPath": "P_C00029_01",
+    "ReadyAudioId": "SE_armoredcar_dieselcar",
+    "IdleLoopAudioId": "ev_5",
+    "WalkStopAudioId": "SE_armoredcar_stop",
+    "WalkLoopAudioId": "SE_armoredcar_dieselcar",
+    "DeadAudioId": "SE_armoredcar_broken1",
+    "DeadEffectId": 138,
+    "unit_height": 2.5,
+    "CrossTag": 3,
+    "Category": 1,
+    "MoveType": 4,
+    "TypeIcon": "Icon_VehicleType_04",
+    "TypeIconInFight": "Icon_VehicleBig_04",
+    "CounterattackType": [],
+    "Job": 5,
+    "InvestigateRange": 5,
+    "InvestigateStrength": "1:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 199,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05,
+    "VehicleLevelNormalRewardUp": 0,
+    "AttackType": [
+      1,
+      2
+    ],
+    "IsHighThreat": false,
+    "IsInTree": true
+  },
+  {
+    "ID": 300036,
+    "VehicleType": 6,
+    "VehicleLevel": 4,
+    "Name": "GAZ-50",
+    "AIType": 1,
+    "WeaponId": 3000360100,
+    "SecondaryWeaponId": [
+      3000360201
+    ],
+    "DeadBulletToContainer": 800006,
+    "HeadToCenterDistance": 2,
+    "DownHeightInWater": -0.6,
+    "AttributeGroup": [
+      [
+        3,
+        14970
+      ],
+      [
+        1,
+        440
+      ],
+      [
+        46,
+        440
+      ],
+      [
+        47,
+        220
+      ],
+      [
+        48,
+        220
+      ],
+      [
+        49,
+        220
+      ],
+      [
+        50,
+        220
+      ],
+      [
+        44,
+        19
+      ],
+      [
+        51,
+        19
+      ],
+      [
+        52,
+        10
+      ],
+      [
+        53,
+        10
+      ],
+      [
+        54,
+        10
+      ],
+      [
+        55,
+        10
+      ],
+      [
+        7,
+        3.2
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        4.8
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        30,
+        300
+      ],
+      [
+        71,
+        -0.6
+      ],
+      [
+        72,
+        -0.6
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        35,
+        6
+      ],
+      [
+        56,
+        2.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        43,
+        7
+      ]
+    ],
+    "PowerScore": 19432,
+    "MalaAdjustTerrain": [],
+    "SupperAdjustTerrain": [
+      0
+    ],
+    "OpenTree": true,
+    "HideInTree": false,
+    "UnlockType": 1,
+    "UnlockCost": [
+      {
+        "Id": 12,
+        "Count": 16170
+      }
+    ],
+    "CurrencyShopID": 0,
+    "Unlocks": "VehicleComponent(3000350303)",
+    "Front": "VehicleComponent(3000350303)",
+    "DefaultPaintID": [],
+    "Icon": "Assets/Art_Out/UI/SplitTexture/Poster/Poster_Vehicle/Poster_Vehicle_C00036.png",
+    "UIHeadPath": "Icon_Vehicle_C00036.png",
+    "PrefabPath": "P_C00036_01",
+    "ReadyAudioId": "SE_armoredcar_dieselcar",
+    "IdleLoopAudioId": "ev_5",
+    "WalkStopAudioId": "SE_armoredcar_stop",
+    "WalkLoopAudioId": "SE_armoredcar_dieselcar",
+    "DeadAudioId": "SE_armoredcar_broken1",
+    "DeadEffectId": 138,
+    "unit_height": 2.5,
+    "CrossTag": 3,
+    "Category": 1,
+    "MoveType": 3,
+    "TypeIcon": "Icon_VehicleType_03",
+    "TypeIconInFight": "Icon_VehicleBig_03",
+    "CounterattackType": [],
+    "Job": 5,
+    "InvestigateRange": 5,
+    "InvestigateStrength": "1:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 199,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05,
+    "VehicleLevelNormalRewardUp": 0,
+    "AttackType": [
+      1,
+      2
+    ],
+    "IsHighThreat": false,
+    "IsInTree": true
+  },
+  {
+    "ID": 300030,
+    "VehicleType": 6,
+    "VehicleLevel": 5,
+    "Name": "2S14 Zhalo-S",
+    "AIType": 1,
+    "WeaponId": 3000300100,
+    "SecondaryWeaponId": [],
+    "DeadBulletToContainer": 800006,
+    "HeadToCenterDistance": 2,
+    "DownHeightInWater": -0.6,
+    "AttributeGroup": [
+      [
+        3,
+        20560
+      ],
+      [
+        1,
+        450
+      ],
+      [
+        46,
+        450
+      ],
+      [
+        47,
+        225
+      ],
+      [
+        48,
+        225
+      ],
+      [
+        49,
+        225
+      ],
+      [
+        50,
+        225
+      ],
+      [
+        44,
+        19
+      ],
+      [
+        51,
+        19
+      ],
+      [
+        52,
+        10
+      ],
+      [
+        53,
+        10
+      ],
+      [
+        54,
+        10
+      ],
+      [
+        55,
+        10
+      ],
+      [
+        7,
+        3.5
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        4.8
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        30,
+        300
+      ],
+      [
+        71,
+        -0.6
+      ],
+      [
+        72,
+        -0.6
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        35,
+        0
+      ],
+      [
+        56,
+        2.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        43,
+        7
+      ]
+    ],
+    "PowerScore": 22960,
+    "MalaAdjustTerrain": [],
+    "SupperAdjustTerrain": [
+      0
+    ],
+    "OpenTree": true,
+    "HideInTree": false,
+    "UnlockType": 1,
+    "UnlockCost": [
+      {
+        "Id": 12,
+        "Count": 30000
+      }
+    ],
+    "CurrencyShopID": 0,
+    "Unlocks": "VehicleComponent(3000360103)",
+    "Front": "VehicleComponent(3000360103)",
+    "DefaultPaintID": [],
+    "Icon": "Assets/Art_Out/UI/SplitTexture/Poster/Poster_Vehicle/Poster_Vehicle_C00030.png",
+    "UIHeadPath": "Icon_Vehicle_C00030.png",
+    "PrefabPath": "P_C00030_01",
+    "ReadyAudioId": "SE_armoredcar_dieselcar",
+    "IdleLoopAudioId": "ev_5",
+    "WalkStopAudioId": "SE_armoredcar_stop",
+    "WalkLoopAudioId": "SE_armoredcar_dieselcar",
+    "DeadAudioId": "SE_armoredcar_broken1",
+    "DeadEffectId": 138,
+    "unit_height": 2.5,
+    "CrossTag": 2,
+    "Category": 1,
+    "MoveType": 4,
+    "TypeIcon": "Icon_VehicleType_04",
+    "TypeIconInFight": "Icon_VehicleBig_04",
+    "CounterattackType": [],
+    "Job": 5,
+    "InvestigateRange": 5,
+    "InvestigateStrength": "1:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 199,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05,
+    "VehicleLevelNormalRewardUp": 0,
+    "AttackType": [
+      1,
+      2
+    ],
+    "IsHighThreat": false,
+    "IsInTree": true
+  },
+  {
+    "ID": 300057,
+    "VehicleType": 5,
+    "VehicleLevel": 1,
+    "Name": "XM706",
+    "AIType": 1,
+    "WeaponId": 3000570100,
+    "SecondaryWeaponId": [],
+    "DeadBulletToContainer": 800006,
+    "HeadToCenterDistance": 2,
+    "DownHeightInWater": -0.6,
+    "AttributeGroup": [
+      [
+        3,
+        5630
+      ],
+      [
+        1,
+        410
+      ],
+      [
+        46,
+        410
+      ],
+      [
+        47,
+        205
+      ],
+      [
+        48,
+        205
+      ],
+      [
+        49,
+        205
+      ],
+      [
+        50,
+        205
+      ],
+      [
+        44,
+        16
+      ],
+      [
+        51,
+        16
+      ],
+      [
+        52,
+        8
+      ],
+      [
+        53,
+        8
+      ],
+      [
+        54,
+        8
+      ],
+      [
+        55,
+        8
+      ],
+      [
+        7,
+        3.7
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        4.8
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        30,
+        300
+      ],
+      [
+        71,
+        -0.6
+      ],
+      [
+        72,
+        -0.6
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        35,
+        5
+      ],
+      [
+        56,
+        2.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        43,
+        5
+      ]
+    ],
+    "PowerScore": 6160,
+    "MalaAdjustTerrain": [],
+    "SupperAdjustTerrain": [
+      3
+    ],
+    "OpenTree": true,
+    "HideInTree": false,
+    "UnlockType": 1,
+    "UnlockCost": [
+      {
+        "Id": 12,
+        "Count": 480
+      }
+    ],
+    "CurrencyShopID": 0,
+    "Unlocks": "",
+    "Front": "",
+    "DefaultPaintID": [
+      1027,
+      2027,
+      3027
+    ],
+    "Icon": "Assets/Art_Out/UI/SplitTexture/Poster/Poster_Vehicle/Poster_Vehicle_C00057.png",
+    "UIHeadPath": "Icon_Vehicle_C00057.png",
+    "PrefabPath": "P_C00057_01",
+    "ReadyAudioId": "SE_armoredcar_dieselcar",
+    "IdleLoopAudioId": "ev_5",
+    "WalkStopAudioId": "SE_armoredcar_stop",
+    "WalkLoopAudioId": "SE_armoredcar_dieselcar",
+    "DeadAudioId": "SE_armoredcar_broken1",
+    "DeadEffectId": 138,
+    "unit_height": 2.5,
+    "CrossTag": 3,
+    "Category": 1,
+    "MoveType": 1,
+    "TypeIcon": "Icon_VehicleType_01",
+    "TypeIconInFight": "Icon_VehicleBig_01",
+    "CounterattackType": [],
+    "Job": 5,
+    "InvestigateRange": 4,
+    "InvestigateStrength": "1:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 199,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05,
+    "VehicleLevelNormalRewardUp": 0,
+    "AttackType": [
+      1
+    ],
+    "IsHighThreat": false,
+    "IsInTree": true
+  },
+  {
+    "ID": 300054,
+    "VehicleType": 5,
+    "VehicleLevel": 2,
+    "Name": "HUMVEE",
+    "AIType": 1,
+    "WeaponId": 3000580100,
+    "SecondaryWeaponId": [],
+    "DeadBulletToContainer": 800006,
+    "HeadToCenterDistance": 2,
+    "DownHeightInWater": -0.6,
+    "AttributeGroup": [
+      [
+        3,
+        9590
+      ],
+      [
+        1,
+        320
+      ],
+      [
+        46,
+        320
+      ],
+      [
+        47,
+        160
+      ],
+      [
+        48,
+        160
+      ],
+      [
+        49,
+        160
+      ],
+      [
+        50,
+        160
+      ],
+      [
+        44,
+        8
+      ],
+      [
+        51,
+        8
+      ],
+      [
+        52,
+        4
+      ],
+      [
+        53,
+        4
+      ],
+      [
+        54,
+        4
+      ],
+      [
+        55,
+        4
+      ],
+      [
+        7,
+        3.7
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        4.8
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        30,
+        200
+      ],
+      [
+        71,
+        -0.6
+      ],
+      [
+        72,
+        -0.6
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        35,
+        2
+      ],
+      [
+        56,
+        2.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        43,
+        5
+      ]
+    ],
+    "PowerScore": 9016,
+    "MalaAdjustTerrain": [],
+    "SupperAdjustTerrain": [
+      3
+    ],
+    "OpenTree": true,
+    "HideInTree": false,
+    "UnlockType": 1,
+    "UnlockCost": [
+      {
+        "Id": 12,
+        "Count": 3100
+      }
+    ],
+    "CurrencyShopID": 0,
+    "Unlocks": "VehicleComponent(3000570201)",
+    "Front": "VehicleComponent(3000570201)",
+    "DefaultPaintID": [
+      1028,
+      2028,
+      3028
+    ],
+    "Icon": "Assets/Art_Out/UI/SplitTexture/Poster/Poster_Vehicle/Poster_Vehicle_C00054.png",
+    "UIHeadPath": "Icon_Vehicle_C00054.png",
+    "PrefabPath": "P_C00054_01",
+    "ReadyAudioId": "SE_armoredcar_dieselcar",
+    "IdleLoopAudioId": "ev_5",
+    "WalkStopAudioId": "SE_armoredcar_stop",
+    "WalkLoopAudioId": "SE_armoredcar_dieselcar",
+    "DeadAudioId": "SE_armoredcar_broken1",
+    "DeadEffectId": 138,
+    "unit_height": 2.5,
+    "CrossTag": 2,
+    "Category": 0,
+    "MoveType": 1,
+    "TypeIcon": "Icon_VehicleType_01",
+    "TypeIconInFight": "Icon_VehicleBig_01",
+    "CounterattackType": [],
+    "Job": 5,
+    "InvestigateRange": 6,
+    "InvestigateStrength": "1:300",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 199,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05,
+    "VehicleLevelNormalRewardUp": 0,
+    "AttackType": [
+      1
+    ],
+    "IsHighThreat": false,
+    "IsInTree": true
+  },
+  {
+    "ID": 300013,
+    "VehicleType": 5,
+    "VehicleLevel": 3,
+    "Name": "LAV-25",
+    "AIType": 1,
+    "WeaponId": 3000130100,
+    "SecondaryWeaponId": [],
+    "DeadBulletToContainer": 800006,
+    "HeadToCenterDistance": 2,
+    "DownHeightInWater": -0.6,
+    "AttributeGroup": [
+      [
+        3,
+        11440
+      ],
+      [
+        1,
+        430
+      ],
+      [
+        46,
+        430
+      ],
+      [
+        47,
+        215
+      ],
+      [
+        48,
+        215
+      ],
+      [
+        49,
+        215
+      ],
+      [
+        50,
+        215
+      ],
+      [
+        44,
+        18
+      ],
+      [
+        51,
+        18
+      ],
+      [
+        52,
+        9
+      ],
+      [
+        53,
+        9
+      ],
+      [
+        54,
+        9
+      ],
+      [
+        55,
+        9
+      ],
+      [
+        7,
+        3.2
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        4.8
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        30,
+        300
+      ],
+      [
+        71,
+        -0.6
+      ],
+      [
+        72,
+        -0.6
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        35,
+        5
+      ],
+      [
+        56,
+        2.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        43,
+        7
+      ]
+    ],
+    "PowerScore": 10304,
+    "MalaAdjustTerrain": [],
+    "SupperAdjustTerrain": [
+      1
+    ],
+    "OpenTree": true,
+    "HideInTree": false,
+    "UnlockType": 1,
+    "UnlockCost": [
+      {
+        "Id": 12,
+        "Count": 11670
+      }
+    ],
+    "CurrencyShopID": 0,
+    "Unlocks": "VehicleComponent(3000250303)",
+    "Front": "VehicleComponent(3000250303)",
+    "DefaultPaintID": [],
+    "Icon": "Assets/Art_Out/UI/SplitTexture/Poster/Poster_Vehicle/Poster_Vehicle_C00013.png",
+    "UIHeadPath": "Icon_Vehicle_C00013.png",
+    "PrefabPath": "P_C00013_01",
+    "ReadyAudioId": "SE_armoredcar_dieselcar",
+    "IdleLoopAudioId": "ev_5",
+    "WalkStopAudioId": "SE_armoredcar_stop",
+    "WalkLoopAudioId": "SE_armoredcar_dieselcar",
+    "DeadAudioId": "SE_armoredcar_broken2",
+    "DeadEffectId": 138,
+    "unit_height": 2.5,
+    "CrossTag": 3,
+    "Category": 1,
+    "MoveType": 3,
+    "TypeIcon": "Icon_VehicleType_03",
+    "TypeIconInFight": "Icon_VehicleBig_03",
+    "CounterattackType": [],
+    "Job": 5,
+    "InvestigateRange": 5,
+    "InvestigateStrength": "1:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 199,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05,
+    "VehicleLevelNormalRewardUp": 0,
+    "AttackType": [
+      1
+    ],
+    "IsHighThreat": false,
+    "IsInTree": true
+  },
+  {
+    "ID": 300020,
+    "VehicleType": 5,
+    "VehicleLevel": 4,
+    "Name": "HUMVEE(TOW)",
+    "AIType": 1,
+    "WeaponId": 3000200100,
+    "SecondaryWeaponId": [],
+    "DeadBulletToContainer": 800006,
+    "HeadToCenterDistance": 2,
+    "DownHeightInWater": -0.6,
+    "AttributeGroup": [
+      [
+        3,
+        18350
+      ],
+      [
+        1,
+        340
+      ],
+      [
+        46,
+        340
+      ],
+      [
+        47,
+        170
+      ],
+      [
+        48,
+        170
+      ],
+      [
+        49,
+        170
+      ],
+      [
+        50,
+        170
+      ],
+      [
+        44,
+        10
+      ],
+      [
+        51,
+        10
+      ],
+      [
+        52,
+        5
+      ],
+      [
+        53,
+        5
+      ],
+      [
+        54,
+        5
+      ],
+      [
+        55,
+        5
+      ],
+      [
+        7,
+        4
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        4.8
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        30,
+        200
+      ],
+      [
+        71,
+        -0.6
+      ],
+      [
+        72,
+        -0.6
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        35,
+        0
+      ],
+      [
+        56,
+        2.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        43,
+        7
+      ]
+    ],
+    "PowerScore": 11816,
+    "MalaAdjustTerrain": [],
+    "SupperAdjustTerrain": [
+      1
+    ],
+    "OpenTree": true,
+    "HideInTree": false,
+    "UnlockType": 1,
+    "UnlockCost": [
+      {
+        "Id": 12,
+        "Count": 15240
+      }
+    ],
+    "CurrencyShopID": 0,
+    "Unlocks": "VehicleComponent(3000120501)",
+    "Front": "VehicleComponent(3000120501)",
+    "DefaultPaintID": [],
+    "Icon": "Assets/Art_Out/UI/SplitTexture/Poster/Poster_Vehicle/Poster_Vehicle_C00020.png",
+    "UIHeadPath": "Icon_Vehicle_C00020.png",
+    "PrefabPath": "P_C00020_01",
+    "ReadyAudioId": "SE_armoredcar_motor2",
+    "IdleLoopAudioId": "ev_5",
+    "WalkStopAudioId": "SE_armoredcar_stop",
+    "WalkLoopAudioId": "SE_armoredcar_dieselcar",
+    "DeadAudioId": "SE_armoredcar_broken1",
+    "DeadEffectId": 138,
+    "unit_height": 2.5,
+    "CrossTag": 2,
+    "Category": 0,
+    "MoveType": 1,
+    "TypeIcon": "Icon_VehicleType_01",
+    "TypeIconInFight": "Icon_VehicleBig_01",
+    "CounterattackType": [],
+    "Job": 5,
+    "InvestigateRange": 5,
+    "InvestigateStrength": "1:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 199,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05,
+    "VehicleLevelNormalRewardUp": 0,
+    "AttackType": [
+      2
+    ],
+    "IsHighThreat": false,
+    "IsInTree": true
+  },
+  {
+    "ID": 300025,
+    "VehicleType": 5,
+    "VehicleLevel": 2,
+    "Name": "LAV-C2",
+    "AIType": 1,
+    "WeaponId": 3000250100,
+    "SecondaryWeaponId": [],
+    "DeadBulletToContainer": 800006,
+    "HeadToCenterDistance": 2,
+    "DownHeightInWater": -0.6,
+    "AttributeGroup": [
+      [
+        3,
+        8630
+      ],
+      [
+        1,
+        420
+      ],
+      [
+        46,
+        420
+      ],
+      [
+        47,
+        210
+      ],
+      [
+        48,
+        210
+      ],
+      [
+        49,
+        210
+      ],
+      [
+        50,
+        210
+      ],
+      [
+        44,
+        17
+      ],
+      [
+        51,
+        17
+      ],
+      [
+        52,
+        9
+      ],
+      [
+        53,
+        9
+      ],
+      [
+        54,
+        9
+      ],
+      [
+        55,
+        9
+      ],
+      [
+        7,
+        3.2
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        4.8
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        30,
+        300
+      ],
+      [
+        71,
+        -0.6
+      ],
+      [
+        72,
+        -0.6
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        35,
+        6
+      ],
+      [
+        56,
+        2.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        43,
+        5
+      ]
+    ],
+    "PowerScore": 13944,
+    "MalaAdjustTerrain": [],
+    "SupperAdjustTerrain": [
+      0
+    ],
+    "OpenTree": true,
+    "HideInTree": false,
+    "UnlockType": 1,
+    "UnlockCost": [
+      {
+        "Id": 12,
+        "Count": 4250
+      }
+    ],
+    "CurrencyShopID": 0,
+    "Unlocks": "VehicleComponent(3000570301)",
+    "Front": "VehicleComponent(3000570301)",
+    "DefaultPaintID": [],
+    "Icon": "Assets/Art_Out/UI/SplitTexture/Poster/Poster_Vehicle/Poster_Vehicle_C00025.png",
+    "UIHeadPath": "Icon_Vehicle_C00025.png",
+    "PrefabPath": "P_C00025_01",
+    "ReadyAudioId": "SE_armoredcar_dieselcar",
+    "IdleLoopAudioId": "ev_5",
+    "WalkStopAudioId": "SE_armoredcar_stop",
+    "WalkLoopAudioId": "SE_armoredcar_dieselcar",
+    "DeadAudioId": "SE_armoredcar_broken1",
+    "DeadEffectId": 138,
+    "unit_height": 2.5,
+    "CrossTag": 3,
+    "Category": 1,
+    "MoveType": 2,
+    "TypeIcon": "Icon_VehicleType_02",
+    "TypeIconInFight": "Icon_VehicleBig_02",
+    "CounterattackType": [],
+    "Job": 5,
+    "InvestigateRange": 6,
+    "InvestigateStrength": "1:300",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 199,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05,
+    "VehicleLevelNormalRewardUp": 0,
+    "AttackType": [
+      1
+    ],
+    "IsHighThreat": false,
+    "IsInTree": true
+  },
+  {
+    "ID": 300012,
+    "VehicleType": 5,
+    "VehicleLevel": 3,
+    "Name": "HUMVEE M1151",
+    "AIType": 1,
+    "WeaponId": 3000120100,
+    "SecondaryWeaponId": [],
+    "DeadBulletToContainer": 800006,
+    "HeadToCenterDistance": 2,
+    "DownHeightInWater": -0.6,
+    "AttributeGroup": [
+      [
+        3,
+        14120
+      ],
+      [
+        1,
+        330
+      ],
+      [
+        46,
+        330
+      ],
+      [
+        47,
+        165
+      ],
+      [
+        48,
+        165
+      ],
+      [
+        49,
+        165
+      ],
+      [
+        50,
+        165
+      ],
+      [
+        44,
+        9
+      ],
+      [
+        51,
+        9
+      ],
+      [
+        52,
+        5
+      ],
+      [
+        53,
+        5
+      ],
+      [
+        54,
+        5
+      ],
+      [
+        55,
+        5
+      ],
+      [
+        7,
+        3.7
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        4.8
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        30,
+        200
+      ],
+      [
+        71,
+        -0.6
+      ],
+      [
+        72,
+        -0.6
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        35,
+        2
+      ],
+      [
+        56,
+        2.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        43,
+        5
+      ]
+    ],
+    "PowerScore": 16464,
+    "MalaAdjustTerrain": [],
+    "SupperAdjustTerrain": [
+      1
+    ],
+    "OpenTree": true,
+    "HideInTree": false,
+    "UnlockType": 1,
+    "UnlockCost": [
+      {
+        "Id": 12,
+        "Count": 8510
+      }
+    ],
+    "CurrencyShopID": 0,
+    "Unlocks": "VehicleComponent(3000580501)",
+    "Front": "VehicleComponent(3000580501)",
+    "DefaultPaintID": [],
+    "Icon": "Assets/Art_Out/UI/SplitTexture/Poster/Poster_Vehicle/Poster_Vehicle_C00012.png",
+    "UIHeadPath": "Icon_Vehicle_C00012.png",
+    "PrefabPath": "P_C00012_01",
+    "ReadyAudioId": "SE_armoredcar_motor2",
+    "IdleLoopAudioId": "ev_5",
+    "WalkStopAudioId": "SE_armoredcar_stop",
+    "WalkLoopAudioId": "SE_armoredcar_dieselcar",
+    "DeadAudioId": "SE_armoredcar_broken1",
+    "DeadEffectId": 138,
+    "unit_height": 2.5,
+    "CrossTag": 2,
+    "Category": 0,
+    "MoveType": 1,
+    "TypeIcon": "Icon_VehicleType_01",
+    "TypeIconInFight": "Icon_VehicleBig_01",
+    "CounterattackType": [],
+    "Job": 5,
+    "InvestigateRange": 4,
+    "InvestigateStrength": "1:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 199,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05,
+    "VehicleLevelNormalRewardUp": 0,
+    "AttackType": [
+      1
+    ],
+    "IsHighThreat": false,
+    "IsInTree": true
+  },
+  {
+    "ID": 300022,
+    "VehicleType": 5,
+    "VehicleLevel": 4,
+    "Name": "LAV-25 AT",
+    "AIType": 1,
+    "WeaponId": 3000220100,
+    "SecondaryWeaponId": [],
+    "DeadBulletToContainer": 800006,
+    "HeadToCenterDistance": 2,
+    "DownHeightInWater": -0.6,
+    "AttributeGroup": [
+      [
+        3,
+        16520
+      ],
+      [
+        1,
+        440
+      ],
+      [
+        46,
+        440
+      ],
+      [
+        47,
+        220
+      ],
+      [
+        48,
+        220
+      ],
+      [
+        49,
+        220
+      ],
+      [
+        50,
+        220
+      ],
+      [
+        44,
+        19
+      ],
+      [
+        51,
+        19
+      ],
+      [
+        52,
+        10
+      ],
+      [
+        53,
+        10
+      ],
+      [
+        54,
+        10
+      ],
+      [
+        55,
+        10
+      ],
+      [
+        7,
+        3.5
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        4.8
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        30,
+        300
+      ],
+      [
+        71,
+        -0.6
+      ],
+      [
+        72,
+        -0.6
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        35,
+        0
+      ],
+      [
+        56,
+        2.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        43,
+        7
+      ]
+    ],
+    "PowerScore": 19432,
+    "MalaAdjustTerrain": [],
+    "SupperAdjustTerrain": [
+      0
+    ],
+    "OpenTree": true,
+    "HideInTree": false,
+    "UnlockType": 1,
+    "UnlockCost": [
+      {
+        "Id": 12,
+        "Count": 20850
+      }
+    ],
+    "CurrencyShopID": 0,
+    "Unlocks": "VehicleComponent(3000130101)",
+    "Front": "VehicleComponent(3000130101)",
+    "DefaultPaintID": [],
+    "Icon": "Assets/Art_Out/UI/SplitTexture/Poster/Poster_Vehicle/Poster_Vehicle_C00022.png",
+    "UIHeadPath": "Icon_Vehicle_C00022.png",
+    "PrefabPath": "P_C00022_01",
+    "ReadyAudioId": "SE_armoredcar_dieselcar",
+    "IdleLoopAudioId": "ev_5",
+    "WalkStopAudioId": "SE_armoredcar_stop",
+    "WalkLoopAudioId": "SE_armoredcar_dieselcar",
+    "DeadAudioId": "SE_armoredcar_broken1",
+    "DeadEffectId": 138,
+    "unit_height": 2.5,
+    "CrossTag": 3,
+    "Category": 1,
+    "MoveType": 4,
+    "TypeIcon": "Icon_VehicleType_04",
+    "TypeIconInFight": "Icon_VehicleBig_04",
+    "CounterattackType": [],
+    "Job": 5,
+    "InvestigateRange": 5,
+    "InvestigateStrength": "1:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 199,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05,
+    "VehicleLevelNormalRewardUp": 0,
+    "AttackType": [
+      2
+    ],
+    "IsHighThreat": false,
+    "IsInTree": true
+  },
+  {
+    "ID": 300024,
+    "VehicleType": 5,
+    "VehicleLevel": 5,
+    "Name": "LAV-ag105",
+    "AIType": 1,
+    "WeaponId": 3000240100,
+    "SecondaryWeaponId": [
+      3000240201
+    ],
+    "DeadBulletToContainer": 800006,
+    "HeadToCenterDistance": 2,
+    "DownHeightInWater": -0.6,
+    "AttributeGroup": [
+      [
+        3,
+        21480
+      ],
+      [
+        1,
+        450
+      ],
+      [
+        46,
+        450
+      ],
+      [
+        47,
+        225
+      ],
+      [
+        48,
+        225
+      ],
+      [
+        49,
+        225
+      ],
+      [
+        50,
+        225
+      ],
+      [
+        44,
+        19
+      ],
+      [
+        51,
+        19
+      ],
+      [
+        52,
+        10
+      ],
+      [
+        53,
+        10
+      ],
+      [
+        54,
+        10
+      ],
+      [
+        55,
+        10
+      ],
+      [
+        7,
+        3.5
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        4.8
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        30,
+        300
+      ],
+      [
+        71,
+        -0.6
+      ],
+      [
+        72,
+        -0.6
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        35,
+        0
+      ],
+      [
+        56,
+        2.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        43,
+        7
+      ]
+    ],
+    "PowerScore": 22960,
+    "MalaAdjustTerrain": [],
+    "SupperAdjustTerrain": [
+      0
+    ],
+    "OpenTree": true,
+    "HideInTree": false,
+    "UnlockType": 1,
+    "UnlockCost": [
+      {
+        "Id": 12,
+        "Count": 32920
+      }
+    ],
+    "CurrencyShopID": 0,
+    "Unlocks": "VehicleComponent(3000220401)",
+    "Front": "VehicleComponent(3000220401)",
+    "DefaultPaintID": [],
+    "Icon": "Assets/Art_Out/UI/SplitTexture/Poster/Poster_Vehicle/Poster_Vehicle_C00024.png",
+    "UIHeadPath": "Icon_Vehicle_C00024.png",
+    "PrefabPath": "P_C00024_01",
+    "ReadyAudioId": "SE_armoredcar_dieselcar",
+    "IdleLoopAudioId": "ev_5",
+    "WalkStopAudioId": "SE_armoredcar_stop",
+    "WalkLoopAudioId": "SE_armoredcar_dieselcar",
+    "DeadAudioId": "SE_armoredcar_broken2",
+    "DeadEffectId": 138,
+    "unit_height": 2.5,
+    "CrossTag": 2,
+    "Category": 1,
+    "MoveType": 4,
+    "TypeIcon": "Icon_VehicleType_04",
+    "TypeIconInFight": "Icon_VehicleBig_04",
+    "CounterattackType": [],
+    "Job": 5,
+    "InvestigateRange": 5,
+    "InvestigateStrength": "1:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 199,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05,
+    "VehicleLevelNormalRewardUp": 0,
+    "AttackType": [
+      1,
+      2
+    ],
+    "IsHighThreat": false,
+    "IsInTree": true
+  },
+  {
+    "ID": 300023,
+    "VehicleType": 5,
+    "VehicleLevel": 5,
+    "Name": "LAV-25 AD",
+    "AIType": 1,
+    "WeaponId": 3000230100,
+    "SecondaryWeaponId": [],
+    "DeadBulletToContainer": 800006,
+    "HeadToCenterDistance": 2,
+    "DownHeightInWater": -0.6,
+    "AttributeGroup": [
+      [
+        3,
+        21480
+      ],
+      [
+        1,
+        450
+      ],
+      [
+        46,
+        450
+      ],
+      [
+        47,
+        225
+      ],
+      [
+        48,
+        225
+      ],
+      [
+        49,
+        225
+      ],
+      [
+        50,
+        225
+      ],
+      [
+        44,
+        19
+      ],
+      [
+        51,
+        19
+      ],
+      [
+        52,
+        10
+      ],
+      [
+        53,
+        10
+      ],
+      [
+        54,
+        10
+      ],
+      [
+        55,
+        10
+      ],
+      [
+        7,
+        3.8
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        4.8
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        30,
+        300
+      ],
+      [
+        71,
+        -0.6
+      ],
+      [
+        72,
+        -0.6
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        35,
+        0
+      ],
+      [
+        56,
+        2.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        43,
+        7
+      ]
+    ],
+    "PowerScore": 25984,
+    "MalaAdjustTerrain": [],
+    "SupperAdjustTerrain": [
+      0
+    ],
+    "OpenTree": true,
+    "HideInTree": false,
+    "UnlockType": 1,
+    "UnlockCost": [
+      {
+        "Id": 12,
+        "Count": 32920
+      }
+    ],
+    "CurrencyShopID": 0,
+    "Unlocks": "VehicleComponent(3000220101)",
+    "Front": "VehicleComponent(3000220101)",
+    "DefaultPaintID": [],
+    "Icon": "Assets/Art_Out/UI/SplitTexture/Poster/Poster_Vehicle/Poster_Vehicle_C00023.png",
+    "UIHeadPath": "Icon_Vehicle_C00023.png",
+    "PrefabPath": "P_C00023_01",
+    "ReadyAudioId": "SE_armoredcar_dieselcar",
+    "IdleLoopAudioId": "ev_5",
+    "WalkStopAudioId": "SE_armoredcar_stop",
+    "WalkLoopAudioId": "SE_armoredcar_dieselcar",
+    "DeadAudioId": "SE_armoredcar_broken1",
+    "DeadEffectId": 138,
+    "unit_height": 2.5,
+    "CrossTag": 3,
+    "Category": 1,
+    "MoveType": 4,
+    "TypeIcon": "Icon_VehicleType_04",
+    "TypeIconInFight": "Icon_VehicleBig_04",
+    "CounterattackType": [],
+    "Job": 5,
+    "InvestigateRange": 5,
+    "InvestigateStrength": "1:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 199,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05,
+    "VehicleLevelNormalRewardUp": 0,
+    "AttackType": [
+      1,
+      2
+    ],
+    "IsHighThreat": false,
+    "IsInTree": true
+  },
+  {
+    "ID": 300061,
+    "VehicleType": 2,
+    "VehicleLevel": 1,
+    "Name": "BRDM-2",
+    "AIType": 1,
+    "WeaponId": 3000560100,
+    "SecondaryWeaponId": [],
+    "DeadBulletToContainer": 800006,
+    "HeadToCenterDistance": 2,
+    "DownHeightInWater": -0.6,
+    "AttributeGroup": [
+      [
+        3,
+        5240
+      ],
+      [
+        1,
+        410
+      ],
+      [
+        46,
+        410
+      ],
+      [
+        47,
+        205
+      ],
+      [
+        48,
+        205
+      ],
+      [
+        49,
+        205
+      ],
+      [
+        50,
+        205
+      ],
+      [
+        44,
+        16
+      ],
+      [
+        51,
+        16
+      ],
+      [
+        52,
+        8
+      ],
+      [
+        53,
+        8
+      ],
+      [
+        54,
+        8
+      ],
+      [
+        55,
+        8
+      ],
+      [
+        7,
+        3.7
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        4.8
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        30,
+        300
+      ],
+      [
+        71,
+        -0.6
+      ],
+      [
+        72,
+        -0.6
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        35,
+        4
+      ],
+      [
+        56,
+        2.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        43,
+        5
+      ]
+    ],
+    "PowerScore": 6160,
+    "MalaAdjustTerrain": [],
+    "SupperAdjustTerrain": [
+      3
+    ],
+    "OpenTree": true,
+    "HideInTree": false,
+    "UnlockType": 1,
+    "UnlockCost": [
+      {
+        "Id": 12,
+        "Count": 480
+      }
+    ],
+    "CurrencyShopID": 0,
+    "Unlocks": "",
+    "Front": "",
+    "DefaultPaintID": [
+      1026,
+      2026,
+      3026
+    ],
+    "Icon": "Assets/Art_Out/UI/SplitTexture/Poster/Poster_Vehicle/Poster_Vehicle_C00061.png",
+    "UIHeadPath": "Icon_Vehicle_C00061.png",
+    "PrefabPath": "P_C00061_01",
+    "ReadyAudioId": "SE_armoredcar_dieselcar",
+    "IdleLoopAudioId": "ev_5",
+    "WalkStopAudioId": "SE_armoredcar_stop",
+    "WalkLoopAudioId": "SE_armoredcar_dieselcar",
+    "DeadAudioId": "SE_armoredcar_broken1",
+    "DeadEffectId": 138,
+    "unit_height": 2.5,
+    "CrossTag": 3,
+    "Category": 1,
+    "MoveType": 1,
+    "TypeIcon": "Icon_VehicleType_01",
+    "TypeIconInFight": "Icon_VehicleBig_01",
+    "CounterattackType": [],
+    "Job": 5,
+    "InvestigateRange": 6,
+    "InvestigateStrength": "1:300",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 199,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05,
+    "VehicleLevelNormalRewardUp": 0,
+    "AttackType": [
+      1,
+      2
+    ],
+    "IsHighThreat": false,
+    "IsInTree": true
+  },
+  {
+    "ID": 300017,
+    "VehicleType": 2,
+    "VehicleLevel": 2,
+    "Name": "LAV-300 LOG",
+    "AIType": 1,
+    "WeaponId": 3000170100,
+    "SecondaryWeaponId": [],
+    "DeadBulletToContainer": 800006,
+    "HeadToCenterDistance": 2,
+    "DownHeightInWater": -0.6,
+    "AttributeGroup": [
+      [
+        3,
+        7340
+      ],
+      [
+        1,
+        420
+      ],
+      [
+        46,
+        420
+      ],
+      [
+        47,
+        210
+      ],
+      [
+        48,
+        210
+      ],
+      [
+        49,
+        210
+      ],
+      [
+        50,
+        210
+      ],
+      [
+        44,
+        17
+      ],
+      [
+        51,
+        17
+      ],
+      [
+        52,
+        9
+      ],
+      [
+        53,
+        9
+      ],
+      [
+        54,
+        9
+      ],
+      [
+        55,
+        9
+      ],
+      [
+        7,
+        3.2
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        4.8
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        30,
+        300
+      ],
+      [
+        71,
+        -0.6
+      ],
+      [
+        72,
+        -0.6
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        35,
+        0
+      ],
+      [
+        56,
+        2.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        43,
+        5
+      ]
+    ],
+    "PowerScore": 9016,
+    "MalaAdjustTerrain": [],
+    "SupperAdjustTerrain": [
+      1
+    ],
+    "OpenTree": true,
+    "HideInTree": false,
+    "UnlockType": 1,
+    "UnlockCost": [
+      {
+        "Id": 12,
+        "Count": 4060
+      }
+    ],
+    "CurrencyShopID": 0,
+    "Unlocks": "VehicleComponent(3000560101)",
+    "Front": "VehicleComponent(3000560101)",
+    "DefaultPaintID": [],
+    "Icon": "Assets/Art_Out/UI/SplitTexture/Poster/Poster_Vehicle/Poster_Vehicle_C00017.png",
+    "UIHeadPath": "Icon_Vehicle_C00017.png",
+    "PrefabPath": "P_C00017_01",
+    "ReadyAudioId": "SE_armoredcar_dieselcar",
+    "IdleLoopAudioId": "ev_5",
+    "WalkStopAudioId": "SE_armoredcar_stop",
+    "WalkLoopAudioId": "SE_armoredcar_dieselcar",
+    "DeadAudioId": "SE_armoredcar_broken2",
+    "DeadEffectId": 138,
+    "unit_height": 2.5,
+    "CrossTag": 3,
+    "Category": 1,
+    "MoveType": 5,
+    "TypeIcon": "Icon_VehicleType_05",
+    "TypeIconInFight": "Icon_VehicleBig_05",
+    "CounterattackType": [],
+    "Job": 5,
+    "InvestigateRange": 6,
+    "InvestigateStrength": "1:300",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 199,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05,
+    "VehicleLevelNormalRewardUp": 0,
+    "AttackType": [
+      1
+    ],
+    "IsHighThreat": false,
+    "IsInTree": true
+  },
+  {
+    "ID": 300058,
+    "VehicleType": 2,
+    "VehicleLevel": 2,
+    "Name": "SKOT-1",
+    "AIType": 1,
+    "WeaponId": 3000550100,
+    "SecondaryWeaponId": [],
+    "DeadBulletToContainer": 800006,
+    "HeadToCenterDistance": 2,
+    "DownHeightInWater": -0.6,
+    "AttributeGroup": [
+      [
+        3,
+        7340
+      ],
+      [
+        1,
+        420
+      ],
+      [
+        46,
+        420
+      ],
+      [
+        47,
+        210
+      ],
+      [
+        48,
+        210
+      ],
+      [
+        49,
+        210
+      ],
+      [
+        50,
+        210
+      ],
+      [
+        44,
+        17
+      ],
+      [
+        51,
+        17
+      ],
+      [
+        52,
+        9
+      ],
+      [
+        53,
+        9
+      ],
+      [
+        54,
+        9
+      ],
+      [
+        55,
+        9
+      ],
+      [
+        7,
+        3.2
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        4.8
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        30,
+        300
+      ],
+      [
+        71,
+        -0.6
+      ],
+      [
+        72,
+        -0.6
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        35,
+        6
+      ],
+      [
+        56,
+        2.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        43,
+        5
+      ]
+    ],
+    "PowerScore": 10304,
+    "MalaAdjustTerrain": [],
+    "SupperAdjustTerrain": [
+      3
+    ],
+    "OpenTree": true,
+    "HideInTree": false,
+    "UnlockType": 1,
+    "UnlockCost": [
+      {
+        "Id": 12,
+        "Count": 3870
+      }
+    ],
+    "CurrencyShopID": 0,
+    "Unlocks": "VehicleComponent(3000560201)",
+    "Front": "VehicleComponent(3000560201)",
+    "DefaultPaintID": [
+      1025,
+      2025,
+      3025
+    ],
+    "Icon": "Assets/Art_Out/UI/SplitTexture/Poster/Poster_Vehicle/Poster_Vehicle_C00058.png",
+    "UIHeadPath": "Icon_Vehicle_C00058.png",
+    "PrefabPath": "P_C00058_01",
+    "ReadyAudioId": "SE_armoredcar_dieselcar",
+    "IdleLoopAudioId": "ev_5",
+    "WalkStopAudioId": "SE_armoredcar_stop",
+    "WalkLoopAudioId": "SE_armoredcar_dieselcar",
+    "DeadAudioId": "SE_armoredcar_broken1",
+    "DeadEffectId": 138,
+    "unit_height": 2.5,
+    "CrossTag": 3,
+    "Category": 1,
+    "MoveType": 2,
+    "TypeIcon": "Icon_VehicleType_02",
+    "TypeIconInFight": "Icon_VehicleBig_02",
+    "CounterattackType": [],
+    "Job": 5,
+    "InvestigateRange": 4,
+    "InvestigateStrength": "1:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 199,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05,
+    "VehicleLevelNormalRewardUp": 0,
+    "AttackType": [
+      1
+    ],
+    "IsHighThreat": false,
+    "IsInTree": true
+  },
+  {
+    "ID": 300010,
+    "VehicleType": 2,
+    "VehicleLevel": 2,
+    "Name": "SKORPION-3",
+    "AIType": 1,
+    "WeaponId": 3000100100,
+    "SecondaryWeaponId": [],
+    "DeadBulletToContainer": 800006,
+    "HeadToCenterDistance": 2,
+    "DownHeightInWater": -0.6,
+    "AttributeGroup": [
+      [
+        3,
+        8160
+      ],
+      [
+        1,
+        320
+      ],
+      [
+        46,
+        320
+      ],
+      [
+        47,
+        160
+      ],
+      [
+        48,
+        160
+      ],
+      [
+        49,
+        160
+      ],
+      [
+        50,
+        160
+      ],
+      [
+        44,
+        8
+      ],
+      [
+        51,
+        8
+      ],
+      [
+        52,
+        4
+      ],
+      [
+        53,
+        4
+      ],
+      [
+        54,
+        4
+      ],
+      [
+        55,
+        4
+      ],
+      [
+        7,
+        3.7
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        4.8
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        30,
+        200
+      ],
+      [
+        71,
+        -0.6
+      ],
+      [
+        72,
+        -0.6
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        35,
+        2
+      ],
+      [
+        56,
+        2.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        43,
+        5
+      ]
+    ],
+    "PowerScore": 10304,
+    "MalaAdjustTerrain": [],
+    "SupperAdjustTerrain": [
+      3
+    ],
+    "OpenTree": true,
+    "HideInTree": false,
+    "UnlockType": 1,
+    "UnlockCost": [
+      {
+        "Id": 12,
+        "Count": 3870
+      }
+    ],
+    "CurrencyShopID": 0,
+    "Unlocks": "VehicleComponent(3000560401)",
+    "Front": "VehicleComponent(3000560401)",
+    "DefaultPaintID": [],
+    "Icon": "Assets/Art_Out/UI/SplitTexture/Poster/Poster_Vehicle/Poster_Vehicle_C00010.png",
+    "UIHeadPath": "Icon_Vehicle_C00010.png",
+    "PrefabPath": "P_C00010_01",
+    "ReadyAudioId": "SE_armoredcar_motor2",
+    "IdleLoopAudioId": "ev_5",
+    "WalkStopAudioId": "SE_armoredcar_stop",
+    "WalkLoopAudioId": "SE_armoredcar_dieselcar",
+    "DeadAudioId": "SE_armoredcar_broken1",
+    "DeadEffectId": 138,
+    "unit_height": 2.5,
+    "CrossTag": 2,
+    "Category": 0,
+    "MoveType": 1,
+    "TypeIcon": "Icon_VehicleType_01",
+    "TypeIconInFight": "Icon_VehicleBig_01",
+    "CounterattackType": [],
+    "Job": 5,
+    "InvestigateRange": 4,
+    "InvestigateStrength": "1:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 199,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05,
+    "VehicleLevelNormalRewardUp": 0,
+    "AttackType": [
+      1
+    ],
+    "IsHighThreat": false,
+    "IsInTree": true
+  },
+  {
+    "ID": 300064,
+    "VehicleType": 2,
+    "VehicleLevel": 3,
+    "Name": "LAV-300 90mm",
+    "AIType": 1,
+    "WeaponId": 3000530100,
+    "SecondaryWeaponId": [],
+    "DeadBulletToContainer": 800006,
+    "HeadToCenterDistance": 2,
+    "DownHeightInWater": -0.6,
+    "AttributeGroup": [
+      [
+        3,
+        9520
+      ],
+      [
+        1,
+        430
+      ],
+      [
+        46,
+        430
+      ],
+      [
+        47,
+        215
+      ],
+      [
+        48,
+        215
+      ],
+      [
+        49,
+        215
+      ],
+      [
+        50,
+        215
+      ],
+      [
+        44,
+        18
+      ],
+      [
+        51,
+        18
+      ],
+      [
+        52,
+        9
+      ],
+      [
+        53,
+        9
+      ],
+      [
+        54,
+        9
+      ],
+      [
+        55,
+        9
+      ],
+      [
+        7,
+        3.5
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        4.8
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        30,
+        300
+      ],
+      [
+        71,
+        -0.6
+      ],
+      [
+        72,
+        -0.6
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        35,
+        0
+      ],
+      [
+        56,
+        2.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        43,
+        7
+      ]
+    ],
+    "PowerScore": 11816,
+    "MalaAdjustTerrain": [],
+    "SupperAdjustTerrain": [
+      3
+    ],
+    "OpenTree": true,
+    "HideInTree": false,
+    "UnlockType": 1,
+    "UnlockCost": [
+      {
+        "Id": 12,
+        "Count": 11150
+      }
+    ],
+    "CurrencyShopID": 0,
+    "Unlocks": "VehicleComponent(3000170401)",
+    "Front": "VehicleComponent(3000170401)",
+    "DefaultPaintID": [
+      1023,
+      2023,
+      3023
+    ],
+    "Icon": "Assets/Art_Out/UI/SplitTexture/Poster/Poster_Vehicle/Poster_Vehicle_C00064.png",
+    "UIHeadPath": "Icon_Vehicle_C00064.png",
+    "PrefabPath": "P_C00064_01",
+    "ReadyAudioId": "SE_armoredcar_dieselcar",
+    "IdleLoopAudioId": "ev_5",
+    "WalkStopAudioId": "SE_armoredcar_stop",
+    "WalkLoopAudioId": "SE_armoredcar_dieselcar",
+    "DeadAudioId": "SE_armoredcar_broken1",
+    "DeadEffectId": 138,
+    "unit_height": 2.5,
+    "CrossTag": 3,
+    "Category": 1,
+    "MoveType": 4,
+    "TypeIcon": "Icon_VehicleType_04",
+    "TypeIconInFight": "Icon_VehicleBig_04",
+    "CounterattackType": [],
+    "Job": 5,
+    "InvestigateRange": 5,
+    "InvestigateStrength": "1:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 199,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05,
+    "VehicleLevelNormalRewardUp": 0,
+    "AttackType": [
+      1,
+      2
+    ],
+    "IsHighThreat": false,
+    "IsInTree": true
+  },
+  {
+    "ID": 300065,
+    "VehicleType": 2,
+    "VehicleLevel": 4,
+    "Name": "LAV-300 Bushmaster",
+    "AIType": 1,
+    "WeaponId": 3000540100,
+    "SecondaryWeaponId": [],
+    "DeadBulletToContainer": 800006,
+    "HeadToCenterDistance": 2,
+    "DownHeightInWater": -0.6,
+    "AttributeGroup": [
+      [
+        3,
+        14250
+      ],
+      [
+        1,
+        440
+      ],
+      [
+        46,
+        440
+      ],
+      [
+        47,
+        220
+      ],
+      [
+        48,
+        220
+      ],
+      [
+        49,
+        220
+      ],
+      [
+        50,
+        220
+      ],
+      [
+        44,
+        19
+      ],
+      [
+        51,
+        19
+      ],
+      [
+        52,
+        10
+      ],
+      [
+        53,
+        10
+      ],
+      [
+        54,
+        10
+      ],
+      [
+        55,
+        10
+      ],
+      [
+        7,
+        3.2
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        4.8
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        30,
+        300
+      ],
+      [
+        71,
+        -0.6
+      ],
+      [
+        72,
+        -0.6
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        35,
+        6
+      ],
+      [
+        56,
+        2.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        43,
+        7
+      ]
+    ],
+    "PowerScore": 13944,
+    "MalaAdjustTerrain": [],
+    "SupperAdjustTerrain": [
+      3
+    ],
+    "OpenTree": true,
+    "HideInTree": false,
+    "UnlockType": 1,
+    "UnlockCost": [
+      {
+        "Id": 12,
+        "Count": 19920
+      }
+    ],
+    "CurrencyShopID": 0,
+    "Unlocks": "VehicleComponent(3000270102)",
+    "Front": "VehicleComponent(3000270102)",
+    "DefaultPaintID": [
+      1024,
+      2024,
+      3024
+    ],
+    "Icon": "Assets/Art_Out/UI/SplitTexture/Poster/Poster_Vehicle/Poster_Vehicle_C00065.png",
+    "UIHeadPath": "Icon_Vehicle_C00065.png",
+    "PrefabPath": "P_C00065_01",
+    "ReadyAudioId": "SE_armoredcar_dieselcar",
+    "IdleLoopAudioId": "ev_5",
+    "WalkStopAudioId": "SE_armoredcar_stop",
+    "WalkLoopAudioId": "SE_armoredcar_dieselcar",
+    "DeadAudioId": "SE_armoredcar_broken1",
+    "DeadEffectId": 138,
+    "unit_height": 2.5,
+    "CrossTag": 3,
+    "Category": 1,
+    "MoveType": 3,
+    "TypeIcon": "Icon_VehicleType_03",
+    "TypeIconInFight": "Icon_VehicleBig_03",
+    "CounterattackType": [],
+    "Job": 5,
+    "InvestigateRange": 5,
+    "InvestigateStrength": "1:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 199,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05,
+    "VehicleLevelNormalRewardUp": 0,
+    "AttackType": [
+      1
+    ],
+    "IsHighThreat": false,
+    "IsInTree": true
+  },
+  {
+    "ID": 300003,
+    "VehicleType": 2,
+    "VehicleLevel": 4,
+    "Name": "LAV-300 AT",
+    "AIType": 1,
+    "WeaponId": 3000030100,
+    "SecondaryWeaponId": [],
+    "DeadBulletToContainer": 800006,
+    "HeadToCenterDistance": 2,
+    "DownHeightInWater": -0.6,
+    "AttributeGroup": [
+      [
+        3,
+        14250
+      ],
+      [
+        1,
+        440
+      ],
+      [
+        46,
+        440
+      ],
+      [
+        47,
+        220
+      ],
+      [
+        48,
+        220
+      ],
+      [
+        49,
+        220
+      ],
+      [
+        50,
+        220
+      ],
+      [
+        44,
+        19
+      ],
+      [
+        51,
+        19
+      ],
+      [
+        52,
+        10
+      ],
+      [
+        53,
+        10
+      ],
+      [
+        54,
+        10
+      ],
+      [
+        55,
+        10
+      ],
+      [
+        7,
+        3.5
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        4.8
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        30,
+        300
+      ],
+      [
+        71,
+        -0.6
+      ],
+      [
+        72,
+        -0.6
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        35,
+        0
+      ],
+      [
+        56,
+        2.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        43,
+        7
+      ]
+    ],
+    "PowerScore": 16464,
+    "MalaAdjustTerrain": [],
+    "SupperAdjustTerrain": [
+      1
+    ],
+    "OpenTree": true,
+    "HideInTree": false,
+    "UnlockType": 1,
+    "UnlockCost": [
+      {
+        "Id": 12,
+        "Count": 19920
+      }
+    ],
+    "CurrencyShopID": 0,
+    "Unlocks": "VehicleComponent(3000530101)",
+    "Front": "VehicleComponent(3000530101)",
+    "DefaultPaintID": [],
+    "Icon": "Assets/Art_Out/UI/SplitTexture/Poster/Poster_Vehicle/Poster_Vehicle_C00003.png",
+    "UIHeadPath": "Icon_Vehicle_C00003.png",
+    "PrefabPath": "P_C00003_01",
+    "ReadyAudioId": "SE_armoredcar_dieselcar",
+    "IdleLoopAudioId": "ev_5",
+    "WalkStopAudioId": "SE_armoredcar_stop",
+    "WalkLoopAudioId": "SE_armoredcar_dieselcar",
+    "DeadAudioId": "SE_armoredcar_broken1",
+    "DeadEffectId": 138,
+    "unit_height": 2.5,
+    "CrossTag": 3,
+    "Category": 1,
+    "MoveType": 4,
+    "TypeIcon": "Icon_VehicleType_04",
+    "TypeIconInFight": "Icon_VehicleBig_04",
+    "CounterattackType": [],
+    "Job": 5,
+    "InvestigateRange": 5,
+    "InvestigateStrength": "1:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 199,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05,
+    "VehicleLevelNormalRewardUp": 0,
+    "AttackType": [
+      2
+    ],
+    "IsHighThreat": false,
+    "IsInTree": true
+  },
+  {
+    "ID": 300019,
+    "VehicleType": 2,
+    "VehicleLevel": 3,
+    "Name": "SKOT-2A",
+    "AIType": 1,
+    "WeaponId": 3000190100,
+    "SecondaryWeaponId": [],
+    "DeadBulletToContainer": 800006,
+    "HeadToCenterDistance": 2,
+    "DownHeightInWater": -0.6,
+    "AttributeGroup": [
+      [
+        3,
+        10580
+      ],
+      [
+        1,
+        430
+      ],
+      [
+        46,
+        430
+      ],
+      [
+        47,
+        215
+      ],
+      [
+        48,
+        215
+      ],
+      [
+        49,
+        215
+      ],
+      [
+        50,
+        215
+      ],
+      [
+        44,
+        18
+      ],
+      [
+        51,
+        18
+      ],
+      [
+        52,
+        9
+      ],
+      [
+        53,
+        9
+      ],
+      [
+        54,
+        9
+      ],
+      [
+        55,
+        9
+      ],
+      [
+        7,
+        3.2
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        4.8
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        30,
+        300
+      ],
+      [
+        71,
+        -0.6
+      ],
+      [
+        72,
+        -0.6
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        35,
+        6
+      ],
+      [
+        56,
+        2.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        43,
+        5
+      ]
+    ],
+    "PowerScore": 11816,
+    "MalaAdjustTerrain": [],
+    "SupperAdjustTerrain": [
+      1
+    ],
+    "OpenTree": true,
+    "HideInTree": false,
+    "UnlockType": 1,
+    "UnlockCost": [
+      {
+        "Id": 12,
+        "Count": 10620
+      }
+    ],
+    "CurrencyShopID": 0,
+    "Unlocks": "VehicleComponent(3000550501)",
+    "Front": "VehicleComponent(3000550501)",
+    "DefaultPaintID": [],
+    "Icon": "Assets/Art_Out/UI/SplitTexture/Poster/Poster_Vehicle/Poster_Vehicle_C00019.png",
+    "UIHeadPath": "Icon_Vehicle_C00019.png",
+    "PrefabPath": "P_C00019_01",
+    "ReadyAudioId": "SE_armoredcar_dieselcar",
+    "IdleLoopAudioId": "ev_5",
+    "WalkStopAudioId": "SE_armoredcar_stop",
+    "WalkLoopAudioId": "SE_armoredcar_dieselcar",
+    "DeadAudioId": "SE_armoredcar_broken2",
+    "DeadEffectId": 138,
+    "unit_height": 2.5,
+    "CrossTag": 3,
+    "Category": 1,
+    "MoveType": 2,
+    "TypeIcon": "Icon_VehicleType_02",
+    "TypeIconInFight": "Icon_VehicleBig_02",
+    "CounterattackType": [],
+    "Job": 5,
+    "InvestigateRange": 4,
+    "InvestigateStrength": "1:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 199,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05,
+    "VehicleLevelNormalRewardUp": 0,
+    "AttackType": [
+      1
+    ],
+    "IsHighThreat": false,
+    "IsInTree": true
+  },
+  {
+    "ID": 300027,
+    "VehicleType": 2,
+    "VehicleLevel": 3,
+    "Name": "LAV-300 12.7mm",
+    "AIType": 1,
+    "WeaponId": 3000270100,
+    "SecondaryWeaponId": [
+      3000270201
+    ],
+    "DeadBulletToContainer": 800006,
+    "HeadToCenterDistance": 2,
+    "DownHeightInWater": -0.6,
+    "AttributeGroup": [
+      [
+        3,
+        10580
+      ],
+      [
+        1,
+        430
+      ],
+      [
+        46,
+        430
+      ],
+      [
+        47,
+        215
+      ],
+      [
+        48,
+        215
+      ],
+      [
+        49,
+        215
+      ],
+      [
+        50,
+        215
+      ],
+      [
+        44,
+        18
+      ],
+      [
+        51,
+        18
+      ],
+      [
+        52,
+        9
+      ],
+      [
+        53,
+        9
+      ],
+      [
+        54,
+        9
+      ],
+      [
+        55,
+        9
+      ],
+      [
+        7,
+        3.2
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        4.8
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        30,
+        300
+      ],
+      [
+        71,
+        -0.6
+      ],
+      [
+        72,
+        -0.6
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        35,
+        5
+      ],
+      [
+        56,
+        2.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        43,
+        5
+      ]
+    ],
+    "PowerScore": 16464,
+    "MalaAdjustTerrain": [],
+    "SupperAdjustTerrain": [
+      0
+    ],
+    "OpenTree": true,
+    "HideInTree": false,
+    "UnlockType": 1,
+    "UnlockCost": [
+      {
+        "Id": 12,
+        "Count": 11150
+      }
+    ],
+    "CurrencyShopID": 0,
+    "Unlocks": "VehicleComponent(3000170501)",
+    "Front": "VehicleComponent(3000170501)",
+    "DefaultPaintID": [],
+    "Icon": "Assets/Art_Out/UI/SplitTexture/Poster/Poster_Vehicle/Poster_Vehicle_C00027.png",
+    "UIHeadPath": "Icon_Vehicle_C00027.png",
+    "PrefabPath": "P_C00027_01",
+    "ReadyAudioId": "SE_armoredcar_dieselcar",
+    "IdleLoopAudioId": "ev_5",
+    "WalkStopAudioId": "SE_armoredcar_stop",
+    "WalkLoopAudioId": "SE_armoredcar_dieselcar",
+    "DeadAudioId": "SE_armoredcar_broken1",
+    "DeadEffectId": 138,
+    "unit_height": 2.5,
+    "CrossTag": 3,
+    "Category": 1,
+    "MoveType": 2,
+    "TypeIcon": "Icon_VehicleType_02",
+    "TypeIconInFight": "Icon_VehicleBig_02",
+    "CounterattackType": [],
+    "Job": 5,
+    "InvestigateRange": 6,
+    "InvestigateStrength": "1:300",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 199,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05,
+    "VehicleLevelNormalRewardUp": 0,
+    "AttackType": [
+      1
+    ],
+    "IsHighThreat": false,
+    "IsInTree": true
+  },
+  {
+    "ID": 300063,
+    "VehicleType": 2,
+    "VehicleLevel": 5,
+    "Name": "LAV-600",
+    "AIType": 1,
+    "WeaponId": 3000630100,
+    "SecondaryWeaponId": [
+      3000630201
+    ],
+    "DeadBulletToContainer": 800006,
+    "HeadToCenterDistance": 2,
+    "DownHeightInWater": -0.6,
+    "AttributeGroup": [
+      [
+        3,
+        21020
+      ],
+      [
+        1,
+        450
+      ],
+      [
+        46,
+        450
+      ],
+      [
+        47,
+        225
+      ],
+      [
+        48,
+        225
+      ],
+      [
+        49,
+        225
+      ],
+      [
+        50,
+        225
+      ],
+      [
+        44,
+        19
+      ],
+      [
+        51,
+        19
+      ],
+      [
+        52,
+        10
+      ],
+      [
+        53,
+        10
+      ],
+      [
+        54,
+        10
+      ],
+      [
+        55,
+        10
+      ],
+      [
+        7,
+        3.5
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        4.8
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        30,
+        300
+      ],
+      [
+        71,
+        -0.6
+      ],
+      [
+        72,
+        -0.6
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        35,
+        0
+      ],
+      [
+        56,
+        2.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        43,
+        7
+      ]
+    ],
+    "PowerScore": 22960,
+    "MalaAdjustTerrain": [],
+    "SupperAdjustTerrain": [
+      3
+    ],
+    "OpenTree": true,
+    "HideInTree": false,
+    "UnlockType": 1,
+    "UnlockCost": [
+      {
+        "Id": 12,
+        "Count": 31460
+      }
+    ],
+    "CurrencyShopID": 0,
+    "Unlocks": "VehicleComponent(3000030501)",
+    "Front": "VehicleComponent(3000030501)",
+    "DefaultPaintID": [
+      1019,
+      2019,
+      3019
+    ],
+    "Icon": "Assets/Art_Out/UI/SplitTexture/Poster/Poster_Vehicle/Poster_Vehicle_C00063.png",
+    "UIHeadPath": "Icon_Vehicle_C00063.png",
+    "PrefabPath": "P_C00063_01",
+    "ReadyAudioId": "SE_armoredcar_dieselcar",
+    "IdleLoopAudioId": "ev_5",
+    "WalkStopAudioId": "SE_armoredcar_stop",
+    "WalkLoopAudioId": "SE_armoredcar_dieselcar",
+    "DeadAudioId": "SE_armoredcar_broken1",
+    "DeadEffectId": 138,
+    "unit_height": 2.5,
+    "CrossTag": 3,
+    "Category": 1,
+    "MoveType": 4,
+    "TypeIcon": "Icon_VehicleType_04",
+    "TypeIconInFight": "Icon_VehicleBig_04",
+    "CounterattackType": [],
+    "Job": 5,
+    "InvestigateRange": 5,
+    "InvestigateStrength": "1:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 199,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05,
+    "VehicleLevelNormalRewardUp": 0,
+    "AttackType": [
+      1,
+      2
+    ],
+    "IsHighThreat": false,
+    "IsInTree": true
+  },
+  {
+    "ID": 300028,
+    "VehicleType": 2,
+    "VehicleLevel": 5,
+    "Name": "LAV-300 25mm",
+    "AIType": 1,
+    "WeaponId": 3000280100,
+    "SecondaryWeaponId": [],
+    "DeadBulletToContainer": 800006,
+    "HeadToCenterDistance": 2,
+    "DownHeightInWater": -0.6,
+    "AttributeGroup": [
+      [
+        3,
+        21020
+      ],
+      [
+        1,
+        450
+      ],
+      [
+        46,
+        450
+      ],
+      [
+        47,
+        225
+      ],
+      [
+        48,
+        225
+      ],
+      [
+        49,
+        225
+      ],
+      [
+        50,
+        225
+      ],
+      [
+        44,
+        19
+      ],
+      [
+        51,
+        19
+      ],
+      [
+        52,
+        10
+      ],
+      [
+        53,
+        10
+      ],
+      [
+        54,
+        10
+      ],
+      [
+        55,
+        10
+      ],
+      [
+        7,
+        3.2
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        4.8
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        30,
+        300
+      ],
+      [
+        71,
+        -0.6
+      ],
+      [
+        72,
+        -0.6
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        35,
+        6
+      ],
+      [
+        56,
+        2.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        43,
+        7
+      ]
+    ],
+    "PowerScore": 25984,
+    "MalaAdjustTerrain": [],
+    "SupperAdjustTerrain": [
+      0
+    ],
+    "OpenTree": true,
+    "HideInTree": false,
+    "UnlockType": 1,
+    "UnlockCost": [
+      {
+        "Id": 12,
+        "Count": 31460
+      }
+    ],
+    "CurrencyShopID": 0,
+    "Unlocks": "VehicleComponent(3000540101)",
+    "Front": "VehicleComponent(3000540101)",
+    "DefaultPaintID": [],
+    "Icon": "Assets/Art_Out/UI/SplitTexture/Poster/Poster_Vehicle/Poster_Vehicle_C00028.png",
+    "UIHeadPath": "Icon_Vehicle_C00028.png",
+    "PrefabPath": "P_C00028_01",
+    "ReadyAudioId": "SE_armoredcar_dieselcar",
+    "IdleLoopAudioId": "ev_5",
+    "WalkStopAudioId": "SE_armoredcar_stop",
+    "WalkLoopAudioId": "SE_armoredcar_dieselcar",
+    "DeadAudioId": "SE_armoredcar_broken1",
+    "DeadEffectId": 138,
+    "unit_height": 2.5,
+    "CrossTag": 3,
+    "Category": 1,
+    "MoveType": 3,
+    "TypeIcon": "Icon_VehicleType_03",
+    "TypeIconInFight": "Icon_VehicleBig_03",
+    "CounterattackType": [],
+    "Job": 5,
+    "InvestigateRange": 5,
+    "InvestigateStrength": "1:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 199,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05,
+    "VehicleLevelNormalRewardUp": 0,
+    "AttackType": [
+      1
+    ],
+    "IsHighThreat": false,
+    "IsInTree": true
+  },
+  {
+    "ID": 300044,
+    "VehicleType": 5,
+    "VehicleLevel": 2,
+    "Name": "Wiesel-1 BTM",
+    "AIType": 1,
+    "WeaponId": 3000670100,
+    "SecondaryWeaponId": [],
+    "DeadBulletToContainer": 800006,
+    "HeadToCenterDistance": 2,
+    "DownHeightInWater": -0.6,
+    "AttributeGroup": [
+      [
+        3,
+        10250
+      ],
+      [
+        1,
+        430
+      ],
+      [
+        46,
+        430
+      ],
+      [
+        47,
+        215
+      ],
+      [
+        48,
+        215
+      ],
+      [
+        49,
+        215
+      ],
+      [
+        50,
+        215
+      ],
+      [
+        44,
+        18
+      ],
+      [
+        51,
+        18
+      ],
+      [
+        52,
+        9
+      ],
+      [
+        53,
+        9
+      ],
+      [
+        54,
+        9
+      ],
+      [
+        55,
+        9
+      ],
+      [
+        7,
+        3.2
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        4.8
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        30,
+        300
+      ],
+      [
+        71,
+        -0.6
+      ],
+      [
+        72,
+        -0.6
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        35,
+        0
+      ],
+      [
+        56,
+        2.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        43,
+        5
+      ]
+    ],
+    "PowerScore": 22960,
+    "MalaAdjustTerrain": [],
+    "SupperAdjustTerrain": [],
+    "OpenTree": true,
+    "HideInTree": false,
+    "UnlockType": 1,
+    "UnlockCost": [
+      {
+        "Id": 12,
+        "Count": 3290
+      }
+    ],
+    "CurrencyShopID": 0,
+    "Unlocks": "",
+    "Front": "",
+    "DefaultPaintID": [],
+    "Icon": "Assets/Art_Out/UI/SplitTexture/Poster/Poster_Vehicle/Poster_Vehicle_C00044.png",
+    "UIHeadPath": "Icon_Vehicle_C00044.png",
+    "PrefabPath": "P_C00044_01",
+    "ReadyAudioId": "SE_armoredcar_dieselcar",
+    "IdleLoopAudioId": "ev_5",
+    "WalkStopAudioId": "SE_armoredcar_stop",
+    "WalkLoopAudioId": "SE_armoredcar_dieselcar",
+    "DeadAudioId": "SE_armoredcar_broken1",
+    "DeadEffectId": 138,
+    "unit_height": 2.5,
+    "CrossTag": 2,
+    "Category": 1,
+    "MoveType": 1,
+    "TypeIcon": "Icon_VehicleType_01",
+    "TypeIconInFight": "Icon_VehicleBig_01",
+    "CounterattackType": [],
+    "Job": 5,
+    "InvestigateRange": 6,
+    "InvestigateStrength": "1:300",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 199,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05,
+    "VehicleLevelNormalRewardUp": 0,
+    "AttackType": [
+      1
+    ],
+    "IsHighThreat": false,
+    "IsInTree": false
+  },
+  {
+    "ID": 300051,
+    "VehicleType": 6,
+    "VehicleLevel": 5,
+    "Name": "BRM-1K",
+    "AIType": 1,
+    "WeaponId": 3000510100,
+    "SecondaryWeaponId": [
+      3000510201
+    ],
+    "DeadBulletToContainer": 800006,
+    "HeadToCenterDistance": 2,
+    "DownHeightInWater": -0.6,
+    "AttributeGroup": [
+      [
+        3,
+        22920
+      ],
+      [
+        1,
+        600
+      ],
+      [
+        46,
+        600
+      ],
+      [
+        47,
+        360
+      ],
+      [
+        48,
+        360
+      ],
+      [
+        49,
+        360
+      ],
+      [
+        50,
+        360
+      ],
+      [
+        44,
+        21
+      ],
+      [
+        51,
+        21
+      ],
+      [
+        52,
+        11
+      ],
+      [
+        53,
+        11
+      ],
+      [
+        54,
+        11
+      ],
+      [
+        55,
+        11
+      ],
+      [
+        7,
+        3.2
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        4.8
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        30,
+        400
+      ],
+      [
+        71,
+        -0.6
+      ],
+      [
+        72,
+        -0.6
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        35,
+        5
+      ],
+      [
+        56,
+        2.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        43,
+        7
+      ]
+    ],
+    "PowerScore": 22960,
+    "MalaAdjustTerrain": [],
+    "SupperAdjustTerrain": [],
+    "OpenTree": true,
+    "HideInTree": false,
+    "UnlockType": 2,
+    "UnlockCost": [
+      {
+        "Id": 11,
+        "Count": 1980
+      }
+    ],
+    "CurrencyShopID": 0,
+    "Unlocks": "",
+    "Front": "",
+    "DefaultPaintID": [],
+    "Icon": "Assets/Art_Out/UI/SplitTexture/Poster/Poster_Vehicle/Poster_Vehicle_C00051.png",
+    "UIHeadPath": "Icon_Vehicle_C00051.png",
+    "PrefabPath": "P_C00051_01",
+    "ReadyAudioId": "SE_armoredcar_dieselcar",
+    "IdleLoopAudioId": "ev_5",
+    "WalkStopAudioId": "SE_armoredcar_stop",
+    "WalkLoopAudioId": "SE_armoredcar_dieselcar",
+    "DeadAudioId": "SE_armoredcar_broken1",
+    "DeadEffectId": 138,
+    "unit_height": 2.5,
+    "CrossTag": 3,
+    "Category": 2,
+    "MoveType": 3,
+    "TypeIcon": "Icon_VehicleType_03_01",
+    "TypeIconInFight": "Icon_VehicleBig_03_01",
+    "CounterattackType": [],
+    "Job": 5,
+    "InvestigateRange": 6,
+    "InvestigateStrength": "1:300",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 199,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05,
+    "VehicleLevelNormalRewardUp": 0.5,
+    "AttackType": [
+      1
+    ],
+    "IsHighThreat": false,
+    "IsInTree": false
+  },
+  {
+    "ID": 300062,
+    "VehicleType": 4,
+    "VehicleLevel": 1,
+    "Name": "APC Cobra Bmt-2",
+    "AIType": 1,
+    "WeaponId": 3000430100,
+    "SecondaryWeaponId": [],
+    "DeadBulletToContainer": 800006,
+    "HeadToCenterDistance": 2,
+    "DownHeightInWater": -0.6,
+    "AttributeGroup": [
+      [
+        3,
+        6050
+      ],
+      [
+        1,
+        410
+      ],
+      [
+        46,
+        410
+      ],
+      [
+        47,
+        205
+      ],
+      [
+        48,
+        205
+      ],
+      [
+        49,
+        205
+      ],
+      [
+        50,
+        205
+      ],
+      [
+        44,
+        16
+      ],
+      [
+        51,
+        16
+      ],
+      [
+        52,
+        8
+      ],
+      [
+        53,
+        8
+      ],
+      [
+        54,
+        8
+      ],
+      [
+        55,
+        8
+      ],
+      [
+        7,
+        3.7
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        4.8
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        30,
+        300
+      ],
+      [
+        71,
+        -0.6
+      ],
+      [
+        72,
+        -0.6
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        35,
+        5
+      ],
+      [
+        56,
+        2.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        43,
+        5
+      ]
+    ],
+    "PowerScore": 6160,
+    "MalaAdjustTerrain": [],
+    "SupperAdjustTerrain": [
+      3
+    ],
+    "OpenTree": true,
+    "HideInTree": false,
+    "UnlockType": 1,
+    "UnlockCost": [
+      {
+        "Id": 12,
+        "Count": 480
+      }
+    ],
+    "CurrencyShopID": 0,
+    "Unlocks": "",
+    "Front": "",
+    "DefaultPaintID": [
+      1013,
+      2013,
+      3013
+    ],
+    "Icon": "Assets/Art_Out/UI/SplitTexture/Poster/Poster_Vehicle/Poster_Vehicle_C00062.png",
+    "UIHeadPath": "Icon_Vehicle_C00062.png",
+    "PrefabPath": "P_C00062_01",
+    "ReadyAudioId": "SE_armoredcar_dieselcar",
+    "IdleLoopAudioId": "ev_5",
+    "WalkStopAudioId": "SE_armoredcar_stop",
+    "WalkLoopAudioId": "SE_armoredcar_dieselcar",
+    "DeadAudioId": "SE_armoredcar_broken1",
+    "DeadEffectId": 138,
+    "unit_height": 2.5,
+    "CrossTag": 3,
+    "Category": 1,
+    "MoveType": 1,
+    "TypeIcon": "Icon_VehicleType_01",
+    "TypeIconInFight": "Icon_VehicleBig_01",
+    "CounterattackType": [],
+    "Job": 5,
+    "InvestigateRange": 4,
+    "InvestigateStrength": "1:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 199,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05,
+    "VehicleLevelNormalRewardUp": 0,
+    "AttackType": [
+      1
+    ],
+    "IsHighThreat": false,
+    "IsInTree": true
+  },
+  {
+    "ID": 300041,
+    "VehicleType": 4,
+    "VehicleLevel": 2,
+    "Name": "Heidar-7",
+    "AIType": 1,
+    "WeaponId": 3000440100,
+    "SecondaryWeaponId": [],
+    "DeadBulletToContainer": 800006,
+    "HeadToCenterDistance": 2,
+    "DownHeightInWater": -0.6,
+    "AttributeGroup": [
+      [
+        3,
+        9190
+      ],
+      [
+        1,
+        420
+      ],
+      [
+        46,
+        420
+      ],
+      [
+        47,
+        210
+      ],
+      [
+        48,
+        210
+      ],
+      [
+        49,
+        210
+      ],
+      [
+        50,
+        210
+      ],
+      [
+        44,
+        17
+      ],
+      [
+        51,
+        17
+      ],
+      [
+        52,
+        9
+      ],
+      [
+        53,
+        9
+      ],
+      [
+        54,
+        9
+      ],
+      [
+        55,
+        9
+      ],
+      [
+        7,
+        3.2
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        4.8
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        30,
+        300
+      ],
+      [
+        71,
+        -0.6
+      ],
+      [
+        72,
+        -0.6
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        35,
+        6
+      ],
+      [
+        56,
+        2.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        43,
+        5
+      ]
+    ],
+    "PowerScore": 9016,
+    "MalaAdjustTerrain": [],
+    "SupperAdjustTerrain": [
+      3
+    ],
+    "OpenTree": true,
+    "HideInTree": false,
+    "UnlockType": 1,
+    "UnlockCost": [
+      {
+        "Id": 12,
+        "Count": 3290
+      }
+    ],
+    "CurrencyShopID": 0,
+    "Unlocks": "VehicleComponent(3000430101)",
+    "Front": "VehicleComponent(3000430101)",
+    "DefaultPaintID": [
+      1014,
+      2014,
+      3014
+    ],
+    "Icon": "Assets/Art_Out/UI/SplitTexture/Poster/Poster_Vehicle/Poster_Vehicle_C00041.png",
+    "UIHeadPath": "Icon_Vehicle_C00041.png",
+    "PrefabPath": "P_C00041_01",
+    "ReadyAudioId": "SE_armoredcar_dieselcar",
+    "IdleLoopAudioId": "ev_5",
+    "WalkStopAudioId": "SE_armoredcar_stop",
+    "WalkLoopAudioId": "SE_armoredcar_dieselcar",
+    "DeadAudioId": "SE_armoredcar_broken1",
+    "DeadEffectId": 138,
+    "unit_height": 2.5,
+    "CrossTag": 3,
+    "Category": 1,
+    "MoveType": 2,
+    "TypeIcon": "Icon_VehicleType_02",
+    "TypeIconInFight": "Icon_VehicleBig_02",
+    "CounterattackType": [],
+    "Job": 5,
+    "InvestigateRange": 4,
+    "InvestigateStrength": "1:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 199,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05,
+    "VehicleLevelNormalRewardUp": 0,
+    "AttackType": [
+      1
+    ],
+    "IsHighThreat": false,
+    "IsInTree": true
+  },
+  {
+    "ID": 300040,
+    "VehicleType": 4,
+    "VehicleLevel": 3,
+    "Name": "BTR-60  90mm",
+    "AIType": 1,
+    "WeaponId": 3000450100,
+    "SecondaryWeaponId": [],
+    "DeadBulletToContainer": 800006,
+    "HeadToCenterDistance": 2,
+    "DownHeightInWater": -0.6,
+    "AttributeGroup": [
+      [
+        3,
+        12060
+      ],
+      [
+        1,
+        430
+      ],
+      [
+        46,
+        430
+      ],
+      [
+        47,
+        215
+      ],
+      [
+        48,
+        215
+      ],
+      [
+        49,
+        215
+      ],
+      [
+        50,
+        215
+      ],
+      [
+        44,
+        18
+      ],
+      [
+        51,
+        18
+      ],
+      [
+        52,
+        9
+      ],
+      [
+        53,
+        9
+      ],
+      [
+        54,
+        9
+      ],
+      [
+        55,
+        9
+      ],
+      [
+        7,
+        3.5
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        4.8
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        30,
+        300
+      ],
+      [
+        71,
+        -0.6
+      ],
+      [
+        72,
+        -0.6
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        35,
+        0
+      ],
+      [
+        56,
+        2.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        43,
+        7
+      ]
+    ],
+    "PowerScore": 11816,
+    "MalaAdjustTerrain": [],
+    "SupperAdjustTerrain": [
+      3
+    ],
+    "OpenTree": true,
+    "HideInTree": false,
+    "UnlockType": 1,
+    "UnlockCost": [
+      {
+        "Id": 12,
+        "Count": 9040
+      }
+    ],
+    "CurrencyShopID": 0,
+    "Unlocks": "VehicleComponent(3000440402)",
+    "Front": "VehicleComponent(3000440402)",
+    "DefaultPaintID": [
+      1015,
+      2015,
+      3015
+    ],
+    "Icon": "Assets/Art_Out/UI/SplitTexture/Poster/Poster_Vehicle/Poster_Vehicle_C00040.png",
+    "UIHeadPath": "Icon_Vehicle_C00040.png",
+    "PrefabPath": "P_C00040_01",
+    "ReadyAudioId": "SE_armoredcar_dieselcar",
+    "IdleLoopAudioId": "ev_5",
+    "WalkStopAudioId": "SE_armoredcar_stop",
+    "WalkLoopAudioId": "SE_armoredcar_dieselcar",
+    "DeadAudioId": "SE_armoredcar_broken1",
+    "DeadEffectId": 138,
+    "unit_height": 2.5,
+    "CrossTag": 2,
+    "Category": 1,
+    "MoveType": 4,
+    "TypeIcon": "Icon_VehicleType_04",
+    "TypeIconInFight": "Icon_VehicleBig_04",
+    "CounterattackType": [],
+    "Job": 5,
+    "InvestigateRange": 5,
+    "InvestigateStrength": "1:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 199,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05,
+    "VehicleLevelNormalRewardUp": 0,
+    "AttackType": [
+      1,
+      2
+    ],
+    "IsHighThreat": false,
+    "IsInTree": true
+  },
+  {
+    "ID": 300042,
+    "VehicleType": 4,
+    "VehicleLevel": 4,
+    "Name": "Heidar-6",
+    "AIType": 1,
+    "WeaponId": 3000420100,
+    "SecondaryWeaponId": [
+      3000420201
+    ],
+    "DeadBulletToContainer": 800006,
+    "HeadToCenterDistance": 2,
+    "DownHeightInWater": -0.6,
+    "AttributeGroup": [
+      [
+        3,
+        19280
+      ],
+      [
+        1,
+        340
+      ],
+      [
+        46,
+        340
+      ],
+      [
+        47,
+        170
+      ],
+      [
+        48,
+        170
+      ],
+      [
+        49,
+        170
+      ],
+      [
+        50,
+        170
+      ],
+      [
+        44,
+        10
+      ],
+      [
+        51,
+        10
+      ],
+      [
+        52,
+        5
+      ],
+      [
+        53,
+        5
+      ],
+      [
+        54,
+        5
+      ],
+      [
+        55,
+        5
+      ],
+      [
+        7,
+        3.5
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        4.8
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        30,
+        200
+      ],
+      [
+        71,
+        -0.6
+      ],
+      [
+        72,
+        -0.6
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        35,
+        6
+      ],
+      [
+        56,
+        2.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        43,
+        7
+      ]
+    ],
+    "PowerScore": 16464,
+    "MalaAdjustTerrain": [],
+    "SupperAdjustTerrain": [
+      3
+    ],
+    "OpenTree": true,
+    "HideInTree": false,
+    "UnlockType": 1,
+    "UnlockCost": [
+      {
+        "Id": 12,
+        "Count": 18980
+      }
+    ],
+    "CurrencyShopID": 0,
+    "Unlocks": "VehicleComponent(3000450402)",
+    "Front": "VehicleComponent(3000450402)",
+    "DefaultPaintID": [
+      1016,
+      2016,
+      3016
+    ],
+    "Icon": "Assets/Art_Out/UI/SplitTexture/Poster/Poster_Vehicle/Poster_Vehicle_C00042.png",
+    "UIHeadPath": "Icon_Vehicle_C00042.png",
+    "PrefabPath": "P_C00042_01",
+    "ReadyAudioId": "SE_armoredcar_dieselcar",
+    "IdleLoopAudioId": "ev_5",
+    "WalkStopAudioId": "SE_armoredcar_stop",
+    "WalkLoopAudioId": "SE_armoredcar_dieselcar",
+    "DeadAudioId": "SE_armoredcar_broken1",
+    "DeadEffectId": 138,
+    "unit_height": 2.5,
+    "CrossTag": 3,
+    "Category": 0,
+    "MoveType": 3,
+    "TypeIcon": "Icon_VehicleType_03",
+    "TypeIconInFight": "Icon_VehicleBig_03",
+    "CounterattackType": [],
+    "Job": 5,
+    "InvestigateRange": 5,
+    "InvestigateStrength": "1:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 199,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05,
+    "VehicleLevelNormalRewardUp": 0,
+    "AttackType": [
+      1,
+      2
+    ],
+    "IsHighThreat": false,
+    "IsInTree": true
+  },
+  {
+    "ID": 300066,
+    "VehicleType": 4,
+    "VehicleLevel": 5,
+    "Name": "Aqareb-8x8",
+    "AIType": 1,
+    "WeaponId": 3000660100,
+    "SecondaryWeaponId": [
+      3000660201
+    ],
+    "DeadBulletToContainer": 800006,
+    "HeadToCenterDistance": 2,
+    "DownHeightInWater": -0.6,
+    "AttributeGroup": [
+      [
+        3,
+        22430
+      ],
+      [
+        1,
+        450
+      ],
+      [
+        46,
+        450
+      ],
+      [
+        47,
+        225
+      ],
+      [
+        48,
+        225
+      ],
+      [
+        49,
+        225
+      ],
+      [
+        50,
+        225
+      ],
+      [
+        44,
+        19
+      ],
+      [
+        51,
+        19
+      ],
+      [
+        52,
+        10
+      ],
+      [
+        53,
+        10
+      ],
+      [
+        54,
+        10
+      ],
+      [
+        55,
+        10
+      ],
+      [
+        7,
+        3.2
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        4.8
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        30,
+        300
+      ],
+      [
+        71,
+        -0.6
+      ],
+      [
+        72,
+        -0.6
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        35,
+        0
+      ],
+      [
+        56,
+        2.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        43,
+        7
+      ]
+    ],
+    "PowerScore": 22960,
+    "MalaAdjustTerrain": [],
+    "SupperAdjustTerrain": [
+      3
+    ],
+    "OpenTree": true,
+    "HideInTree": false,
+    "UnlockType": 1,
+    "UnlockCost": [
+      {
+        "Id": 12,
+        "Count": 27070
+      }
+    ],
+    "CurrencyShopID": 0,
+    "Unlocks": "VehicleComponent(3000420103)",
+    "Front": "VehicleComponent(3000420103)",
+    "DefaultPaintID": [
+      1017,
+      2017,
+      3017
+    ],
+    "Icon": "Assets/Art_Out/UI/SplitTexture/Poster/Poster_Vehicle/Poster_Vehicle_C00066.png",
+    "UIHeadPath": "Icon_Vehicle_C00066.png",
+    "PrefabPath": "P_C00066_01",
+    "ReadyAudioId": "SE_armoredcar_dieselcar",
+    "IdleLoopAudioId": "ev_5",
+    "WalkStopAudioId": "SE_armoredcar_stop",
+    "WalkLoopAudioId": "SE_armoredcar_dieselcar",
+    "DeadAudioId": "SE_armoredcar_broken1",
+    "DeadEffectId": 138,
+    "unit_height": 2.5,
+    "CrossTag": 3,
+    "Category": 1,
+    "MoveType": 4,
+    "TypeIcon": "Icon_VehicleType_04",
+    "TypeIconInFight": "Icon_VehicleBig_04",
+    "CounterattackType": [],
+    "Job": 5,
+    "InvestigateRange": 4,
+    "InvestigateStrength": "1:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 199,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05,
+    "VehicleLevelNormalRewardUp": 0,
+    "AttackType": [
+      1
+    ],
+    "IsHighThreat": false,
+    "IsInTree": true
+  },
+  {
+    "ID": 300009,
+    "VehicleType": 1,
+    "VehicleLevel": 3,
+    "Name": "BTR-70 Группа \"8\"",
+    "AIType": 1,
+    "WeaponId": 3000090100,
+    "SecondaryWeaponId": [],
+    "DeadBulletToContainer": 800006,
+    "HeadToCenterDistance": 2,
+    "DownHeightInWater": -0.6,
+    "AttributeGroup": [
+      [
+        3,
+        7420
+      ],
+      [
+        1,
+        430
+      ],
+      [
+        46,
+        430
+      ],
+      [
+        47,
+        215
+      ],
+      [
+        48,
+        215
+      ],
+      [
+        49,
+        215
+      ],
+      [
+        50,
+        215
+      ],
+      [
+        44,
+        18
+      ],
+      [
+        51,
+        18
+      ],
+      [
+        52,
+        9
+      ],
+      [
+        53,
+        9
+      ],
+      [
+        54,
+        9
+      ],
+      [
+        55,
+        9
+      ],
+      [
+        7,
+        3.2
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        4.8
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        30,
+        300
+      ],
+      [
+        71,
+        -0.6
+      ],
+      [
+        72,
+        -0.6
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        35,
+        6
+      ],
+      [
+        56,
+        2.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        43,
+        5
+      ]
+    ],
+    "PowerScore": 6048,
+    "MalaAdjustTerrain": [],
+    "SupperAdjustTerrain": [
+      1
+    ],
+    "OpenTree": true,
+    "HideInTree": false,
+    "UnlockType": 1,
+    "UnlockCost": [
+      {
+        "Id": 12,
+        "Count": 10620
+      }
+    ],
+    "CurrencyShopID": 0,
+    "Unlocks": "",
+    "Front": "",
+    "DefaultPaintID": [],
+    "Icon": "Assets/Art_Out/UI/SplitTexture/Poster/Poster_Vehicle/Poster_Vehicle_C00009.png",
+    "UIHeadPath": "Icon_Vehicle_C00009.png",
+    "PrefabPath": "P_C00009_01",
+    "ReadyAudioId": "SE_armoredcar_dieselcar",
+    "IdleLoopAudioId": "ev_5",
+    "WalkStopAudioId": "SE_armoredcar_stop",
+    "WalkLoopAudioId": "SE_armoredcar_dieselcar",
+    "DeadAudioId": "SE_armoredcar_broken1",
+    "DeadEffectId": 138,
+    "unit_height": 2.5,
+    "CrossTag": 2,
+    "Category": 1,
+    "MoveType": 2,
+    "TypeIcon": "Icon_VehicleType_02",
+    "TypeIconInFight": "Icon_VehicleBig_02",
+    "CounterattackType": [],
+    "Job": 5,
+    "InvestigateRange": 4,
+    "InvestigateStrength": "1:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 199,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05,
+    "VehicleLevelNormalRewardUp": 0,
+    "AttackType": [
+      1
+    ],
+    "IsHighThreat": false,
+    "IsInTree": false
+  },
+  {
+    "ID": 300038,
+    "VehicleType": 6,
+    "VehicleLevel": 5,
+    "Name": "2S23 Nona-SVK",
+    "AIType": 1,
+    "WeaponId": 3000380100,
+    "SecondaryWeaponId": [
+      3000380201
+    ],
+    "DeadBulletToContainer": 800006,
+    "HeadToCenterDistance": 2,
+    "DownHeightInWater": -0.6,
+    "AttributeGroup": [
+      [
+        3,
+        17980
+      ],
+      [
+        1,
+        450
+      ],
+      [
+        46,
+        450
+      ],
+      [
+        47,
+        225
+      ],
+      [
+        48,
+        225
+      ],
+      [
+        49,
+        225
+      ],
+      [
+        50,
+        225
+      ],
+      [
+        44,
+        19
+      ],
+      [
+        51,
+        19
+      ],
+      [
+        52,
+        10
+      ],
+      [
+        53,
+        10
+      ],
+      [
+        54,
+        10
+      ],
+      [
+        55,
+        10
+      ],
+      [
+        7,
+        3.8
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        4.8
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        30,
+        300
+      ],
+      [
+        71,
+        -0.6
+      ],
+      [
+        72,
+        -0.6
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        35,
+        0
+      ],
+      [
+        56,
+        2.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        43,
+        6
+      ]
+    ],
+    "PowerScore": 6160,
+    "MalaAdjustTerrain": [],
+    "SupperAdjustTerrain": [
+      3
+    ],
+    "OpenTree": true,
+    "HideInTree": false,
+    "UnlockType": 2,
+    "UnlockCost": [
+      {
+        "Id": 11,
+        "Count": 1980
+      }
+    ],
+    "CurrencyShopID": 0,
+    "Unlocks": "",
+    "Front": "",
+    "DefaultPaintID": [
+      1008,
+      2008,
+      3008
+    ],
+    "Icon": "Assets/Art_Out/UI/SplitTexture/Poster/Poster_Vehicle/Poster_Vehicle_C00038.png",
+    "UIHeadPath": "Icon_Vehicle_C00038.png",
+    "PrefabPath": "P_C00038_01",
+    "ReadyAudioId": "SE_armoredcar_dieselcar",
+    "IdleLoopAudioId": "ev_5",
+    "WalkStopAudioId": "SE_armoredcar_stop",
+    "WalkLoopAudioId": "SE_armoredcar_dieselcar",
+    "DeadAudioId": "SE_armoredcar_broken1",
+    "DeadEffectId": 138,
+    "unit_height": 2.5,
+    "CrossTag": 3,
+    "Category": 1,
+    "MoveType": 4,
+    "TypeIcon": "Icon_VehicleType_04_01",
+    "TypeIconInFight": "Icon_VehicleBig_04_01",
+    "CounterattackType": [],
+    "Job": 5,
+    "InvestigateRange": 5,
+    "InvestigateStrength": "1:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 199,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05,
+    "VehicleLevelNormalRewardUp": 0.5,
+    "AttackType": [
+      1,
+      2
+    ],
+    "IsHighThreat": false,
+    "IsInTree": true
+  },
+  {
+    "ID": 300021,
+    "VehicleType": 5,
+    "VehicleLevel": 4,
+    "Name": "PIRANHA ARES",
+    "AIType": 1,
+    "WeaponId": 3000210100,
+    "SecondaryWeaponId": [
+      3000210201
+    ],
+    "DeadBulletToContainer": 800006,
+    "HeadToCenterDistance": 2,
+    "DownHeightInWater": -0.6,
+    "AttributeGroup": [
+      [
+        3,
+        13510
+      ],
+      [
+        1,
+        440
+      ],
+      [
+        46,
+        440
+      ],
+      [
+        47,
+        220
+      ],
+      [
+        48,
+        220
+      ],
+      [
+        49,
+        220
+      ],
+      [
+        50,
+        220
+      ],
+      [
+        44,
+        19
+      ],
+      [
+        51,
+        19
+      ],
+      [
+        52,
+        10
+      ],
+      [
+        53,
+        10
+      ],
+      [
+        54,
+        10
+      ],
+      [
+        55,
+        10
+      ],
+      [
+        7,
+        3.5
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        4.8
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        30,
+        300
+      ],
+      [
+        71,
+        -0.6
+      ],
+      [
+        72,
+        -0.6
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        35,
+        0
+      ],
+      [
+        56,
+        2.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        43,
+        7
+      ]
+    ],
+    "PowerScore": 6160,
+    "MalaAdjustTerrain": [],
+    "SupperAdjustTerrain": [
+      3
+    ],
+    "OpenTree": true,
+    "HideInTree": false,
+    "UnlockType": 2,
+    "UnlockCost": [
+      {
+        "Id": 11,
+        "Count": 680
+      }
+    ],
+    "CurrencyShopID": 0,
+    "Unlocks": "",
+    "Front": "",
+    "DefaultPaintID": [],
+    "Icon": "Assets/Art_Out/UI/SplitTexture/Poster/Poster_Vehicle/Poster_Vehicle_C00021.png",
+    "UIHeadPath": "Icon_Vehicle_C00021.png",
+    "PrefabPath": "P_C00021_01",
+    "ReadyAudioId": "SE_armoredcar_dieselcar",
+    "IdleLoopAudioId": "ev_5",
+    "WalkStopAudioId": "SE_armoredcar_stop",
+    "WalkLoopAudioId": "SE_armoredcar_dieselcar",
+    "DeadAudioId": "SE_armoredcar_broken2",
+    "DeadEffectId": 138,
+    "unit_height": 2.5,
+    "CrossTag": 2,
+    "Category": 1,
+    "MoveType": 4,
+    "TypeIcon": "Icon_VehicleType_04_01",
+    "TypeIconInFight": "Icon_VehicleBig_04_01",
+    "CounterattackType": [],
+    "Job": 5,
+    "InvestigateRange": 5,
+    "InvestigateStrength": "1:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 199,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05,
+    "VehicleLevelNormalRewardUp": 0.4,
+    "AttackType": [
+      1,
+      2
+    ],
+    "IsHighThreat": false,
+    "IsInTree": true
+  },
+  {
+    "ID": 300008,
+    "VehicleType": 1,
+    "VehicleLevel": 1,
+    "Name": "ZIL-4906",
+    "AIType": 1,
+    "WeaponId": 3000080100,
+    "SecondaryWeaponId": [],
+    "DeadBulletToContainer": 800006,
+    "HeadToCenterDistance": 2,
+    "DownHeightInWater": -0.6,
+    "AttributeGroup": [
+      [
+        3,
+        5170
+      ],
+      [
+        1,
+        310
+      ],
+      [
+        46,
+        310
+      ],
+      [
+        47,
+        155
+      ],
+      [
+        48,
+        155
+      ],
+      [
+        49,
+        155
+      ],
+      [
+        50,
+        155
+      ],
+      [
+        44,
+        7
+      ],
+      [
+        51,
+        7
+      ],
+      [
+        52,
+        4
+      ],
+      [
+        53,
+        4
+      ],
+      [
+        54,
+        4
+      ],
+      [
+        55,
+        4
+      ],
+      [
+        7,
+        3.7
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        4.8
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        30,
+        200
+      ],
+      [
+        71,
+        -0.6
+      ],
+      [
+        72,
+        -0.6
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        35,
+        5
+      ],
+      [
+        56,
+        2.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        43,
+        5
+      ]
+    ],
+    "PowerScore": 6104,
+    "MalaAdjustTerrain": [],
+    "SupperAdjustTerrain": [
+      3
+    ],
+    "OpenTree": true,
+    "HideInTree": false,
+    "UnlockType": 1,
+    "UnlockCost": [
+      {
+        "Id": 12,
+        "Count": 480
+      }
+    ],
+    "CurrencyShopID": 0,
+    "Unlocks": "",
+    "Front": "",
+    "DefaultPaintID": [],
+    "Icon": "Assets/Art_Out/UI/SplitTexture/Poster/Poster_Vehicle/Poster_Vehicle_C00008.png",
+    "UIHeadPath": "Icon_Vehicle_C00008.png",
+    "PrefabPath": "P_C00008_01",
+    "ReadyAudioId": "SE_armoredcar_dieselcar",
+    "IdleLoopAudioId": "ev_5",
+    "WalkStopAudioId": "SE_armoredcar_stop",
+    "WalkLoopAudioId": "SE_armoredcar_dieselcar",
+    "DeadAudioId": "SE_armoredcar_broken1",
+    "DeadEffectId": 138,
+    "unit_height": 2.5,
+    "CrossTag": 3,
+    "Category": 0,
+    "MoveType": 2,
+    "TypeIcon": "Icon_VehicleType_02",
+    "TypeIconInFight": "Icon_VehicleBig_02",
+    "CounterattackType": [],
+    "Job": 5,
+    "InvestigateRange": 4,
+    "InvestigateStrength": "1:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 199,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05,
+    "VehicleLevelNormalRewardUp": 0,
+    "AttackType": [
+      1
+    ],
+    "IsHighThreat": false,
+    "IsInTree": false
+  },
+  {
+    "ID": 300032,
+    "VehicleType": 6,
+    "VehicleLevel": 4,
+    "Name": "BTR-70 Гром",
+    "AIType": 1,
+    "WeaponId": 3000320100,
+    "SecondaryWeaponId": [
+      3000320201
+    ],
+    "DeadBulletToContainer": 800006,
+    "HeadToCenterDistance": 2,
+    "DownHeightInWater": -0.6,
+    "AttributeGroup": [
+      [
+        3,
+        13530
+      ],
+      [
+        1,
+        440
+      ],
+      [
+        46,
+        440
+      ],
+      [
+        47,
+        220
+      ],
+      [
+        48,
+        220
+      ],
+      [
+        49,
+        220
+      ],
+      [
+        50,
+        220
+      ],
+      [
+        44,
+        19
+      ],
+      [
+        51,
+        19
+      ],
+      [
+        52,
+        10
+      ],
+      [
+        53,
+        10
+      ],
+      [
+        54,
+        10
+      ],
+      [
+        55,
+        10
+      ],
+      [
+        7,
+        3.5
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        4.8
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        30,
+        300
+      ],
+      [
+        71,
+        -0.6
+      ],
+      [
+        72,
+        -0.6
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        35,
+        6
+      ],
+      [
+        56,
+        2.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        43,
+        6
+      ]
+    ],
+    "PowerScore": 9632,
+    "MalaAdjustTerrain": [],
+    "SupperAdjustTerrain": [
+      3
+    ],
+    "OpenTree": true,
+    "HideInTree": false,
+    "UnlockType": 2,
+    "UnlockCost": [
+      {
+        "Id": 11,
+        "Count": 680
+      }
+    ],
+    "CurrencyShopID": 0,
+    "Unlocks": "",
+    "Front": "",
+    "DefaultPaintID": [],
+    "Icon": "Assets/Art_Out/UI/SplitTexture/Poster/Poster_Vehicle/Poster_Vehicle_C00032.png",
+    "UIHeadPath": "Icon_Vehicle_C00032.png",
+    "PrefabPath": "P_C00032_01",
+    "ReadyAudioId": "SE_armoredcar_dieselcar",
+    "IdleLoopAudioId": "ev_5",
+    "WalkStopAudioId": "SE_armoredcar_stop",
+    "WalkLoopAudioId": "SE_armoredcar_dieselcar",
+    "DeadAudioId": "SE_armoredcar_broken1",
+    "DeadEffectId": 138,
+    "unit_height": 2.5,
+    "CrossTag": 3,
+    "Category": 1,
+    "MoveType": 3,
+    "TypeIcon": "Icon_VehicleType_03_01",
+    "TypeIconInFight": "Icon_VehicleBig_03_01",
+    "CounterattackType": [],
+    "Job": 5,
+    "InvestigateRange": 5,
+    "InvestigateStrength": "1:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 199,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05,
+    "VehicleLevelNormalRewardUp": 0.4,
+    "AttackType": [
+      1,
+      2
+    ],
+    "IsHighThreat": false,
+    "IsInTree": true
+  },
+  {
+    "ID": 300037,
+    "VehicleType": 6,
+    "VehicleLevel": 3,
+    "Name": "TAB-77",
+    "AIType": 1,
+    "WeaponId": 3000370100,
+    "SecondaryWeaponId": [
+      3000370201
+    ],
+    "DeadBulletToContainer": 800006,
+    "HeadToCenterDistance": 2,
+    "DownHeightInWater": -0.6,
+    "AttributeGroup": [
+      [
+        3,
+        10920
+      ],
+      [
+        1,
+        430
+      ],
+      [
+        46,
+        430
+      ],
+      [
+        47,
+        215
+      ],
+      [
+        48,
+        215
+      ],
+      [
+        49,
+        215
+      ],
+      [
+        50,
+        215
+      ],
+      [
+        44,
+        18
+      ],
+      [
+        51,
+        18
+      ],
+      [
+        52,
+        9
+      ],
+      [
+        53,
+        9
+      ],
+      [
+        54,
+        9
+      ],
+      [
+        55,
+        9
+      ],
+      [
+        7,
+        3.2
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        4.8
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        30,
+        300
+      ],
+      [
+        71,
+        -0.6
+      ],
+      [
+        72,
+        -0.6
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        35,
+        6
+      ],
+      [
+        56,
+        2.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        43,
+        5
+      ]
+    ],
+    "PowerScore": 11816,
+    "MalaAdjustTerrain": [],
+    "SupperAdjustTerrain": [
+      3
+    ],
+    "OpenTree": true,
+    "HideInTree": false,
+    "UnlockType": 2,
+    "UnlockCost": [
+      {
+        "Id": 11,
+        "Count": 280
+      }
+    ],
+    "CurrencyShopID": 0,
+    "Unlocks": "",
+    "Front": "",
+    "DefaultPaintID": [
+      1007,
+      2007,
+      3007
+    ],
+    "Icon": "Assets/Art_Out/UI/SplitTexture/Poster/Poster_Vehicle/Poster_Vehicle_C00037.png",
+    "UIHeadPath": "Icon_Vehicle_C00037.png",
+    "PrefabPath": "P_C00037_01",
+    "ReadyAudioId": "SE_armoredcar_dieselcar",
+    "IdleLoopAudioId": "ev_5",
+    "WalkStopAudioId": "SE_armoredcar_stop",
+    "WalkLoopAudioId": "SE_armoredcar_dieselcar",
+    "DeadAudioId": "SE_armoredcar_broken1",
+    "DeadEffectId": 138,
+    "unit_height": 2.5,
+    "CrossTag": 3,
+    "Category": 1,
+    "MoveType": 2,
+    "TypeIcon": "Icon_VehicleType_02_01",
+    "TypeIconInFight": "Icon_VehicleBig_02_01",
+    "CounterattackType": [],
+    "Job": 5,
+    "InvestigateRange": 4,
+    "InvestigateStrength": "1:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 199,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05,
+    "VehicleLevelNormalRewardUp": 0.3,
+    "AttackType": [
+      1
+    ],
+    "IsHighThreat": false,
+    "IsInTree": true
+  },
+  {
+    "ID": 300031,
+    "VehicleType": 6,
+    "VehicleLevel": 3,
+    "Name": "BTR-70 MBP",
+    "AIType": 1,
+    "WeaponId": 3000310100,
+    "SecondaryWeaponId": [],
+    "DeadBulletToContainer": 800006,
+    "HeadToCenterDistance": 2,
+    "DownHeightInWater": -0.6,
+    "AttributeGroup": [
+      [
+        3,
+        10580
+      ],
+      [
+        1,
+        430
+      ],
+      [
+        46,
+        430
+      ],
+      [
+        47,
+        215
+      ],
+      [
+        48,
+        215
+      ],
+      [
+        49,
+        215
+      ],
+      [
+        50,
+        215
+      ],
+      [
+        44,
+        18
+      ],
+      [
+        51,
+        18
+      ],
+      [
+        52,
+        9
+      ],
+      [
+        53,
+        9
+      ],
+      [
+        54,
+        9
+      ],
+      [
+        55,
+        9
+      ],
+      [
+        7,
+        3.2
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        4.8
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        30,
+        300
+      ],
+      [
+        71,
+        -0.6
+      ],
+      [
+        72,
+        -0.6
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        35,
+        6
+      ],
+      [
+        56,
+        2.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        43,
+        5
+      ]
+    ],
+    "PowerScore": 16464,
+    "MalaAdjustTerrain": [],
+    "SupperAdjustTerrain": [
+      3
+    ],
+    "OpenTree": true,
+    "HideInTree": false,
+    "UnlockType": 2,
+    "UnlockCost": [
+      {
+        "Id": 11,
+        "Count": 280
+      }
+    ],
+    "CurrencyShopID": 0,
+    "Unlocks": "",
+    "Front": "",
+    "DefaultPaintID": [],
+    "Icon": "Assets/Art_Out/UI/SplitTexture/Poster/Poster_Vehicle/Poster_Vehicle_C00031.png",
+    "UIHeadPath": "Icon_Vehicle_C00031.png",
+    "PrefabPath": "P_C00031_01",
+    "ReadyAudioId": "SE_armoredcar_dieselcar",
+    "IdleLoopAudioId": "ev_5",
+    "WalkStopAudioId": "SE_armoredcar_stop",
+    "WalkLoopAudioId": "SE_armoredcar_dieselcar",
+    "DeadAudioId": "SE_armoredcar_broken1",
+    "DeadEffectId": 138,
+    "unit_height": 2.5,
+    "CrossTag": 3,
+    "Category": 1,
+    "MoveType": 2,
+    "TypeIcon": "Icon_VehicleType_02_01",
+    "TypeIconInFight": "Icon_VehicleBig_02_01",
+    "CounterattackType": [],
+    "Job": 5,
+    "InvestigateRange": 4,
+    "InvestigateStrength": "1:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 199,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05,
+    "VehicleLevelNormalRewardUp": 0.3,
+    "AttackType": [
+      1
+    ],
+    "IsHighThreat": false,
+    "IsInTree": true
+  },
+  {
+    "ID": 300085,
+    "VehicleType": 6,
+    "VehicleLevel": 4,
+    "Name": "SPz BMP-1",
+    "AIType": 1,
+    "WeaponId": 3000850100,
+    "SecondaryWeaponId": [
+      3000850201
+    ],
+    "DeadBulletToContainer": 800006,
+    "HeadToCenterDistance": 2,
+    "DownHeightInWater": -0.6,
+    "AttributeGroup": [
+      [
+        3,
+        17350
+      ],
+      [
+        1,
+        600
+      ],
+      [
+        46,
+        600
+      ],
+      [
+        47,
+        360
+      ],
+      [
+        48,
+        360
+      ],
+      [
+        49,
+        360
+      ],
+      [
+        50,
+        360
+      ],
+      [
+        44,
+        21
+      ],
+      [
+        51,
+        21
+      ],
+      [
+        52,
+        11
+      ],
+      [
+        53,
+        11
+      ],
+      [
+        54,
+        11
+      ],
+      [
+        55,
+        11
+      ],
+      [
+        7,
+        3.5
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        4.8
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        30,
+        400
+      ],
+      [
+        71,
+        -0.6
+      ],
+      [
+        72,
+        -0.6
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        35,
+        6
+      ],
+      [
+        56,
+        2.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        43,
+        7
+      ]
+    ],
+    "PowerScore": 16464,
+    "MalaAdjustTerrain": [],
+    "SupperAdjustTerrain": [],
+    "OpenTree": true,
+    "HideInTree": false,
+    "UnlockType": 2,
+    "UnlockCost": [
+      {
+        "Id": 11,
+        "Count": 680
+      }
+    ],
+    "CurrencyShopID": 0,
+    "Unlocks": "",
+    "Front": "",
+    "DefaultPaintID": [],
+    "Icon": "Assets/Art_Out/UI/SplitTexture/Poster/Poster_Vehicle/Poster_Vehicle_C00085.png",
+    "UIHeadPath": "Icon_Vehicle_C00085.png",
+    "PrefabPath": "P_C00085_01",
+    "ReadyAudioId": "SE_armoredcar_dieselcar",
+    "IdleLoopAudioId": "ev_5",
+    "WalkStopAudioId": "SE_armoredcar_stop",
+    "WalkLoopAudioId": "SE_armoredcar_dieselcar",
+    "DeadAudioId": "SE_armoredcar_broken1",
+    "DeadEffectId": 138,
+    "unit_height": 2.5,
+    "CrossTag": 3,
+    "Category": 2,
+    "MoveType": 3,
+    "TypeIcon": "Icon_VehicleType_03_01",
+    "TypeIconInFight": "Icon_VehicleBig_03_01",
+    "CounterattackType": [],
+    "Job": 5,
+    "InvestigateRange": 5,
+    "InvestigateStrength": "1:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 199,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05,
+    "VehicleLevelNormalRewardUp": 0.4,
+    "AttackType": [
+      1,
+      2
+    ],
+    "IsHighThreat": false,
+    "IsInTree": false
+  },
+  {
+    "ID": 401000,
+    "VehicleType": 0,
+    "VehicleLevel": 0,
+    "Name": "UAZ Мусорщик",
+    "AIType": 1,
+    "WeaponId": 4010000101,
+    "SecondaryWeaponId": [],
+    "DeadBulletToContainer": 0,
+    "HeadToCenterDistance": 2,
+    "DownHeightInWater": -0.6,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        46,
+        0
+      ],
+      [
+        47,
+        0
+      ],
+      [
+        48,
+        0
+      ],
+      [
+        49,
+        0
+      ],
+      [
+        50,
+        0
+      ],
+      [
+        44,
+        7
+      ],
+      [
+        51,
+        7
+      ],
+      [
+        52,
+        4
+      ],
+      [
+        53,
+        4
+      ],
+      [
+        54,
+        4
+      ],
+      [
+        55,
+        4
+      ],
+      [
+        7,
+        3.2
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        4.8
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        30,
+        200
+      ],
+      [
+        71,
+        -0.6
+      ],
+      [
+        72,
+        -0.6
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        35,
+        0
+      ],
+      [
+        56,
+        2.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        43,
+        5
+      ]
+    ],
+    "PowerScore": 4704,
+    "MalaAdjustTerrain": [],
+    "SupperAdjustTerrain": [],
+    "OpenTree": false,
+    "HideInTree": false,
+    "UnlockType": 0,
+    "UnlockCost": [],
+    "CurrencyShopID": 0,
+    "Unlocks": "",
+    "Front": "",
+    "DefaultPaintID": [],
+    "Icon": "Assets/Art_Out/UI/SplitTexture/Poster/Poster_Vehicle/Poster_Vehicle_C00002.png",
+    "UIHeadPath": "Icon_Vehicle_C00002.png",
+    "PrefabPath": "P_C00002_01",
+    "ReadyAudioId": "SE_armoredcar_dieselcar",
+    "IdleLoopAudioId": "ev_5",
+    "WalkStopAudioId": "SE_armoredcar_stop",
+    "WalkLoopAudioId": "SE_armoredcar_dieselcar",
+    "DeadAudioId": "SE_armoredcar_broken1",
+    "DeadEffectId": 138,
+    "unit_height": 2.5,
+    "CrossTag": 2,
+    "Category": 0,
+    "MoveType": 4,
+    "TypeIcon": "Icon_VehicleType_04",
+    "TypeIconInFight": "Icon_VehicleBig_04",
+    "CounterattackType": [],
+    "Job": 5,
+    "InvestigateRange": 4,
+    "InvestigateStrength": "1:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 199,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05,
+    "VehicleLevelNormalRewardUp": 0,
+    "AttackType": [],
+    "IsHighThreat": false,
+    "IsInTree": false
+  },
+  {
+    "ID": 401001,
+    "VehicleType": 0,
+    "VehicleLevel": 0,
+    "Name": "UAZ-3303",
+    "AIType": 1,
+    "WeaponId": 4010010101,
+    "SecondaryWeaponId": [],
+    "DeadBulletToContainer": 0,
+    "HeadToCenterDistance": 2,
+    "DownHeightInWater": -0.6,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        46,
+        0
+      ],
+      [
+        47,
+        0
+      ],
+      [
+        48,
+        0
+      ],
+      [
+        49,
+        0
+      ],
+      [
+        50,
+        0
+      ],
+      [
+        44,
+        7
+      ],
+      [
+        51,
+        7
+      ],
+      [
+        52,
+        4
+      ],
+      [
+        53,
+        4
+      ],
+      [
+        54,
+        4
+      ],
+      [
+        55,
+        4
+      ],
+      [
+        7,
+        3.2
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        4.8
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        30,
+        200
+      ],
+      [
+        71,
+        -0.6
+      ],
+      [
+        72,
+        -0.6
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        35,
+        0
+      ],
+      [
+        56,
+        2.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        43,
+        5
+      ]
+    ],
+    "PowerScore": 6048,
+    "MalaAdjustTerrain": [],
+    "SupperAdjustTerrain": [],
+    "OpenTree": false,
+    "HideInTree": false,
+    "UnlockType": 0,
+    "UnlockCost": [],
+    "CurrencyShopID": 0,
+    "Unlocks": "",
+    "Front": "",
+    "DefaultPaintID": [],
+    "Icon": "Assets/Art_Out/UI/SplitTexture/Poster/Poster_Vehicle/Poster_Vehicle_C00002.png",
+    "UIHeadPath": "Icon_Vehicle_C00002.png",
+    "PrefabPath": "P_C00002_02",
+    "ReadyAudioId": "SE_armoredcar_dieselcar",
+    "IdleLoopAudioId": "ev_5",
+    "WalkStopAudioId": "SE_armoredcar_stop",
+    "WalkLoopAudioId": "SE_armoredcar_dieselcar",
+    "DeadAudioId": "SE_armoredcar_broken1",
+    "DeadEffectId": 138,
+    "unit_height": 2.5,
+    "CrossTag": 2,
+    "Category": 0,
+    "MoveType": 4,
+    "TypeIcon": "Icon_VehicleType_04",
+    "TypeIconInFight": "Icon_VehicleBig_04",
+    "CounterattackType": [],
+    "Job": 5,
+    "InvestigateRange": 4,
+    "InvestigateStrength": "1:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 199,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05,
+    "VehicleLevelNormalRewardUp": 0,
+    "AttackType": [],
+    "IsHighThreat": false,
+    "IsInTree": false
+  },
+  {
+    "ID": 401100,
+    "VehicleType": 0,
+    "VehicleLevel": 0,
+    "Name": "UAZ Рыцарь",
+    "AIType": 1,
+    "WeaponId": 4011000101,
+    "SecondaryWeaponId": [],
+    "DeadBulletToContainer": 0,
+    "HeadToCenterDistance": 2,
+    "DownHeightInWater": -0.6,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        46,
+        0
+      ],
+      [
+        47,
+        0
+      ],
+      [
+        48,
+        0
+      ],
+      [
+        49,
+        0
+      ],
+      [
+        50,
+        0
+      ],
+      [
+        44,
+        7
+      ],
+      [
+        51,
+        7
+      ],
+      [
+        52,
+        4
+      ],
+      [
+        53,
+        4
+      ],
+      [
+        54,
+        4
+      ],
+      [
+        55,
+        4
+      ],
+      [
+        7,
+        3.2
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        4.8
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        30,
+        200
+      ],
+      [
+        71,
+        -0.6
+      ],
+      [
+        72,
+        -0.6
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        35,
+        0
+      ],
+      [
+        56,
+        2.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        43,
+        7
+      ]
+    ],
+    "PowerScore": 13944,
+    "MalaAdjustTerrain": [],
+    "SupperAdjustTerrain": [],
+    "OpenTree": false,
+    "HideInTree": false,
+    "UnlockType": 0,
+    "UnlockCost": [],
+    "CurrencyShopID": 0,
+    "Unlocks": "",
+    "Front": "",
+    "DefaultPaintID": [],
+    "Icon": "Assets/Art_Out/UI/SplitTexture/Poster/Poster_Vehicle/Poster_Vehicle_C00082.png",
+    "UIHeadPath": "Icon_Vehicle_C00082.png",
+    "PrefabPath": "P_C00082_01",
+    "ReadyAudioId": "SE_armoredcar_dieselcar",
+    "IdleLoopAudioId": "ev_5",
+    "WalkStopAudioId": "SE_armoredcar_stop",
+    "WalkLoopAudioId": "SE_armoredcar_dieselcar",
+    "DeadAudioId": "SE_armoredcar_broken1",
+    "DeadEffectId": 138,
+    "unit_height": 2.5,
+    "CrossTag": 2,
+    "Category": 0,
+    "MoveType": 4,
+    "TypeIcon": "Icon_VehicleType_04",
+    "TypeIconInFight": "Icon_VehicleBig_04",
+    "CounterattackType": [
+      2
+    ],
+    "Job": 5,
+    "InvestigateRange": 5,
+    "InvestigateStrength": "1:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 199,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05,
+    "VehicleLevelNormalRewardUp": 0,
+    "AttackType": [],
+    "IsHighThreat": true,
+    "IsInTree": false
+  },
+  {
+    "ID": 402000,
+    "VehicleType": 0,
+    "VehicleLevel": 0,
+    "Name": "BTR-60 Ефрейтор",
+    "AIType": 1,
+    "WeaponId": 4020000101,
+    "SecondaryWeaponId": [],
+    "DeadBulletToContainer": 0,
+    "HeadToCenterDistance": 2,
+    "DownHeightInWater": -0.6,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        46,
+        0
+      ],
+      [
+        47,
+        0
+      ],
+      [
+        48,
+        0
+      ],
+      [
+        49,
+        0
+      ],
+      [
+        50,
+        0
+      ],
+      [
+        44,
+        16
+      ],
+      [
+        51,
+        16
+      ],
+      [
+        52,
+        8
+      ],
+      [
+        53,
+        8
+      ],
+      [
+        54,
+        8
+      ],
+      [
+        55,
+        8
+      ],
+      [
+        7,
+        3.2
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        4.8
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        30,
+        300
+      ],
+      [
+        71,
+        -0.6
+      ],
+      [
+        72,
+        -0.6
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        35,
+        0
+      ],
+      [
+        56,
+        2.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        43,
+        5
+      ]
+    ],
+    "PowerScore": 6048,
+    "MalaAdjustTerrain": [],
+    "SupperAdjustTerrain": [],
+    "OpenTree": false,
+    "HideInTree": false,
+    "UnlockType": 0,
+    "UnlockCost": [],
+    "CurrencyShopID": 0,
+    "Unlocks": "",
+    "Front": "",
+    "DefaultPaintID": [],
+    "Icon": "Assets/Art_Out/UI/SplitTexture/Poster/Poster_Vehicle/Poster_Vehicle_C00081.png",
+    "UIHeadPath": "Icon_Vehicle_C00081.png",
+    "PrefabPath": "P_C00080_01",
+    "ReadyAudioId": "SE_armoredcar_dieselcar",
+    "IdleLoopAudioId": "ev_5",
+    "WalkStopAudioId": "SE_armoredcar_stop",
+    "WalkLoopAudioId": "SE_armoredcar_dieselcar",
+    "DeadAudioId": "SE_armoredcar_broken1",
+    "DeadEffectId": 138,
+    "unit_height": 2.5,
+    "CrossTag": 3,
+    "Category": 1,
+    "MoveType": 2,
+    "TypeIcon": "Icon_VehicleType_02",
+    "TypeIconInFight": "Icon_VehicleBig_02",
+    "CounterattackType": [],
+    "Job": 5,
+    "InvestigateRange": 4,
+    "InvestigateStrength": "1:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 199,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05,
+    "VehicleLevelNormalRewardUp": 0,
+    "AttackType": [],
+    "IsHighThreat": false,
+    "IsInTree": false
+  },
+  {
+    "ID": 402100,
+    "VehicleType": 0,
+    "VehicleLevel": 0,
+    "Name": "BTR Khorunzhyi",
+    "AIType": 1,
+    "WeaponId": 4021000101,
+    "SecondaryWeaponId": [],
+    "DeadBulletToContainer": 0,
+    "HeadToCenterDistance": 2,
+    "DownHeightInWater": -0.6,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        46,
+        0
+      ],
+      [
+        47,
+        0
+      ],
+      [
+        48,
+        0
+      ],
+      [
+        49,
+        0
+      ],
+      [
+        50,
+        0
+      ],
+      [
+        44,
+        16
+      ],
+      [
+        51,
+        16
+      ],
+      [
+        52,
+        8
+      ],
+      [
+        53,
+        8
+      ],
+      [
+        54,
+        8
+      ],
+      [
+        55,
+        8
+      ],
+      [
+        7,
+        3.2
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        4.8
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        30,
+        300
+      ],
+      [
+        71,
+        -0.6
+      ],
+      [
+        72,
+        -0.6
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        35,
+        0
+      ],
+      [
+        56,
+        2.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        43,
+        7
+      ]
+    ],
+    "PowerScore": 6048,
+    "MalaAdjustTerrain": [],
+    "SupperAdjustTerrain": [],
+    "OpenTree": false,
+    "HideInTree": false,
+    "UnlockType": 0,
+    "UnlockCost": [],
+    "CurrencyShopID": 0,
+    "Unlocks": "",
+    "Front": "",
+    "DefaultPaintID": [],
+    "Icon": "Assets/Art_Out/UI/SplitTexture/Poster/Poster_Vehicle/Poster_Vehicle_C00080.png",
+    "UIHeadPath": "Icon_Vehicle_C00080.png",
+    "PrefabPath": "P_C00080_01",
+    "ReadyAudioId": "SE_armoredcar_dieselcar",
+    "IdleLoopAudioId": "ev_5",
+    "WalkStopAudioId": "SE_armoredcar_stop",
+    "WalkLoopAudioId": "SE_armoredcar_dieselcar",
+    "DeadAudioId": "SE_armoredcar_broken1",
+    "DeadEffectId": 138,
+    "unit_height": 2.5,
+    "CrossTag": 3,
+    "Category": 1,
+    "MoveType": 3,
+    "TypeIcon": "Icon_VehicleType_03",
+    "TypeIconInFight": "Icon_VehicleBig_03",
+    "CounterattackType": [
+      2
+    ],
+    "Job": 5,
+    "InvestigateRange": 5,
+    "InvestigateStrength": "1:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 199,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05,
+    "VehicleLevelNormalRewardUp": 0,
+    "AttackType": [],
+    "IsHighThreat": true,
+    "IsInTree": false
+  },
+  {
+    "ID": 401002,
+    "VehicleType": 0,
+    "VehicleLevel": 0,
+    "Name": "Wiesel-1",
+    "AIType": 1,
+    "WeaponId": 4010020101,
+    "SecondaryWeaponId": [],
+    "DeadBulletToContainer": 0,
+    "HeadToCenterDistance": 2,
+    "DownHeightInWater": -0.6,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        46,
+        0
+      ],
+      [
+        47,
+        0
+      ],
+      [
+        48,
+        0
+      ],
+      [
+        49,
+        0
+      ],
+      [
+        50,
+        0
+      ],
+      [
+        44,
+        16
+      ],
+      [
+        51,
+        16
+      ],
+      [
+        52,
+        8
+      ],
+      [
+        53,
+        8
+      ],
+      [
+        54,
+        8
+      ],
+      [
+        55,
+        8
+      ],
+      [
+        7,
+        3.2
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        4.8
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        30,
+        300
+      ],
+      [
+        71,
+        -0.6
+      ],
+      [
+        72,
+        -0.6
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        35,
+        0
+      ],
+      [
+        56,
+        2.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        43,
+        7
+      ]
+    ],
+    "PowerScore": 6048,
+    "MalaAdjustTerrain": [],
+    "SupperAdjustTerrain": [],
+    "OpenTree": false,
+    "HideInTree": false,
+    "UnlockType": 0,
+    "UnlockCost": [],
+    "CurrencyShopID": 0,
+    "Unlocks": "",
+    "Front": "",
+    "DefaultPaintID": [],
+    "Icon": "Assets/Art_Out/UI/SplitTexture/Poster/Poster_Vehicle/Poster_Vehicle_C00043.png",
+    "UIHeadPath": "Icon_Vehicle_C00043.png",
+    "PrefabPath": "P_C00043_01",
+    "ReadyAudioId": "SE_armoredcar_dieselcar",
+    "IdleLoopAudioId": "ev_5",
+    "WalkStopAudioId": "SE_armoredcar_stop",
+    "WalkLoopAudioId": "SE_armoredcar_dieselcar",
+    "DeadAudioId": "SE_armoredcar_broken1",
+    "DeadEffectId": 138,
+    "unit_height": 2.5,
+    "CrossTag": 2,
+    "Category": 0,
+    "MoveType": 4,
+    "TypeIcon": "Icon_VehicleType_04",
+    "TypeIconInFight": "Icon_VehicleBig_04",
+    "CounterattackType": [],
+    "Job": 5,
+    "InvestigateRange": 5,
+    "InvestigateStrength": "1:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 199,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05,
+    "VehicleLevelNormalRewardUp": 0,
+    "AttackType": [],
+    "IsHighThreat": false,
+    "IsInTree": false
+  },
+  {
+    "ID": 401003,
+    "VehicleType": 0,
+    "VehicleLevel": 0,
+    "Name": "Wiesel-1 BMT",
+    "AIType": 1,
+    "WeaponId": 4010030101,
+    "SecondaryWeaponId": [],
+    "DeadBulletToContainer": 0,
+    "HeadToCenterDistance": 2,
+    "DownHeightInWater": -0.6,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        46,
+        0
+      ],
+      [
+        47,
+        0
+      ],
+      [
+        48,
+        0
+      ],
+      [
+        49,
+        0
+      ],
+      [
+        50,
+        0
+      ],
+      [
+        44,
+        16
+      ],
+      [
+        51,
+        16
+      ],
+      [
+        52,
+        8
+      ],
+      [
+        53,
+        8
+      ],
+      [
+        54,
+        8
+      ],
+      [
+        55,
+        8
+      ],
+      [
+        7,
+        3.2
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        4.8
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        30,
+        300
+      ],
+      [
+        71,
+        -0.6
+      ],
+      [
+        72,
+        -0.6
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        35,
+        0
+      ],
+      [
+        56,
+        2.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        43,
+        5
+      ]
+    ],
+    "PowerScore": 6048,
+    "MalaAdjustTerrain": [],
+    "SupperAdjustTerrain": [],
+    "OpenTree": false,
+    "HideInTree": false,
+    "UnlockType": 0,
+    "UnlockCost": [],
+    "CurrencyShopID": 0,
+    "Unlocks": "",
+    "Front": "",
+    "DefaultPaintID": [],
+    "Icon": "Assets/Art_Out/UI/SplitTexture/Poster/Poster_Vehicle/Poster_Vehicle_C00044.png",
+    "UIHeadPath": "Icon_Vehicle_C00044.png",
+    "PrefabPath": "P_C00044_01",
+    "ReadyAudioId": "SE_armoredcar_dieselcar",
+    "IdleLoopAudioId": "ev_5",
+    "WalkStopAudioId": "SE_armoredcar_stop",
+    "WalkLoopAudioId": "SE_armoredcar_dieselcar",
+    "DeadAudioId": "SE_armoredcar_broken1",
+    "DeadEffectId": 138,
+    "unit_height": 2.5,
+    "CrossTag": 2,
+    "Category": 0,
+    "MoveType": 1,
+    "TypeIcon": "Icon_VehicleType_01",
+    "TypeIconInFight": "Icon_VehicleBig_01",
+    "CounterattackType": [],
+    "Job": 5,
+    "InvestigateRange": 4,
+    "InvestigateStrength": "1:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 199,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05,
+    "VehicleLevelNormalRewardUp": 0,
+    "AttackType": [],
+    "IsHighThreat": false,
+    "IsInTree": false
+  },
+  {
+    "ID": 401101,
+    "VehicleType": 0,
+    "VehicleLevel": 0,
+    "Name": "Wiesel-1 TOW",
+    "AIType": 1,
+    "WeaponId": 4011010101,
+    "SecondaryWeaponId": [],
+    "DeadBulletToContainer": 0,
+    "HeadToCenterDistance": 2,
+    "DownHeightInWater": -0.6,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        46,
+        0
+      ],
+      [
+        47,
+        0
+      ],
+      [
+        48,
+        0
+      ],
+      [
+        49,
+        0
+      ],
+      [
+        50,
+        0
+      ],
+      [
+        44,
+        16
+      ],
+      [
+        51,
+        16
+      ],
+      [
+        52,
+        8
+      ],
+      [
+        53,
+        8
+      ],
+      [
+        54,
+        8
+      ],
+      [
+        55,
+        8
+      ],
+      [
+        7,
+        3.2
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        4.8
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        30,
+        300
+      ],
+      [
+        71,
+        -0.6
+      ],
+      [
+        72,
+        -0.6
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        35,
+        0
+      ],
+      [
+        56,
+        2.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        43,
+        7
+      ]
+    ],
+    "PowerScore": 6048,
+    "MalaAdjustTerrain": [],
+    "SupperAdjustTerrain": [],
+    "OpenTree": false,
+    "HideInTree": false,
+    "UnlockType": 0,
+    "UnlockCost": [],
+    "CurrencyShopID": 0,
+    "Unlocks": "",
+    "Front": "",
+    "DefaultPaintID": [],
+    "Icon": "Assets/Art_Out/UI/SplitTexture/Poster/Poster_Vehicle/Poster_Vehicle_C00045.png",
+    "UIHeadPath": "Icon_Vehicle_C00045.png",
+    "PrefabPath": "P_C00045_01",
+    "ReadyAudioId": "SE_armoredcar_dieselcar",
+    "IdleLoopAudioId": "ev_5",
+    "WalkStopAudioId": "SE_armoredcar_stop",
+    "WalkLoopAudioId": "SE_armoredcar_dieselcar",
+    "DeadAudioId": "SE_armoredcar_broken1",
+    "DeadEffectId": 138,
+    "unit_height": 2.5,
+    "CrossTag": 2,
+    "Category": 0,
+    "MoveType": 4,
+    "TypeIcon": "Icon_VehicleType_04",
+    "TypeIconInFight": "Icon_VehicleBig_04",
+    "CounterattackType": [
+      2
+    ],
+    "Job": 5,
+    "InvestigateRange": 5,
+    "InvestigateStrength": "1:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 199,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05,
+    "VehicleLevelNormalRewardUp": 0,
+    "AttackType": [],
+    "IsHighThreat": false,
+    "IsInTree": false
+  },
+  {
+    "ID": 402101,
+    "VehicleType": 0,
+    "VehicleLevel": 0,
+    "Name": "Marder-1",
+    "AIType": 1,
+    "WeaponId": 4021010101,
+    "SecondaryWeaponId": [],
+    "DeadBulletToContainer": 0,
+    "HeadToCenterDistance": 2,
+    "DownHeightInWater": -0.6,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        46,
+        0
+      ],
+      [
+        47,
+        0
+      ],
+      [
+        48,
+        0
+      ],
+      [
+        49,
+        0
+      ],
+      [
+        50,
+        0
+      ],
+      [
+        44,
+        16
+      ],
+      [
+        51,
+        16
+      ],
+      [
+        52,
+        8
+      ],
+      [
+        53,
+        8
+      ],
+      [
+        54,
+        8
+      ],
+      [
+        55,
+        8
+      ],
+      [
+        7,
+        3.2
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        4.8
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        30,
+        300
+      ],
+      [
+        71,
+        -0.6
+      ],
+      [
+        72,
+        -0.6
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        35,
+        0
+      ],
+      [
+        56,
+        2.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        43,
+        7
+      ]
+    ],
+    "PowerScore": 6048,
+    "MalaAdjustTerrain": [],
+    "SupperAdjustTerrain": [],
+    "OpenTree": false,
+    "HideInTree": false,
+    "UnlockType": 0,
+    "UnlockCost": [],
+    "CurrencyShopID": 0,
+    "Unlocks": "",
+    "Front": "",
+    "DefaultPaintID": [],
+    "Icon": "Assets/Art_Out/UI/SplitTexture/Poster/Poster_Vehicle/Poster_Vehicle_C00046.png",
+    "UIHeadPath": "Icon_Vehicle_C00046.png",
+    "PrefabPath": "P_C00046_01",
+    "ReadyAudioId": "SE_armoredcar_dieselcar",
+    "IdleLoopAudioId": "ev_5",
+    "WalkStopAudioId": "SE_armoredcar_stop",
+    "WalkLoopAudioId": "SE_armoredcar_dieselcar",
+    "DeadAudioId": "SE_armoredcar_broken1",
+    "DeadEffectId": 138,
+    "unit_height": 2.5,
+    "CrossTag": 2,
+    "Category": 1,
+    "MoveType": 3,
+    "TypeIcon": "Icon_VehicleType_03",
+    "TypeIconInFight": "Icon_VehicleBig_03",
+    "CounterattackType": [
+      2
+    ],
+    "Job": 5,
+    "InvestigateRange": 5,
+    "InvestigateStrength": "1:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 199,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05,
+    "VehicleLevelNormalRewardUp": 0,
+    "AttackType": [],
+    "IsHighThreat": false,
+    "IsInTree": false
+  },
+  {
+    "ID": 401004,
+    "VehicleType": 0,
+    "VehicleLevel": 0,
+    "Name": "AL-28",
+    "AIType": 1,
+    "WeaponId": 4010040101,
+    "SecondaryWeaponId": [],
+    "DeadBulletToContainer": 0,
+    "HeadToCenterDistance": 2,
+    "DownHeightInWater": -0.6,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        46,
+        0
+      ],
+      [
+        47,
+        0
+      ],
+      [
+        48,
+        0
+      ],
+      [
+        49,
+        0
+      ],
+      [
+        50,
+        0
+      ],
+      [
+        44,
+        7
+      ],
+      [
+        51,
+        7
+      ],
+      [
+        52,
+        4
+      ],
+      [
+        53,
+        4
+      ],
+      [
+        54,
+        4
+      ],
+      [
+        55,
+        4
+      ],
+      [
+        7,
+        3.2
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        4.8
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        30,
+        200
+      ],
+      [
+        71,
+        -0.6
+      ],
+      [
+        72,
+        -0.6
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        35,
+        0
+      ],
+      [
+        56,
+        2.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        43,
+        5
+      ]
+    ],
+    "PowerScore": 6048,
+    "MalaAdjustTerrain": [],
+    "SupperAdjustTerrain": [],
+    "OpenTree": false,
+    "HideInTree": false,
+    "UnlockType": 0,
+    "UnlockCost": [],
+    "CurrencyShopID": 0,
+    "Unlocks": "",
+    "Front": "",
+    "DefaultPaintID": [],
+    "Icon": "Assets/Art_Out/UI/SplitTexture/Poster/Poster_Vehicle/Poster_Vehicle_C00067.png",
+    "UIHeadPath": "Icon_Vehicle_C00067.png",
+    "PrefabPath": "P_C00067_01",
+    "ReadyAudioId": "SE_armoredcar_dieselcar",
+    "IdleLoopAudioId": "ev_5",
+    "WalkStopAudioId": "SE_armoredcar_stop",
+    "WalkLoopAudioId": "SE_armoredcar_dieselcar",
+    "DeadAudioId": "SE_armoredcar_broken1",
+    "DeadEffectId": 138,
+    "unit_height": 2.5,
+    "CrossTag": 2,
+    "Category": 0,
+    "MoveType": 2,
+    "TypeIcon": "Icon_VehicleType_02",
+    "TypeIconInFight": "Icon_VehicleBig_02",
+    "CounterattackType": [],
+    "Job": 5,
+    "InvestigateRange": 4,
+    "InvestigateStrength": "1:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 199,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05,
+    "VehicleLevelNormalRewardUp": 0,
+    "AttackType": [],
+    "IsHighThreat": false,
+    "IsInTree": false
+  },
+  {
+    "ID": 401005,
+    "VehicleType": 0,
+    "VehicleLevel": 0,
+    "Name": "AL-28 Fukw",
+    "AIType": 1,
+    "WeaponId": 4010050101,
+    "SecondaryWeaponId": [],
+    "DeadBulletToContainer": 0,
+    "HeadToCenterDistance": 2,
+    "DownHeightInWater": -0.6,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        46,
+        0
+      ],
+      [
+        47,
+        0
+      ],
+      [
+        48,
+        0
+      ],
+      [
+        49,
+        0
+      ],
+      [
+        50,
+        0
+      ],
+      [
+        44,
+        16
+      ],
+      [
+        51,
+        16
+      ],
+      [
+        52,
+        8
+      ],
+      [
+        53,
+        8
+      ],
+      [
+        54,
+        8
+      ],
+      [
+        55,
+        8
+      ],
+      [
+        7,
+        3.2
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        4.8
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        30,
+        300
+      ],
+      [
+        71,
+        -0.6
+      ],
+      [
+        72,
+        -0.6
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        35,
+        0
+      ],
+      [
+        56,
+        2.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        43,
+        5
+      ]
+    ],
+    "PowerScore": 6048,
+    "MalaAdjustTerrain": [],
+    "SupperAdjustTerrain": [],
+    "OpenTree": false,
+    "HideInTree": false,
+    "UnlockType": 0,
+    "UnlockCost": [],
+    "CurrencyShopID": 0,
+    "Unlocks": "",
+    "Front": "",
+    "DefaultPaintID": [],
+    "Icon": "Assets/Art_Out/UI/SplitTexture/Poster/Poster_Vehicle/Poster_Vehicle_C00068.png",
+    "UIHeadPath": "Icon_Vehicle_C00068.png",
+    "PrefabPath": "P_C00068_01",
+    "ReadyAudioId": "SE_armoredcar_dieselcar",
+    "IdleLoopAudioId": "ev_5",
+    "WalkStopAudioId": "SE_armoredcar_stop",
+    "WalkLoopAudioId": "SE_armoredcar_dieselcar",
+    "DeadAudioId": "SE_armoredcar_broken1",
+    "DeadEffectId": 138,
+    "unit_height": 2.5,
+    "CrossTag": 2,
+    "Category": 0,
+    "MoveType": 2,
+    "TypeIcon": "Icon_VehicleType_02",
+    "TypeIconInFight": "Icon_VehicleBig_02",
+    "CounterattackType": [],
+    "Job": 5,
+    "InvestigateRange": 4,
+    "InvestigateStrength": "1:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 199,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05,
+    "VehicleLevelNormalRewardUp": 0,
+    "AttackType": [],
+    "IsHighThreat": false,
+    "IsInTree": false
+  },
+  {
+    "ID": 402102,
+    "VehicleType": 0,
+    "VehicleLevel": 0,
+    "Name": "M1A1",
+    "AIType": 1,
+    "WeaponId": 4021020101,
+    "SecondaryWeaponId": [],
+    "DeadBulletToContainer": 0,
+    "HeadToCenterDistance": 2,
+    "DownHeightInWater": -0.6,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        46,
+        0
+      ],
+      [
+        47,
+        0
+      ],
+      [
+        48,
+        0
+      ],
+      [
+        49,
+        0
+      ],
+      [
+        50,
+        0
+      ],
+      [
+        44,
+        25
+      ],
+      [
+        51,
+        25
+      ],
+      [
+        52,
+        21
+      ],
+      [
+        53,
+        21
+      ],
+      [
+        54,
+        21
+      ],
+      [
+        55,
+        21
+      ],
+      [
+        7,
+        3.8
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        4.8
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        30,
+        450
+      ],
+      [
+        71,
+        -0.6
+      ],
+      [
+        72,
+        -0.6
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        35,
+        0
+      ],
+      [
+        56,
+        2.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        43,
+        7
+      ]
+    ],
+    "PowerScore": 6048,
+    "MalaAdjustTerrain": [],
+    "SupperAdjustTerrain": [],
+    "OpenTree": false,
+    "HideInTree": false,
+    "UnlockType": 0,
+    "UnlockCost": [],
+    "CurrencyShopID": 0,
+    "Unlocks": "",
+    "Front": "",
+    "DefaultPaintID": [],
+    "Icon": "Assets/Art_Out/UI/SplitTexture/Poster/Poster_Vehicle/Poster_Vehicle_C00069.png",
+    "UIHeadPath": "Icon_Vehicle_C00069.png",
+    "PrefabPath": "P_C00069_01",
+    "ReadyAudioId": "SE_armoredcar_dieselcar",
+    "IdleLoopAudioId": "ev_5",
+    "WalkStopAudioId": "SE_armoredcar_stop",
+    "WalkLoopAudioId": "SE_armoredcar_dieselcar",
+    "DeadAudioId": "SE_armoredcar_broken1",
+    "DeadEffectId": 138,
+    "unit_height": 2.5,
+    "CrossTag": 2,
+    "Category": 1,
+    "MoveType": 4,
+    "TypeIcon": "Icon_VehicleType_04",
+    "TypeIconInFight": "Icon_VehicleBig_04",
+    "CounterattackType": [
+      2
+    ],
+    "Job": 5,
+    "InvestigateRange": 5,
+    "InvestigateStrength": "1:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 199,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05,
+    "VehicleLevelNormalRewardUp": 0,
+    "AttackType": [],
+    "IsHighThreat": true,
+    "IsInTree": false
+  },
+  {
+    "ID": 402001,
+    "VehicleType": 0,
+    "VehicleLevel": 0,
+    "Name": "M2A1布莱德利",
+    "AIType": 1,
+    "WeaponId": 4020010101,
+    "SecondaryWeaponId": [],
+    "DeadBulletToContainer": 0,
+    "HeadToCenterDistance": 2,
+    "DownHeightInWater": -0.6,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        46,
+        0
+      ],
+      [
+        47,
+        0
+      ],
+      [
+        48,
+        0
+      ],
+      [
+        49,
+        0
+      ],
+      [
+        50,
+        0
+      ],
+      [
+        44,
+        21
+      ],
+      [
+        51,
+        21
+      ],
+      [
+        52,
+        11
+      ],
+      [
+        53,
+        11
+      ],
+      [
+        54,
+        11
+      ],
+      [
+        55,
+        11
+      ],
+      [
+        7,
+        3.2
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        4.8
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        30,
+        400
+      ],
+      [
+        71,
+        -0.6
+      ],
+      [
+        72,
+        -0.6
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        35,
+        0
+      ],
+      [
+        56,
+        2.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        43,
+        7
+      ]
+    ],
+    "PowerScore": 6048,
+    "MalaAdjustTerrain": [],
+    "SupperAdjustTerrain": [],
+    "OpenTree": false,
+    "HideInTree": false,
+    "UnlockType": 0,
+    "UnlockCost": [],
+    "CurrencyShopID": 0,
+    "Unlocks": "",
+    "Front": "",
+    "DefaultPaintID": [],
+    "Icon": "Assets/Art_Out/UI/SplitTexture/Poster/Poster_Vehicle/Poster_Vehicle_C00070.png",
+    "UIHeadPath": "Icon_Vehicle_C00070.png",
+    "PrefabPath": "P_C00070_01",
+    "ReadyAudioId": "SE_armoredcar_dieselcar",
+    "IdleLoopAudioId": "ev_5",
+    "WalkStopAudioId": "SE_armoredcar_stop",
+    "WalkLoopAudioId": "SE_armoredcar_dieselcar",
+    "DeadAudioId": "SE_armoredcar_broken1",
+    "DeadEffectId": 138,
+    "unit_height": 2.5,
+    "CrossTag": 2,
+    "Category": 1,
+    "MoveType": 3,
+    "TypeIcon": "Icon_VehicleType_03",
+    "TypeIconInFight": "Icon_VehicleBig_03",
+    "CounterattackType": [],
+    "Job": 5,
+    "InvestigateRange": 5,
+    "InvestigateStrength": "1:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 199,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05,
+    "VehicleLevelNormalRewardUp": 0,
+    "AttackType": [],
+    "IsHighThreat": false,
+    "IsInTree": false
+  }
+]

@@ -1,0 +1,92 @@
+[
+  {
+    "id": 10001,
+    "Type": 1,
+    "Score": 25,
+    "ItemCount": {
+      "Id": 1,
+      "Count": 12000
+    }
+  },
+  {
+    "id": 10002,
+    "Type": 1,
+    "Score": 50,
+    "ItemCount": {
+      "Id": 2,
+      "Count": 20
+    }
+  },
+  {
+    "id": 10003,
+    "Type": 1,
+    "Score": 75,
+    "ItemCount": {
+      "Id": 1,
+      "Count": 24000
+    }
+  },
+  {
+    "id": 10004,
+    "Type": 1,
+    "Score": 100,
+    "ItemCount": {
+      "Id": 2,
+      "Count": 30
+    }
+  },
+  {
+    "id": 20001,
+    "Type": 2,
+    "Score": 25,
+    "ItemCount": {
+      "Id": 1,
+      "Count": 32000
+    }
+  },
+  {
+    "id": 20002,
+    "Type": 2,
+    "Score": 50,
+    "ItemCount": {
+      "Id": 2,
+      "Count": 60
+    }
+  },
+  {
+    "id": 20003,
+    "Type": 2,
+    "Score": 75,
+    "ItemCount": {
+      "Id": 8,
+      "Count": 1
+    }
+  },
+  {
+    "id": 20004,
+    "Type": 2,
+    "Score": 100,
+    "ItemCount": {
+      "Id": 2,
+      "Count": 80
+    }
+  },
+  {
+    "id": 20005,
+    "Type": 2,
+    "Score": 150,
+    "ItemCount": {
+      "Id": 3,
+      "Count": 2000
+    }
+  },
+  {
+    "id": 20006,
+    "Type": 2,
+    "Score": 200,
+    "ItemCount": {
+      "Id": 1110001,
+      "Count": 1
+    }
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "Count": 1,
+    "PurchaseItem": 2,
+    "Price": 20,
+    "EnergyPointGet": 50
+  },
+  {
+    "Count": 2,
+    "PurchaseItem": 2,
+    "Price": 40,
+    "EnergyPointGet": 50
+  },
+  {
+    "Count": 3,
+    "PurchaseItem": 2,
+    "Price": 60,
+    "EnergyPointGet": 50
+  },
+  {
+    "Count": 4,
+    "PurchaseItem": 2,
+    "Price": 100,
+    "EnergyPointGet": 50
+  },
+  {
+    "Count": 5,
+    "PurchaseItem": 2,
+    "Price": 150,
+    "EnergyPointGet": 50
+  }
+]

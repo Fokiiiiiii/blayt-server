@@ -1,0 +1,42 @@
+[
+  {
+    "Id": 10001,
+    "GachaID": 10001,
+    "ExchangeItem": 1,
+    "ExchangeItemId": 0,
+    "ExchangeItemScale": 0,
+    "MailID": 0
+  },
+  {
+    "Id": 20006,
+    "GachaID": 71406,
+    "ExchangeItem": 0,
+    "ExchangeItemId": 0,
+    "ExchangeItemScale": 0,
+    "MailID": 0
+  },
+  {
+    "Id": 20010,
+    "GachaID": 71409,
+    "ExchangeItem": 0,
+    "ExchangeItemId": 0,
+    "ExchangeItemScale": 0,
+    "MailID": 0
+  },
+  {
+    "Id": 20011,
+    "GachaID": 71408,
+    "ExchangeItem": 0,
+    "ExchangeItemId": 0,
+    "ExchangeItemScale": 0,
+    "MailID": 0
+  },
+  {
+    "Id": 20012,
+    "GachaID": 71410,
+    "ExchangeItem": 0,
+    "ExchangeItemId": 0,
+    "ExchangeItemScale": 0,
+    "MailID": 0
+  }
+]

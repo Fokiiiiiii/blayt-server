@@ -1,0 +1,752 @@
+[
+  {
+    "Id": 3000001,
+    "Desc": "日常任务未领取奖励邮件模板",
+    "TitleLo": "mail_Mission_title",
+    "Sender": "系统管理员",
+    "SenderLo": "mail_System_sender",
+    "BodyLo": "mail_Mission_text_01",
+    "JumpToPos": 0,
+    "JumpToParam": 0
+  },
+  {
+    "Id": 3000002,
+    "Desc": "周常任务未领取奖励邮件模板",
+    "TitleLo": "mail_Mission_title",
+    "Sender": "系统管理员",
+    "SenderLo": "mail_System_sender",
+    "BodyLo": "mail_Mission_text_02",
+    "JumpToPos": 0,
+    "JumpToParam": 0
+  },
+  {
+    "Id": 3000003,
+    "Desc": "每日签到邮件模板1",
+    "TitleLo": "mail_Sign_title",
+    "Sender": "系统管理员",
+    "SenderLo": "mail_System_sender",
+    "BodyLo": "mail_Sign_text_01",
+    "JumpToPos": 0,
+    "JumpToParam": 0
+  },
+  {
+    "Id": 3000004,
+    "Desc": "物品溢出邮件模板",
+    "TitleLo": "mail_ItemOverflow_title",
+    "Sender": "系统管理员",
+    "SenderLo": "mail_System_sender",
+    "BodyLo": "mail_ItemOverflow_text_01",
+    "JumpToPos": 0,
+    "JumpToParam": 0
+  },
+  {
+    "Id": 3000005,
+    "Desc": "通行证未领取奖励邮件模板",
+    "TitleLo": "mail_BattlePass_title",
+    "Sender": "系统管理员",
+    "SenderLo": "mail_System_sender",
+    "BodyLo": "mail_BattlePass_text_01",
+    "JumpToPos": 0,
+    "JumpToParam": 0
+  },
+  {
+    "Id": 3000006,
+    "Desc": "高级账号即将到期提醒邮件模板",
+    "TitleLo": "mail_PremiumPerks_title",
+    "Sender": "系统管理员",
+    "SenderLo": "mail_System_sender",
+    "BodyLo": "mail_PremiumPerks_due",
+    "JumpToPos": 0,
+    "JumpToParam": 0
+  },
+  {
+    "Id": 3000007,
+    "Desc": "月卡即将到期邮件提醒邮件模板",
+    "TitleLo": "mail_MonthlyPass_title",
+    "Sender": "系统管理员",
+    "SenderLo": "mail_System_sender",
+    "BodyLo": "mail_MonthlyPass_due",
+    "JumpToPos": 0,
+    "JumpToParam": 0
+  },
+  {
+    "Id": 3000008,
+    "Desc": "月卡补发奖励邮件模板",
+    "TitleLo": "mail_MonthlyPassReward_title",
+    "Sender": "系统管理员",
+    "SenderLo": "mail_System_sender",
+    "BodyLo": "mail_MonthlyPassReward_due",
+    "JumpToPos": 0,
+    "JumpToParam": 0
+  },
+  {
+    "Id": 3000009,
+    "Desc": "CBT返利奖励邮件模板",
+    "TitleLo": "mail_CBT_Rebate_title",
+    "Sender": "系统管理员",
+    "SenderLo": "mail_System_sender",
+    "BodyLo": "mail_CBT_Rebate_due",
+    "JumpToPos": 0,
+    "JumpToParam": 0
+  },
+  {
+    "Id": 3000010,
+    "Desc": "边境防卫支援未领取奖励邮件模板",
+    "TitleLo": "mail_ExtraChallenge_title",
+    "Sender": "系统管理员",
+    "SenderLo": "mail_System_sender",
+    "BodyLo": "mail_ExtraChallenge_due",
+    "JumpToPos": 0,
+    "JumpToParam": 0
+  },
+  {
+    "Id": 3000011,
+    "Desc": "耀斑商店到期后指定道具转换邮件模板",
+    "TitleLo": "mail_FlareShopRewards_title",
+    "Sender": "系统管理员",
+    "SenderLo": "mail_System_sender",
+    "BodyLo": "mail_FlareShopRewards_due",
+    "JumpToPos": 0,
+    "JumpToParam": 0
+  },
+  {
+    "Id": 3000012,
+    "Desc": "耀斑卡池到期后指定道具转换邮件模板",
+    "TitleLo": "mail_FlareGachaRewards_title",
+    "Sender": "系统管理员",
+    "SenderLo": "mail_System_sender",
+    "BodyLo": "mail_FlareGachaRewards_due",
+    "JumpToPos": 0,
+    "JumpToParam": 0
+  },
+  {
+    "Id": 3000111,
+    "Desc": "加入军团内容",
+    "TitleLo": "Legion_agree_title",
+    "Sender": "系统管理员",
+    "SenderLo": "mail_System_sender",
+    "BodyLo": "Legion_agree_content",
+    "JumpToPos": 10,
+    "JumpToParam": 0
+  },
+  {
+    "Id": 3000112,
+    "Desc": "被踢出军团内容",
+    "TitleLo": "Legion_reject_title",
+    "Sender": "系统管理员",
+    "SenderLo": "mail_System_sender",
+    "BodyLo": "Legion_reject_content",
+    "JumpToPos": 0,
+    "JumpToParam": 0
+  },
+  {
+    "Id": 3000113,
+    "Desc": "军团解散内容",
+    "TitleLo": "Legion_dismiss_title",
+    "Sender": "系统管理员",
+    "SenderLo": "mail_System_sender",
+    "BodyLo": "Legion_dismiss_content",
+    "JumpToPos": 0,
+    "JumpToParam": 0
+  },
+  {
+    "Id": 3000114,
+    "Desc": "军团申请被拒绝内容",
+    "TitleLo": "Legion_disband_title",
+    "Sender": "系统管理员",
+    "SenderLo": "mail_System_sender",
+    "BodyLo": "Legion_disband_content",
+    "JumpToPos": 0,
+    "JumpToParam": 0
+  },
+  {
+    "Id": 3000115,
+    "Desc": "主动退出军团内容",
+    "TitleLo": "Legion_quit_title",
+    "Sender": "系统管理员",
+    "SenderLo": "mail_System_sender",
+    "BodyLo": "Legion_quit_content",
+    "JumpToPos": 0,
+    "JumpToParam": 0
+  },
+  {
+    "Id": 3000201,
+    "Desc": "运营邮件模板1",
+    "TitleLo": "mail_Operator_title",
+    "Sender": "雪松运营组",
+    "SenderLo": "mail_Operator_sender",
+    "BodyLo": "mail_Operator_text_01",
+    "JumpToPos": 0,
+    "JumpToParam": 0
+  },
+  {
+    "Id": 3000301,
+    "Desc": "pvp日奖励1-3名",
+    "TitleLo": "mail_PVP_DailyRewards_title",
+    "Sender": "系统管理员",
+    "SenderLo": "mail_System_sender",
+    "BodyLo": "mail_PVP_DailyRewards_text_01",
+    "JumpToPos": 0,
+    "JumpToParam": 0
+  },
+  {
+    "Id": 3000302,
+    "Desc": "pvp日奖励4-10名",
+    "TitleLo": "mail_PVP_DailyRewards_title",
+    "Sender": "系统管理员",
+    "SenderLo": "mail_System_sender",
+    "BodyLo": "mail_PVP_DailyRewards_text_02",
+    "JumpToPos": 0,
+    "JumpToParam": 0
+  },
+  {
+    "Id": 3000303,
+    "Desc": "pvp日奖励11-20名",
+    "TitleLo": "mail_PVP_DailyRewards_title",
+    "Sender": "系统管理员",
+    "SenderLo": "mail_System_sender",
+    "BodyLo": "mail_PVP_DailyRewards_text_03",
+    "JumpToPos": 0,
+    "JumpToParam": 0
+  },
+  {
+    "Id": 3000304,
+    "Desc": "pvp日奖励21-50名",
+    "TitleLo": "mail_PVP_DailyRewards_title",
+    "Sender": "系统管理员",
+    "SenderLo": "mail_System_sender",
+    "BodyLo": "mail_PVP_DailyRewards_text_04",
+    "JumpToPos": 0,
+    "JumpToParam": 0
+  },
+  {
+    "Id": 3000305,
+    "Desc": "pvp日奖励51-100名",
+    "TitleLo": "mail_PVP_DailyRewards_title",
+    "Sender": "系统管理员",
+    "SenderLo": "mail_System_sender",
+    "BodyLo": "mail_PVP_DailyRewards_text_05",
+    "JumpToPos": 0,
+    "JumpToParam": 0
+  },
+  {
+    "Id": 3000306,
+    "Desc": "pvp日奖励101-500名",
+    "TitleLo": "mail_PVP_DailyRewards_title",
+    "Sender": "系统管理员",
+    "SenderLo": "mail_System_sender",
+    "BodyLo": "mail_PVP_DailyRewards_text_06",
+    "JumpToPos": 0,
+    "JumpToParam": 0
+  },
+  {
+    "Id": 3000307,
+    "Desc": "pvp日奖励501-1000名",
+    "TitleLo": "mail_PVP_DailyRewards_title",
+    "Sender": "系统管理员",
+    "SenderLo": "mail_System_sender",
+    "BodyLo": "mail_PVP_DailyRewards_text_07",
+    "JumpToPos": 0,
+    "JumpToParam": 0
+  },
+  {
+    "Id": 3000308,
+    "Desc": "pvp日奖励1001-2000名",
+    "TitleLo": "mail_PVP_DailyRewards_title",
+    "Sender": "系统管理员",
+    "SenderLo": "mail_System_sender",
+    "BodyLo": "mail_PVP_DailyRewards_text_08",
+    "JumpToPos": 0,
+    "JumpToParam": 0
+  },
+  {
+    "Id": 3000309,
+    "Desc": "pvp日奖励2001-4000名",
+    "TitleLo": "mail_PVP_DailyRewards_title",
+    "Sender": "系统管理员",
+    "SenderLo": "mail_System_sender",
+    "BodyLo": "mail_PVP_DailyRewards_text_09",
+    "JumpToPos": 0,
+    "JumpToParam": 0
+  },
+  {
+    "Id": 3000310,
+    "Desc": "pvp日奖励4001-8000名",
+    "TitleLo": "mail_PVP_DailyRewards_title",
+    "Sender": "系统管理员",
+    "SenderLo": "mail_System_sender",
+    "BodyLo": "mail_PVP_DailyRewards_text_10",
+    "JumpToPos": 0,
+    "JumpToParam": 0
+  },
+  {
+    "Id": 3000401,
+    "Desc": "pvp周奖励1名",
+    "TitleLo": "mail_PVP_WeeklyRewards_title",
+    "Sender": "系统管理员",
+    "SenderLo": "mail_System_sender",
+    "BodyLo": "mail_PVP_WeeklyRewards_text_01",
+    "JumpToPos": 0,
+    "JumpToParam": 0
+  },
+  {
+    "Id": 3000402,
+    "Desc": "pvp周奖励2名",
+    "TitleLo": "mail_PVP_WeeklyRewards_title",
+    "Sender": "系统管理员",
+    "SenderLo": "mail_System_sender",
+    "BodyLo": "mail_PVP_WeeklyRewards_text_02",
+    "JumpToPos": 0,
+    "JumpToParam": 0
+  },
+  {
+    "Id": 3000403,
+    "Desc": "pvp周奖励3名",
+    "TitleLo": "mail_PVP_WeeklyRewards_title",
+    "Sender": "系统管理员",
+    "SenderLo": "mail_System_sender",
+    "BodyLo": "mail_PVP_WeeklyRewards_text_03",
+    "JumpToPos": 0,
+    "JumpToParam": 0
+  },
+  {
+    "Id": 3000404,
+    "Desc": "pvp周奖励4-10名",
+    "TitleLo": "mail_PVP_WeeklyRewards_title",
+    "Sender": "系统管理员",
+    "SenderLo": "mail_System_sender",
+    "BodyLo": "mail_PVP_WeeklyRewards_text_04",
+    "JumpToPos": 0,
+    "JumpToParam": 0
+  },
+  {
+    "Id": 3000405,
+    "Desc": "pvp周奖励11-20名",
+    "TitleLo": "mail_PVP_WeeklyRewards_title",
+    "Sender": "系统管理员",
+    "SenderLo": "mail_System_sender",
+    "BodyLo": "mail_PVP_WeeklyRewards_text_05",
+    "JumpToPos": 0,
+    "JumpToParam": 0
+  },
+  {
+    "Id": 3000406,
+    "Desc": "pvp周奖励21-50名",
+    "TitleLo": "mail_PVP_WeeklyRewards_title",
+    "Sender": "系统管理员",
+    "SenderLo": "mail_System_sender",
+    "BodyLo": "mail_PVP_WeeklyRewards_text_06",
+    "JumpToPos": 0,
+    "JumpToParam": 0
+  },
+  {
+    "Id": 3000407,
+    "Desc": "pvp周奖励51-100名",
+    "TitleLo": "mail_PVP_WeeklyRewards_title",
+    "Sender": "系统管理员",
+    "SenderLo": "mail_System_sender",
+    "BodyLo": "mail_PVP_WeeklyRewards_text_07",
+    "JumpToPos": 0,
+    "JumpToParam": 0
+  },
+  {
+    "Id": 3000408,
+    "Desc": "pvp周奖励101-500名",
+    "TitleLo": "mail_PVP_WeeklyRewards_title",
+    "Sender": "系统管理员",
+    "SenderLo": "mail_System_sender",
+    "BodyLo": "mail_PVP_WeeklyRewards_text_08",
+    "JumpToPos": 0,
+    "JumpToParam": 0
+  },
+  {
+    "Id": 3000409,
+    "Desc": "pvp周奖励501-1000名",
+    "TitleLo": "mail_PVP_WeeklyRewards_title",
+    "Sender": "系统管理员",
+    "SenderLo": "mail_System_sender",
+    "BodyLo": "mail_PVP_WeeklyRewards_text_09",
+    "JumpToPos": 0,
+    "JumpToParam": 0
+  },
+  {
+    "Id": 3000410,
+    "Desc": "pvp周奖励1001-2000名",
+    "TitleLo": "mail_PVP_WeeklyRewards_title",
+    "Sender": "系统管理员",
+    "SenderLo": "mail_System_sender",
+    "BodyLo": "mail_PVP_WeeklyRewards_text_10",
+    "JumpToPos": 0,
+    "JumpToParam": 0
+  },
+  {
+    "Id": 3000411,
+    "Desc": "pvp周奖励2001-4000名",
+    "TitleLo": "mail_PVP_WeeklyRewards_title",
+    "Sender": "系统管理员",
+    "SenderLo": "mail_System_sender",
+    "BodyLo": "mail_PVP_WeeklyRewards_text_11",
+    "JumpToPos": 0,
+    "JumpToParam": 0
+  },
+  {
+    "Id": 3000412,
+    "Desc": "pvp周奖励4001-8000名",
+    "TitleLo": "mail_PVP_WeeklyRewards_title",
+    "Sender": "系统管理员",
+    "SenderLo": "mail_System_sender",
+    "BodyLo": "mail_PVP_WeeklyRewards_text_12",
+    "JumpToPos": 0,
+    "JumpToParam": 0
+  },
+  {
+    "Id": 3000413,
+    "Desc": "pvp周奖励8000名后",
+    "TitleLo": "mail_PVP_WeeklyRewards_title",
+    "Sender": "系统管理员",
+    "SenderLo": "mail_System_sender",
+    "BodyLo": "mail_PVP_WeeklyRewards_text_13",
+    "JumpToPos": 0,
+    "JumpToParam": 0
+  },
+  {
+    "Id": 3000501,
+    "Desc": "pvp月奖励1名",
+    "TitleLo": "mail_PVP_MonthlyRewards_title",
+    "Sender": "系统管理员",
+    "SenderLo": "mail_System_sender",
+    "BodyLo": "mail_PVP_MonthlyRewards_text_01",
+    "JumpToPos": 0,
+    "JumpToParam": 0
+  },
+  {
+    "Id": 3000502,
+    "Desc": "pvp月奖励2名",
+    "TitleLo": "mail_PVP_MonthlyRewards_title",
+    "Sender": "系统管理员",
+    "SenderLo": "mail_System_sender",
+    "BodyLo": "mail_PVP_MonthlyRewards_text_02",
+    "JumpToPos": 0,
+    "JumpToParam": 0
+  },
+  {
+    "Id": 3000503,
+    "Desc": "pvp月奖励3名",
+    "TitleLo": "mail_PVP_MonthlyRewards_title",
+    "Sender": "系统管理员",
+    "SenderLo": "mail_System_sender",
+    "BodyLo": "mail_PVP_MonthlyRewards_text_03",
+    "JumpToPos": 0,
+    "JumpToParam": 0
+  },
+  {
+    "Id": 3000504,
+    "Desc": "pvp月奖励4-10名",
+    "TitleLo": "mail_PVP_MonthlyRewards_title",
+    "Sender": "系统管理员",
+    "SenderLo": "mail_System_sender",
+    "BodyLo": "mail_PVP_MonthlyRewards_text_04",
+    "JumpToPos": 0,
+    "JumpToParam": 0
+  },
+  {
+    "Id": 3000505,
+    "Desc": "pvp月奖励11-20名",
+    "TitleLo": "mail_PVP_MonthlyRewards_title",
+    "Sender": "系统管理员",
+    "SenderLo": "mail_System_sender",
+    "BodyLo": "mail_PVP_MonthlyRewards_text_05",
+    "JumpToPos": 0,
+    "JumpToParam": 0
+  },
+  {
+    "Id": 3000506,
+    "Desc": "pvp月奖励21-50名",
+    "TitleLo": "mail_PVP_MonthlyRewards_title",
+    "Sender": "系统管理员",
+    "SenderLo": "mail_System_sender",
+    "BodyLo": "mail_PVP_MonthlyRewards_text_06",
+    "JumpToPos": 0,
+    "JumpToParam": 0
+  },
+  {
+    "Id": 3000507,
+    "Desc": "pvp月奖励51-100名",
+    "TitleLo": "mail_PVP_MonthlyRewards_title",
+    "Sender": "系统管理员",
+    "SenderLo": "mail_System_sender",
+    "BodyLo": "mail_PVP_MonthlyRewards_text_07",
+    "JumpToPos": 0,
+    "JumpToParam": 0
+  },
+  {
+    "Id": 3000508,
+    "Desc": "pvp月奖励101-500名",
+    "TitleLo": "mail_PVP_MonthlyRewards_title",
+    "Sender": "系统管理员",
+    "SenderLo": "mail_System_sender",
+    "BodyLo": "mail_PVP_MonthlyRewards_text_08",
+    "JumpToPos": 0,
+    "JumpToParam": 0
+  },
+  {
+    "Id": 3000509,
+    "Desc": "pvp月奖励501-1000名",
+    "TitleLo": "mail_PVP_MonthlyRewards_title",
+    "Sender": "系统管理员",
+    "SenderLo": "mail_System_sender",
+    "BodyLo": "mail_PVP_MonthlyRewards_text_09",
+    "JumpToPos": 0,
+    "JumpToParam": 0
+  },
+  {
+    "Id": 3000510,
+    "Desc": "pvp月奖励第1001-2000名",
+    "TitleLo": "mail_PVP_MonthlyRewards_title",
+    "Sender": "系统管理员",
+    "SenderLo": "mail_System_sender",
+    "BodyLo": "mail_PVP_MonthlyRewards_text_10",
+    "JumpToPos": 0,
+    "JumpToParam": 0
+  },
+  {
+    "Id": 3000511,
+    "Desc": "pvp月奖励第2001-4000名",
+    "TitleLo": "mail_PVP_MonthlyRewards_title",
+    "Sender": "系统管理员",
+    "SenderLo": "mail_System_sender",
+    "BodyLo": "mail_PVP_MonthlyRewards_text_11",
+    "JumpToPos": 0,
+    "JumpToParam": 0
+  },
+  {
+    "Id": 3000512,
+    "Desc": "pvp月奖励第4001-8000名",
+    "TitleLo": "mail_PVP_MonthlyRewards_title",
+    "Sender": "系统管理员",
+    "SenderLo": "mail_System_sender",
+    "BodyLo": "mail_PVP_MonthlyRewards_text_12",
+    "JumpToPos": 0,
+    "JumpToParam": 0
+  },
+  {
+    "Id": 3000513,
+    "Desc": "pvp月奖励8000名后",
+    "TitleLo": "mail_PVP_MonthlyRewards_title",
+    "Sender": "系统管理员",
+    "SenderLo": "mail_System_sender",
+    "BodyLo": "mail_PVP_MonthlyRewards_text_13",
+    "JumpToPos": 0,
+    "JumpToParam": 0
+  },
+  {
+    "Id": 3000601,
+    "Desc": "禁止改名通知邮件",
+    "TitleLo": "mial_ForbidRename_title",
+    "Sender": "系统管理员",
+    "SenderLo": "mail_System_sender",
+    "BodyLo": "mial_ForbidRename_due",
+    "JumpToPos": 0,
+    "JumpToParam": 0
+  },
+  {
+    "Id": 3000602,
+    "Desc": "解除禁止改名通知邮件",
+    "TitleLo": "mial_RemoveForbidRename_title",
+    "Sender": "系统管理员",
+    "SenderLo": "mail_System_sender",
+    "BodyLo": "mial_RemoveForbidRename_due",
+    "JumpToPos": 0,
+    "JumpToParam": 0
+  },
+  {
+    "Id": 4000000,
+    "Desc": "军团战报名成功通知",
+    "TitleLo": "mail_PVP_MonthlyRewards_title",
+    "Sender": "系统管理员",
+    "SenderLo": "mail_System_sender",
+    "BodyLo": "mail_PVP_MonthlyRewards_text_05",
+    "JumpToPos": 0,
+    "JumpToParam": 0
+  },
+  {
+    "Id": 4000001,
+    "Desc": "军争要塞编队",
+    "TitleLo": "mail_LegionBattleFormation_title",
+    "Sender": "系统管理员",
+    "SenderLo": "mail_System_sender",
+    "BodyLo": "",
+    "JumpToPos": 11,
+    "JumpToParam": 2
+  },
+  {
+    "Id": 4000002,
+    "Desc": "军团战开战通知",
+    "TitleLo": "mail_LegionBattleFight_title",
+    "Sender": "系统管理员",
+    "SenderLo": "mail_System_sender",
+    "BodyLo": "",
+    "JumpToPos": 9,
+    "JumpToParam": 0
+  },
+  {
+    "Id": 4000003,
+    "Desc": "军团战匹配失败通知",
+    "TitleLo": "mail_LegionBattleFight_title",
+    "Sender": "系统管理员",
+    "SenderLo": "mail_System_sender",
+    "BodyLo": "",
+    "JumpToPos": 0,
+    "JumpToParam": 0
+  },
+  {
+    "Id": 4000008,
+    "Desc": "军团战占领要塞获胜",
+    "TitleLo": "legionbattle_PrizeMail_fortressWin",
+    "Sender": "系统管理员",
+    "SenderLo": "mail_System_sender",
+    "BodyLo": "",
+    "JumpToPos": 0,
+    "JumpToParam": 0
+  },
+  {
+    "Id": 4000009,
+    "Desc": "军团战占领要塞失败",
+    "TitleLo": "legionbattle_PrizeMail_fortressLose",
+    "Sender": "系统管理员",
+    "SenderLo": "mail_System_sender",
+    "BodyLo": "",
+    "JumpToPos": 0,
+    "JumpToParam": 0
+  },
+  {
+    "Id": 4000010,
+    "Desc": "军团战占领要塞获胜全体",
+    "TitleLo": "legionbattle_PrizeMail_fortressAllWin",
+    "Sender": "系统管理员",
+    "SenderLo": "mail_System_sender",
+    "BodyLo": "",
+    "JumpToPos": 0,
+    "JumpToParam": 0
+  },
+  {
+    "Id": 4000011,
+    "Desc": "军团战占领要塞失败全体",
+    "TitleLo": "legionbattle_PrizeMail_fortressAllLose",
+    "Sender": "系统管理员",
+    "SenderLo": "mail_System_sender",
+    "BodyLo": "",
+    "JumpToPos": 0,
+    "JumpToParam": 0
+  },
+  {
+    "Id": 4000012,
+    "Desc": "军团战积分获胜",
+    "TitleLo": "legionbattle_PrizeMail_ScoreWin",
+    "Sender": "系统管理员",
+    "SenderLo": "mail_System_sender",
+    "BodyLo": "",
+    "JumpToPos": 0,
+    "JumpToParam": 0
+  },
+  {
+    "Id": 4000013,
+    "Desc": "军团战积分失败",
+    "TitleLo": "legionbattle_PrizeMail_ScoreLose",
+    "Sender": "系统管理员",
+    "SenderLo": "mail_System_sender",
+    "BodyLo": "",
+    "JumpToPos": 0,
+    "JumpToParam": 0
+  },
+  {
+    "Id": 4000014,
+    "Desc": "军团战积分获胜全体",
+    "TitleLo": "legionbattle_PrizeMail_ScoreAllWin",
+    "Sender": "系统管理员",
+    "SenderLo": "mail_System_sender",
+    "BodyLo": "",
+    "JumpToPos": 0,
+    "JumpToParam": 0
+  },
+  {
+    "Id": 4000015,
+    "Desc": "军团战积分失败全体",
+    "TitleLo": "legionbattle_PrizeMail_ScoreAllLose",
+    "Sender": "系统管理员",
+    "SenderLo": "mail_System_sender",
+    "BodyLo": "",
+    "JumpToPos": 0,
+    "JumpToParam": 0
+  },
+  {
+    "Id": 4000016,
+    "Desc": "军团战轮空获胜",
+    "TitleLo": "legionbattle_PrizeMail_Lucky",
+    "Sender": "系统管理员",
+    "SenderLo": "mail_System_sender",
+    "BodyLo": "",
+    "JumpToPos": 0,
+    "JumpToParam": 0
+  },
+  {
+    "Id": 4000017,
+    "Desc": "军团战雇佣军通用",
+    "TitleLo": "legionbattle_PrizeMail_Employ",
+    "Sender": "系统管理员",
+    "SenderLo": "mail_System_sender",
+    "BodyLo": "",
+    "JumpToPos": 0,
+    "JumpToParam": 0
+  },
+  {
+    "Id": 4000018,
+    "Desc": "军团战我方无人上阵失败全员保底",
+    "TitleLo": "legionbattle_PrizeMail_NobodyEnter",
+    "Sender": "系统管理员",
+    "SenderLo": "mail_System_sender",
+    "BodyLo": "",
+    "JumpToPos": 0,
+    "JumpToParam": 0
+  },
+  {
+    "Id": 4000019,
+    "Desc": "军团战敌方无人上阵我方参战额外奖励",
+    "TitleLo": "legionbattle_PrizeMail_NobodyEnterWin",
+    "Sender": "系统管理员",
+    "SenderLo": "mail_System_sender",
+    "BodyLo": "",
+    "JumpToPos": 0,
+    "JumpToParam": 0
+  },
+  {
+    "Id": 5000001,
+    "Desc": "耀斑签到活动补发",
+    "TitleLo": "mail_FlareSign_title",
+    "Sender": "系统管理员",
+    "SenderLo": "mail_System_sender",
+    "BodyLo": "mail_FlareSign_text_01",
+    "JumpToPos": 0,
+    "JumpToParam": 0
+  },
+  {
+    "Id": 5000002,
+    "Desc": "耀斑任务活动补发",
+    "TitleLo": "mail_FlareTask_title",
+    "Sender": "系统管理员",
+    "SenderLo": "mail_System_sender",
+    "BodyLo": "mail_FlareTask_text_01",
+    "JumpToPos": 0,
+    "JumpToParam": 0
+  },
+  {
+    "Id": 1200005,
+    "Desc": "耀斑原声集超上限转化",
+    "TitleLo": "mail_MaxSendMail_title",
+    "Sender": "系统管理员",
+    "SenderLo": "mail_System_sender",
+    "BodyLo": "mail_MaxSendMail_text",
+    "JumpToPos": 0,
+    "JumpToParam": 0
+  }
+]

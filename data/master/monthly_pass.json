@@ -1,0 +1,22 @@
+[
+  {
+    "ID": 101,
+    "PassProductID": 9010101,
+    "DirectlyExtraRewards": [
+      {
+        "Id": 11,
+        "Count": 300
+      }
+    ],
+    "DailyRewards": [
+      {
+        "Id": 2,
+        "Count": 80
+      },
+      {
+        "Id": 4,
+        "Count": 60
+      }
+    ]
+  }
+]

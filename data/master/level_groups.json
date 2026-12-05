@@ -1,0 +1,615 @@
+[
+  {
+    "Id": 1000,
+    "ChapterID": 1000,
+    "LevelDifficulty": 1,
+    "LevelGroupBIType": 87,
+    "StarList": [
+      5,
+      10,
+      15
+    ],
+    "Rewards": [
+      9010011,
+      9010012,
+      9010013
+    ],
+    "ShowRewardId": 0
+  },
+  {
+    "Id": 1001,
+    "ChapterID": 1001,
+    "LevelDifficulty": 1,
+    "LevelGroupBIType": 87,
+    "StarList": [
+      12,
+      24,
+      36
+    ],
+    "Rewards": [
+      9010011,
+      9010012,
+      9010013
+    ],
+    "ShowRewardId": 0
+  },
+  {
+    "Id": 1002,
+    "ChapterID": 1002,
+    "LevelDifficulty": 1,
+    "LevelGroupBIType": 87,
+    "StarList": [
+      12,
+      24,
+      36
+    ],
+    "Rewards": [
+      9010011,
+      9010012,
+      9010013
+    ],
+    "ShowRewardId": 0
+  },
+  {
+    "Id": 1003,
+    "ChapterID": 1003,
+    "LevelDifficulty": 1,
+    "LevelGroupBIType": 87,
+    "StarList": [
+      12,
+      24,
+      36
+    ],
+    "Rewards": [
+      9010011,
+      9010012,
+      9010013
+    ],
+    "ShowRewardId": 0
+  },
+  {
+    "Id": 1004,
+    "ChapterID": 1004,
+    "LevelDifficulty": 1,
+    "LevelGroupBIType": 87,
+    "StarList": [
+      12,
+      24,
+      36
+    ],
+    "Rewards": [
+      9010011,
+      9010012,
+      9010013
+    ],
+    "ShowRewardId": 0
+  },
+  {
+    "Id": 1005,
+    "ChapterID": 1005,
+    "LevelDifficulty": 1,
+    "LevelGroupBIType": 87,
+    "StarList": [
+      12,
+      24,
+      36
+    ],
+    "Rewards": [
+      9010014,
+      9010015,
+      9010016
+    ],
+    "ShowRewardId": 0
+  },
+  {
+    "Id": 1006,
+    "ChapterID": 1006,
+    "LevelDifficulty": 1,
+    "LevelGroupBIType": 87,
+    "StarList": [
+      12,
+      24,
+      36
+    ],
+    "Rewards": [
+      9010014,
+      9010015,
+      9010016
+    ],
+    "ShowRewardId": 0
+  },
+  {
+    "Id": 1007,
+    "ChapterID": 1007,
+    "LevelDifficulty": 1,
+    "LevelGroupBIType": 87,
+    "StarList": [
+      12,
+      24,
+      36
+    ],
+    "Rewards": [
+      9010014,
+      9010015,
+      9010016
+    ],
+    "ShowRewardId": 0
+  },
+  {
+    "Id": 1008,
+    "ChapterID": 1008,
+    "LevelDifficulty": 1,
+    "LevelGroupBIType": 87,
+    "StarList": [
+      12,
+      24,
+      36
+    ],
+    "Rewards": [
+      9010014,
+      9010015,
+      9010016
+    ],
+    "ShowRewardId": 0
+  },
+  {
+    "Id": 1009,
+    "ChapterID": 1009,
+    "LevelDifficulty": 1,
+    "LevelGroupBIType": 87,
+    "StarList": [
+      12,
+      24,
+      36
+    ],
+    "Rewards": [
+      9010017,
+      9010018,
+      9010019
+    ],
+    "ShowRewardId": 0
+  },
+  {
+    "Id": 1010,
+    "ChapterID": 1010,
+    "LevelDifficulty": 1,
+    "LevelGroupBIType": 87,
+    "StarList": [
+      12,
+      24,
+      36
+    ],
+    "Rewards": [
+      9010017,
+      9010018,
+      9010019
+    ],
+    "ShowRewardId": 0
+  },
+  {
+    "Id": 1011,
+    "ChapterID": 1011,
+    "LevelDifficulty": 1,
+    "LevelGroupBIType": 87,
+    "StarList": [
+      12,
+      24,
+      36
+    ],
+    "Rewards": [
+      9010017,
+      9010018,
+      9010019
+    ],
+    "ShowRewardId": 0
+  },
+  {
+    "Id": 1012,
+    "ChapterID": 1012,
+    "LevelDifficulty": 1,
+    "LevelGroupBIType": 87,
+    "StarList": [
+      12,
+      24,
+      36
+    ],
+    "Rewards": [
+      9010017,
+      9010018,
+      9010019
+    ],
+    "ShowRewardId": 0
+  },
+  {
+    "Id": 1101,
+    "ChapterID": 1001,
+    "LevelDifficulty": 2,
+    "LevelGroupBIType": 91,
+    "StarList": [
+      10,
+      20,
+      30
+    ],
+    "Rewards": [
+      9011011,
+      9011012,
+      9011013
+    ],
+    "ShowRewardId": 0
+  },
+  {
+    "Id": 1102,
+    "ChapterID": 1002,
+    "LevelDifficulty": 2,
+    "LevelGroupBIType": 91,
+    "StarList": [
+      10,
+      20,
+      30
+    ],
+    "Rewards": [
+      9011011,
+      9011012,
+      9011013
+    ],
+    "ShowRewardId": 0
+  },
+  {
+    "Id": 1103,
+    "ChapterID": 1003,
+    "LevelDifficulty": 2,
+    "LevelGroupBIType": 91,
+    "StarList": [
+      10,
+      20,
+      30
+    ],
+    "Rewards": [
+      9011011,
+      9011012,
+      9011013
+    ],
+    "ShowRewardId": 0
+  },
+  {
+    "Id": 1104,
+    "ChapterID": 1004,
+    "LevelDifficulty": 2,
+    "LevelGroupBIType": 91,
+    "StarList": [
+      10,
+      20,
+      30
+    ],
+    "Rewards": [
+      9011011,
+      9011012,
+      9011013
+    ],
+    "ShowRewardId": 0
+  },
+  {
+    "Id": 1105,
+    "ChapterID": 1005,
+    "LevelDifficulty": 2,
+    "LevelGroupBIType": 91,
+    "StarList": [
+      10,
+      20,
+      30
+    ],
+    "Rewards": [
+      9011014,
+      9011015,
+      9011016
+    ],
+    "ShowRewardId": 0
+  },
+  {
+    "Id": 1106,
+    "ChapterID": 1006,
+    "LevelDifficulty": 2,
+    "LevelGroupBIType": 91,
+    "StarList": [
+      10,
+      20,
+      30
+    ],
+    "Rewards": [
+      9011014,
+      9011015,
+      9011016
+    ],
+    "ShowRewardId": 0
+  },
+  {
+    "Id": 1107,
+    "ChapterID": 1007,
+    "LevelDifficulty": 2,
+    "LevelGroupBIType": 91,
+    "StarList": [
+      10,
+      20,
+      30
+    ],
+    "Rewards": [
+      9011014,
+      9011015,
+      9011016
+    ],
+    "ShowRewardId": 0
+  },
+  {
+    "Id": 1108,
+    "ChapterID": 1008,
+    "LevelDifficulty": 2,
+    "LevelGroupBIType": 91,
+    "StarList": [
+      10,
+      20,
+      30
+    ],
+    "Rewards": [
+      9011014,
+      9011015,
+      9011016
+    ],
+    "ShowRewardId": 0
+  },
+  {
+    "Id": 1109,
+    "ChapterID": 1009,
+    "LevelDifficulty": 2,
+    "LevelGroupBIType": 91,
+    "StarList": [
+      10,
+      20,
+      30
+    ],
+    "Rewards": [
+      9011017,
+      9011018,
+      9011019
+    ],
+    "ShowRewardId": 0
+  },
+  {
+    "Id": 1110,
+    "ChapterID": 1010,
+    "LevelDifficulty": 2,
+    "LevelGroupBIType": 91,
+    "StarList": [
+      10,
+      20,
+      30
+    ],
+    "Rewards": [
+      9011017,
+      9011018,
+      9011019
+    ],
+    "ShowRewardId": 0
+  },
+  {
+    "Id": 1111,
+    "ChapterID": 1011,
+    "LevelDifficulty": 2,
+    "LevelGroupBIType": 91,
+    "StarList": [
+      10,
+      20,
+      30
+    ],
+    "Rewards": [
+      9011017,
+      9011018,
+      9011019
+    ],
+    "ShowRewardId": 0
+  },
+  {
+    "Id": 1112,
+    "ChapterID": 1012,
+    "LevelDifficulty": 2,
+    "LevelGroupBIType": 91,
+    "StarList": [
+      10,
+      20,
+      30
+    ],
+    "Rewards": [
+      9011017,
+      9011018,
+      9011019
+    ],
+    "ShowRewardId": 0
+  },
+  {
+    "Id": 2001,
+    "ChapterID": 2001,
+    "LevelDifficulty": 0,
+    "LevelGroupBIType": 99,
+    "StarList": [],
+    "Rewards": [],
+    "ShowRewardId": 0
+  },
+  {
+    "Id": 2002,
+    "ChapterID": 2002,
+    "LevelDifficulty": 0,
+    "LevelGroupBIType": 100,
+    "StarList": [],
+    "Rewards": [],
+    "ShowRewardId": 0
+  },
+  {
+    "Id": 2003,
+    "ChapterID": 2003,
+    "LevelDifficulty": 0,
+    "LevelGroupBIType": 101,
+    "StarList": [],
+    "Rewards": [],
+    "ShowRewardId": 0
+  },
+  {
+    "Id": 2004,
+    "ChapterID": 2004,
+    "LevelDifficulty": 0,
+    "LevelGroupBIType": 102,
+    "StarList": [],
+    "Rewards": [],
+    "ShowRewardId": 0
+  },
+  {
+    "Id": 2101,
+    "ChapterID": 2101,
+    "LevelDifficulty": 0,
+    "LevelGroupBIType": 103,
+    "StarList": [],
+    "Rewards": [],
+    "ShowRewardId": 0
+  },
+  {
+    "Id": 2201,
+    "ChapterID": 2201,
+    "LevelDifficulty": 0,
+    "LevelGroupBIType": 104,
+    "StarList": [],
+    "Rewards": [],
+    "ShowRewardId": 0
+  },
+  {
+    "Id": 300,
+    "ChapterID": 300,
+    "LevelDifficulty": 0,
+    "LevelGroupBIType": 98,
+    "StarList": [],
+    "Rewards": [],
+    "ShowRewardId": 0
+  },
+  {
+    "Id": 301,
+    "ChapterID": 301,
+    "LevelDifficulty": 0,
+    "LevelGroupBIType": 98,
+    "StarList": [],
+    "Rewards": [],
+    "ShowRewardId": 0
+  },
+  {
+    "Id": 302,
+    "ChapterID": 302,
+    "LevelDifficulty": 0,
+    "LevelGroupBIType": 98,
+    "StarList": [],
+    "Rewards": [],
+    "ShowRewardId": 0
+  },
+  {
+    "Id": 303,
+    "ChapterID": 303,
+    "LevelDifficulty": 0,
+    "LevelGroupBIType": 98,
+    "StarList": [],
+    "Rewards": [],
+    "ShowRewardId": 0
+  },
+  {
+    "Id": 3201,
+    "ChapterID": 3201,
+    "LevelDifficulty": 0,
+    "LevelGroupBIType": 108,
+    "StarList": [],
+    "Rewards": [],
+    "ShowRewardId": 0
+  },
+  {
+    "Id": 3202,
+    "ChapterID": 3202,
+    "LevelDifficulty": 0,
+    "LevelGroupBIType": 108,
+    "StarList": [],
+    "Rewards": [],
+    "ShowRewardId": 0
+  },
+  {
+    "Id": 3301,
+    "ChapterID": 3301,
+    "LevelDifficulty": 0,
+    "LevelGroupBIType": 106,
+    "StarList": [],
+    "Rewards": [],
+    "ShowRewardId": 0
+  },
+  {
+    "Id": 340,
+    "ChapterID": 340,
+    "LevelDifficulty": 0,
+    "LevelGroupBIType": 109,
+    "StarList": [],
+    "Rewards": [],
+    "ShowRewardId": 0
+  },
+  {
+    "Id": 701,
+    "ChapterID": 701,
+    "LevelDifficulty": 0,
+    "LevelGroupBIType": 107,
+    "StarList": [
+      27
+    ],
+    "Rewards": [
+      9007011
+    ],
+    "ShowRewardId": 0
+  },
+  {
+    "Id": 702,
+    "ChapterID": 702,
+    "LevelDifficulty": 0,
+    "LevelGroupBIType": 107,
+    "StarList": [
+      27
+    ],
+    "Rewards": [
+      9007021
+    ],
+    "ShowRewardId": 0
+  },
+  {
+    "Id": 601,
+    "ChapterID": 601,
+    "LevelDifficulty": 0,
+    "LevelGroupBIType": 110,
+    "StarList": [],
+    "Rewards": [],
+    "ShowRewardId": 0
+  },
+  {
+    "Id": 602,
+    "ChapterID": 602,
+    "LevelDifficulty": 0,
+    "LevelGroupBIType": 110,
+    "StarList": [],
+    "Rewards": [],
+    "ShowRewardId": 0
+  },
+  {
+    "Id": 603,
+    "ChapterID": 603,
+    "LevelDifficulty": 0,
+    "LevelGroupBIType": 110,
+    "StarList": [],
+    "Rewards": [],
+    "ShowRewardId": 0
+  },
+  {
+    "Id": 604,
+    "ChapterID": 604,
+    "LevelDifficulty": 0,
+    "LevelGroupBIType": 110,
+    "StarList": [],
+    "Rewards": [],
+    "ShowRewardId": 0
+  }
+]

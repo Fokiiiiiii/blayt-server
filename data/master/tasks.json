@@ -1,0 +1,9270 @@
+[
+  {
+    "ID": 5010001,
+    "FunctionType": 1,
+    "TaskRefreshType": 2,
+    "SubType": 0,
+    "CountID": 10001,
+    "RewardID": [
+      50100011,
+      50100012
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5010001",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5010002,
+    "FunctionType": 1,
+    "TaskRefreshType": 2,
+    "SubType": 0,
+    "CountID": 10002,
+    "RewardID": [
+      50100021,
+      50100022
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 150,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 2,
+    "Describe": "task_Desc5010002",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5010003,
+    "FunctionType": 1,
+    "TaskRefreshType": 2,
+    "SubType": 0,
+    "CountID": 10003,
+    "RewardID": [
+      50100031,
+      50100032
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 50,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 20,
+    "Describe": "task_Desc5010003",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5010004,
+    "FunctionType": 1,
+    "TaskRefreshType": 2,
+    "SubType": 0,
+    "CountID": 10004,
+    "RewardID": [
+      50100041,
+      50100042
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 10,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 2,
+    "Describe": "task_Desc5010004",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5010005,
+    "FunctionType": 1,
+    "TaskRefreshType": 2,
+    "SubType": 0,
+    "CountID": 10005,
+    "RewardID": [
+      50100051,
+      50100052
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 3,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 2,
+    "Describe": "task_Desc5010005",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5010006,
+    "FunctionType": 1,
+    "TaskRefreshType": 2,
+    "SubType": 0,
+    "CountID": 10006,
+    "RewardID": [
+      50100061,
+      50100062
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 50,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 2,
+    "Describe": "task_Desc5010006",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5010007,
+    "FunctionType": 1,
+    "TaskRefreshType": 2,
+    "SubType": 0,
+    "CountID": 10007,
+    "RewardID": [
+      50100071,
+      50100072
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 5,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 12,
+    "Describe": "task_Desc5010007",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5010008,
+    "FunctionType": 1,
+    "TaskRefreshType": 2,
+    "SubType": 0,
+    "CountID": 10008,
+    "RewardID": [
+      50100081,
+      50100082
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 28,
+    "Describe": "task_Desc5010008",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5010009,
+    "FunctionType": 1,
+    "TaskRefreshType": 2,
+    "SubType": 0,
+    "CountID": 10009,
+    "RewardID": [
+      50100091,
+      50100092
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 6,
+    "Describe": "task_Desc5010009",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5010010,
+    "FunctionType": 1,
+    "TaskRefreshType": 2,
+    "SubType": 0,
+    "CountID": 10010,
+    "RewardID": [
+      50100101,
+      50100102
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 3,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5010010",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5020001,
+    "FunctionType": 2,
+    "TaskRefreshType": 3,
+    "SubType": 0,
+    "CountID": 20001,
+    "RewardID": [
+      50200011,
+      50200012
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 3,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5020001",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5020002,
+    "FunctionType": 2,
+    "TaskRefreshType": 3,
+    "SubType": 0,
+    "CountID": 20002,
+    "RewardID": [
+      50200021,
+      50200022
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 750,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 2,
+    "Describe": "task_Desc5020002",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5020003,
+    "FunctionType": 2,
+    "TaskRefreshType": 3,
+    "SubType": 0,
+    "CountID": 20003,
+    "RewardID": [
+      50200031,
+      50200032
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 5,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 21,
+    "Describe": "task_Desc5020003",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5020004,
+    "FunctionType": 2,
+    "TaskRefreshType": 3,
+    "SubType": 0,
+    "CountID": 20004,
+    "RewardID": [
+      50200041,
+      50200042
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 50,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 2,
+    "Describe": "task_Desc5020004",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5020005,
+    "FunctionType": 2,
+    "TaskRefreshType": 3,
+    "SubType": 0,
+    "CountID": 20005,
+    "RewardID": [
+      50200051,
+      50200052
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 12,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 2,
+    "Describe": "task_Desc5020005",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5020006,
+    "FunctionType": 2,
+    "TaskRefreshType": 3,
+    "SubType": 0,
+    "CountID": 20006,
+    "RewardID": [
+      50200061,
+      50200062
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 250,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 2,
+    "Describe": "task_Desc5020006",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5020007,
+    "FunctionType": 2,
+    "TaskRefreshType": 3,
+    "SubType": 0,
+    "CountID": 20007,
+    "RewardID": [
+      50200071,
+      50200072
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 5,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 21,
+    "Describe": "task_Desc5020007",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5020008,
+    "FunctionType": 2,
+    "TaskRefreshType": 3,
+    "SubType": 0,
+    "CountID": 20008,
+    "RewardID": [
+      50200081,
+      50200082
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 5,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 28,
+    "Describe": "task_Desc5020008",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5020009,
+    "FunctionType": 2,
+    "TaskRefreshType": 3,
+    "SubType": 0,
+    "CountID": 20009,
+    "RewardID": [
+      50200091,
+      50200092
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 15,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 6,
+    "Describe": "task_Desc5020009",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5020010,
+    "FunctionType": 2,
+    "TaskRefreshType": 3,
+    "SubType": 0,
+    "CountID": 20010,
+    "RewardID": [
+      50200101,
+      50200102
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 5,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5020010",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5030001,
+    "FunctionType": 4,
+    "TaskRefreshType": 1,
+    "SubType": 7,
+    "CountID": 30001,
+    "RewardID": [
+      50300011
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 10,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5030001",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5030002,
+    "FunctionType": 4,
+    "TaskRefreshType": 1,
+    "SubType": 7,
+    "CountID": 30001,
+    "RewardID": [
+      50300021
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 20,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5030002",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5030003,
+    "FunctionType": 4,
+    "TaskRefreshType": 1,
+    "SubType": 7,
+    "CountID": 30001,
+    "RewardID": [
+      50300031
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 30,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5030003",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5030004,
+    "FunctionType": 4,
+    "TaskRefreshType": 1,
+    "SubType": 7,
+    "CountID": 30001,
+    "RewardID": [
+      50300041
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 40,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5030004",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5030005,
+    "FunctionType": 4,
+    "TaskRefreshType": 1,
+    "SubType": 7,
+    "CountID": 30001,
+    "RewardID": [
+      50300051
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 50,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5030005",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5030006,
+    "FunctionType": 4,
+    "TaskRefreshType": 1,
+    "SubType": 7,
+    "CountID": 30001,
+    "RewardID": [
+      50300061
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 60,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5030006",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5030007,
+    "FunctionType": 4,
+    "TaskRefreshType": 1,
+    "SubType": 7,
+    "CountID": 30001,
+    "RewardID": [
+      50300071
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 70,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5030007",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5030008,
+    "FunctionType": 4,
+    "TaskRefreshType": 1,
+    "SubType": 7,
+    "CountID": 30001,
+    "RewardID": [
+      50300081
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 80,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5030008",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5030009,
+    "FunctionType": 4,
+    "TaskRefreshType": 1,
+    "SubType": 7,
+    "CountID": 30001,
+    "RewardID": [
+      50300091
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 90,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5030009",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5030010,
+    "FunctionType": 4,
+    "TaskRefreshType": 1,
+    "SubType": 7,
+    "CountID": 30001,
+    "RewardID": [
+      50300101
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 100,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5030010",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5030011,
+    "FunctionType": 4,
+    "TaskRefreshType": 1,
+    "SubType": 7,
+    "CountID": 30001,
+    "RewardID": [
+      50300111
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 110,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5030011",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5030012,
+    "FunctionType": 4,
+    "TaskRefreshType": 1,
+    "SubType": 7,
+    "CountID": 30001,
+    "RewardID": [
+      50300121
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 120,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5030012",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5030013,
+    "FunctionType": 4,
+    "TaskRefreshType": 1,
+    "SubType": 7,
+    "CountID": 30001,
+    "RewardID": [
+      50300131
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 130,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5030013",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5030014,
+    "FunctionType": 4,
+    "TaskRefreshType": 1,
+    "SubType": 7,
+    "CountID": 30001,
+    "RewardID": [
+      50300141
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 140,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5030014",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5030015,
+    "FunctionType": 4,
+    "TaskRefreshType": 1,
+    "SubType": 7,
+    "CountID": 30001,
+    "RewardID": [
+      50300151
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 150,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5030015",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5030016,
+    "FunctionType": 4,
+    "TaskRefreshType": 1,
+    "SubType": 7,
+    "CountID": 30001,
+    "RewardID": [
+      50300161
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 160,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5030016",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5030017,
+    "FunctionType": 4,
+    "TaskRefreshType": 1,
+    "SubType": 7,
+    "CountID": 30001,
+    "RewardID": [
+      50300171
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 170,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5030017",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5030018,
+    "FunctionType": 4,
+    "TaskRefreshType": 1,
+    "SubType": 7,
+    "CountID": 30001,
+    "RewardID": [
+      50300181
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 180,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5030018",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5030019,
+    "FunctionType": 4,
+    "TaskRefreshType": 1,
+    "SubType": 7,
+    "CountID": 30001,
+    "RewardID": [
+      50300191
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 190,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5030019",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5030020,
+    "FunctionType": 4,
+    "TaskRefreshType": 1,
+    "SubType": 7,
+    "CountID": 30001,
+    "RewardID": [
+      50300201
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 200,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5030020",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5030021,
+    "FunctionType": 4,
+    "TaskRefreshType": 1,
+    "SubType": 7,
+    "CountID": 30001,
+    "RewardID": [
+      50300211
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 210,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5030021",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5030022,
+    "FunctionType": 4,
+    "TaskRefreshType": 1,
+    "SubType": 7,
+    "CountID": 30001,
+    "RewardID": [
+      50300221
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 220,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5030022",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5030023,
+    "FunctionType": 4,
+    "TaskRefreshType": 1,
+    "SubType": 7,
+    "CountID": 30001,
+    "RewardID": [
+      50300231
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 230,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5030023",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5030024,
+    "FunctionType": 4,
+    "TaskRefreshType": 1,
+    "SubType": 7,
+    "CountID": 30001,
+    "RewardID": [
+      50300241
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 240,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5030024",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5031001,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 1,
+    "CountID": 0,
+    "RewardID": [
+      50310011
+    ],
+    "PreTaskID": 0,
+    "CheckType": 2,
+    "CheckParam1": 20,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5031001",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5031002,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 1,
+    "CountID": 0,
+    "RewardID": [
+      50310021
+    ],
+    "PreTaskID": 0,
+    "CheckType": 2,
+    "CheckParam1": 40,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5031002",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5031003,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 1,
+    "CountID": 0,
+    "RewardID": [
+      50310031
+    ],
+    "PreTaskID": 0,
+    "CheckType": 2,
+    "CheckParam1": 60,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5031003",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5031004,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 1,
+    "CountID": 0,
+    "RewardID": [
+      50310041
+    ],
+    "PreTaskID": 0,
+    "CheckType": 4,
+    "CheckParam1": 20,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5031004",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5031005,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 1,
+    "CountID": 0,
+    "RewardID": [
+      50310051
+    ],
+    "PreTaskID": 0,
+    "CheckType": 4,
+    "CheckParam1": 40,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5031005",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5031006,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 1,
+    "CountID": 0,
+    "RewardID": [
+      50310061
+    ],
+    "PreTaskID": 0,
+    "CheckType": 4,
+    "CheckParam1": 60,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5031006",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5031007,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 1,
+    "CountID": 0,
+    "RewardID": [
+      50310071
+    ],
+    "PreTaskID": 0,
+    "CheckType": 8,
+    "CheckParam1": 10,
+    "CheckParam2": 10,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5031007",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5031008,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 1,
+    "CountID": 30101,
+    "RewardID": [
+      50310081
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 100,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5031008",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5031009,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 1,
+    "CountID": 30101,
+    "RewardID": [
+      50310091
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 200,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5031009",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5031010,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 1,
+    "CountID": 30101,
+    "RewardID": [
+      50310101
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 300,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5031010",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5031011,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 1,
+    "CountID": 30102,
+    "RewardID": [
+      50310111
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 100,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5031011",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5031012,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 1,
+    "CountID": 30102,
+    "RewardID": [
+      50310121
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 300,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5031012",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5031013,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 1,
+    "CountID": 30103,
+    "RewardID": [
+      50310131
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5031013",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5031014,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 1,
+    "CountID": 30104,
+    "RewardID": [
+      50310141
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5031014",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5031015,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 1,
+    "CountID": 30105,
+    "RewardID": [
+      50310151
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5031015",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5031016,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 1,
+    "CountID": 30106,
+    "RewardID": [
+      50310161
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5031016",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5031017,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 1,
+    "CountID": 30107,
+    "RewardID": [
+      50310171
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5031017",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5031018,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 1,
+    "CountID": 0,
+    "RewardID": [
+      50310181
+    ],
+    "PreTaskID": 0,
+    "CheckType": 1,
+    "CheckParam1": 807,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5031018",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5031019,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 1,
+    "CountID": 30108,
+    "RewardID": [
+      50310191
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 100,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5031019",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5031020,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 1,
+    "CountID": 30108,
+    "RewardID": [
+      50310201
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 200,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5031020",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5031021,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 1,
+    "CountID": 30108,
+    "RewardID": [
+      50310211
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 300,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5031021",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5031022,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 1,
+    "CountID": 0,
+    "RewardID": [
+      50310221
+    ],
+    "PreTaskID": 0,
+    "CheckType": 20,
+    "CheckParam1": 5,
+    "CheckParam2": 17,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5031022",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5032001,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 2,
+    "CountID": 0,
+    "RewardID": [
+      50320011,
+      50320012
+    ],
+    "PreTaskID": 0,
+    "CheckType": 2,
+    "CheckParam1": 5,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5032001",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5032002,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 2,
+    "CountID": 0,
+    "RewardID": [
+      50320021,
+      50320022
+    ],
+    "PreTaskID": 5032001,
+    "CheckType": 2,
+    "CheckParam1": 10,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5032002",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5032003,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 2,
+    "CountID": 0,
+    "RewardID": [
+      50320031,
+      50320032
+    ],
+    "PreTaskID": 5032002,
+    "CheckType": 2,
+    "CheckParam1": 15,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5032003",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5032004,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 2,
+    "CountID": 0,
+    "RewardID": [
+      50320041,
+      50320042
+    ],
+    "PreTaskID": 5032003,
+    "CheckType": 2,
+    "CheckParam1": 20,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5032004",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5032005,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 2,
+    "CountID": 0,
+    "RewardID": [
+      50320051,
+      50320052
+    ],
+    "PreTaskID": 5032004,
+    "CheckType": 2,
+    "CheckParam1": 25,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5032005",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5032006,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 2,
+    "CountID": 0,
+    "RewardID": [
+      50320061,
+      50320062
+    ],
+    "PreTaskID": 5032005,
+    "CheckType": 2,
+    "CheckParam1": 30,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5032006",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5032007,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 2,
+    "CountID": 0,
+    "RewardID": [
+      50320071,
+      50320072
+    ],
+    "PreTaskID": 5032006,
+    "CheckType": 2,
+    "CheckParam1": 35,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5032007",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5032008,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 2,
+    "CountID": 0,
+    "RewardID": [
+      50320081,
+      50320082
+    ],
+    "PreTaskID": 5032007,
+    "CheckType": 2,
+    "CheckParam1": 40,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5032008",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5032009,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 2,
+    "CountID": 0,
+    "RewardID": [
+      50320091,
+      50320092
+    ],
+    "PreTaskID": 5032008,
+    "CheckType": 2,
+    "CheckParam1": 45,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5032009",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5032010,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 2,
+    "CountID": 0,
+    "RewardID": [
+      50320101,
+      50320102
+    ],
+    "PreTaskID": 5032009,
+    "CheckType": 2,
+    "CheckParam1": 50,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5032010",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5032011,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 2,
+    "CountID": 0,
+    "RewardID": [
+      50320111,
+      50320112
+    ],
+    "PreTaskID": 5032010,
+    "CheckType": 2,
+    "CheckParam1": 55,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5032011",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5032012,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 2,
+    "CountID": 0,
+    "RewardID": [
+      50320121,
+      50320122
+    ],
+    "PreTaskID": 5032011,
+    "CheckType": 2,
+    "CheckParam1": 60,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5032012",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5032013,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 2,
+    "CountID": 30201,
+    "RewardID": [
+      50320131,
+      50320132
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 1000000,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5032013",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5032014,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 2,
+    "CountID": 30201,
+    "RewardID": [
+      50320141,
+      50320142
+    ],
+    "PreTaskID": 5032013,
+    "CheckType": 0,
+    "CheckParam1": 5000000,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5032014",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5032015,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 2,
+    "CountID": 30201,
+    "RewardID": [
+      50320151,
+      50320152
+    ],
+    "PreTaskID": 5032014,
+    "CheckType": 0,
+    "CheckParam1": 10000000,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5032015",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5032016,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 2,
+    "CountID": 30202,
+    "RewardID": [
+      50320161,
+      50320162
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 1000000,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5032016",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5032017,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 2,
+    "CountID": 30202,
+    "RewardID": [
+      50320171,
+      50320172
+    ],
+    "PreTaskID": 5032016,
+    "CheckType": 0,
+    "CheckParam1": 5000000,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5032017",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5032018,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 2,
+    "CountID": 30202,
+    "RewardID": [
+      50320181,
+      50320182
+    ],
+    "PreTaskID": 5032017,
+    "CheckType": 0,
+    "CheckParam1": 10000000,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5032018",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5032019,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 2,
+    "CountID": 30203,
+    "RewardID": [
+      50320191,
+      50320192
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 2000,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5032019",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5032020,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 2,
+    "CountID": 30203,
+    "RewardID": [
+      50320201,
+      50320202
+    ],
+    "PreTaskID": 5032019,
+    "CheckType": 0,
+    "CheckParam1": 4000,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5032020",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5032021,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 2,
+    "CountID": 30203,
+    "RewardID": [
+      50320211,
+      50320212
+    ],
+    "PreTaskID": 5032020,
+    "CheckType": 0,
+    "CheckParam1": 6000,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5032021",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5032022,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 2,
+    "CountID": 30204,
+    "RewardID": [
+      50320221,
+      50320222
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 30,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5032022",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5032023,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 2,
+    "CountID": 30204,
+    "RewardID": [
+      50320231,
+      50320232
+    ],
+    "PreTaskID": 5032022,
+    "CheckType": 0,
+    "CheckParam1": 60,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5032023",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5032024,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 2,
+    "CountID": 30204,
+    "RewardID": [
+      50320241,
+      50320242
+    ],
+    "PreTaskID": 5032023,
+    "CheckType": 0,
+    "CheckParam1": 180,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5032024",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5032025,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 2,
+    "CountID": 30205,
+    "RewardID": [
+      50320251,
+      50320252
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 100,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5032025",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5032026,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 2,
+    "CountID": 30205,
+    "RewardID": [
+      50320261,
+      50320262
+    ],
+    "PreTaskID": 5032025,
+    "CheckType": 0,
+    "CheckParam1": 200,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5032026",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5032027,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 2,
+    "CountID": 30205,
+    "RewardID": [
+      50320271,
+      50320272
+    ],
+    "PreTaskID": 5032026,
+    "CheckType": 0,
+    "CheckParam1": 300,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5032027",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5033001,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 3,
+    "CountID": 30301,
+    "RewardID": [
+      50330011,
+      50330012
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 10,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5033001",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5033002,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 3,
+    "CountID": 30301,
+    "RewardID": [
+      50330021,
+      50330022
+    ],
+    "PreTaskID": 5033001,
+    "CheckType": 0,
+    "CheckParam1": 50,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5033002",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5033003,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 3,
+    "CountID": 30301,
+    "RewardID": [
+      50330031,
+      50330032
+    ],
+    "PreTaskID": 5033002,
+    "CheckType": 0,
+    "CheckParam1": 100,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5033003",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5033004,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 3,
+    "CountID": 30301,
+    "RewardID": [
+      50330041,
+      50330042
+    ],
+    "PreTaskID": 5033003,
+    "CheckType": 0,
+    "CheckParam1": 200,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5033004",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5033005,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 3,
+    "CountID": 0,
+    "RewardID": [
+      50330051,
+      50330052
+    ],
+    "PreTaskID": 0,
+    "CheckType": 4,
+    "CheckParam1": 10,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5033005",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5033006,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 3,
+    "CountID": 0,
+    "RewardID": [
+      50330061,
+      50330062
+    ],
+    "PreTaskID": 5033005,
+    "CheckType": 4,
+    "CheckParam1": 20,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5033006",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5033007,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 3,
+    "CountID": 0,
+    "RewardID": [
+      50330071,
+      50330072
+    ],
+    "PreTaskID": 5033006,
+    "CheckType": 4,
+    "CheckParam1": 30,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5033007",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5033008,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 3,
+    "CountID": 0,
+    "RewardID": [
+      50330081,
+      50330082
+    ],
+    "PreTaskID": 5033007,
+    "CheckType": 4,
+    "CheckParam1": 40,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5033008",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5033009,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 3,
+    "CountID": 0,
+    "RewardID": [
+      50330091,
+      50330092
+    ],
+    "PreTaskID": 5033008,
+    "CheckType": 4,
+    "CheckParam1": 50,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5033009",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5033010,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 3,
+    "CountID": 0,
+    "RewardID": [
+      50330101,
+      50330102
+    ],
+    "PreTaskID": 5033009,
+    "CheckType": 4,
+    "CheckParam1": 60,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5033010",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5033011,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 3,
+    "CountID": 30302,
+    "RewardID": [
+      50330111,
+      50330112
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 100,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5033011",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5033012,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 3,
+    "CountID": 30302,
+    "RewardID": [
+      50330121,
+      50330122
+    ],
+    "PreTaskID": 5033011,
+    "CheckType": 0,
+    "CheckParam1": 200,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5033012",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5033013,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 3,
+    "CountID": 30302,
+    "RewardID": [
+      50330131,
+      50330132
+    ],
+    "PreTaskID": 5033012,
+    "CheckType": 0,
+    "CheckParam1": 300,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5033013",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5033014,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 3,
+    "CountID": 0,
+    "RewardID": [
+      50330141,
+      50330142
+    ],
+    "PreTaskID": 0,
+    "CheckType": 5,
+    "CheckParam1": 1,
+    "CheckParam2": 10,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5033014",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5033015,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 3,
+    "CountID": 0,
+    "RewardID": [
+      50330151,
+      50330152
+    ],
+    "PreTaskID": 5033014,
+    "CheckType": 5,
+    "CheckParam1": 1,
+    "CheckParam2": 20,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5033015",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5033016,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 3,
+    "CountID": 0,
+    "RewardID": [
+      50330161,
+      50330162
+    ],
+    "PreTaskID": 5033015,
+    "CheckType": 5,
+    "CheckParam1": 1,
+    "CheckParam2": 30,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5033016",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5033017,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 3,
+    "CountID": 0,
+    "RewardID": [
+      50330171,
+      50330172
+    ],
+    "PreTaskID": 5033016,
+    "CheckType": 5,
+    "CheckParam1": 1,
+    "CheckParam2": 40,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5033017",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5033018,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 3,
+    "CountID": 0,
+    "RewardID": [
+      50330181,
+      50330182
+    ],
+    "PreTaskID": 5033017,
+    "CheckType": 5,
+    "CheckParam1": 1,
+    "CheckParam2": 50,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5033018",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5033019,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 3,
+    "CountID": 0,
+    "RewardID": [
+      50330191,
+      50330192
+    ],
+    "PreTaskID": 5033018,
+    "CheckType": 5,
+    "CheckParam1": 1,
+    "CheckParam2": 60,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5033019",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5033020,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 3,
+    "CountID": 0,
+    "RewardID": [
+      50330201,
+      50330202
+    ],
+    "PreTaskID": 0,
+    "CheckType": 5,
+    "CheckParam1": 5,
+    "CheckParam2": 10,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5033020",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5033021,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 3,
+    "CountID": 0,
+    "RewardID": [
+      50330211,
+      50330212
+    ],
+    "PreTaskID": 5033020,
+    "CheckType": 5,
+    "CheckParam1": 5,
+    "CheckParam2": 20,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5033021",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5033022,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 3,
+    "CountID": 0,
+    "RewardID": [
+      50330221,
+      50330222
+    ],
+    "PreTaskID": 5033021,
+    "CheckType": 5,
+    "CheckParam1": 5,
+    "CheckParam2": 30,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5033022",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5033023,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 3,
+    "CountID": 0,
+    "RewardID": [
+      50330231,
+      50330232
+    ],
+    "PreTaskID": 5033022,
+    "CheckType": 5,
+    "CheckParam1": 5,
+    "CheckParam2": 40,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5033023",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5033024,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 3,
+    "CountID": 0,
+    "RewardID": [
+      50330241,
+      50330242
+    ],
+    "PreTaskID": 5033023,
+    "CheckType": 5,
+    "CheckParam1": 5,
+    "CheckParam2": 50,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5033024",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5033025,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 3,
+    "CountID": 0,
+    "RewardID": [
+      50330251,
+      50330252
+    ],
+    "PreTaskID": 5033024,
+    "CheckType": 5,
+    "CheckParam1": 5,
+    "CheckParam2": 60,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5033025",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5033026,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 3,
+    "CountID": 30303,
+    "RewardID": [
+      50330261,
+      50330262
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 10,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5033026",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5033027,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 3,
+    "CountID": 30303,
+    "RewardID": [
+      50330271,
+      50330272
+    ],
+    "PreTaskID": 5033026,
+    "CheckType": 0,
+    "CheckParam1": 20,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5033027",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5033028,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 3,
+    "CountID": 30303,
+    "RewardID": [
+      50330281,
+      50330282
+    ],
+    "PreTaskID": 5033027,
+    "CheckType": 0,
+    "CheckParam1": 30,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5033028",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5033029,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 3,
+    "CountID": 0,
+    "RewardID": [
+      50330291,
+      50330292
+    ],
+    "PreTaskID": 0,
+    "CheckType": 6,
+    "CheckParam1": 1,
+    "CheckParam2": 1,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5033029",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5033030,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 3,
+    "CountID": 0,
+    "RewardID": [
+      50330301,
+      50330302
+    ],
+    "PreTaskID": 5033029,
+    "CheckType": 6,
+    "CheckParam1": 1,
+    "CheckParam2": 2,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5033030",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5033031,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 3,
+    "CountID": 0,
+    "RewardID": [
+      50330311,
+      50330312
+    ],
+    "PreTaskID": 5033030,
+    "CheckType": 6,
+    "CheckParam1": 1,
+    "CheckParam2": 3,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5033031",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5033032,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 3,
+    "CountID": 0,
+    "RewardID": [
+      50330321,
+      50330322
+    ],
+    "PreTaskID": 5033031,
+    "CheckType": 6,
+    "CheckParam1": 1,
+    "CheckParam2": 4,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5033032",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5033033,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 3,
+    "CountID": 0,
+    "RewardID": [
+      50330331,
+      50330332
+    ],
+    "PreTaskID": 0,
+    "CheckType": 6,
+    "CheckParam1": 5,
+    "CheckParam2": 1,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5033033",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5033034,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 3,
+    "CountID": 0,
+    "RewardID": [
+      50330341,
+      50330342
+    ],
+    "PreTaskID": 5033033,
+    "CheckType": 6,
+    "CheckParam1": 5,
+    "CheckParam2": 2,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5033034",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5033035,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 3,
+    "CountID": 0,
+    "RewardID": [
+      50330351,
+      50330352
+    ],
+    "PreTaskID": 5033034,
+    "CheckType": 6,
+    "CheckParam1": 5,
+    "CheckParam2": 3,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5033035",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5033036,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 3,
+    "CountID": 0,
+    "RewardID": [
+      50330361,
+      50330362
+    ],
+    "PreTaskID": 5033035,
+    "CheckType": 6,
+    "CheckParam1": 5,
+    "CheckParam2": 4,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5033036",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5033037,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 3,
+    "CountID": 30304,
+    "RewardID": [
+      50330371,
+      50330372
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 10,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5033037",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5033038,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 3,
+    "CountID": 30304,
+    "RewardID": [
+      50330381,
+      50330382
+    ],
+    "PreTaskID": 5033037,
+    "CheckType": 0,
+    "CheckParam1": 20,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5033038",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5033039,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 3,
+    "CountID": 30304,
+    "RewardID": [
+      50330391,
+      50330392
+    ],
+    "PreTaskID": 5033038,
+    "CheckType": 0,
+    "CheckParam1": 30,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5033039",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5033040,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 3,
+    "CountID": 0,
+    "RewardID": [
+      50330401,
+      50330402
+    ],
+    "PreTaskID": 0,
+    "CheckType": 7,
+    "CheckParam1": 1,
+    "CheckParam2": 1,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5033040",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5033041,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 3,
+    "CountID": 0,
+    "RewardID": [
+      50330411,
+      50330412
+    ],
+    "PreTaskID": 5033040,
+    "CheckType": 7,
+    "CheckParam1": 1,
+    "CheckParam2": 2,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5033041",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5033042,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 3,
+    "CountID": 0,
+    "RewardID": [
+      50330421,
+      50330422
+    ],
+    "PreTaskID": 5033041,
+    "CheckType": 7,
+    "CheckParam1": 1,
+    "CheckParam2": 3,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5033042",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5033043,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 3,
+    "CountID": 0,
+    "RewardID": [
+      50330431,
+      50330432
+    ],
+    "PreTaskID": 5033042,
+    "CheckType": 7,
+    "CheckParam1": 1,
+    "CheckParam2": 4,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5033043",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5033044,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 3,
+    "CountID": 0,
+    "RewardID": [
+      50330441,
+      50330442
+    ],
+    "PreTaskID": 0,
+    "CheckType": 7,
+    "CheckParam1": 5,
+    "CheckParam2": 1,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5033044",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5033045,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 3,
+    "CountID": 0,
+    "RewardID": [
+      50330451,
+      50330452
+    ],
+    "PreTaskID": 5033044,
+    "CheckType": 7,
+    "CheckParam1": 5,
+    "CheckParam2": 2,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5033045",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5033046,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 3,
+    "CountID": 0,
+    "RewardID": [
+      50330461,
+      50330462
+    ],
+    "PreTaskID": 5033045,
+    "CheckType": 7,
+    "CheckParam1": 5,
+    "CheckParam2": 3,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5033046",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5033047,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 3,
+    "CountID": 0,
+    "RewardID": [
+      50330471,
+      50330472
+    ],
+    "PreTaskID": 5033046,
+    "CheckType": 7,
+    "CheckParam1": 5,
+    "CheckParam2": 4,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5033047",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5033048,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 3,
+    "CountID": 30305,
+    "RewardID": [
+      50330481,
+      50330482
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 10,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5033048",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5033049,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 3,
+    "CountID": 30305,
+    "RewardID": [
+      50330491,
+      50330492
+    ],
+    "PreTaskID": 5033048,
+    "CheckType": 0,
+    "CheckParam1": 20,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5033049",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5033050,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 3,
+    "CountID": 30305,
+    "RewardID": [
+      50330501,
+      50330502
+    ],
+    "PreTaskID": 5033049,
+    "CheckType": 0,
+    "CheckParam1": 30,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5033050",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5033051,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 3,
+    "CountID": 0,
+    "RewardID": [
+      50330511,
+      50330512
+    ],
+    "PreTaskID": 0,
+    "CheckType": 9,
+    "CheckParam1": 1,
+    "CheckParam2": 2,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5033051",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5033052,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 3,
+    "CountID": 0,
+    "RewardID": [
+      50330521,
+      50330522
+    ],
+    "PreTaskID": 5033051,
+    "CheckType": 9,
+    "CheckParam1": 1,
+    "CheckParam2": 4,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5033052",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5033053,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 3,
+    "CountID": 0,
+    "RewardID": [
+      50330531,
+      50330532
+    ],
+    "PreTaskID": 5033052,
+    "CheckType": 9,
+    "CheckParam1": 1,
+    "CheckParam2": 6,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5033053",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5033054,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 3,
+    "CountID": 0,
+    "RewardID": [
+      50330541,
+      50330542
+    ],
+    "PreTaskID": 5033053,
+    "CheckType": 9,
+    "CheckParam1": 1,
+    "CheckParam2": 8,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5033054",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5033055,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 3,
+    "CountID": 0,
+    "RewardID": [
+      50330551,
+      50330552
+    ],
+    "PreTaskID": 5033054,
+    "CheckType": 9,
+    "CheckParam1": 5,
+    "CheckParam2": 2,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5033055",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5033056,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 3,
+    "CountID": 0,
+    "RewardID": [
+      50330561,
+      50330562
+    ],
+    "PreTaskID": 5033055,
+    "CheckType": 9,
+    "CheckParam1": 5,
+    "CheckParam2": 4,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5033056",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5033057,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 3,
+    "CountID": 0,
+    "RewardID": [
+      50330571,
+      50330572
+    ],
+    "PreTaskID": 5033056,
+    "CheckType": 9,
+    "CheckParam1": 5,
+    "CheckParam2": 6,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5033057",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5033058,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 3,
+    "CountID": 0,
+    "RewardID": [
+      50330581,
+      50330582
+    ],
+    "PreTaskID": 5033057,
+    "CheckType": 9,
+    "CheckParam1": 5,
+    "CheckParam2": 8,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5033058",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5033059,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 3,
+    "CountID": 30306,
+    "RewardID": [
+      50330591,
+      50330592
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 50,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5033059",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5033060,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 3,
+    "CountID": 30306,
+    "RewardID": [
+      50330601,
+      50330602
+    ],
+    "PreTaskID": 5033059,
+    "CheckType": 0,
+    "CheckParam1": 100,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5033060",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5033061,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 3,
+    "CountID": 30306,
+    "RewardID": [
+      50330611,
+      50330612
+    ],
+    "PreTaskID": 5033060,
+    "CheckType": 0,
+    "CheckParam1": 150,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5033061",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5033062,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 3,
+    "CountID": 0,
+    "RewardID": [
+      50330621,
+      50330622
+    ],
+    "PreTaskID": 0,
+    "CheckType": 8,
+    "CheckParam1": 1,
+    "CheckParam2": 2,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5033062",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5033063,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 3,
+    "CountID": 0,
+    "RewardID": [
+      50330631,
+      50330632
+    ],
+    "PreTaskID": 5033062,
+    "CheckType": 8,
+    "CheckParam1": 1,
+    "CheckParam2": 4,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5033063",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5033064,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 3,
+    "CountID": 0,
+    "RewardID": [
+      50330641,
+      50330642
+    ],
+    "PreTaskID": 5033063,
+    "CheckType": 8,
+    "CheckParam1": 1,
+    "CheckParam2": 6,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5033064",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5033065,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 3,
+    "CountID": 0,
+    "RewardID": [
+      50330651,
+      50330652
+    ],
+    "PreTaskID": 5033064,
+    "CheckType": 8,
+    "CheckParam1": 1,
+    "CheckParam2": 8,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5033065",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5033066,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 3,
+    "CountID": 0,
+    "RewardID": [
+      50330661,
+      50330662
+    ],
+    "PreTaskID": 5033065,
+    "CheckType": 8,
+    "CheckParam1": 1,
+    "CheckParam2": 10,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5033066",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5033067,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 3,
+    "CountID": 0,
+    "RewardID": [
+      50330671,
+      50330672
+    ],
+    "PreTaskID": 0,
+    "CheckType": 8,
+    "CheckParam1": 5,
+    "CheckParam2": 2,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5033067",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5033068,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 3,
+    "CountID": 0,
+    "RewardID": [
+      50330681,
+      50330682
+    ],
+    "PreTaskID": 5033067,
+    "CheckType": 8,
+    "CheckParam1": 5,
+    "CheckParam2": 4,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5033068",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5033069,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 3,
+    "CountID": 0,
+    "RewardID": [
+      50330691,
+      50330692
+    ],
+    "PreTaskID": 5033068,
+    "CheckType": 8,
+    "CheckParam1": 5,
+    "CheckParam2": 6,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5033069",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5033070,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 3,
+    "CountID": 0,
+    "RewardID": [
+      50330701,
+      50330702
+    ],
+    "PreTaskID": 5033069,
+    "CheckType": 8,
+    "CheckParam1": 5,
+    "CheckParam2": 8,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5033070",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5033071,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 3,
+    "CountID": 0,
+    "RewardID": [
+      50330711,
+      50330712
+    ],
+    "PreTaskID": 5033070,
+    "CheckType": 8,
+    "CheckParam1": 5,
+    "CheckParam2": 10,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5033071",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5033072,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 3,
+    "CountID": 0,
+    "RewardID": [
+      50330721,
+      50330722
+    ],
+    "PreTaskID": 0,
+    "CheckType": 20,
+    "CheckParam1": 1,
+    "CheckParam2": 17,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5033072",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5033073,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 3,
+    "CountID": 0,
+    "RewardID": [
+      50330731,
+      50330732
+    ],
+    "PreTaskID": 5033072,
+    "CheckType": 20,
+    "CheckParam1": 2,
+    "CheckParam2": 17,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5033073",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5033074,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 3,
+    "CountID": 0,
+    "RewardID": [
+      50330741,
+      50330742
+    ],
+    "PreTaskID": 5033073,
+    "CheckType": 20,
+    "CheckParam1": 3,
+    "CheckParam2": 17,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5033074",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5033075,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 3,
+    "CountID": 0,
+    "RewardID": [
+      50330751,
+      50330752
+    ],
+    "PreTaskID": 5033074,
+    "CheckType": 20,
+    "CheckParam1": 4,
+    "CheckParam2": 17,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5033075",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5033076,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 3,
+    "CountID": 0,
+    "RewardID": [
+      50330761,
+      50330762
+    ],
+    "PreTaskID": 5033075,
+    "CheckType": 20,
+    "CheckParam1": 5,
+    "CheckParam2": 17,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5033076",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5034001,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 4,
+    "CountID": 30401,
+    "RewardID": [
+      50340011,
+      50340012
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 10,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5034001",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5034002,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 4,
+    "CountID": 30401,
+    "RewardID": [
+      50340021,
+      50340022
+    ],
+    "PreTaskID": 5034001,
+    "CheckType": 0,
+    "CheckParam1": 20,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5034002",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5034003,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 4,
+    "CountID": 30401,
+    "RewardID": [
+      50340031,
+      50340032
+    ],
+    "PreTaskID": 5034002,
+    "CheckType": 0,
+    "CheckParam1": 30,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5034003",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5034004,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 4,
+    "CountID": 30401,
+    "RewardID": [
+      50340041,
+      50340042
+    ],
+    "PreTaskID": 5034003,
+    "CheckType": 0,
+    "CheckParam1": 40,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5034004",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5034005,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 4,
+    "CountID": 30402,
+    "RewardID": [
+      50340051,
+      50340052
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 50,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5034005",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5034006,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 4,
+    "CountID": 30402,
+    "RewardID": [
+      50340061,
+      50340062
+    ],
+    "PreTaskID": 5034005,
+    "CheckType": 0,
+    "CheckParam1": 100,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5034006",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5034007,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 4,
+    "CountID": 30402,
+    "RewardID": [
+      50340071,
+      50340072
+    ],
+    "PreTaskID": 5034006,
+    "CheckType": 0,
+    "CheckParam1": 150,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5034007",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5034008,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 4,
+    "CountID": 30402,
+    "RewardID": [
+      50340081,
+      50340082
+    ],
+    "PreTaskID": 5034007,
+    "CheckType": 0,
+    "CheckParam1": 200,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5034008",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5034009,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 4,
+    "CountID": 0,
+    "RewardID": [
+      50340091,
+      50340092
+    ],
+    "PreTaskID": 0,
+    "CheckType": 18,
+    "CheckParam1": 1,
+    "CheckParam2": 1,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5034009",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5034010,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 4,
+    "CountID": 0,
+    "RewardID": [
+      50340101,
+      50340102
+    ],
+    "PreTaskID": 5034009,
+    "CheckType": 18,
+    "CheckParam1": 1,
+    "CheckParam2": 2,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5034010",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5034011,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 4,
+    "CountID": 0,
+    "RewardID": [
+      50340111,
+      50340112
+    ],
+    "PreTaskID": 5034010,
+    "CheckType": 18,
+    "CheckParam1": 1,
+    "CheckParam2": 3,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5034011",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5034012,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 4,
+    "CountID": 0,
+    "RewardID": [
+      50340121,
+      50340122
+    ],
+    "PreTaskID": 5034011,
+    "CheckType": 18,
+    "CheckParam1": 1,
+    "CheckParam2": 4,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5034012",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5034013,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 4,
+    "CountID": 0,
+    "RewardID": [
+      50340131,
+      50340132
+    ],
+    "PreTaskID": 5034012,
+    "CheckType": 18,
+    "CheckParam1": 1,
+    "CheckParam2": 5,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5034013",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5034014,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 4,
+    "CountID": 0,
+    "RewardID": [
+      50340141,
+      50340142
+    ],
+    "PreTaskID": 0,
+    "CheckType": 18,
+    "CheckParam1": 5,
+    "CheckParam2": 1,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5034014",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5034015,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 4,
+    "CountID": 0,
+    "RewardID": [
+      50340151,
+      50340152
+    ],
+    "PreTaskID": 5034014,
+    "CheckType": 18,
+    "CheckParam1": 5,
+    "CheckParam2": 2,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5034015",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5034016,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 4,
+    "CountID": 0,
+    "RewardID": [
+      50340161,
+      50340162
+    ],
+    "PreTaskID": 5034015,
+    "CheckType": 18,
+    "CheckParam1": 5,
+    "CheckParam2": 3,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5034016",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5034017,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 4,
+    "CountID": 0,
+    "RewardID": [
+      50340171,
+      50340172
+    ],
+    "PreTaskID": 5034016,
+    "CheckType": 18,
+    "CheckParam1": 5,
+    "CheckParam2": 4,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5034017",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5034018,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 4,
+    "CountID": 0,
+    "RewardID": [
+      50340181,
+      50340182
+    ],
+    "PreTaskID": 5034017,
+    "CheckType": 18,
+    "CheckParam1": 5,
+    "CheckParam2": 5,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5034018",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5034019,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 4,
+    "CountID": 0,
+    "RewardID": [
+      50340191,
+      50340192
+    ],
+    "PreTaskID": 0,
+    "CheckType": 19,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5034019",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5034020,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 4,
+    "CountID": 0,
+    "RewardID": [
+      50340201,
+      50340202
+    ],
+    "PreTaskID": 5034019,
+    "CheckType": 19,
+    "CheckParam1": 5,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5034020",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5034021,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 4,
+    "CountID": 0,
+    "RewardID": [
+      50340211,
+      50340212
+    ],
+    "PreTaskID": 5034020,
+    "CheckType": 19,
+    "CheckParam1": 10,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5034021",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035001,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 30501,
+    "RewardID": [
+      50350011,
+      50350012
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035001",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035002,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 30502,
+    "RewardID": [
+      50350021,
+      50350022
+    ],
+    "PreTaskID": 5035001,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035002",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035003,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 30503,
+    "RewardID": [
+      50350031,
+      50350032
+    ],
+    "PreTaskID": 5035002,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035003",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035004,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 30504,
+    "RewardID": [
+      50350041,
+      50350042
+    ],
+    "PreTaskID": 5035003,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035004",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035005,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 30505,
+    "RewardID": [
+      50350051,
+      50350052
+    ],
+    "PreTaskID": 5035004,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035005",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035006,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 30506,
+    "RewardID": [
+      50350061,
+      50350062
+    ],
+    "PreTaskID": 5035005,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035006",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035007,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 30507,
+    "RewardID": [
+      50350071,
+      50350072
+    ],
+    "PreTaskID": 5035006,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035007",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035008,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 30508,
+    "RewardID": [
+      50350081,
+      50350082
+    ],
+    "PreTaskID": 5035007,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035008",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035009,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 30509,
+    "RewardID": [
+      50350091,
+      50350092
+    ],
+    "PreTaskID": 5035008,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035009",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035010,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 30510,
+    "RewardID": [
+      50350101,
+      50350102
+    ],
+    "PreTaskID": 5035009,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035010",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035011,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 30511,
+    "RewardID": [
+      50350111,
+      50350112
+    ],
+    "PreTaskID": 5035010,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035011",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035012,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 30512,
+    "RewardID": [
+      50350121,
+      50350122
+    ],
+    "PreTaskID": 5035011,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035012",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035013,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 30513,
+    "RewardID": [
+      50350131,
+      50350132
+    ],
+    "PreTaskID": 5035012,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035013",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035014,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 30514,
+    "RewardID": [
+      50350141,
+      50350142
+    ],
+    "PreTaskID": 5035013,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035014",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035015,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 30515,
+    "RewardID": [
+      50350151,
+      50350152
+    ],
+    "PreTaskID": 5035014,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035015",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035016,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 30516,
+    "RewardID": [
+      50350161,
+      50350162
+    ],
+    "PreTaskID": 5035015,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035016",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035017,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 30517,
+    "RewardID": [
+      50350171,
+      50350172
+    ],
+    "PreTaskID": 5035016,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035017",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035018,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 30518,
+    "RewardID": [
+      50350181,
+      50350182
+    ],
+    "PreTaskID": 5035017,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035018",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035019,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 30519,
+    "RewardID": [
+      50350191,
+      50350192
+    ],
+    "PreTaskID": 5035018,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035019",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035020,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 30520,
+    "RewardID": [
+      50350201,
+      50350202
+    ],
+    "PreTaskID": 5035019,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035020",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035021,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 30521,
+    "RewardID": [
+      50350211,
+      50350212
+    ],
+    "PreTaskID": 5035020,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035021",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035022,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 30522,
+    "RewardID": [
+      50350221,
+      50350222
+    ],
+    "PreTaskID": 5035021,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035022",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035023,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 30523,
+    "RewardID": [
+      50350231,
+      50350232
+    ],
+    "PreTaskID": 5035022,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035023",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035024,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 30524,
+    "RewardID": [
+      50350241,
+      50350242
+    ],
+    "PreTaskID": 5035023,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035024",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035025,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 30525,
+    "RewardID": [
+      50350251,
+      50350252
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035025",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035026,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 30526,
+    "RewardID": [
+      50350261,
+      50350262
+    ],
+    "PreTaskID": 5035025,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035026",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035027,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 30527,
+    "RewardID": [
+      50350271,
+      50350272
+    ],
+    "PreTaskID": 5035026,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035027",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035028,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 30528,
+    "RewardID": [
+      50350281,
+      50350282
+    ],
+    "PreTaskID": 5035027,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035028",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035029,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 30529,
+    "RewardID": [
+      50350291,
+      50350292
+    ],
+    "PreTaskID": 5035028,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035029",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035030,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 30530,
+    "RewardID": [
+      50350301,
+      50350302
+    ],
+    "PreTaskID": 5035029,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035030",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035031,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 30531,
+    "RewardID": [
+      50350311,
+      50350312
+    ],
+    "PreTaskID": 5035030,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035031",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035032,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 30532,
+    "RewardID": [
+      50350321,
+      50350322
+    ],
+    "PreTaskID": 5035031,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035032",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035033,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 30533,
+    "RewardID": [
+      50350331,
+      50350332
+    ],
+    "PreTaskID": 5035032,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035033",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035034,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 30534,
+    "RewardID": [
+      50350341,
+      50350342
+    ],
+    "PreTaskID": 5035033,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035034",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035035,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 30535,
+    "RewardID": [
+      50350351,
+      50350352
+    ],
+    "PreTaskID": 5035034,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035035",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035036,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 30536,
+    "RewardID": [
+      50350361,
+      50350362
+    ],
+    "PreTaskID": 5035035,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035036",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035037,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 30537,
+    "RewardID": [
+      50350371,
+      50350372
+    ],
+    "PreTaskID": 5035036,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035037",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035038,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 30538,
+    "RewardID": [
+      50350381,
+      50350382
+    ],
+    "PreTaskID": 5035037,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035038",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035039,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 30539,
+    "RewardID": [
+      50350391,
+      50350392
+    ],
+    "PreTaskID": 5035038,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035039",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035040,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 30540,
+    "RewardID": [
+      50350401,
+      50350402
+    ],
+    "PreTaskID": 5035039,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035040",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035041,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 30541,
+    "RewardID": [
+      50350411,
+      50350412
+    ],
+    "PreTaskID": 5035040,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035041",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035042,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 30542,
+    "RewardID": [
+      50350421,
+      50350422
+    ],
+    "PreTaskID": 5035041,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035042",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035043,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 30543,
+    "RewardID": [
+      50350431,
+      50350432
+    ],
+    "PreTaskID": 5035042,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035043",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035044,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 30544,
+    "RewardID": [
+      50350441,
+      50350442
+    ],
+    "PreTaskID": 5035043,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035044",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035045,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 30545,
+    "RewardID": [
+      50350451,
+      50350452
+    ],
+    "PreTaskID": 5035044,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035045",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035046,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 30546,
+    "RewardID": [
+      50350461,
+      50350462
+    ],
+    "PreTaskID": 5035045,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035046",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035047,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 30547,
+    "RewardID": [
+      50350471,
+      50350472
+    ],
+    "PreTaskID": 5035046,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035047",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035048,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 30548,
+    "RewardID": [
+      50350481,
+      50350482
+    ],
+    "PreTaskID": 5035047,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035048",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035049,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 30549,
+    "RewardID": [
+      50350491,
+      50350492
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035049",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035050,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 30550,
+    "RewardID": [
+      50350501,
+      50350502
+    ],
+    "PreTaskID": 5035049,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035050",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035051,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 30551,
+    "RewardID": [
+      50350511,
+      50350512
+    ],
+    "PreTaskID": 5035050,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035051",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035052,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 30552,
+    "RewardID": [
+      50350521,
+      50350522
+    ],
+    "PreTaskID": 5035051,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035052",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035053,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 30553,
+    "RewardID": [
+      50350531,
+      50350532
+    ],
+    "PreTaskID": 5035052,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035053",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035054,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 30554,
+    "RewardID": [
+      50350541,
+      50350542
+    ],
+    "PreTaskID": 5035053,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035054",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035055,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 30555,
+    "RewardID": [
+      50350551,
+      50350552
+    ],
+    "PreTaskID": 5035054,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035055",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035056,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 30556,
+    "RewardID": [
+      50350561,
+      50350562
+    ],
+    "PreTaskID": 5035055,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035056",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035057,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 30557,
+    "RewardID": [
+      50350571,
+      50350572
+    ],
+    "PreTaskID": 5035056,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035057",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035058,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 30558,
+    "RewardID": [
+      50350581,
+      50350582
+    ],
+    "PreTaskID": 5035057,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035058",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035059,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 30559,
+    "RewardID": [
+      50350591,
+      50350592
+    ],
+    "PreTaskID": 5035058,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035059",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035060,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 30560,
+    "RewardID": [
+      50350601,
+      50350602
+    ],
+    "PreTaskID": 5035059,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035060",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035061,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 30561,
+    "RewardID": [
+      50350611,
+      50350612
+    ],
+    "PreTaskID": 5035060,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035061",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035062,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 30562,
+    "RewardID": [
+      50350621,
+      50350622
+    ],
+    "PreTaskID": 5035061,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035062",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035063,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 30563,
+    "RewardID": [
+      50350631,
+      50350632
+    ],
+    "PreTaskID": 5035062,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035063",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035064,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 30564,
+    "RewardID": [
+      50350641,
+      50350642
+    ],
+    "PreTaskID": 5035063,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035064",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035065,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 30565,
+    "RewardID": [
+      50350651,
+      50350652
+    ],
+    "PreTaskID": 5035064,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035065",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035066,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 30566,
+    "RewardID": [
+      50350661,
+      50350662
+    ],
+    "PreTaskID": 5035065,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035066",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035067,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 30567,
+    "RewardID": [
+      50350671,
+      50350672
+    ],
+    "PreTaskID": 5035066,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035067",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035068,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 30568,
+    "RewardID": [
+      50350681,
+      50350682
+    ],
+    "PreTaskID": 5035067,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035068",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035069,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 30569,
+    "RewardID": [
+      50350691,
+      50350692
+    ],
+    "PreTaskID": 5035068,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035069",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035070,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 30570,
+    "RewardID": [
+      50350701,
+      50350702
+    ],
+    "PreTaskID": 5035069,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035070",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035071,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 30571,
+    "RewardID": [
+      50350711,
+      50350712
+    ],
+    "PreTaskID": 5035070,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035071",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035072,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 30572,
+    "RewardID": [
+      50350721,
+      50350722
+    ],
+    "PreTaskID": 5035071,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035072",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035073,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 0,
+    "RewardID": [
+      50350731,
+      50350732
+    ],
+    "PreTaskID": 0,
+    "CheckType": 1,
+    "CheckParam1": 100,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035073",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035074,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 0,
+    "RewardID": [
+      50350741,
+      50350742
+    ],
+    "PreTaskID": 5035073,
+    "CheckType": 1,
+    "CheckParam1": 200,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035074",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035075,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 0,
+    "RewardID": [
+      50350751,
+      50350752
+    ],
+    "PreTaskID": 5035074,
+    "CheckType": 1,
+    "CheckParam1": 300,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035075",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035076,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 0,
+    "RewardID": [
+      50350761,
+      50350762
+    ],
+    "PreTaskID": 5035075,
+    "CheckType": 1,
+    "CheckParam1": 400,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035076",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035077,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 0,
+    "RewardID": [
+      50350771,
+      50350772
+    ],
+    "PreTaskID": 5035076,
+    "CheckType": 1,
+    "CheckParam1": 500,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035077",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035078,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 0,
+    "RewardID": [
+      50350781,
+      50350782
+    ],
+    "PreTaskID": 5035077,
+    "CheckType": 1,
+    "CheckParam1": 600,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035078",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035079,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 0,
+    "RewardID": [
+      50350791,
+      50350792
+    ],
+    "PreTaskID": 5035078,
+    "CheckType": 1,
+    "CheckParam1": 700,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035079",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035080,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 0,
+    "RewardID": [
+      50350801,
+      50350802
+    ],
+    "PreTaskID": 5035079,
+    "CheckType": 1,
+    "CheckParam1": 800,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035080",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035081,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 30573,
+    "RewardID": [
+      50350811,
+      50350812
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 100,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035081",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035082,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 30573,
+    "RewardID": [
+      50350821,
+      50350822
+    ],
+    "PreTaskID": 5035081,
+    "CheckType": 0,
+    "CheckParam1": 200,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035082",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035083,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 30573,
+    "RewardID": [
+      50350831,
+      50350832
+    ],
+    "PreTaskID": 5035082,
+    "CheckType": 0,
+    "CheckParam1": 300,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035083",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035084,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 30574,
+    "RewardID": [
+      50350841,
+      50350842
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 100,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035084",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035085,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 30574,
+    "RewardID": [
+      50350851,
+      50350852
+    ],
+    "PreTaskID": 5035084,
+    "CheckType": 0,
+    "CheckParam1": 200,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035085",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035086,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 30574,
+    "RewardID": [
+      50350861,
+      50350862
+    ],
+    "PreTaskID": 5035085,
+    "CheckType": 0,
+    "CheckParam1": 300,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035086",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035087,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 30575,
+    "RewardID": [
+      50350871,
+      50350872
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 500,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035087",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035088,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 30575,
+    "RewardID": [
+      50350881,
+      50350882
+    ],
+    "PreTaskID": 5035087,
+    "CheckType": 0,
+    "CheckParam1": 1000,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035088",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035089,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 30575,
+    "RewardID": [
+      50350891,
+      50350892
+    ],
+    "PreTaskID": 5035088,
+    "CheckType": 0,
+    "CheckParam1": 1500,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035089",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035090,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 30576,
+    "RewardID": [
+      50350901,
+      50350902
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 1000,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035090",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035091,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 30576,
+    "RewardID": [
+      50350911,
+      50350912
+    ],
+    "PreTaskID": 5035090,
+    "CheckType": 0,
+    "CheckParam1": 2000,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035091",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035092,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 30576,
+    "RewardID": [
+      50350921,
+      50350922
+    ],
+    "PreTaskID": 5035091,
+    "CheckType": 0,
+    "CheckParam1": 3000,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035092",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035093,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 0,
+    "RewardID": [
+      50350931,
+      50350932
+    ],
+    "PreTaskID": 0,
+    "CheckType": 17,
+    "CheckParam1": 1,
+    "CheckParam2": 1,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035093",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035094,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 0,
+    "RewardID": [
+      50350941,
+      50350942
+    ],
+    "PreTaskID": 0,
+    "CheckType": 17,
+    "CheckParam1": 2,
+    "CheckParam2": 1,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035094",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035095,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 0,
+    "RewardID": [
+      50350951,
+      50350952
+    ],
+    "PreTaskID": 0,
+    "CheckType": 17,
+    "CheckParam1": 3,
+    "CheckParam2": 1,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035095",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035096,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 0,
+    "RewardID": [
+      50350961,
+      50350962
+    ],
+    "PreTaskID": 0,
+    "CheckType": 17,
+    "CheckParam1": 4,
+    "CheckParam2": 1,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035096",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035097,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 0,
+    "RewardID": [
+      50350971,
+      50350972
+    ],
+    "PreTaskID": 0,
+    "CheckType": 17,
+    "CheckParam1": 5,
+    "CheckParam2": 1,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035097",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5035098,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 5,
+    "CountID": 0,
+    "RewardID": [
+      50350981,
+      50350982
+    ],
+    "PreTaskID": 0,
+    "CheckType": 16,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5035098",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5036001,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 6,
+    "CountID": 30601,
+    "RewardID": [
+      50360011,
+      50360012
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 100,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5036001",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5036002,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 6,
+    "CountID": 30601,
+    "RewardID": [
+      50360021,
+      50360022
+    ],
+    "PreTaskID": 5036001,
+    "CheckType": 0,
+    "CheckParam1": 200,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5036002",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5036003,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 6,
+    "CountID": 30601,
+    "RewardID": [
+      50360031,
+      50360032
+    ],
+    "PreTaskID": 5036002,
+    "CheckType": 0,
+    "CheckParam1": 300,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5036003",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5036004,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 6,
+    "CountID": 30602,
+    "RewardID": [
+      50360041,
+      50360042
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 100,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5036004",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5036005,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 6,
+    "CountID": 30602,
+    "RewardID": [
+      50360051,
+      50360052
+    ],
+    "PreTaskID": 5036004,
+    "CheckType": 0,
+    "CheckParam1": 200,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5036005",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5036006,
+    "FunctionType": 3,
+    "TaskRefreshType": 1,
+    "SubType": 6,
+    "CountID": 30602,
+    "RewardID": [
+      50360061,
+      50360062
+    ],
+    "PreTaskID": 5036005,
+    "CheckType": 0,
+    "CheckParam1": 300,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5036006",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5101101,
+    "FunctionType": 5,
+    "TaskRefreshType": 2,
+    "SubType": 0,
+    "CountID": 41101,
+    "RewardID": [
+      51011011
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5101101",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5101102,
+    "FunctionType": 5,
+    "TaskRefreshType": 2,
+    "SubType": 0,
+    "CountID": 41102,
+    "RewardID": [
+      51011021
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 150,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5101102",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5101103,
+    "FunctionType": 5,
+    "TaskRefreshType": 2,
+    "SubType": 0,
+    "CountID": 41103,
+    "RewardID": [
+      51011031
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 10000,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5101103",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5101104,
+    "FunctionType": 5,
+    "TaskRefreshType": 2,
+    "SubType": 0,
+    "CountID": 41104,
+    "RewardID": [
+      51011041
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 10000,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5101104",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5101105,
+    "FunctionType": 5,
+    "TaskRefreshType": 2,
+    "SubType": 0,
+    "CountID": 41105,
+    "RewardID": [
+      51011051
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 5,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5101105",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5101201,
+    "FunctionType": 5,
+    "TaskRefreshType": 3,
+    "SubType": 0,
+    "CountID": 41201,
+    "RewardID": [
+      51012011
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 5,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5101201",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5101202,
+    "FunctionType": 5,
+    "TaskRefreshType": 3,
+    "SubType": 0,
+    "CountID": 41202,
+    "RewardID": [
+      51012021
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 750,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5101202",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5101203,
+    "FunctionType": 5,
+    "TaskRefreshType": 3,
+    "SubType": 0,
+    "CountID": 41203,
+    "RewardID": [
+      51012031
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 50,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5101203",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5101204,
+    "FunctionType": 5,
+    "TaskRefreshType": 3,
+    "SubType": 0,
+    "CountID": 41204,
+    "RewardID": [
+      51012041
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 20,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5101204",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5101205,
+    "FunctionType": 5,
+    "TaskRefreshType": 3,
+    "SubType": 0,
+    "CountID": 41205,
+    "RewardID": [
+      51012051
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 10,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5101205",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5101206,
+    "FunctionType": 5,
+    "TaskRefreshType": 3,
+    "SubType": 0,
+    "CountID": 41206,
+    "RewardID": [
+      51012061
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 10,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5101206",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5101207,
+    "FunctionType": 5,
+    "TaskRefreshType": 3,
+    "SubType": 0,
+    "CountID": 41207,
+    "RewardID": [
+      51012071
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 7,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5101207",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5101301,
+    "FunctionType": 5,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 41301,
+    "RewardID": [
+      51013011
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5101301",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5101302,
+    "FunctionType": 5,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 41302,
+    "RewardID": [
+      51013021
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5101302",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5101303,
+    "FunctionType": 5,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 0,
+    "RewardID": [
+      51013031
+    ],
+    "PreTaskID": 0,
+    "CheckType": 16,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5101303",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5101304,
+    "FunctionType": 5,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 0,
+    "RewardID": [
+      51013041
+    ],
+    "PreTaskID": 0,
+    "CheckType": 1,
+    "CheckParam1": 240,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5101304",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5101305,
+    "FunctionType": 5,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 0,
+    "RewardID": [
+      51013051
+    ],
+    "PreTaskID": 0,
+    "CheckType": 2,
+    "CheckParam1": 50,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5101305",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5101306,
+    "FunctionType": 5,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 0,
+    "RewardID": [
+      51013061
+    ],
+    "PreTaskID": 0,
+    "CheckType": 4,
+    "CheckParam1": 30,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5101306",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5101307,
+    "FunctionType": 5,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 0,
+    "RewardID": [
+      51013071
+    ],
+    "PreTaskID": 0,
+    "CheckType": 6,
+    "CheckParam1": 5,
+    "CheckParam2": 4,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5101307",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5101308,
+    "FunctionType": 5,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 0,
+    "RewardID": [
+      51013081
+    ],
+    "PreTaskID": 0,
+    "CheckType": 9,
+    "CheckParam1": 5,
+    "CheckParam2": 8,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5101308",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5101309,
+    "FunctionType": 5,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 0,
+    "RewardID": [
+      51013091
+    ],
+    "PreTaskID": 0,
+    "CheckType": 7,
+    "CheckParam1": 5,
+    "CheckParam2": 4,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5101309",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5101310,
+    "FunctionType": 5,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 0,
+    "RewardID": [
+      51013101
+    ],
+    "PreTaskID": 0,
+    "CheckType": 8,
+    "CheckParam1": 5,
+    "CheckParam2": 10,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5101310",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5102101,
+    "FunctionType": 5,
+    "TaskRefreshType": 2,
+    "SubType": 0,
+    "CountID": 402101,
+    "RewardID": [
+      51021011
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5102101",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5102102,
+    "FunctionType": 5,
+    "TaskRefreshType": 2,
+    "SubType": 0,
+    "CountID": 402102,
+    "RewardID": [
+      51021021
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 150,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5102102",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5102103,
+    "FunctionType": 5,
+    "TaskRefreshType": 2,
+    "SubType": 0,
+    "CountID": 402103,
+    "RewardID": [
+      51021031
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 10000,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5102103",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5102104,
+    "FunctionType": 5,
+    "TaskRefreshType": 2,
+    "SubType": 0,
+    "CountID": 402104,
+    "RewardID": [
+      51021041
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 10000,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5102104",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5102105,
+    "FunctionType": 5,
+    "TaskRefreshType": 2,
+    "SubType": 0,
+    "CountID": 402105,
+    "RewardID": [
+      51021051
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 5,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5102105",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5102201,
+    "FunctionType": 5,
+    "TaskRefreshType": 3,
+    "SubType": 0,
+    "CountID": 402201,
+    "RewardID": [
+      51022011
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 5,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5102201",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5102202,
+    "FunctionType": 5,
+    "TaskRefreshType": 3,
+    "SubType": 0,
+    "CountID": 402202,
+    "RewardID": [
+      51022021
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 750,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5102202",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5102203,
+    "FunctionType": 5,
+    "TaskRefreshType": 3,
+    "SubType": 0,
+    "CountID": 402203,
+    "RewardID": [
+      51022031
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 50,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5102203",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5102204,
+    "FunctionType": 5,
+    "TaskRefreshType": 3,
+    "SubType": 0,
+    "CountID": 402204,
+    "RewardID": [
+      51022041
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 20,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5102204",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5102205,
+    "FunctionType": 5,
+    "TaskRefreshType": 3,
+    "SubType": 0,
+    "CountID": 402205,
+    "RewardID": [
+      51022051
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 10,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5102205",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5102206,
+    "FunctionType": 5,
+    "TaskRefreshType": 3,
+    "SubType": 0,
+    "CountID": 402206,
+    "RewardID": [
+      51022061
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 10,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5102206",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5102207,
+    "FunctionType": 5,
+    "TaskRefreshType": 3,
+    "SubType": 0,
+    "CountID": 402207,
+    "RewardID": [
+      51022071
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 7,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5102207",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5102301,
+    "FunctionType": 5,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 402301,
+    "RewardID": [
+      51023011
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5102301",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5102302,
+    "FunctionType": 5,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 402302,
+    "RewardID": [
+      51023021
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5102302",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5102303,
+    "FunctionType": 5,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 0,
+    "RewardID": [
+      51023031
+    ],
+    "PreTaskID": 0,
+    "CheckType": 16,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5102303",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5102304,
+    "FunctionType": 5,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 0,
+    "RewardID": [
+      51023041
+    ],
+    "PreTaskID": 0,
+    "CheckType": 1,
+    "CheckParam1": 240,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5102304",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5102305,
+    "FunctionType": 5,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 0,
+    "RewardID": [
+      51023051
+    ],
+    "PreTaskID": 0,
+    "CheckType": 2,
+    "CheckParam1": 50,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5102305",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5102306,
+    "FunctionType": 5,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 0,
+    "RewardID": [
+      51023061
+    ],
+    "PreTaskID": 0,
+    "CheckType": 15,
+    "CheckParam1": 8,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5102306",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5102307,
+    "FunctionType": 5,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 0,
+    "RewardID": [
+      51023071
+    ],
+    "PreTaskID": 0,
+    "CheckType": 18,
+    "CheckParam1": 1,
+    "CheckParam2": 4,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5102307",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5102308,
+    "FunctionType": 5,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 0,
+    "RewardID": [
+      51023081
+    ],
+    "PreTaskID": 0,
+    "CheckType": 19,
+    "CheckParam1": 3,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5102308",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5102309,
+    "FunctionType": 5,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 402303,
+    "RewardID": [
+      51023091
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 3,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5102309",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5102310,
+    "FunctionType": 5,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 402304,
+    "RewardID": [
+      51023101
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 15,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5102310",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5103101,
+    "FunctionType": 5,
+    "TaskRefreshType": 2,
+    "SubType": 0,
+    "CountID": 403101,
+    "RewardID": [
+      51031011
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5103101",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5103102,
+    "FunctionType": 5,
+    "TaskRefreshType": 2,
+    "SubType": 0,
+    "CountID": 403102,
+    "RewardID": [
+      51031021
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 150,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5103102",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5103103,
+    "FunctionType": 5,
+    "TaskRefreshType": 2,
+    "SubType": 0,
+    "CountID": 403103,
+    "RewardID": [
+      51031031
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 10000,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5103103",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5103104,
+    "FunctionType": 5,
+    "TaskRefreshType": 2,
+    "SubType": 0,
+    "CountID": 403104,
+    "RewardID": [
+      51031041
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 10000,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5103104",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5103105,
+    "FunctionType": 5,
+    "TaskRefreshType": 2,
+    "SubType": 0,
+    "CountID": 403105,
+    "RewardID": [
+      51031051
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 5,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5103105",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5103201,
+    "FunctionType": 5,
+    "TaskRefreshType": 3,
+    "SubType": 0,
+    "CountID": 403201,
+    "RewardID": [
+      51032011
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 5,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5103201",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5103202,
+    "FunctionType": 5,
+    "TaskRefreshType": 3,
+    "SubType": 0,
+    "CountID": 403202,
+    "RewardID": [
+      51032021
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 750,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5103202",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5103203,
+    "FunctionType": 5,
+    "TaskRefreshType": 3,
+    "SubType": 0,
+    "CountID": 403203,
+    "RewardID": [
+      51032031
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 50,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5103203",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5103204,
+    "FunctionType": 5,
+    "TaskRefreshType": 3,
+    "SubType": 0,
+    "CountID": 403204,
+    "RewardID": [
+      51032041
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 300,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5103204",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5103205,
+    "FunctionType": 5,
+    "TaskRefreshType": 3,
+    "SubType": 0,
+    "CountID": 403205,
+    "RewardID": [
+      51032051
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 50,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5103205",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5103206,
+    "FunctionType": 5,
+    "TaskRefreshType": 3,
+    "SubType": 0,
+    "CountID": 403206,
+    "RewardID": [
+      51032061
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 10,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5103206",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5103207,
+    "FunctionType": 5,
+    "TaskRefreshType": 3,
+    "SubType": 0,
+    "CountID": 403207,
+    "RewardID": [
+      51032071
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 7,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5103207",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5103301,
+    "FunctionType": 5,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 403301,
+    "RewardID": [
+      51033011
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 4200,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5103301",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5103302,
+    "FunctionType": 5,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 403302,
+    "RewardID": [
+      51033021
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 1400,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5103302",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5103303,
+    "FunctionType": 5,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 403303,
+    "RewardID": [
+      51033031
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 280,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5103303",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5103304,
+    "FunctionType": 5,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 403304,
+    "RewardID": [
+      51033041
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 300,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5103304",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5103305,
+    "FunctionType": 5,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 403305,
+    "RewardID": [
+      51033051
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 48,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5103305",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5103306,
+    "FunctionType": 5,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 403306,
+    "RewardID": [
+      51033061
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 1500,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5103306",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5103307,
+    "FunctionType": 5,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 403307,
+    "RewardID": [
+      51033071
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 100,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5103307",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5103308,
+    "FunctionType": 5,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 0,
+    "RewardID": [
+      51033081
+    ],
+    "PreTaskID": 0,
+    "CheckType": 8,
+    "CheckParam1": 40,
+    "CheckParam2": 6,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5103308",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5103309,
+    "FunctionType": 5,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 0,
+    "RewardID": [
+      51033091
+    ],
+    "PreTaskID": 0,
+    "CheckType": 8,
+    "CheckParam1": 20,
+    "CheckParam2": 10,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5103309",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5103310,
+    "FunctionType": 5,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 403308,
+    "RewardID": [
+      51033101
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 30,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5103310",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5211001,
+    "FunctionType": 7,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 0,
+    "RewardID": [
+      52110011,
+      52110012
+    ],
+    "PreTaskID": 0,
+    "CheckType": 2,
+    "CheckParam1": 10,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5211001",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5211002,
+    "FunctionType": 7,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 0,
+    "RewardID": [
+      52110021,
+      52110022
+    ],
+    "PreTaskID": 0,
+    "CheckType": 2,
+    "CheckParam1": 15,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5211002",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5211003,
+    "FunctionType": 7,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 0,
+    "RewardID": [
+      52110031,
+      52110032
+    ],
+    "PreTaskID": 0,
+    "CheckType": 2,
+    "CheckParam1": 20,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5211003",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5211004,
+    "FunctionType": 7,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 0,
+    "RewardID": [
+      52110041,
+      52110042
+    ],
+    "PreTaskID": 0,
+    "CheckType": 2,
+    "CheckParam1": 25,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5211004",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5211005,
+    "FunctionType": 7,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 0,
+    "RewardID": [
+      52110051,
+      52110052
+    ],
+    "PreTaskID": 0,
+    "CheckType": 2,
+    "CheckParam1": 30,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5211005",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5211006,
+    "FunctionType": 7,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 0,
+    "RewardID": [
+      52110061,
+      52110062
+    ],
+    "PreTaskID": 0,
+    "CheckType": 2,
+    "CheckParam1": 35,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5211006",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5211007,
+    "FunctionType": 7,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 0,
+    "RewardID": [
+      52110071,
+      52110072
+    ],
+    "PreTaskID": 0,
+    "CheckType": 2,
+    "CheckParam1": 40,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5211007",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5221001,
+    "FunctionType": 7,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 42206,
+    "RewardID": [
+      52210011,
+      52210012
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 2,
+    "Describe": "task_Desc5221001",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5221002,
+    "FunctionType": 7,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 42213,
+    "RewardID": [
+      52210021,
+      52210022
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 2,
+    "Describe": "task_Desc5221002",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5221003,
+    "FunctionType": 7,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 42220,
+    "RewardID": [
+      52210031,
+      52210032
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 16,
+    "Describe": "task_Desc5221003",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5221004,
+    "FunctionType": 7,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 42203,
+    "RewardID": [
+      52210041,
+      52210042
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 24,
+    "Describe": "task_Desc5221004",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5221005,
+    "FunctionType": 7,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 42205,
+    "RewardID": [
+      52210051,
+      52210052
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 200,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 2,
+    "Describe": "task_Desc5221005",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5221006,
+    "FunctionType": 7,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 42204,
+    "RewardID": [
+      52210061,
+      52210062
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 20000,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 2,
+    "Describe": "task_Desc5221006",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5221007,
+    "FunctionType": 7,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 42230,
+    "RewardID": [
+      52210071,
+      52210072
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 7,
+    "Describe": "task_Desc5221007",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5221008,
+    "FunctionType": 7,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 42232,
+    "RewardID": [
+      52210081,
+      52210082
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 21,
+    "Describe": "task_Desc5221008",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5221009,
+    "FunctionType": 7,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 0,
+    "RewardID": [
+      52210091,
+      52210092
+    ],
+    "PreTaskID": 0,
+    "CheckType": 5,
+    "CheckParam1": 5,
+    "CheckParam2": 5,
+    "CheckParam3": 0,
+    "JumpFunc": 21,
+    "Describe": "task_Desc5221009",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5221010,
+    "FunctionType": 7,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 0,
+    "RewardID": [
+      52210101,
+      52210102
+    ],
+    "PreTaskID": 0,
+    "CheckType": 2,
+    "CheckParam1": 5,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5221010",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5222001,
+    "FunctionType": 7,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 42207,
+    "RewardID": [
+      52220011,
+      52220012
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 2,
+    "Describe": "task_Desc5222001",
+    "ActivityDay": 1
+  },
+  {
+    "ID": 5222002,
+    "FunctionType": 7,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 42214,
+    "RewardID": [
+      52220021,
+      52220022
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 2,
+    "Describe": "task_Desc5222002",
+    "ActivityDay": 1
+  },
+  {
+    "ID": 5222003,
+    "FunctionType": 7,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 42221,
+    "RewardID": [
+      52220031,
+      52220032
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 16,
+    "Describe": "task_Desc5222003",
+    "ActivityDay": 1
+  },
+  {
+    "ID": 5222004,
+    "FunctionType": 7,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 42227,
+    "RewardID": [
+      52220041,
+      52220042
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 5,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 2,
+    "Describe": "task_Desc5222004",
+    "ActivityDay": 1
+  },
+  {
+    "ID": 5222005,
+    "FunctionType": 7,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 42202,
+    "RewardID": [
+      52220051,
+      52220052
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 26,
+    "Describe": "task_Desc5222005",
+    "ActivityDay": 1
+  },
+  {
+    "ID": 5222006,
+    "FunctionType": 7,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 42205,
+    "RewardID": [
+      52220061,
+      52220062
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 500,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 2,
+    "Describe": "task_Desc5222006",
+    "ActivityDay": 1
+  },
+  {
+    "ID": 5222007,
+    "FunctionType": 7,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 42232,
+    "RewardID": [
+      52220071,
+      52220072
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 3,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 21,
+    "Describe": "task_Desc5222007",
+    "ActivityDay": 1
+  },
+  {
+    "ID": 5222008,
+    "FunctionType": 7,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 0,
+    "RewardID": [
+      52220081,
+      52220082
+    ],
+    "PreTaskID": 0,
+    "CheckType": 8,
+    "CheckParam1": 1,
+    "CheckParam2": 4,
+    "CheckParam3": 0,
+    "JumpFunc": 21,
+    "Describe": "task_Desc5222008",
+    "ActivityDay": 1
+  },
+  {
+    "ID": 5222009,
+    "FunctionType": 7,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 0,
+    "RewardID": [
+      52220091,
+      52220092
+    ],
+    "PreTaskID": 0,
+    "CheckType": 5,
+    "CheckParam1": 5,
+    "CheckParam2": 10,
+    "CheckParam3": 0,
+    "JumpFunc": 21,
+    "Describe": "task_Desc5222009",
+    "ActivityDay": 1
+  },
+  {
+    "ID": 5222010,
+    "FunctionType": 7,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 0,
+    "RewardID": [
+      52220101,
+      52220102
+    ],
+    "PreTaskID": 0,
+    "CheckType": 2,
+    "CheckParam1": 10,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5222010",
+    "ActivityDay": 1
+  },
+  {
+    "ID": 5223001,
+    "FunctionType": 7,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 42208,
+    "RewardID": [
+      52230011,
+      52230012
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 2,
+    "Describe": "task_Desc5223001",
+    "ActivityDay": 2
+  },
+  {
+    "ID": 5223002,
+    "FunctionType": 7,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 42215,
+    "RewardID": [
+      52230021,
+      52230022
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 2,
+    "Describe": "task_Desc5223002",
+    "ActivityDay": 2
+  },
+  {
+    "ID": 5223003,
+    "FunctionType": 7,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 42222,
+    "RewardID": [
+      52230031,
+      52230032
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 16,
+    "Describe": "task_Desc5223003",
+    "ActivityDay": 2
+  },
+  {
+    "ID": 5223004,
+    "FunctionType": 7,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 42228,
+    "RewardID": [
+      52230041,
+      52230042
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 5,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 2,
+    "Describe": "task_Desc5223004",
+    "ActivityDay": 2
+  },
+  {
+    "ID": 5223005,
+    "FunctionType": 7,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 42234,
+    "RewardID": [
+      52230051,
+      52230052
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 6,
+    "Describe": "task_Desc5223005",
+    "ActivityDay": 2
+  },
+  {
+    "ID": 5223006,
+    "FunctionType": 7,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 42232,
+    "RewardID": [
+      52230061,
+      52230062
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 5,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 21,
+    "Describe": "task_Desc5223006",
+    "ActivityDay": 2
+  },
+  {
+    "ID": 5223007,
+    "FunctionType": 7,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 42233,
+    "RewardID": [
+      52230071,
+      52230072
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 25,
+    "Describe": "task_Desc5223007",
+    "ActivityDay": 2
+  },
+  {
+    "ID": 5223008,
+    "FunctionType": 7,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 0,
+    "RewardID": [
+      52230081,
+      52230082
+    ],
+    "PreTaskID": 0,
+    "CheckType": 6,
+    "CheckParam1": 1,
+    "CheckParam2": 1,
+    "CheckParam3": 0,
+    "JumpFunc": 21,
+    "Describe": "task_Desc5223008",
+    "ActivityDay": 2
+  },
+  {
+    "ID": 5223009,
+    "FunctionType": 7,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 0,
+    "RewardID": [
+      52230091,
+      52230092
+    ],
+    "PreTaskID": 0,
+    "CheckType": 5,
+    "CheckParam1": 5,
+    "CheckParam2": 15,
+    "CheckParam3": 0,
+    "JumpFunc": 21,
+    "Describe": "task_Desc5223009",
+    "ActivityDay": 2
+  },
+  {
+    "ID": 5223010,
+    "FunctionType": 7,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 0,
+    "RewardID": [
+      52230101,
+      52230102
+    ],
+    "PreTaskID": 0,
+    "CheckType": 2,
+    "CheckParam1": 15,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5223010",
+    "ActivityDay": 2
+  },
+  {
+    "ID": 5224001,
+    "FunctionType": 7,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 42209,
+    "RewardID": [
+      52240011,
+      52240012
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 2,
+    "Describe": "task_Desc5224001",
+    "ActivityDay": 3
+  },
+  {
+    "ID": 5224002,
+    "FunctionType": 7,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 42216,
+    "RewardID": [
+      52240021,
+      52240022
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 2,
+    "Describe": "task_Desc5224002",
+    "ActivityDay": 3
+  },
+  {
+    "ID": 5224003,
+    "FunctionType": 7,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 42223,
+    "RewardID": [
+      52240031,
+      52240032
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 16,
+    "Describe": "task_Desc5224003",
+    "ActivityDay": 3
+  },
+  {
+    "ID": 5224004,
+    "FunctionType": 7,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 42201,
+    "RewardID": [
+      52240041,
+      52240042
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 24,
+    "Describe": "task_Desc5224004",
+    "ActivityDay": 3
+  },
+  {
+    "ID": 5224005,
+    "FunctionType": 7,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 42234,
+    "RewardID": [
+      52240051,
+      52240052
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 3,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 6,
+    "Describe": "task_Desc5224005",
+    "ActivityDay": 3
+  },
+  {
+    "ID": 5224006,
+    "FunctionType": 7,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 42230,
+    "RewardID": [
+      52240061,
+      52240062
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 10,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 7,
+    "Describe": "task_Desc5224006",
+    "ActivityDay": 3
+  },
+  {
+    "ID": 5224007,
+    "FunctionType": 7,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 0,
+    "RewardID": [
+      52240071,
+      52240072
+    ],
+    "PreTaskID": 0,
+    "CheckType": 8,
+    "CheckParam1": 2,
+    "CheckParam2": 6,
+    "CheckParam3": 0,
+    "JumpFunc": 21,
+    "Describe": "task_Desc5224007",
+    "ActivityDay": 3
+  },
+  {
+    "ID": 5224008,
+    "FunctionType": 7,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 0,
+    "RewardID": [
+      52240081,
+      52240082
+    ],
+    "PreTaskID": 0,
+    "CheckType": 7,
+    "CheckParam1": 1,
+    "CheckParam2": 1,
+    "CheckParam3": 0,
+    "JumpFunc": 21,
+    "Describe": "task_Desc5224008",
+    "ActivityDay": 3
+  },
+  {
+    "ID": 5224009,
+    "FunctionType": 7,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 0,
+    "RewardID": [
+      52240091,
+      52240092
+    ],
+    "PreTaskID": 0,
+    "CheckType": 5,
+    "CheckParam1": 5,
+    "CheckParam2": 20,
+    "CheckParam3": 0,
+    "JumpFunc": 21,
+    "Describe": "task_Desc5224009",
+    "ActivityDay": 3
+  },
+  {
+    "ID": 5224010,
+    "FunctionType": 7,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 0,
+    "RewardID": [
+      52240101,
+      52240102
+    ],
+    "PreTaskID": 0,
+    "CheckType": 2,
+    "CheckParam1": 20,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5224010",
+    "ActivityDay": 3
+  },
+  {
+    "ID": 5225001,
+    "FunctionType": 7,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 42210,
+    "RewardID": [
+      52250011,
+      52250012
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 2,
+    "Describe": "task_Desc5225001",
+    "ActivityDay": 4
+  },
+  {
+    "ID": 5225002,
+    "FunctionType": 7,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 42217,
+    "RewardID": [
+      52250021,
+      52250022
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 2,
+    "Describe": "task_Desc5225002",
+    "ActivityDay": 4
+  },
+  {
+    "ID": 5225003,
+    "FunctionType": 7,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 42224,
+    "RewardID": [
+      52250031,
+      52250032
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 16,
+    "Describe": "task_Desc5225003",
+    "ActivityDay": 4
+  },
+  {
+    "ID": 5225004,
+    "FunctionType": 7,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 42227,
+    "RewardID": [
+      52250041,
+      52250042
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 20,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 2,
+    "Describe": "task_Desc5225004",
+    "ActivityDay": 4
+  },
+  {
+    "ID": 5225005,
+    "FunctionType": 7,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 42234,
+    "RewardID": [
+      52250051,
+      52250052
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 5,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 6,
+    "Describe": "task_Desc5225005",
+    "ActivityDay": 4
+  },
+  {
+    "ID": 5225006,
+    "FunctionType": 7,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 0,
+    "RewardID": [
+      52250061,
+      52250062
+    ],
+    "PreTaskID": 0,
+    "CheckType": 1,
+    "CheckParam1": 80,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 2,
+    "Describe": "task_Desc5225006",
+    "ActivityDay": 4
+  },
+  {
+    "ID": 5225007,
+    "FunctionType": 7,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 0,
+    "RewardID": [
+      52250071,
+      52250072
+    ],
+    "PreTaskID": 0,
+    "CheckType": 9,
+    "CheckParam1": 3,
+    "CheckParam2": 3,
+    "CheckParam3": 0,
+    "JumpFunc": 21,
+    "Describe": "task_Desc5225007",
+    "ActivityDay": 4
+  },
+  {
+    "ID": 5225008,
+    "FunctionType": 7,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 0,
+    "RewardID": [
+      52250081,
+      52250082
+    ],
+    "PreTaskID": 0,
+    "CheckType": 6,
+    "CheckParam1": 5,
+    "CheckParam2": 1,
+    "CheckParam3": 0,
+    "JumpFunc": 21,
+    "Describe": "task_Desc5225008",
+    "ActivityDay": 4
+  },
+  {
+    "ID": 5225009,
+    "FunctionType": 7,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 0,
+    "RewardID": [
+      52250091,
+      52250092
+    ],
+    "PreTaskID": 0,
+    "CheckType": 5,
+    "CheckParam1": 5,
+    "CheckParam2": 25,
+    "CheckParam3": 0,
+    "JumpFunc": 21,
+    "Describe": "task_Desc5225009",
+    "ActivityDay": 4
+  },
+  {
+    "ID": 5225010,
+    "FunctionType": 7,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 0,
+    "RewardID": [
+      52250101,
+      52250102
+    ],
+    "PreTaskID": 0,
+    "CheckType": 2,
+    "CheckParam1": 25,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5225010",
+    "ActivityDay": 4
+  },
+  {
+    "ID": 5226001,
+    "FunctionType": 7,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 42211,
+    "RewardID": [
+      52260011,
+      52260012
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 2,
+    "Describe": "task_Desc5226001",
+    "ActivityDay": 5
+  },
+  {
+    "ID": 5226002,
+    "FunctionType": 7,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 42218,
+    "RewardID": [
+      52260021,
+      52260022
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 2,
+    "Describe": "task_Desc5226002",
+    "ActivityDay": 5
+  },
+  {
+    "ID": 5226003,
+    "FunctionType": 7,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 42225,
+    "RewardID": [
+      52260031,
+      52260032
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 16,
+    "Describe": "task_Desc5226003",
+    "ActivityDay": 5
+  },
+  {
+    "ID": 5226004,
+    "FunctionType": 7,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 42228,
+    "RewardID": [
+      52260041,
+      52260042
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 12,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 2,
+    "Describe": "task_Desc5226004",
+    "ActivityDay": 5
+  },
+  {
+    "ID": 5226005,
+    "FunctionType": 7,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 0,
+    "RewardID": [
+      52260051,
+      52260052
+    ],
+    "PreTaskID": 0,
+    "CheckType": 1,
+    "CheckParam1": 100,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 2,
+    "Describe": "task_Desc5226005",
+    "ActivityDay": 5
+  },
+  {
+    "ID": 5226006,
+    "FunctionType": 7,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 42234,
+    "RewardID": [
+      52260061,
+      52260062
+    ],
+    "PreTaskID": 0,
+    "CheckType": 9,
+    "CheckParam1": 5,
+    "CheckParam2": 3,
+    "CheckParam3": 0,
+    "JumpFunc": 21,
+    "Describe": "task_Desc5226006",
+    "ActivityDay": 5
+  },
+  {
+    "ID": 5226007,
+    "FunctionType": 7,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 0,
+    "RewardID": [
+      52260071,
+      52260072
+    ],
+    "PreTaskID": 0,
+    "CheckType": 7,
+    "CheckParam1": 1,
+    "CheckParam2": 2,
+    "CheckParam3": 0,
+    "JumpFunc": 21,
+    "Describe": "task_Desc5226007",
+    "ActivityDay": 5
+  },
+  {
+    "ID": 5226008,
+    "FunctionType": 7,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 0,
+    "RewardID": [
+      52260081,
+      52260082
+    ],
+    "PreTaskID": 0,
+    "CheckType": 8,
+    "CheckParam1": 3,
+    "CheckParam2": 8,
+    "CheckParam3": 0,
+    "JumpFunc": 21,
+    "Describe": "task_Desc5226008",
+    "ActivityDay": 5
+  },
+  {
+    "ID": 5226009,
+    "FunctionType": 7,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 0,
+    "RewardID": [
+      52260091,
+      52260092
+    ],
+    "PreTaskID": 0,
+    "CheckType": 5,
+    "CheckParam1": 5,
+    "CheckParam2": 30,
+    "CheckParam3": 0,
+    "JumpFunc": 21,
+    "Describe": "task_Desc5226009",
+    "ActivityDay": 5
+  },
+  {
+    "ID": 5226010,
+    "FunctionType": 7,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 0,
+    "RewardID": [
+      52260101,
+      52260102
+    ],
+    "PreTaskID": 0,
+    "CheckType": 2,
+    "CheckParam1": 30,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5226010",
+    "ActivityDay": 5
+  },
+  {
+    "ID": 5227001,
+    "FunctionType": 7,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 42212,
+    "RewardID": [
+      52270011,
+      52270012
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 2,
+    "Describe": "task_Desc5227001",
+    "ActivityDay": 6
+  },
+  {
+    "ID": 5227002,
+    "FunctionType": 7,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 42219,
+    "RewardID": [
+      52270021,
+      52270022
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 2,
+    "Describe": "task_Desc5227002",
+    "ActivityDay": 6
+  },
+  {
+    "ID": 5227003,
+    "FunctionType": 7,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 42226,
+    "RewardID": [
+      52270031,
+      52270032
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 16,
+    "Describe": "task_Desc5227003",
+    "ActivityDay": 6
+  },
+  {
+    "ID": 5227004,
+    "FunctionType": 7,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 42230,
+    "RewardID": [
+      52270041,
+      52270042
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 20,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 7,
+    "Describe": "task_Desc5227004",
+    "ActivityDay": 6
+  },
+  {
+    "ID": 5227005,
+    "FunctionType": 7,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 42233,
+    "RewardID": [
+      52270051,
+      52270052
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 2,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 25,
+    "Describe": "task_Desc5227005",
+    "ActivityDay": 6
+  },
+  {
+    "ID": 5227006,
+    "FunctionType": 7,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 0,
+    "RewardID": [
+      52270061,
+      52270062
+    ],
+    "PreTaskID": 0,
+    "CheckType": 1,
+    "CheckParam1": 150,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 2,
+    "Describe": "task_Desc5227006",
+    "ActivityDay": 6
+  },
+  {
+    "ID": 5227007,
+    "FunctionType": 7,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 0,
+    "RewardID": [
+      52270071,
+      52270072
+    ],
+    "PreTaskID": 0,
+    "CheckType": 6,
+    "CheckParam1": 3,
+    "CheckParam2": 2,
+    "CheckParam3": 0,
+    "JumpFunc": 21,
+    "Describe": "task_Desc5227007",
+    "ActivityDay": 6
+  },
+  {
+    "ID": 5227008,
+    "FunctionType": 7,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 0,
+    "RewardID": [
+      52270081,
+      52270082
+    ],
+    "PreTaskID": 0,
+    "CheckType": 9,
+    "CheckParam1": 3,
+    "CheckParam2": 4,
+    "CheckParam3": 0,
+    "JumpFunc": 21,
+    "Describe": "task_Desc5227008",
+    "ActivityDay": 6
+  },
+  {
+    "ID": 5227009,
+    "FunctionType": 7,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 0,
+    "RewardID": [
+      52270091,
+      52270092
+    ],
+    "PreTaskID": 0,
+    "CheckType": 5,
+    "CheckParam1": 5,
+    "CheckParam2": 35,
+    "CheckParam3": 0,
+    "JumpFunc": 21,
+    "Describe": "task_Desc5227009",
+    "ActivityDay": 6
+  },
+  {
+    "ID": 5227010,
+    "FunctionType": 7,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 0,
+    "RewardID": [
+      52270101,
+      52270102
+    ],
+    "PreTaskID": 0,
+    "CheckType": 2,
+    "CheckParam1": 35,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5227010",
+    "ActivityDay": 6
+  },
+  {
+    "ID": 5301101,
+    "FunctionType": 8,
+    "TaskRefreshType": 2,
+    "SubType": 0,
+    "CountID": 501101,
+    "RewardID": [
+      53011011,
+      53011012
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 300,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5301101",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5301102,
+    "FunctionType": 8,
+    "TaskRefreshType": 2,
+    "SubType": 0,
+    "CountID": 501102,
+    "RewardID": [
+      53011021,
+      53011022
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 600,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5301102",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5301103,
+    "FunctionType": 8,
+    "TaskRefreshType": 2,
+    "SubType": 0,
+    "CountID": 501103,
+    "RewardID": [
+      53011031,
+      53011032
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 3,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5301103",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5301104,
+    "FunctionType": 8,
+    "TaskRefreshType": 2,
+    "SubType": 0,
+    "CountID": 501104,
+    "RewardID": [
+      53011041,
+      53011042
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5301104",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5301105,
+    "FunctionType": 8,
+    "TaskRefreshType": 2,
+    "SubType": 0,
+    "CountID": 501105,
+    "RewardID": [
+      53011051,
+      53011052
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5301105",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5301106,
+    "FunctionType": 8,
+    "TaskRefreshType": 2,
+    "SubType": 0,
+    "CountID": 501106,
+    "RewardID": [
+      53011061,
+      53011062
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5301106",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5301201,
+    "FunctionType": 9,
+    "TaskRefreshType": 3,
+    "SubType": 0,
+    "CountID": 501201,
+    "RewardID": [
+      53012011,
+      53012012
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 6,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5301201",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5301202,
+    "FunctionType": 9,
+    "TaskRefreshType": 3,
+    "SubType": 0,
+    "CountID": 501201,
+    "RewardID": [
+      53012021,
+      53012022
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 12,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5301202",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5301203,
+    "FunctionType": 9,
+    "TaskRefreshType": 3,
+    "SubType": 0,
+    "CountID": 501202,
+    "RewardID": [
+      53012031,
+      53012032
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 500,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5301203",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5301204,
+    "FunctionType": 9,
+    "TaskRefreshType": 3,
+    "SubType": 0,
+    "CountID": 501202,
+    "RewardID": [
+      53012041,
+      53012042
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 1000,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5301204",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5301205,
+    "FunctionType": 9,
+    "TaskRefreshType": 3,
+    "SubType": 0,
+    "CountID": 501203,
+    "RewardID": [
+      53012051,
+      53012052
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 2000,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5301205",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5301206,
+    "FunctionType": 9,
+    "TaskRefreshType": 3,
+    "SubType": 0,
+    "CountID": 501203,
+    "RewardID": [
+      53012061,
+      53012062
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 3000,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5301206",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5301207,
+    "FunctionType": 9,
+    "TaskRefreshType": 3,
+    "SubType": 0,
+    "CountID": 501204,
+    "RewardID": [
+      53012071,
+      53012072
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 10,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5301207",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5301208,
+    "FunctionType": 9,
+    "TaskRefreshType": 3,
+    "SubType": 0,
+    "CountID": 501205,
+    "RewardID": [
+      53012081,
+      53012082
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 3,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5301208",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5301209,
+    "FunctionType": 9,
+    "TaskRefreshType": 3,
+    "SubType": 0,
+    "CountID": 501205,
+    "RewardID": [
+      53012091,
+      53012092
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 5,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5301209",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5301210,
+    "FunctionType": 9,
+    "TaskRefreshType": 3,
+    "SubType": 0,
+    "CountID": 501206,
+    "RewardID": [
+      53012101,
+      53012102
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 18,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5301210",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5301211,
+    "FunctionType": 9,
+    "TaskRefreshType": 3,
+    "SubType": 0,
+    "CountID": 501206,
+    "RewardID": [
+      53012111,
+      53012112
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 30,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5301211",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5301212,
+    "FunctionType": 9,
+    "TaskRefreshType": 3,
+    "SubType": 0,
+    "CountID": 501207,
+    "RewardID": [
+      53012121,
+      53012122
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 5,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5301212",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5301301,
+    "FunctionType": 10,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 501301,
+    "RewardID": [
+      53013011,
+      53013012
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5301301",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5301302,
+    "FunctionType": 10,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 501302,
+    "RewardID": [
+      53013021,
+      53013022
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5301302",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5301303,
+    "FunctionType": 10,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 501303,
+    "RewardID": [
+      53013031,
+      53013032
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5301303",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5301304,
+    "FunctionType": 10,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 501304,
+    "RewardID": [
+      53013041,
+      53013042
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5301304",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5301305,
+    "FunctionType": 10,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 501305,
+    "RewardID": [
+      53013051,
+      53013052
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5301305",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5301306,
+    "FunctionType": 10,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 501306,
+    "RewardID": [
+      53013061,
+      53013062
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5301306",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5301307,
+    "FunctionType": 10,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 501307,
+    "RewardID": [
+      53013071,
+      53013072
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5301307",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5301308,
+    "FunctionType": 10,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 501308,
+    "RewardID": [
+      53013081,
+      53013082
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5301308",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5301309,
+    "FunctionType": 10,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 501309,
+    "RewardID": [
+      53013091
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5301309",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5301310,
+    "FunctionType": 10,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 501310,
+    "RewardID": [
+      53013101
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5301310",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5301311,
+    "FunctionType": 10,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 501311,
+    "RewardID": [
+      53013111
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 1,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5301311",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5301401,
+    "FunctionType": 11,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 501401,
+    "RewardID": [
+      53014011,
+      53014012
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 2000,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5301401",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5301402,
+    "FunctionType": 11,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 501401,
+    "RewardID": [
+      53014021,
+      53014022
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 4000,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5301402",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5301403,
+    "FunctionType": 11,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 501401,
+    "RewardID": [
+      53014031,
+      53014032
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 6000,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5301403",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5301404,
+    "FunctionType": 11,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 501402,
+    "RewardID": [
+      53014041,
+      53014042
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 8000,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5301404",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5301405,
+    "FunctionType": 11,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 501402,
+    "RewardID": [
+      53014051,
+      53014052
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 10000,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5301405",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5301406,
+    "FunctionType": 11,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 501402,
+    "RewardID": [
+      53014061,
+      53014062
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 12000,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5301406",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5301407,
+    "FunctionType": 11,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 501403,
+    "RewardID": [
+      53014071,
+      53014072
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 30,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5301407",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5301408,
+    "FunctionType": 11,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 501403,
+    "RewardID": [
+      53014081,
+      53014082
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 50,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5301408",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5301409,
+    "FunctionType": 11,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 501403,
+    "RewardID": [
+      53014091,
+      53014092
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 100,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5301409",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5301410,
+    "FunctionType": 11,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 501404,
+    "RewardID": [
+      53014101,
+      53014102
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 7,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5301410",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5301411,
+    "FunctionType": 11,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 501404,
+    "RewardID": [
+      53014111,
+      53014112
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 14,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5301411",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5301412,
+    "FunctionType": 11,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 501404,
+    "RewardID": [
+      53014121,
+      53014122
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 21,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5301412",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5301413,
+    "FunctionType": 11,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 501404,
+    "RewardID": [
+      53014131,
+      53014132
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 28,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5301413",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5301414,
+    "FunctionType": 11,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 501405,
+    "RewardID": [
+      53014141,
+      53014142
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 40,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5301414",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5301415,
+    "FunctionType": 11,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 501405,
+    "RewardID": [
+      53014151,
+      53014152
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 80,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5301415",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5301416,
+    "FunctionType": 11,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 501405,
+    "RewardID": [
+      53014161,
+      53014162
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 120,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5301416",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5301417,
+    "FunctionType": 11,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 501405,
+    "RewardID": [
+      53014171,
+      53014172
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 160,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5301417",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5301418,
+    "FunctionType": 11,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 501406,
+    "RewardID": [
+      53014181,
+      53014182
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 10,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5301418",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5301419,
+    "FunctionType": 11,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 501406,
+    "RewardID": [
+      53014191,
+      53014192
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 20,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5301419",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5301420,
+    "FunctionType": 11,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 501406,
+    "RewardID": [
+      53014201,
+      53014202
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 30,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5301420",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5301421,
+    "FunctionType": 11,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 501406,
+    "RewardID": [
+      53014211,
+      53014212
+    ],
+    "PreTaskID": 0,
+    "CheckType": 0,
+    "CheckParam1": 40,
+    "CheckParam2": 0,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5301421",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5301422,
+    "FunctionType": 11,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 0,
+    "RewardID": [
+      53014221
+    ],
+    "PreTaskID": 0,
+    "CheckType": 21,
+    "CheckParam1": 13,
+    "CheckParam2": 4,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5301422",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5301423,
+    "FunctionType": 11,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 0,
+    "RewardID": [
+      53014231,
+      53014232
+    ],
+    "PreTaskID": 0,
+    "CheckType": 21,
+    "CheckParam1": 26,
+    "CheckParam2": 4,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5301423",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5301424,
+    "FunctionType": 11,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 0,
+    "RewardID": [
+      53014241,
+      53014242
+    ],
+    "PreTaskID": 0,
+    "CheckType": 21,
+    "CheckParam1": 39,
+    "CheckParam2": 4,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5301424",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5301425,
+    "FunctionType": 11,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 0,
+    "RewardID": [
+      53014251
+    ],
+    "PreTaskID": 0,
+    "CheckType": 21,
+    "CheckParam1": 52,
+    "CheckParam2": 4,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5301425",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5301426,
+    "FunctionType": 11,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 0,
+    "RewardID": [
+      53014261,
+      53014262
+    ],
+    "PreTaskID": 0,
+    "CheckType": 21,
+    "CheckParam1": 65,
+    "CheckParam2": 4,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5301426",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5301427,
+    "FunctionType": 11,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 0,
+    "RewardID": [
+      53014271,
+      53014272
+    ],
+    "PreTaskID": 0,
+    "CheckType": 21,
+    "CheckParam1": 78,
+    "CheckParam2": 4,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5301427",
+    "ActivityDay": 0
+  },
+  {
+    "ID": 5301428,
+    "FunctionType": 11,
+    "TaskRefreshType": 1,
+    "SubType": 0,
+    "CountID": 0,
+    "RewardID": [
+      53014281
+    ],
+    "PreTaskID": 0,
+    "CheckType": 21,
+    "CheckParam1": 87,
+    "CheckParam2": 4,
+    "CheckParam3": 0,
+    "JumpFunc": 0,
+    "Describe": "task_Desc5301428",
+    "ActivityDay": 0
+  }
+]

@@ -1,0 +1,662 @@
+[
+  {
+    "Id": 10001,
+    "GroupList": [
+      100011,
+      100012,
+      100013
+    ],
+    "GroupMinCounts": [
+      0,
+      10,
+      60
+    ],
+    "CountID": [
+      1000110,
+      1000120,
+      1000130
+    ],
+    "GroupCheck": 100013,
+    "OrderCountExt": 30
+  },
+  {
+    "Id": 41025,
+    "GroupList": [
+      410251,
+      410252,
+      410253
+    ],
+    "GroupMinCounts": [
+      0,
+      10,
+      60
+    ],
+    "CountID": [
+      401,
+      402,
+      403
+    ],
+    "GroupCheck": 410253,
+    "OrderCountExt": 0
+  },
+  {
+    "Id": 43094,
+    "GroupList": [
+      430941,
+      430942,
+      430943
+    ],
+    "GroupMinCounts": [
+      0,
+      10,
+      60
+    ],
+    "CountID": [
+      401,
+      402,
+      403
+    ],
+    "GroupCheck": 430943,
+    "OrderCountExt": 0
+  },
+  {
+    "Id": 45088,
+    "GroupList": [
+      450881,
+      450882,
+      450883
+    ],
+    "GroupMinCounts": [
+      0,
+      10,
+      60
+    ],
+    "CountID": [
+      401,
+      402,
+      403
+    ],
+    "GroupCheck": 450883,
+    "OrderCountExt": 0
+  },
+  {
+    "Id": 44096,
+    "GroupList": [
+      440961,
+      440962,
+      440963
+    ],
+    "GroupMinCounts": [
+      0,
+      10,
+      60
+    ],
+    "CountID": [
+      401,
+      402,
+      403
+    ],
+    "GroupCheck": 440963,
+    "OrderCountExt": 0
+  },
+  {
+    "Id": 42095,
+    "GroupList": [
+      420951,
+      420952,
+      420953
+    ],
+    "GroupMinCounts": [
+      0,
+      10,
+      60
+    ],
+    "CountID": [
+      401,
+      402,
+      403
+    ],
+    "GroupCheck": 420953,
+    "OrderCountExt": 0
+  },
+  {
+    "Id": 41084,
+    "GroupList": [
+      410841,
+      410842,
+      410843
+    ],
+    "GroupMinCounts": [
+      0,
+      10,
+      60
+    ],
+    "CountID": [
+      401,
+      402,
+      403
+    ],
+    "GroupCheck": 410843,
+    "OrderCountExt": 0
+  },
+  {
+    "Id": 43021,
+    "GroupList": [
+      430211,
+      430212,
+      430213
+    ],
+    "GroupMinCounts": [
+      0,
+      10,
+      60
+    ],
+    "CountID": [
+      401,
+      402,
+      403
+    ],
+    "GroupCheck": 430213,
+    "OrderCountExt": 0
+  },
+  {
+    "Id": 45009,
+    "GroupList": [
+      450091,
+      450092,
+      450093
+    ],
+    "GroupMinCounts": [
+      0,
+      10,
+      60
+    ],
+    "CountID": [
+      401,
+      402,
+      403
+    ],
+    "GroupCheck": 450093,
+    "OrderCountExt": 0
+  },
+  {
+    "Id": 44008,
+    "GroupList": [
+      440081,
+      440082,
+      440083
+    ],
+    "GroupMinCounts": [
+      0,
+      10,
+      60
+    ],
+    "CountID": [
+      401,
+      402,
+      403
+    ],
+    "GroupCheck": 440083,
+    "OrderCountExt": 0
+  },
+  {
+    "Id": 42082,
+    "GroupList": [
+      420821,
+      420822,
+      420823
+    ],
+    "GroupMinCounts": [
+      0,
+      10,
+      60
+    ],
+    "CountID": [
+      401,
+      402,
+      403
+    ],
+    "GroupCheck": 420823,
+    "OrderCountExt": 0
+  },
+  {
+    "Id": 41026,
+    "GroupList": [
+      410261,
+      410262,
+      410263
+    ],
+    "GroupMinCounts": [
+      0,
+      10,
+      60
+    ],
+    "CountID": [
+      401,
+      402,
+      403
+    ],
+    "GroupCheck": 410263,
+    "OrderCountExt": 0
+  },
+  {
+    "Id": 43085,
+    "GroupList": [
+      430851,
+      430852,
+      430853
+    ],
+    "GroupMinCounts": [
+      0,
+      10,
+      60
+    ],
+    "CountID": [
+      401,
+      402,
+      403
+    ],
+    "GroupCheck": 430853,
+    "OrderCountExt": 0
+  },
+  {
+    "Id": 45054,
+    "GroupList": [
+      450541,
+      450542,
+      450543
+    ],
+    "GroupMinCounts": [
+      0,
+      10,
+      60
+    ],
+    "CountID": [
+      401,
+      402,
+      403
+    ],
+    "GroupCheck": 450543,
+    "OrderCountExt": 0
+  },
+  {
+    "Id": 44007,
+    "GroupList": [
+      440071,
+      440072,
+      440073
+    ],
+    "GroupMinCounts": [
+      0,
+      10,
+      60
+    ],
+    "CountID": [
+      401,
+      402,
+      403
+    ],
+    "GroupCheck": 440073,
+    "OrderCountExt": 0
+  },
+  {
+    "Id": 51010,
+    "GroupList": [
+      510101,
+      510102,
+      510103
+    ],
+    "GroupMinCounts": [
+      0,
+      10,
+      60
+    ],
+    "CountID": [
+      501,
+      502,
+      503
+    ],
+    "GroupCheck": 510103,
+    "OrderCountExt": 0
+  },
+  {
+    "Id": 55093,
+    "GroupList": [
+      550931,
+      550932,
+      550933
+    ],
+    "GroupMinCounts": [
+      0,
+      10,
+      60
+    ],
+    "CountID": [
+      501,
+      502,
+      503
+    ],
+    "GroupCheck": 550933,
+    "OrderCountExt": 0
+  },
+  {
+    "Id": 52054,
+    "GroupList": [
+      520541,
+      520542,
+      520543
+    ],
+    "GroupMinCounts": [
+      0,
+      10,
+      60
+    ],
+    "CountID": [
+      501,
+      502,
+      503
+    ],
+    "GroupCheck": 520543,
+    "OrderCountExt": 0
+  },
+  {
+    "Id": 54047,
+    "GroupList": [
+      540471,
+      540472,
+      540473
+    ],
+    "GroupMinCounts": [
+      0,
+      10,
+      60
+    ],
+    "CountID": [
+      501,
+      502,
+      503
+    ],
+    "GroupCheck": 540473,
+    "OrderCountExt": 0
+  },
+  {
+    "Id": 51008,
+    "GroupList": [
+      510081,
+      510082,
+      510083
+    ],
+    "GroupMinCounts": [
+      0,
+      10,
+      60
+    ],
+    "CountID": [
+      501,
+      502,
+      503
+    ],
+    "GroupCheck": 510083,
+    "OrderCountExt": 0
+  },
+  {
+    "Id": 55082,
+    "GroupList": [
+      550821,
+      550822,
+      550823
+    ],
+    "GroupMinCounts": [
+      0,
+      10,
+      60
+    ],
+    "CountID": [
+      501,
+      502,
+      503
+    ],
+    "GroupCheck": 550823,
+    "OrderCountExt": 0
+  },
+  {
+    "Id": 52029,
+    "GroupList": [
+      520291,
+      520292,
+      520293
+    ],
+    "GroupMinCounts": [
+      0,
+      10,
+      60
+    ],
+    "CountID": [
+      501,
+      502,
+      503
+    ],
+    "GroupCheck": 520293,
+    "OrderCountExt": 0
+  },
+  {
+    "Id": 54031,
+    "GroupList": [
+      540311,
+      540312,
+      540313
+    ],
+    "GroupMinCounts": [
+      0,
+      10,
+      60
+    ],
+    "CountID": [
+      501,
+      502,
+      503
+    ],
+    "GroupCheck": 540313,
+    "OrderCountExt": 0
+  },
+  {
+    "Id": 51006,
+    "GroupList": [
+      510061,
+      510062,
+      510063
+    ],
+    "GroupMinCounts": [
+      0,
+      10,
+      60
+    ],
+    "CountID": [
+      501,
+      502,
+      503
+    ],
+    "GroupCheck": 510063,
+    "OrderCountExt": 0
+  },
+  {
+    "Id": 55098,
+    "GroupList": [
+      550981,
+      550982,
+      550983
+    ],
+    "GroupMinCounts": [
+      0,
+      10,
+      60
+    ],
+    "CountID": [
+      501,
+      502,
+      503
+    ],
+    "GroupCheck": 550983,
+    "OrderCountExt": 0
+  },
+  {
+    "Id": 52030,
+    "GroupList": [
+      520301,
+      520302,
+      520303
+    ],
+    "GroupMinCounts": [
+      0,
+      10,
+      60
+    ],
+    "CountID": [
+      501,
+      502,
+      503
+    ],
+    "GroupCheck": 520303,
+    "OrderCountExt": 0
+  },
+  {
+    "Id": 540472,
+    "GroupList": [
+      5404721,
+      5404722,
+      5404723
+    ],
+    "GroupMinCounts": [
+      0,
+      10,
+      60
+    ],
+    "CountID": [
+      501,
+      502,
+      503
+    ],
+    "GroupCheck": 5404723,
+    "OrderCountExt": 0
+  },
+  {
+    "Id": 510102,
+    "GroupList": [
+      5101021,
+      5101022,
+      5101023
+    ],
+    "GroupMinCounts": [
+      0,
+      10,
+      60
+    ],
+    "CountID": [
+      501,
+      502,
+      503
+    ],
+    "GroupCheck": 5101023,
+    "OrderCountExt": 0
+  },
+  {
+    "Id": 55094,
+    "GroupList": [
+      550941,
+      550942,
+      550943
+    ],
+    "GroupMinCounts": [
+      0,
+      10,
+      60
+    ],
+    "CountID": [
+      501,
+      502,
+      503
+    ],
+    "GroupCheck": 550943,
+    "OrderCountExt": 0
+  },
+  {
+    "Id": 71406,
+    "GroupList": [
+      714061,
+      714062,
+      714063
+    ],
+    "GroupMinCounts": [
+      0,
+      10,
+      60
+    ],
+    "CountID": [
+      701,
+      702,
+      703
+    ],
+    "GroupCheck": 714063,
+    "OrderCountExt": 0
+  },
+  {
+    "Id": 71408,
+    "GroupList": [
+      714081,
+      714082,
+      714083
+    ],
+    "GroupMinCounts": [
+      0,
+      10,
+      60
+    ],
+    "CountID": [
+      701,
+      702,
+      703
+    ],
+    "GroupCheck": 714083,
+    "OrderCountExt": 0
+  },
+  {
+    "Id": 71409,
+    "GroupList": [
+      714091,
+      714092,
+      714093
+    ],
+    "GroupMinCounts": [
+      0,
+      10,
+      60
+    ],
+    "CountID": [
+      701,
+      702,
+      703
+    ],
+    "GroupCheck": 714093,
+    "OrderCountExt": 0
+  },
+  {
+    "Id": 71410,
+    "GroupList": [
+      714101,
+      714102,
+      714103
+    ],
+    "GroupMinCounts": [
+      0,
+      10,
+      60
+    ],
+    "CountID": [
+      701,
+      702,
+      703
+    ],
+    "GroupCheck": 714103,
+    "OrderCountExt": 0
+  }
+]

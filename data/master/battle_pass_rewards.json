@@ -1,0 +1,4142 @@
+[
+  {
+    "ID": 40001,
+    "PassLevel": 1,
+    "BasicReward": [
+      {
+        "Id": 1,
+        "Count": 1800
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 1,
+        "Count": 4800
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40001,
+    "PassLevel": 2,
+    "BasicReward": [
+      {
+        "Id": 3,
+        "Count": 500
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 3,
+        "Count": 1050
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40001,
+    "PassLevel": 3,
+    "BasicReward": [
+      {
+        "Id": 1,
+        "Count": 2100
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 1,
+        "Count": 5300
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40001,
+    "PassLevel": 4,
+    "BasicReward": [
+      {
+        "Id": 3,
+        "Count": 530
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 3,
+        "Count": 1100
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40001,
+    "PassLevel": 5,
+    "BasicReward": [
+      {
+        "Id": 1110001,
+        "Count": 1
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 1110001,
+        "Count": 3
+      },
+      {
+        "Id": 12,
+        "Count": 250
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40001,
+    "PassLevel": 6,
+    "BasicReward": [
+      {
+        "Id": 1,
+        "Count": 2500
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 1,
+        "Count": 6200
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40001,
+    "PassLevel": 7,
+    "BasicReward": [
+      {
+        "Id": 104101,
+        "Count": 1
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 3,
+        "Count": 1200
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40001,
+    "PassLevel": 8,
+    "BasicReward": [
+      {
+        "Id": 1,
+        "Count": 2800
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 102101,
+        "Count": 6
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40001,
+    "PassLevel": 9,
+    "BasicReward": [
+      {
+        "Id": 7,
+        "Count": 1
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 3,
+        "Count": 1250
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40001,
+    "PassLevel": 10,
+    "BasicReward": [
+      {
+        "Id": 1110001,
+        "Count": 1
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 1110001,
+        "Count": 3
+      },
+      {
+        "Id": 8,
+        "Count": 1
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40001,
+    "PassLevel": 11,
+    "BasicReward": [
+      {
+        "Id": 1,
+        "Count": 3200
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 1,
+        "Count": 7500
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40001,
+    "PassLevel": 12,
+    "BasicReward": [
+      {
+        "Id": 3,
+        "Count": 980
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 3,
+        "Count": 1350
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40001,
+    "PassLevel": 13,
+    "BasicReward": [
+      {
+        "Id": 1,
+        "Count": 3500
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 102101,
+        "Count": 8
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40001,
+    "PassLevel": 14,
+    "BasicReward": [
+      {
+        "Id": 3,
+        "Count": 1050
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 3,
+        "Count": 1400
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40001,
+    "PassLevel": 15,
+    "BasicReward": [
+      {
+        "Id": 102101,
+        "Count": 6
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 2,
+        "Count": 200
+      },
+      {
+        "Id": 12,
+        "Count": 300
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40001,
+    "PassLevel": 16,
+    "BasicReward": [
+      {
+        "Id": 1,
+        "Count": 3900
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 1,
+        "Count": 8900
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40001,
+    "PassLevel": 17,
+    "BasicReward": [
+      {
+        "Id": 104101,
+        "Count": 2
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 3,
+        "Count": 1450
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40001,
+    "PassLevel": 18,
+    "BasicReward": [
+      {
+        "Id": 1,
+        "Count": 4200
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 102101,
+        "Count": 9
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40001,
+    "PassLevel": 19,
+    "BasicReward": [
+      {
+        "Id": 7,
+        "Count": 1
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 3,
+        "Count": 1500
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40001,
+    "PassLevel": 20,
+    "BasicReward": [
+      {
+        "Id": 1110001,
+        "Count": 1
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 1110001,
+        "Count": 3
+      },
+      {
+        "Id": 8,
+        "Count": 1
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40001,
+    "PassLevel": 21,
+    "BasicReward": [
+      {
+        "Id": 1,
+        "Count": 4600
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 1,
+        "Count": 10300
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40001,
+    "PassLevel": 22,
+    "BasicReward": [
+      {
+        "Id": 3,
+        "Count": 1330
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 3,
+        "Count": 1600
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40001,
+    "PassLevel": 23,
+    "BasicReward": [
+      {
+        "Id": 1,
+        "Count": 4900
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 102102,
+        "Count": 2
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40001,
+    "PassLevel": 24,
+    "BasicReward": [
+      {
+        "Id": 3,
+        "Count": 1400
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 3,
+        "Count": 1650
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40001,
+    "PassLevel": 25,
+    "BasicReward": [
+      {
+        "Id": 102102,
+        "Count": 1
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 2,
+        "Count": 220
+      },
+      {
+        "Id": 12,
+        "Count": 350
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40001,
+    "PassLevel": 26,
+    "BasicReward": [
+      {
+        "Id": 1,
+        "Count": 5300
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 1,
+        "Count": 11700
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40001,
+    "PassLevel": 27,
+    "BasicReward": [
+      {
+        "Id": 104101,
+        "Count": 2
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 3,
+        "Count": 1750
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40001,
+    "PassLevel": 28,
+    "BasicReward": [
+      {
+        "Id": 1,
+        "Count": 5600
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 102102,
+        "Count": 3
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40001,
+    "PassLevel": 29,
+    "BasicReward": [
+      {
+        "Id": 7,
+        "Count": 1
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 7,
+        "Count": 2
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40001,
+    "PassLevel": 30,
+    "BasicReward": [
+      {
+        "Id": 1110001,
+        "Count": 1
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 1110001,
+        "Count": 3
+      },
+      {
+        "Id": 20000603,
+        "Count": 1
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40001,
+    "PassLevel": 31,
+    "BasicReward": [
+      {
+        "Id": 1,
+        "Count": 6000
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 1,
+        "Count": 13000
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40001,
+    "PassLevel": 32,
+    "BasicReward": [
+      {
+        "Id": 3,
+        "Count": 1680
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 3,
+        "Count": 1900
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40001,
+    "PassLevel": 33,
+    "BasicReward": [
+      {
+        "Id": 1,
+        "Count": 6300
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 102102,
+        "Count": 3
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40001,
+    "PassLevel": 34,
+    "BasicReward": [
+      {
+        "Id": 3,
+        "Count": 1750
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 7,
+        "Count": 2
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40001,
+    "PassLevel": 35,
+    "BasicReward": [
+      {
+        "Id": 2,
+        "Count": 100
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 2,
+        "Count": 240
+      },
+      {
+        "Id": 8,
+        "Count": 2
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40001,
+    "PassLevel": 36,
+    "BasicReward": [
+      {
+        "Id": 1,
+        "Count": 6700
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 1,
+        "Count": 14400
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40001,
+    "PassLevel": 37,
+    "BasicReward": [
+      {
+        "Id": 104101,
+        "Count": 3
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 3,
+        "Count": 2000
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40001,
+    "PassLevel": 38,
+    "BasicReward": [
+      {
+        "Id": 1,
+        "Count": 7000
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 102102,
+        "Count": 3
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40001,
+    "PassLevel": 39,
+    "BasicReward": [
+      {
+        "Id": 7,
+        "Count": 1
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 7,
+        "Count": 3
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40001,
+    "PassLevel": 40,
+    "BasicReward": [
+      {
+        "Id": 1110001,
+        "Count": 1
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 1110001,
+        "Count": 3
+      },
+      {
+        "Id": 12,
+        "Count": 400
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40001,
+    "PassLevel": 41,
+    "BasicReward": [
+      {
+        "Id": 1,
+        "Count": 7400
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 1,
+        "Count": 15800
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40001,
+    "PassLevel": 42,
+    "BasicReward": [
+      {
+        "Id": 3,
+        "Count": 2030
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 3,
+        "Count": 2150
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40001,
+    "PassLevel": 43,
+    "BasicReward": [
+      {
+        "Id": 1,
+        "Count": 7700
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 102102,
+        "Count": 4
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40001,
+    "PassLevel": 44,
+    "BasicReward": [
+      {
+        "Id": 3,
+        "Count": 2100
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 3,
+        "Count": 2200
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40001,
+    "PassLevel": 45,
+    "BasicReward": [
+      {
+        "Id": 2,
+        "Count": 120
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 2,
+        "Count": 300
+      },
+      {
+        "Id": 8,
+        "Count": 2
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40001,
+    "PassLevel": 46,
+    "BasicReward": [
+      {
+        "Id": 1,
+        "Count": 8100
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 1,
+        "Count": 17200
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40001,
+    "PassLevel": 47,
+    "BasicReward": [
+      {
+        "Id": 104101,
+        "Count": 4
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 3,
+        "Count": 2300
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40001,
+    "PassLevel": 48,
+    "BasicReward": [
+      {
+        "Id": 1,
+        "Count": 8400
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 102103,
+        "Count": 2
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40001,
+    "PassLevel": 49,
+    "BasicReward": [
+      {
+        "Id": 7,
+        "Count": 1
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 7,
+        "Count": 3
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40001,
+    "PassLevel": 50,
+    "BasicReward": [
+      {
+        "Id": 1110001,
+        "Count": 1
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 1110001,
+        "Count": 3
+      },
+      {
+        "Id": 12,
+        "Count": 500
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40001,
+    "PassLevel": 51,
+    "BasicReward": [
+      {
+        "Id": 3,
+        "Count": 750
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 3,
+        "Count": 1000
+      },
+      {
+        "Id": 1,
+        "Count": 5000
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40001,
+    "PassLevel": 52,
+    "BasicReward": [
+      {
+        "Id": 104101,
+        "Count": 1
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 2,
+        "Count": 100
+      },
+      {
+        "Id": 8,
+        "Count": 1
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40001,
+    "PassLevel": 53,
+    "BasicReward": [
+      {
+        "Id": 3,
+        "Count": 750
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 102103,
+        "Count": 1
+      },
+      {
+        "Id": 104006,
+        "Count": 1
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40001,
+    "PassLevel": 54,
+    "BasicReward": [
+      {
+        "Id": 104101,
+        "Count": 1
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 3,
+        "Count": 1000
+      },
+      {
+        "Id": 1,
+        "Count": 5000
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40001,
+    "PassLevel": 55,
+    "BasicReward": [
+      {
+        "Id": 3,
+        "Count": 750
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 2,
+        "Count": 100
+      },
+      {
+        "Id": 8,
+        "Count": 1
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40001,
+    "PassLevel": 56,
+    "BasicReward": [
+      {
+        "Id": 104101,
+        "Count": 1
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 102103,
+        "Count": 1
+      },
+      {
+        "Id": 104006,
+        "Count": 1
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40001,
+    "PassLevel": 57,
+    "BasicReward": [
+      {
+        "Id": 3,
+        "Count": 750
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 3,
+        "Count": 1000
+      },
+      {
+        "Id": 1,
+        "Count": 5000
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40001,
+    "PassLevel": 58,
+    "BasicReward": [
+      {
+        "Id": 104101,
+        "Count": 1
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 2,
+        "Count": 100
+      },
+      {
+        "Id": 8,
+        "Count": 1
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40001,
+    "PassLevel": 59,
+    "BasicReward": [
+      {
+        "Id": 3,
+        "Count": 750
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 102103,
+        "Count": 1
+      },
+      {
+        "Id": 104006,
+        "Count": 1
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40001,
+    "PassLevel": 60,
+    "BasicReward": [
+      {
+        "Id": 104101,
+        "Count": 1
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 1110001,
+        "Count": 1
+      },
+      {
+        "Id": 1,
+        "Count": 5000
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40001,
+    "PassLevel": 61,
+    "BasicReward": [
+      {
+        "Id": 3,
+        "Count": 750
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 1,
+        "Count": 4400
+      },
+      {
+        "Id": 8,
+        "Count": 1
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40001,
+    "PassLevel": 62,
+    "BasicReward": [
+      {
+        "Id": 104101,
+        "Count": 1
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 102103,
+        "Count": 1
+      },
+      {
+        "Id": 104006,
+        "Count": 1
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40001,
+    "PassLevel": 63,
+    "BasicReward": [
+      {
+        "Id": 3,
+        "Count": 750
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 3,
+        "Count": 1000
+      },
+      {
+        "Id": 1,
+        "Count": 5000
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40001,
+    "PassLevel": 64,
+    "BasicReward": [
+      {
+        "Id": 104101,
+        "Count": 1
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 2,
+        "Count": 100
+      },
+      {
+        "Id": 8,
+        "Count": 1
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40001,
+    "PassLevel": 65,
+    "BasicReward": [
+      {
+        "Id": 3,
+        "Count": 750
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 102103,
+        "Count": 1
+      },
+      {
+        "Id": 104006,
+        "Count": 1
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40001,
+    "PassLevel": 66,
+    "BasicReward": [
+      {
+        "Id": 104101,
+        "Count": 1
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 3,
+        "Count": 1000
+      },
+      {
+        "Id": 1,
+        "Count": 5000
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40001,
+    "PassLevel": 67,
+    "BasicReward": [
+      {
+        "Id": 3,
+        "Count": 750
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 8,
+        "Count": 1
+      },
+      {
+        "Id": 8,
+        "Count": 1
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40001,
+    "PassLevel": 68,
+    "BasicReward": [
+      {
+        "Id": 104101,
+        "Count": 1
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 102103,
+        "Count": 1
+      },
+      {
+        "Id": 104006,
+        "Count": 1
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40001,
+    "PassLevel": 69,
+    "BasicReward": [
+      {
+        "Id": 3,
+        "Count": 750
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 2,
+        "Count": 100
+      },
+      {
+        "Id": 8,
+        "Count": 1
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40001,
+    "PassLevel": 70,
+    "BasicReward": [
+      {
+        "Id": 104101,
+        "Count": 1
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 1110001,
+        "Count": 1
+      },
+      {
+        "Id": 104006,
+        "Count": 1
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40002,
+    "PassLevel": 1,
+    "BasicReward": [
+      {
+        "Id": 1,
+        "Count": 2000
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 1,
+        "Count": 8000
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40002,
+    "PassLevel": 2,
+    "BasicReward": [
+      {
+        "Id": 3,
+        "Count": 400
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 3,
+        "Count": 1000
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40002,
+    "PassLevel": 3,
+    "BasicReward": [
+      {
+        "Id": 1,
+        "Count": 2000
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 1,
+        "Count": 11000
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40002,
+    "PassLevel": 4,
+    "BasicReward": [
+      {
+        "Id": 3,
+        "Count": 400
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 3,
+        "Count": 1200
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40002,
+    "PassLevel": 5,
+    "BasicReward": [
+      {
+        "Id": 1110001,
+        "Count": 1
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 1110001,
+        "Count": 3
+      },
+      {
+        "Id": 12,
+        "Count": 540
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40002,
+    "PassLevel": 6,
+    "BasicReward": [
+      {
+        "Id": 1,
+        "Count": 3000
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 1,
+        "Count": 13000
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40002,
+    "PassLevel": 7,
+    "BasicReward": [
+      {
+        "Id": 104101,
+        "Count": 1
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 3,
+        "Count": 1500
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40002,
+    "PassLevel": 8,
+    "BasicReward": [
+      {
+        "Id": 1,
+        "Count": 3000
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 102101,
+        "Count": 3
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40002,
+    "PassLevel": 9,
+    "BasicReward": [
+      {
+        "Id": 7,
+        "Count": 1
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 3,
+        "Count": 1700
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40002,
+    "PassLevel": 10,
+    "BasicReward": [
+      {
+        "Id": 1110001,
+        "Count": 1
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 1110001,
+        "Count": 3
+      },
+      {
+        "Id": 8,
+        "Count": 1
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40002,
+    "PassLevel": 11,
+    "BasicReward": [
+      {
+        "Id": 1,
+        "Count": 3000
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 1,
+        "Count": 18000
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40002,
+    "PassLevel": 12,
+    "BasicReward": [
+      {
+        "Id": 3,
+        "Count": 600
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 3,
+        "Count": 2000
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40002,
+    "PassLevel": 13,
+    "BasicReward": [
+      {
+        "Id": 1,
+        "Count": 3000
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 102101,
+        "Count": 4
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40002,
+    "PassLevel": 14,
+    "BasicReward": [
+      {
+        "Id": 3,
+        "Count": 600
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 3,
+        "Count": 2200
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40002,
+    "PassLevel": 15,
+    "BasicReward": [
+      {
+        "Id": 102102,
+        "Count": 2
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 2,
+        "Count": 200
+      },
+      {
+        "Id": 12,
+        "Count": 570
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40002,
+    "PassLevel": 16,
+    "BasicReward": [
+      {
+        "Id": 1,
+        "Count": 4000
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 1,
+        "Count": 23000
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40002,
+    "PassLevel": 17,
+    "BasicReward": [
+      {
+        "Id": 104101,
+        "Count": 1
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 3,
+        "Count": 2500
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40002,
+    "PassLevel": 18,
+    "BasicReward": [
+      {
+        "Id": 1,
+        "Count": 4000
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 102101,
+        "Count": 5
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40002,
+    "PassLevel": 19,
+    "BasicReward": [
+      {
+        "Id": 7,
+        "Count": 1
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 3,
+        "Count": 2700
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40002,
+    "PassLevel": 20,
+    "BasicReward": [
+      {
+        "Id": 1110001,
+        "Count": 1
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 1110001,
+        "Count": 3
+      },
+      {
+        "Id": 8,
+        "Count": 1
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40002,
+    "PassLevel": 21,
+    "BasicReward": [
+      {
+        "Id": 1,
+        "Count": 4000
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 1,
+        "Count": 28000
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40002,
+    "PassLevel": 22,
+    "BasicReward": [
+      {
+        "Id": 3,
+        "Count": 800
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 3,
+        "Count": 3000
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40002,
+    "PassLevel": 23,
+    "BasicReward": [
+      {
+        "Id": 1,
+        "Count": 4000
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 102102,
+        "Count": 1
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40002,
+    "PassLevel": 24,
+    "BasicReward": [
+      {
+        "Id": 3,
+        "Count": 800
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 3,
+        "Count": 3200
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40002,
+    "PassLevel": 25,
+    "BasicReward": [
+      {
+        "Id": 102102,
+        "Count": 3
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 2,
+        "Count": 220
+      },
+      {
+        "Id": 12,
+        "Count": 600
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40002,
+    "PassLevel": 26,
+    "BasicReward": [
+      {
+        "Id": 1,
+        "Count": 5000
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 1,
+        "Count": 33000
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40002,
+    "PassLevel": 27,
+    "BasicReward": [
+      {
+        "Id": 104101,
+        "Count": 1
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 3,
+        "Count": 3500
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40002,
+    "PassLevel": 28,
+    "BasicReward": [
+      {
+        "Id": 1,
+        "Count": 5000
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 102102,
+        "Count": 1
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40002,
+    "PassLevel": 29,
+    "BasicReward": [
+      {
+        "Id": 7,
+        "Count": 1
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 7,
+        "Count": 1
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40002,
+    "PassLevel": 30,
+    "BasicReward": [
+      {
+        "Id": 1110001,
+        "Count": 1
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 1110001,
+        "Count": 3
+      },
+      {
+        "Id": 300085,
+        "Count": 1
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40002,
+    "PassLevel": 31,
+    "BasicReward": [
+      {
+        "Id": 1,
+        "Count": 5000
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 1,
+        "Count": 38000
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40002,
+    "PassLevel": 32,
+    "BasicReward": [
+      {
+        "Id": 3,
+        "Count": 1000
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 3,
+        "Count": 4000
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40002,
+    "PassLevel": 33,
+    "BasicReward": [
+      {
+        "Id": 1,
+        "Count": 5000
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 102102,
+        "Count": 2
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40002,
+    "PassLevel": 34,
+    "BasicReward": [
+      {
+        "Id": 3,
+        "Count": 1000
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 7,
+        "Count": 1
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40002,
+    "PassLevel": 35,
+    "BasicReward": [
+      {
+        "Id": 2,
+        "Count": 100
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 2,
+        "Count": 240
+      },
+      {
+        "Id": 8,
+        "Count": 1
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40002,
+    "PassLevel": 36,
+    "BasicReward": [
+      {
+        "Id": 1,
+        "Count": 6000
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 1,
+        "Count": 43000
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40002,
+    "PassLevel": 37,
+    "BasicReward": [
+      {
+        "Id": 104101,
+        "Count": 1
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 3,
+        "Count": 4500
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40002,
+    "PassLevel": 38,
+    "BasicReward": [
+      {
+        "Id": 1,
+        "Count": 6000
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 102102,
+        "Count": 2
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40002,
+    "PassLevel": 39,
+    "BasicReward": [
+      {
+        "Id": 7,
+        "Count": 1
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 7,
+        "Count": 1
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40002,
+    "PassLevel": 40,
+    "BasicReward": [
+      {
+        "Id": 1110001,
+        "Count": 1
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 1110001,
+        "Count": 3
+      },
+      {
+        "Id": 12,
+        "Count": 645
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40002,
+    "PassLevel": 41,
+    "BasicReward": [
+      {
+        "Id": 1,
+        "Count": 6000
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 1,
+        "Count": 48000
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40002,
+    "PassLevel": 42,
+    "BasicReward": [
+      {
+        "Id": 3,
+        "Count": 1200
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 3,
+        "Count": 5000
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40002,
+    "PassLevel": 43,
+    "BasicReward": [
+      {
+        "Id": 1,
+        "Count": 6000
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 102102,
+        "Count": 2
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40002,
+    "PassLevel": 44,
+    "BasicReward": [
+      {
+        "Id": 3,
+        "Count": 1200
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 3,
+        "Count": 5200
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40002,
+    "PassLevel": 45,
+    "BasicReward": [
+      {
+        "Id": 2,
+        "Count": 120
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 2,
+        "Count": 300
+      },
+      {
+        "Id": 8,
+        "Count": 1
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40002,
+    "PassLevel": 46,
+    "BasicReward": [
+      {
+        "Id": 1,
+        "Count": 7000
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 1,
+        "Count": 53000
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40002,
+    "PassLevel": 47,
+    "BasicReward": [
+      {
+        "Id": 104101,
+        "Count": 1
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 3,
+        "Count": 5500
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40002,
+    "PassLevel": 48,
+    "BasicReward": [
+      {
+        "Id": 1,
+        "Count": 7000
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 102103,
+        "Count": 1
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40002,
+    "PassLevel": 49,
+    "BasicReward": [
+      {
+        "Id": 7,
+        "Count": 1
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 7,
+        "Count": 2
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40002,
+    "PassLevel": 50,
+    "BasicReward": [
+      {
+        "Id": 1110001,
+        "Count": 1
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 1110001,
+        "Count": 3
+      },
+      {
+        "Id": 12,
+        "Count": 675
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40002,
+    "PassLevel": 51,
+    "BasicReward": [
+      {
+        "Id": 3,
+        "Count": 1600
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 3,
+        "Count": 2000
+      },
+      {
+        "Id": 1,
+        "Count": 10000
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40002,
+    "PassLevel": 52,
+    "BasicReward": [
+      {
+        "Id": 102102,
+        "Count": 1
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 2,
+        "Count": 100
+      },
+      {
+        "Id": 8,
+        "Count": 1
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40002,
+    "PassLevel": 53,
+    "BasicReward": [
+      {
+        "Id": 3,
+        "Count": 1600
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 102103,
+        "Count": 1
+      },
+      {
+        "Id": 12,
+        "Count": 200
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40002,
+    "PassLevel": 54,
+    "BasicReward": [
+      {
+        "Id": 104101,
+        "Count": 1
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 3,
+        "Count": 2000
+      },
+      {
+        "Id": 1,
+        "Count": 10000
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40002,
+    "PassLevel": 55,
+    "BasicReward": [
+      {
+        "Id": 3,
+        "Count": 1600
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 2,
+        "Count": 100
+      },
+      {
+        "Id": 8,
+        "Count": 1
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40002,
+    "PassLevel": 56,
+    "BasicReward": [
+      {
+        "Id": 102102,
+        "Count": 1
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 102103,
+        "Count": 1
+      },
+      {
+        "Id": 104006,
+        "Count": 1
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40002,
+    "PassLevel": 57,
+    "BasicReward": [
+      {
+        "Id": 3,
+        "Count": 1600
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 3,
+        "Count": 2000
+      },
+      {
+        "Id": 1,
+        "Count": 10000
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40002,
+    "PassLevel": 58,
+    "BasicReward": [
+      {
+        "Id": 104101,
+        "Count": 1
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 2,
+        "Count": 100
+      },
+      {
+        "Id": 8,
+        "Count": 1
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40002,
+    "PassLevel": 59,
+    "BasicReward": [
+      {
+        "Id": 3,
+        "Count": 1600
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 102103,
+        "Count": 1
+      },
+      {
+        "Id": 1,
+        "Count": 10000
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40002,
+    "PassLevel": 60,
+    "BasicReward": [
+      {
+        "Id": 102102,
+        "Count": 1
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 1110001,
+        "Count": 1
+      },
+      {
+        "Id": 12,
+        "Count": 200
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40002,
+    "PassLevel": 61,
+    "BasicReward": [
+      {
+        "Id": 3,
+        "Count": 1800
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 3,
+        "Count": 2000
+      },
+      {
+        "Id": 8,
+        "Count": 1
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40002,
+    "PassLevel": 62,
+    "BasicReward": [
+      {
+        "Id": 104101,
+        "Count": 1
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 102103,
+        "Count": 1
+      },
+      {
+        "Id": 104006,
+        "Count": 2
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40002,
+    "PassLevel": 63,
+    "BasicReward": [
+      {
+        "Id": 3,
+        "Count": 1800
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 3,
+        "Count": 2000
+      },
+      {
+        "Id": 1,
+        "Count": 10000
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40002,
+    "PassLevel": 64,
+    "BasicReward": [
+      {
+        "Id": 102102,
+        "Count": 1
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 2,
+        "Count": 100
+      },
+      {
+        "Id": 8,
+        "Count": 1
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40002,
+    "PassLevel": 65,
+    "BasicReward": [
+      {
+        "Id": 3,
+        "Count": 1600
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 102103,
+        "Count": 1
+      },
+      {
+        "Id": 12,
+        "Count": 200
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40002,
+    "PassLevel": 66,
+    "BasicReward": [
+      {
+        "Id": 104101,
+        "Count": 1
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 3,
+        "Count": 2000
+      },
+      {
+        "Id": 1,
+        "Count": 10000
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40002,
+    "PassLevel": 67,
+    "BasicReward": [
+      {
+        "Id": 3,
+        "Count": 1600
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 2,
+        "Count": 100
+      },
+      {
+        "Id": 8,
+        "Count": 1
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40002,
+    "PassLevel": 68,
+    "BasicReward": [
+      {
+        "Id": 102102,
+        "Count": 1
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 102103,
+        "Count": 1
+      },
+      {
+        "Id": 104006,
+        "Count": 1
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40002,
+    "PassLevel": 69,
+    "BasicReward": [
+      {
+        "Id": 3,
+        "Count": 1600
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 2,
+        "Count": 100
+      },
+      {
+        "Id": 8,
+        "Count": 1
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40002,
+    "PassLevel": 70,
+    "BasicReward": [
+      {
+        "Id": 104101,
+        "Count": 1
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 1110001,
+        "Count": 1
+      },
+      {
+        "Id": 12,
+        "Count": 200
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40003,
+    "PassLevel": 1,
+    "BasicReward": [
+      {
+        "Id": 1,
+        "Count": 2000
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 1,
+        "Count": 5000
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40003,
+    "PassLevel": 2,
+    "BasicReward": [
+      {
+        "Id": 3,
+        "Count": 400
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 104101,
+        "Count": 1
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40003,
+    "PassLevel": 3,
+    "BasicReward": [
+      {
+        "Id": 1,
+        "Count": 2000
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 1,
+        "Count": 11000
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40003,
+    "PassLevel": 4,
+    "BasicReward": [
+      {
+        "Id": 104101,
+        "Count": 1
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 3,
+        "Count": 1200
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40003,
+    "PassLevel": 5,
+    "BasicReward": [
+      {
+        "Id": 1110001,
+        "Count": 1
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 1110001,
+        "Count": 3
+      },
+      {
+        "Id": 12,
+        "Count": 540
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40003,
+    "PassLevel": 6,
+    "BasicReward": [
+      {
+        "Id": 1,
+        "Count": 3000
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 1,
+        "Count": 10000
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40003,
+    "PassLevel": 7,
+    "BasicReward": [
+      {
+        "Id": 104101,
+        "Count": 1
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 104101,
+        "Count": 1
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40003,
+    "PassLevel": 8,
+    "BasicReward": [
+      {
+        "Id": 1,
+        "Count": 3000
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 102101,
+        "Count": 3
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40003,
+    "PassLevel": 9,
+    "BasicReward": [
+      {
+        "Id": 7,
+        "Count": 1
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 3,
+        "Count": 1700
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40003,
+    "PassLevel": 10,
+    "BasicReward": [
+      {
+        "Id": 1110001,
+        "Count": 1
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 1110001,
+        "Count": 3
+      },
+      {
+        "Id": 8,
+        "Count": 1
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40003,
+    "PassLevel": 11,
+    "BasicReward": [
+      {
+        "Id": 1,
+        "Count": 3000
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 1,
+        "Count": 15000
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40003,
+    "PassLevel": 12,
+    "BasicReward": [
+      {
+        "Id": 3,
+        "Count": 600
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 3,
+        "Count": 2000
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40003,
+    "PassLevel": 13,
+    "BasicReward": [
+      {
+        "Id": 1,
+        "Count": 3000
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 102101,
+        "Count": 4
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40003,
+    "PassLevel": 14,
+    "BasicReward": [
+      {
+        "Id": 104101,
+        "Count": 1
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 3,
+        "Count": 2200
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40003,
+    "PassLevel": 15,
+    "BasicReward": [
+      {
+        "Id": 102102,
+        "Count": 2
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 2,
+        "Count": 200
+      },
+      {
+        "Id": 12,
+        "Count": 570
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40003,
+    "PassLevel": 16,
+    "BasicReward": [
+      {
+        "Id": 1,
+        "Count": 4000
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 104101,
+        "Count": 2
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40003,
+    "PassLevel": 17,
+    "BasicReward": [
+      {
+        "Id": 104101,
+        "Count": 1
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 3,
+        "Count": 2500
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40003,
+    "PassLevel": 18,
+    "BasicReward": [
+      {
+        "Id": 1,
+        "Count": 4000
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 102101,
+        "Count": 5
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40003,
+    "PassLevel": 19,
+    "BasicReward": [
+      {
+        "Id": 7,
+        "Count": 1
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 3,
+        "Count": 2700
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40003,
+    "PassLevel": 20,
+    "BasicReward": [
+      {
+        "Id": 1110001,
+        "Count": 1
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 1110001,
+        "Count": 3
+      },
+      {
+        "Id": 8,
+        "Count": 1
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40003,
+    "PassLevel": 21,
+    "BasicReward": [
+      {
+        "Id": 1,
+        "Count": 4000
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 2,
+        "Count": 50
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40003,
+    "PassLevel": 22,
+    "BasicReward": [
+      {
+        "Id": 102102,
+        "Count": 1
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 3,
+        "Count": 3000
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40003,
+    "PassLevel": 23,
+    "BasicReward": [
+      {
+        "Id": 1,
+        "Count": 4000
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 102102,
+        "Count": 1
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40003,
+    "PassLevel": 24,
+    "BasicReward": [
+      {
+        "Id": 104101,
+        "Count": 1
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 3,
+        "Count": 3200
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40003,
+    "PassLevel": 25,
+    "BasicReward": [
+      {
+        "Id": 102102,
+        "Count": 3
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 2,
+        "Count": 220
+      },
+      {
+        "Id": 102102,
+        "Count": 10
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40003,
+    "PassLevel": 26,
+    "BasicReward": [
+      {
+        "Id": 1,
+        "Count": 5000
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 104101,
+        "Count": 3
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40003,
+    "PassLevel": 27,
+    "BasicReward": [
+      {
+        "Id": 104101,
+        "Count": 1
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 3,
+        "Count": 3500
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40003,
+    "PassLevel": 28,
+    "BasicReward": [
+      {
+        "Id": 1,
+        "Count": 5000
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 102102,
+        "Count": 1
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40003,
+    "PassLevel": 29,
+    "BasicReward": [
+      {
+        "Id": 7,
+        "Count": 1
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 7,
+        "Count": 1
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40003,
+    "PassLevel": 30,
+    "BasicReward": [
+      {
+        "Id": 1110001,
+        "Count": 1
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 1110001,
+        "Count": 3
+      },
+      {
+        "Id": 20002503,
+        "Count": 1
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40003,
+    "PassLevel": 31,
+    "BasicReward": [
+      {
+        "Id": 1,
+        "Count": 5000
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 2,
+        "Count": 70
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40003,
+    "PassLevel": 32,
+    "BasicReward": [
+      {
+        "Id": 102102,
+        "Count": 1
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 3,
+        "Count": 4000
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40003,
+    "PassLevel": 33,
+    "BasicReward": [
+      {
+        "Id": 1,
+        "Count": 5000
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 102102,
+        "Count": 2
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40003,
+    "PassLevel": 34,
+    "BasicReward": [
+      {
+        "Id": 104101,
+        "Count": 1
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 7,
+        "Count": 1
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40003,
+    "PassLevel": 35,
+    "BasicReward": [
+      {
+        "Id": 2,
+        "Count": 100
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 2,
+        "Count": 240
+      },
+      {
+        "Id": 8,
+        "Count": 1
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40003,
+    "PassLevel": 36,
+    "BasicReward": [
+      {
+        "Id": 1,
+        "Count": 6000
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 104101,
+        "Count": 4
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40003,
+    "PassLevel": 37,
+    "BasicReward": [
+      {
+        "Id": 104101,
+        "Count": 1
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 3,
+        "Count": 4500
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40003,
+    "PassLevel": 38,
+    "BasicReward": [
+      {
+        "Id": 1,
+        "Count": 6000
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 102102,
+        "Count": 2
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40003,
+    "PassLevel": 39,
+    "BasicReward": [
+      {
+        "Id": 7,
+        "Count": 1
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 102102,
+        "Count": 2
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40003,
+    "PassLevel": 40,
+    "BasicReward": [
+      {
+        "Id": 1110001,
+        "Count": 1
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 1110001,
+        "Count": 3
+      },
+      {
+        "Id": 102102,
+        "Count": 10
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40003,
+    "PassLevel": 41,
+    "BasicReward": [
+      {
+        "Id": 1,
+        "Count": 6000
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 2,
+        "Count": 90
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40003,
+    "PassLevel": 42,
+    "BasicReward": [
+      {
+        "Id": 102102,
+        "Count": 1
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 3,
+        "Count": 5000
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40003,
+    "PassLevel": 43,
+    "BasicReward": [
+      {
+        "Id": 1,
+        "Count": 6000
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 102102,
+        "Count": 2
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40003,
+    "PassLevel": 44,
+    "BasicReward": [
+      {
+        "Id": 104101,
+        "Count": 1
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 3,
+        "Count": 5200
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40003,
+    "PassLevel": 45,
+    "BasicReward": [
+      {
+        "Id": 2,
+        "Count": 120
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 2,
+        "Count": 300
+      },
+      {
+        "Id": 8,
+        "Count": 1
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40003,
+    "PassLevel": 46,
+    "BasicReward": [
+      {
+        "Id": 1,
+        "Count": 7000
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 104101,
+        "Count": 5
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40003,
+    "PassLevel": 47,
+    "BasicReward": [
+      {
+        "Id": 104101,
+        "Count": 1
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 3,
+        "Count": 5500
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40003,
+    "PassLevel": 48,
+    "BasicReward": [
+      {
+        "Id": 1,
+        "Count": 7000
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 102103,
+        "Count": 1
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40003,
+    "PassLevel": 49,
+    "BasicReward": [
+      {
+        "Id": 7,
+        "Count": 1
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 102102,
+        "Count": 2
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40003,
+    "PassLevel": 50,
+    "BasicReward": [
+      {
+        "Id": 1110001,
+        "Count": 1
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 1110001,
+        "Count": 3
+      },
+      {
+        "Id": 12,
+        "Count": 675
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40003,
+    "PassLevel": 51,
+    "BasicReward": [
+      {
+        "Id": 7,
+        "Count": 1
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 104101,
+        "Count": 3
+      },
+      {
+        "Id": 1,
+        "Count": 10000
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40003,
+    "PassLevel": 52,
+    "BasicReward": [
+      {
+        "Id": 102102,
+        "Count": 1
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 2,
+        "Count": 120
+      },
+      {
+        "Id": 8,
+        "Count": 1
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40003,
+    "PassLevel": 53,
+    "BasicReward": [
+      {
+        "Id": 104101,
+        "Count": 1
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 102103,
+        "Count": 1
+      },
+      {
+        "Id": 12,
+        "Count": 200
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40003,
+    "PassLevel": 54,
+    "BasicReward": [
+      {
+        "Id": 104101,
+        "Count": 1
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 104101,
+        "Count": 6
+      },
+      {
+        "Id": 1,
+        "Count": 10000
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40003,
+    "PassLevel": 55,
+    "BasicReward": [
+      {
+        "Id": 1,
+        "Count": 8000
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 102102,
+        "Count": 11
+      },
+      {
+        "Id": 8,
+        "Count": 1
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40003,
+    "PassLevel": 56,
+    "BasicReward": [
+      {
+        "Id": 102102,
+        "Count": 1
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 102103,
+        "Count": 1
+      },
+      {
+        "Id": 104006,
+        "Count": 1
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40003,
+    "PassLevel": 57,
+    "BasicReward": [
+      {
+        "Id": 104101,
+        "Count": 1
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 104101,
+        "Count": 6
+      },
+      {
+        "Id": 1,
+        "Count": 10000
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40003,
+    "PassLevel": 58,
+    "BasicReward": [
+      {
+        "Id": 104101,
+        "Count": 1
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 1,
+        "Count": 66000
+      },
+      {
+        "Id": 8,
+        "Count": 1
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40003,
+    "PassLevel": 59,
+    "BasicReward": [
+      {
+        "Id": 7,
+        "Count": 1
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 102103,
+        "Count": 1
+      },
+      {
+        "Id": 1,
+        "Count": 10000
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40003,
+    "PassLevel": 60,
+    "BasicReward": [
+      {
+        "Id": 102102,
+        "Count": 1
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 1110001,
+        "Count": 3
+      },
+      {
+        "Id": 12,
+        "Count": 200
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40003,
+    "PassLevel": 61,
+    "BasicReward": [
+      {
+        "Id": 104101,
+        "Count": 1
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 104101,
+        "Count": 4
+      },
+      {
+        "Id": 8,
+        "Count": 1
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40003,
+    "PassLevel": 62,
+    "BasicReward": [
+      {
+        "Id": 104101,
+        "Count": 1
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 102103,
+        "Count": 1
+      },
+      {
+        "Id": 104006,
+        "Count": 2
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40003,
+    "PassLevel": 63,
+    "BasicReward": [
+      {
+        "Id": 1,
+        "Count": 9000
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 104101,
+        "Count": 7
+      },
+      {
+        "Id": 1,
+        "Count": 10000
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40003,
+    "PassLevel": 64,
+    "BasicReward": [
+      {
+        "Id": 102102,
+        "Count": 1
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 102102,
+        "Count": 3
+      },
+      {
+        "Id": 8,
+        "Count": 1
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40003,
+    "PassLevel": 65,
+    "BasicReward": [
+      {
+        "Id": 104101,
+        "Count": 1
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 102103,
+        "Count": 6
+      },
+      {
+        "Id": 12,
+        "Count": 200
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40003,
+    "PassLevel": 66,
+    "BasicReward": [
+      {
+        "Id": 104101,
+        "Count": 1
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 104101,
+        "Count": 5
+      },
+      {
+        "Id": 1,
+        "Count": 10000
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40003,
+    "PassLevel": 67,
+    "BasicReward": [
+      {
+        "Id": 2,
+        "Count": 60
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 2,
+        "Count": 150
+      },
+      {
+        "Id": 8,
+        "Count": 1
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40003,
+    "PassLevel": 68,
+    "BasicReward": [
+      {
+        "Id": 102102,
+        "Count": 1
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 102103,
+        "Count": 1
+      },
+      {
+        "Id": 104006,
+        "Count": 1
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40003,
+    "PassLevel": 69,
+    "BasicReward": [
+      {
+        "Id": 104101,
+        "Count": 1
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 2,
+        "Count": 155
+      },
+      {
+        "Id": 8,
+        "Count": 1
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  },
+  {
+    "ID": 40003,
+    "PassLevel": 70,
+    "BasicReward": [
+      {
+        "Id": 104101,
+        "Count": 1
+      }
+    ],
+    "AdvancedReward": [
+      {
+        "Id": 12,
+        "Count": 245
+      },
+      {
+        "Id": 102102,
+        "Count": 12
+      }
+    ],
+    "BasicRewardBg": "",
+    "AdvancedRewardBg": ""
+  }
+]

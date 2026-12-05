@@ -1,0 +1,497 @@
+[
+  {
+    "Id": 101,
+    "MapID": 1,
+    "MaxTeamsCount": 1,
+    "Unlocks": "ActorLevel(18)",
+    "BuffID": [
+      201,
+      201,
+      201
+    ],
+    "FirstRewardID": [],
+    "NormalRewardID": [
+      8010101
+    ],
+    "RewardID": [
+      8010102
+    ],
+    "DispatchTime": 21600,
+    "DynamicAccelerationCost": true,
+    "DispatchTimeAcceleratePrice": [
+      2,
+      150
+    ],
+    "TeamRestriction1": "TeamFactionCount(1,2,99)",
+    "TeamRestriction2": "TeamFactionCount(1,4,99)",
+    "TeamRestriction3": "TeamFactionCount(1,6,99)",
+    "Task": "DispatchName_101",
+    "RestrictionDesc": [
+      "Restriction_1_1",
+      "Restriction_1_2",
+      "Restriction_1_3"
+    ]
+  },
+  {
+    "Id": 102,
+    "MapID": 1,
+    "MaxTeamsCount": 1,
+    "Unlocks": "ActorLevel(28)",
+    "BuffID": [
+      201,
+      201,
+      201
+    ],
+    "FirstRewardID": [],
+    "NormalRewardID": [
+      8010201
+    ],
+    "RewardID": [
+      8010202
+    ],
+    "DispatchTime": 28800,
+    "DynamicAccelerationCost": true,
+    "DispatchTimeAcceleratePrice": [
+      2,
+      200
+    ],
+    "TeamRestriction1": "TeamFactionCount(1,2,99)",
+    "TeamRestriction2": "TeamFactionCount(1,4,99)",
+    "TeamRestriction3": "TeamFactionCount(1,6,99)",
+    "Task": "DispatchName_102",
+    "RestrictionDesc": [
+      "Restriction_1_1",
+      "Restriction_1_2",
+      "Restriction_1_3"
+    ]
+  },
+  {
+    "Id": 103,
+    "MapID": 1,
+    "MaxTeamsCount": 1,
+    "Unlocks": "ActorLevel(38)",
+    "BuffID": [
+      201,
+      201,
+      201
+    ],
+    "FirstRewardID": [],
+    "NormalRewardID": [
+      8010301
+    ],
+    "RewardID": [
+      8010302,
+      8010303
+    ],
+    "DispatchTime": 36000,
+    "DynamicAccelerationCost": true,
+    "DispatchTimeAcceleratePrice": [
+      2,
+      250
+    ],
+    "TeamRestriction1": "TeamFactionCount(1,2,99)",
+    "TeamRestriction2": "TeamFactionCount(1,4,99)",
+    "TeamRestriction3": "TeamFactionCount(1,6,99)",
+    "Task": "DispatchName_103",
+    "RestrictionDesc": [
+      "Restriction_1_1",
+      "Restriction_1_2",
+      "Restriction_1_3"
+    ]
+  },
+  {
+    "Id": 201,
+    "MapID": 2,
+    "MaxTeamsCount": 1,
+    "Unlocks": "ActorLevel(18)",
+    "BuffID": [
+      201,
+      201,
+      201
+    ],
+    "FirstRewardID": [],
+    "NormalRewardID": [
+      8020101
+    ],
+    "RewardID": [
+      8020102
+    ],
+    "DispatchTime": 21600,
+    "DynamicAccelerationCost": true,
+    "DispatchTimeAcceleratePrice": [
+      2,
+      150
+    ],
+    "TeamRestriction1": "TeamFactionCount(2,2,99)",
+    "TeamRestriction2": "TeamFactionCount(2,4,99)",
+    "TeamRestriction3": "TeamFactionCount(2,6,99)",
+    "Task": "DispatchName_201",
+    "RestrictionDesc": [
+      "Restriction_2_1",
+      "Restriction_2_2",
+      "Restriction_2_3"
+    ]
+  },
+  {
+    "Id": 202,
+    "MapID": 2,
+    "MaxTeamsCount": 1,
+    "Unlocks": "ActorLevel(28)",
+    "BuffID": [
+      201,
+      201,
+      201
+    ],
+    "FirstRewardID": [],
+    "NormalRewardID": [
+      8020201
+    ],
+    "RewardID": [
+      8020202
+    ],
+    "DispatchTime": 28800,
+    "DynamicAccelerationCost": true,
+    "DispatchTimeAcceleratePrice": [
+      2,
+      200
+    ],
+    "TeamRestriction1": "TeamFactionCount(2,2,99)",
+    "TeamRestriction2": "TeamFactionCount(2,4,99)",
+    "TeamRestriction3": "TeamFactionCount(2,6,99)",
+    "Task": "DispatchName_202",
+    "RestrictionDesc": [
+      "Restriction_2_1",
+      "Restriction_2_2",
+      "Restriction_2_3"
+    ]
+  },
+  {
+    "Id": 203,
+    "MapID": 2,
+    "MaxTeamsCount": 1,
+    "Unlocks": "ActorLevel(38)",
+    "BuffID": [
+      201,
+      201,
+      201
+    ],
+    "FirstRewardID": [],
+    "NormalRewardID": [
+      8020301
+    ],
+    "RewardID": [
+      8020302,
+      8020303
+    ],
+    "DispatchTime": 36000,
+    "DynamicAccelerationCost": true,
+    "DispatchTimeAcceleratePrice": [
+      2,
+      250
+    ],
+    "TeamRestriction1": "TeamFactionCount(2,2,99)",
+    "TeamRestriction2": "TeamFactionCount(2,4,99)",
+    "TeamRestriction3": "TeamFactionCount(2,6,99)",
+    "Task": "DispatchName_203",
+    "RestrictionDesc": [
+      "Restriction_2_1",
+      "Restriction_2_2",
+      "Restriction_2_3"
+    ]
+  },
+  {
+    "Id": 401,
+    "MapID": 4,
+    "MaxTeamsCount": 1,
+    "Unlocks": "ActorLevel(18)",
+    "BuffID": [
+      201,
+      201,
+      201
+    ],
+    "FirstRewardID": [],
+    "NormalRewardID": [
+      8040101
+    ],
+    "RewardID": [
+      8040102
+    ],
+    "DispatchTime": 21600,
+    "DynamicAccelerationCost": true,
+    "DispatchTimeAcceleratePrice": [
+      2,
+      150
+    ],
+    "TeamRestriction1": "TeamFactionCount(4,2,99)",
+    "TeamRestriction2": "TeamFactionCount(4,4,99)",
+    "TeamRestriction3": "TeamFactionCount(4,6,99)",
+    "Task": "DispatchName_401",
+    "RestrictionDesc": [
+      "Restriction_4_1",
+      "Restriction_4_2",
+      "Restriction_4_3"
+    ]
+  },
+  {
+    "Id": 402,
+    "MapID": 4,
+    "MaxTeamsCount": 1,
+    "Unlocks": "ActorLevel(28)",
+    "BuffID": [
+      201,
+      201,
+      201
+    ],
+    "FirstRewardID": [],
+    "NormalRewardID": [
+      8040201
+    ],
+    "RewardID": [
+      8040202
+    ],
+    "DispatchTime": 28800,
+    "DynamicAccelerationCost": true,
+    "DispatchTimeAcceleratePrice": [
+      2,
+      200
+    ],
+    "TeamRestriction1": "TeamFactionCount(4,2,99)",
+    "TeamRestriction2": "TeamFactionCount(4,4,99)",
+    "TeamRestriction3": "TeamFactionCount(4,6,99)",
+    "Task": "DispatchName_402",
+    "RestrictionDesc": [
+      "Restriction_4_1",
+      "Restriction_4_2",
+      "Restriction_4_3"
+    ]
+  },
+  {
+    "Id": 403,
+    "MapID": 4,
+    "MaxTeamsCount": 1,
+    "Unlocks": "ActorLevel(38)",
+    "BuffID": [
+      201,
+      201,
+      201
+    ],
+    "FirstRewardID": [],
+    "NormalRewardID": [
+      8040301
+    ],
+    "RewardID": [
+      8040302,
+      8040303
+    ],
+    "DispatchTime": 36000,
+    "DynamicAccelerationCost": true,
+    "DispatchTimeAcceleratePrice": [
+      2,
+      250
+    ],
+    "TeamRestriction1": "TeamFactionCount(4,2,99)",
+    "TeamRestriction2": "TeamFactionCount(4,4,99)",
+    "TeamRestriction3": "TeamFactionCount(4,6,99)",
+    "Task": "DispatchName_403",
+    "RestrictionDesc": [
+      "Restriction_4_1",
+      "Restriction_4_2",
+      "Restriction_4_3"
+    ]
+  },
+  {
+    "Id": 501,
+    "MapID": 5,
+    "MaxTeamsCount": 1,
+    "Unlocks": "ActorLevel(18)",
+    "BuffID": [
+      201,
+      201,
+      201
+    ],
+    "FirstRewardID": [],
+    "NormalRewardID": [
+      8050101
+    ],
+    "RewardID": [
+      8050102
+    ],
+    "DispatchTime": 21600,
+    "DynamicAccelerationCost": true,
+    "DispatchTimeAcceleratePrice": [
+      2,
+      150
+    ],
+    "TeamRestriction1": "TeamFactionCount(5,2,99)",
+    "TeamRestriction2": "TeamFactionCount(5,4,99)",
+    "TeamRestriction3": "TeamFactionCount(5,6,99)",
+    "Task": "DispatchName_501",
+    "RestrictionDesc": [
+      "Restriction_5_1",
+      "Restriction_5_2",
+      "Restriction_5_3"
+    ]
+  },
+  {
+    "Id": 502,
+    "MapID": 5,
+    "MaxTeamsCount": 1,
+    "Unlocks": "ActorLevel(28)",
+    "BuffID": [
+      201,
+      201,
+      201
+    ],
+    "FirstRewardID": [],
+    "NormalRewardID": [
+      8050201
+    ],
+    "RewardID": [
+      8050202
+    ],
+    "DispatchTime": 28800,
+    "DynamicAccelerationCost": true,
+    "DispatchTimeAcceleratePrice": [
+      2,
+      200
+    ],
+    "TeamRestriction1": "TeamFactionCount(5,2,99)",
+    "TeamRestriction2": "TeamFactionCount(5,4,99)",
+    "TeamRestriction3": "TeamFactionCount(5,6,99)",
+    "Task": "DispatchName_502",
+    "RestrictionDesc": [
+      "Restriction_5_1",
+      "Restriction_5_2",
+      "Restriction_5_3"
+    ]
+  },
+  {
+    "Id": 503,
+    "MapID": 5,
+    "MaxTeamsCount": 1,
+    "Unlocks": "ActorLevel(38)",
+    "BuffID": [
+      201,
+      201,
+      201
+    ],
+    "FirstRewardID": [],
+    "NormalRewardID": [
+      8050301
+    ],
+    "RewardID": [
+      8050302,
+      8050303
+    ],
+    "DispatchTime": 36000,
+    "DynamicAccelerationCost": true,
+    "DispatchTimeAcceleratePrice": [
+      2,
+      250
+    ],
+    "TeamRestriction1": "TeamFactionCount(5,2,99)",
+    "TeamRestriction2": "TeamFactionCount(5,4,99)",
+    "TeamRestriction3": "TeamFactionCount(5,6,99)",
+    "Task": "DispatchName_503",
+    "RestrictionDesc": [
+      "Restriction_5_1",
+      "Restriction_5_2",
+      "Restriction_5_3"
+    ]
+  },
+  {
+    "Id": 601,
+    "MapID": 6,
+    "MaxTeamsCount": 1,
+    "Unlocks": "ActorLevel(18)",
+    "BuffID": [
+      201,
+      201,
+      201
+    ],
+    "FirstRewardID": [],
+    "NormalRewardID": [
+      8060101
+    ],
+    "RewardID": [],
+    "DispatchTime": 21600,
+    "DynamicAccelerationCost": true,
+    "DispatchTimeAcceleratePrice": [
+      2,
+      150
+    ],
+    "TeamRestriction1": "TeamFactionCount(6,2,99)",
+    "TeamRestriction2": "TeamFactionCount(6,4,99)",
+    "TeamRestriction3": "TeamFactionCount(6,6,99)",
+    "Task": "DispatchName_601",
+    "RestrictionDesc": [
+      "Restriction_6_1",
+      "Restriction_6_2",
+      "Restriction_6_3"
+    ]
+  },
+  {
+    "Id": 602,
+    "MapID": 6,
+    "MaxTeamsCount": 1,
+    "Unlocks": "ActorLevel(28)",
+    "BuffID": [
+      201,
+      201,
+      201
+    ],
+    "FirstRewardID": [],
+    "NormalRewardID": [
+      8060201
+    ],
+    "RewardID": [],
+    "DispatchTime": 28800,
+    "DynamicAccelerationCost": true,
+    "DispatchTimeAcceleratePrice": [
+      2,
+      200
+    ],
+    "TeamRestriction1": "TeamFactionCount(6,2,99)",
+    "TeamRestriction2": "TeamFactionCount(6,4,99)",
+    "TeamRestriction3": "TeamFactionCount(6,6,99)",
+    "Task": "DispatchName_602",
+    "RestrictionDesc": [
+      "Restriction_6_1",
+      "Restriction_6_2",
+      "Restriction_6_3"
+    ]
+  },
+  {
+    "Id": 603,
+    "MapID": 6,
+    "MaxTeamsCount": 1,
+    "Unlocks": "ActorLevel(38)",
+    "BuffID": [
+      201,
+      201,
+      201
+    ],
+    "FirstRewardID": [],
+    "NormalRewardID": [
+      8060301
+    ],
+    "RewardID": [
+      8060303
+    ],
+    "DispatchTime": 36000,
+    "DynamicAccelerationCost": true,
+    "DispatchTimeAcceleratePrice": [
+      2,
+      250
+    ],
+    "TeamRestriction1": "TeamFactionCount(6,2,99)",
+    "TeamRestriction2": "TeamFactionCount(6,4,99)",
+    "TeamRestriction3": "TeamFactionCount(6,6,99)",
+    "Task": "DispatchName_603",
+    "RestrictionDesc": [
+      "Restriction_6_1",
+      "Restriction_6_2",
+      "Restriction_6_3"
+    ]
+  }
+]

@@ -1,0 +1,11295 @@
+[
+  {
+    "RoleID": 100001,
+    "NameID": "A00001",
+    "NameRead": "埃琳娜",
+    "StartStar": 5,
+    "ExchangePiece": 101001,
+    "ExchangeCount": 1,
+    "WeaponId": 1,
+    "MoveShootType": 0,
+    "Job": 0,
+    "ProvideJob": [
+      3,
+      1,
+      5,
+      5,
+      6
+    ],
+    "Army": 1,
+    "FacDetail": 1,
+    "BirthDay": 957974400,
+    "EmojiEyeBowsType": "2",
+    "EmojiEyesColor": "#ddb782",
+    "EmojiEyeBowsColor": "#BFBFBF",
+    "DefaultEmojiImgId": 6,
+    "DefaultDisplayEmojiId": 100001,
+    "CharacterTraitDesc": [
+      "CharacterTraitDesc_1",
+      "CharacterTraitDesc_5"
+    ],
+    "RoleTestLevelID": 0,
+    "RoleTestDescID": "",
+    "RoleTestActivityDescID": "",
+    "CrossTag": 1,
+    "LevelUpTemplate": 1,
+    "CounterattackType": [
+      0,
+      2
+    ],
+    "AIType": 1,
+    "AttributeGroup": [
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        280
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        5,
+        0.35
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        7,
+        2.4
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        3.6
+      ],
+      [
+        64,
+        1.3
+      ],
+      [
+        70,
+        0
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        8,
+        3.12
+      ],
+      [
+        9,
+        1200
+      ],
+      [
+        10,
+        100
+      ],
+      [
+        56,
+        1.61
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        15,
+        0
+      ],
+      [
+        14,
+        4
+      ],
+      [
+        42,
+        4
+      ],
+      [
+        43,
+        5
+      ]
+    ],
+    "AttributeGrowthFactor": [
+      [
+        2,
+        0.84
+      ],
+      [
+        3,
+        1.56
+      ],
+      [
+        1,
+        1.05
+      ],
+      [
+        17,
+        3.445
+      ]
+    ],
+    "ShootDistanceScale": [
+      0.9,
+      0.86,
+      0.84,
+      0.78
+    ],
+    "InvestigateStrength": "1:200,2:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 299,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05
+  },
+  {
+    "RoleID": 100002,
+    "NameID": "A00002",
+    "NameRead": "卡琳",
+    "StartStar": 4,
+    "ExchangePiece": 101002,
+    "ExchangeCount": 1,
+    "WeaponId": 3,
+    "MoveShootType": 0,
+    "Job": 1,
+    "ProvideJob": [],
+    "Army": 1,
+    "FacDetail": 1,
+    "BirthDay": 950889600,
+    "EmojiEyeBowsType": "1",
+    "EmojiEyesColor": "#d86b64",
+    "EmojiEyeBowsColor": "",
+    "DefaultEmojiImgId": 1,
+    "DefaultDisplayEmojiId": 100002,
+    "CharacterTraitDesc": [
+      "CharacterTraitDesc_2",
+      "CharacterTraitDesc_3"
+    ],
+    "RoleTestLevelID": 0,
+    "RoleTestDescID": "",
+    "RoleTestActivityDescID": "",
+    "CrossTag": 1,
+    "LevelUpTemplate": 1,
+    "CounterattackType": [
+      2
+    ],
+    "AIType": 1,
+    "AttributeGroup": [
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        250
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        5,
+        0.32
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        7,
+        2.6
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        3.6
+      ],
+      [
+        64,
+        1.3
+      ],
+      [
+        70,
+        0
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        8,
+        3.38
+      ],
+      [
+        9,
+        1000
+      ],
+      [
+        10,
+        100
+      ],
+      [
+        56,
+        1.58
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        15,
+        0
+      ],
+      [
+        14,
+        1
+      ],
+      [
+        42,
+        3
+      ],
+      [
+        43,
+        4
+      ]
+    ],
+    "AttributeGrowthFactor": [
+      [
+        2,
+        0.7
+      ],
+      [
+        3,
+        1.7
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        17,
+        6.969
+      ]
+    ],
+    "ShootDistanceScale": [
+      0.96,
+      0.94,
+      0.92
+    ],
+    "InvestigateStrength": "1:200,2:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 299,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05
+  },
+  {
+    "RoleID": 100003,
+    "NameID": "A00003",
+    "NameRead": "克劳迪娅",
+    "StartStar": 4,
+    "ExchangePiece": 101003,
+    "ExchangeCount": 1,
+    "WeaponId": 4,
+    "MoveShootType": 0,
+    "Job": 2,
+    "ProvideJob": [],
+    "Army": 1,
+    "FacDetail": 1,
+    "BirthDay": 948038400,
+    "EmojiEyeBowsType": "1",
+    "EmojiEyesColor": "#ca9449",
+    "EmojiEyeBowsColor": "",
+    "DefaultEmojiImgId": 1,
+    "DefaultDisplayEmojiId": 100003,
+    "CharacterTraitDesc": [
+      "CharacterTraitDesc_12",
+      "CharacterTraitDesc_4"
+    ],
+    "RoleTestLevelID": 0,
+    "RoleTestDescID": "",
+    "RoleTestActivityDescID": "",
+    "CrossTag": 1,
+    "LevelUpTemplate": 1,
+    "CounterattackType": [
+      4
+    ],
+    "AIType": 1,
+    "AttributeGroup": [
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        250
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        5,
+        0.32
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        7,
+        2.2
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        3.6
+      ],
+      [
+        64,
+        1.3
+      ],
+      [
+        70,
+        0
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        8,
+        2.86
+      ],
+      [
+        9,
+        1000
+      ],
+      [
+        10,
+        100
+      ],
+      [
+        56,
+        1.64
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        15,
+        0
+      ],
+      [
+        14,
+        1
+      ],
+      [
+        42,
+        5
+      ],
+      [
+        43,
+        6
+      ]
+    ],
+    "AttributeGrowthFactor": [
+      [
+        2,
+        0.5
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        17,
+        12.639
+      ]
+    ],
+    "ShootDistanceScale": [
+      0.94,
+      0.92,
+      0.9,
+      0.86,
+      0.84,
+      0.82
+    ],
+    "InvestigateStrength": "1:200,2:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 299,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05
+  },
+  {
+    "RoleID": 100004,
+    "NameID": "A00004",
+    "NameRead": "莉莎",
+    "StartStar": 4,
+    "ExchangePiece": 101004,
+    "ExchangeCount": 1,
+    "WeaponId": 5,
+    "MoveShootType": 1,
+    "Job": 3,
+    "ProvideJob": [],
+    "Army": 1,
+    "FacDetail": 1,
+    "BirthDay": 978019200,
+    "EmojiEyeBowsType": "1",
+    "EmojiEyesColor": "#d8c67c",
+    "EmojiEyeBowsColor": "",
+    "DefaultEmojiImgId": 1,
+    "DefaultDisplayEmojiId": 100004,
+    "CharacterTraitDesc": [
+      "CharacterTraitDesc_6",
+      "CharacterTraitDesc_22"
+    ],
+    "RoleTestLevelID": 0,
+    "RoleTestDescID": "",
+    "RoleTestActivityDescID": "",
+    "CrossTag": 1,
+    "LevelUpTemplate": 1,
+    "CounterattackType": [],
+    "AIType": 1,
+    "AttributeGroup": [
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        250
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        5,
+        0.32
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        7,
+        2.7
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        3.6
+      ],
+      [
+        64,
+        1.3
+      ],
+      [
+        70,
+        0
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        8,
+        3.51
+      ],
+      [
+        9,
+        1000
+      ],
+      [
+        10,
+        100
+      ],
+      [
+        56,
+        1.52
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        15,
+        1
+      ],
+      [
+        14,
+        8
+      ],
+      [
+        42,
+        6
+      ],
+      [
+        43,
+        7
+      ]
+    ],
+    "AttributeGrowthFactor": [
+      [
+        2,
+        0.6
+      ],
+      [
+        3,
+        1.8
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        17,
+        1
+      ]
+    ],
+    "ShootDistanceScale": [
+      0.85,
+      0.74,
+      0.68
+    ],
+    "InvestigateStrength": "1:300,2:300",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 299,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05
+  },
+  {
+    "RoleID": 100005,
+    "NameID": "A00005",
+    "NameRead": "米娅",
+    "StartStar": 4,
+    "ExchangePiece": 101005,
+    "ExchangeCount": 1,
+    "WeaponId": 6,
+    "MoveShootType": 1,
+    "Job": 3,
+    "ProvideJob": [],
+    "Army": 1,
+    "FacDetail": 1,
+    "BirthDay": 960998400,
+    "EmojiEyeBowsType": "1",
+    "EmojiEyesColor": "#b03e50",
+    "EmojiEyeBowsColor": "",
+    "DefaultEmojiImgId": 4,
+    "DefaultDisplayEmojiId": 100005,
+    "CharacterTraitDesc": [
+      "CharacterTraitDesc_1",
+      "CharacterTraitDesc_7"
+    ],
+    "RoleTestLevelID": 0,
+    "RoleTestDescID": "",
+    "RoleTestActivityDescID": "",
+    "CrossTag": 1,
+    "LevelUpTemplate": 1,
+    "CounterattackType": [],
+    "AIType": 1,
+    "AttributeGroup": [
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        250
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        5,
+        0.32
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        7,
+        2.8
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        3.6
+      ],
+      [
+        64,
+        1.3
+      ],
+      [
+        70,
+        0
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        8,
+        3.64
+      ],
+      [
+        9,
+        1000
+      ],
+      [
+        10,
+        100
+      ],
+      [
+        56,
+        1.58
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        15,
+        1
+      ],
+      [
+        14,
+        9
+      ],
+      [
+        42,
+        6
+      ],
+      [
+        43,
+        7
+      ]
+    ],
+    "AttributeGrowthFactor": [
+      [
+        2,
+        0.6
+      ],
+      [
+        3,
+        1.8
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        17,
+        0.959
+      ]
+    ],
+    "ShootDistanceScale": [
+      0.86,
+      0.75,
+      0.68
+    ],
+    "InvestigateStrength": "1:300,2:300",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 299,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05
+  },
+  {
+    "RoleID": 100006,
+    "NameID": "A00006",
+    "NameRead": "朱利亚斯",
+    "StartStar": 5,
+    "ExchangePiece": 101006,
+    "ExchangeCount": 1,
+    "WeaponId": 26,
+    "MoveShootType": 0,
+    "Job": 0,
+    "ProvideJob": [
+      3,
+      1,
+      5,
+      5,
+      6
+    ],
+    "Army": 2,
+    "FacDetail": 2,
+    "BirthDay": 951408000,
+    "EmojiEyeBowsType": "1",
+    "EmojiEyesColor": "#ce8e82",
+    "EmojiEyeBowsColor": "",
+    "DefaultEmojiImgId": 5,
+    "DefaultDisplayEmojiId": 100006,
+    "CharacterTraitDesc": [
+      "CharacterTraitDesc_8",
+      "CharacterTraitDesc_13"
+    ],
+    "RoleTestLevelID": 340006,
+    "RoleTestDescID": "role_test_desc_100006",
+    "RoleTestActivityDescID": "role_test_activity_desc_100006",
+    "CrossTag": 1,
+    "LevelUpTemplate": 1,
+    "CounterattackType": [],
+    "AIType": 1,
+    "AttributeGroup": [
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        280
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        5,
+        0.35
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        7,
+        2.4
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        3.6
+      ],
+      [
+        64,
+        1.3
+      ],
+      [
+        70,
+        0
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        8,
+        3.12
+      ],
+      [
+        9,
+        1200
+      ],
+      [
+        10,
+        100
+      ],
+      [
+        56,
+        1.67
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        15,
+        0
+      ],
+      [
+        14,
+        4
+      ],
+      [
+        42,
+        4
+      ],
+      [
+        43,
+        5
+      ]
+    ],
+    "AttributeGrowthFactor": [
+      [
+        2,
+        0.84
+      ],
+      [
+        3,
+        1.56
+      ],
+      [
+        1,
+        1.05
+      ],
+      [
+        17,
+        3.445
+      ]
+    ],
+    "ShootDistanceScale": [
+      0.9,
+      0.86,
+      0.84,
+      0.78
+    ],
+    "InvestigateStrength": "1:200,2:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 299,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05
+  },
+  {
+    "RoleID": 100007,
+    "NameID": "A00007",
+    "NameRead": "芙利丝",
+    "StartStar": 5,
+    "ExchangePiece": 101007,
+    "ExchangeCount": 1,
+    "WeaponId": 32,
+    "MoveShootType": 1,
+    "Job": 3,
+    "ProvideJob": [],
+    "Army": 2,
+    "FacDetail": 2,
+    "BirthDay": 954518400,
+    "EmojiEyeBowsType": "1",
+    "EmojiEyesColor": "#7CB4CB",
+    "EmojiEyeBowsColor": "",
+    "DefaultEmojiImgId": 5,
+    "DefaultDisplayEmojiId": 100007,
+    "CharacterTraitDesc": [
+      "CharacterTraitDesc_5",
+      "CharacterTraitDesc_9"
+    ],
+    "RoleTestLevelID": 340007,
+    "RoleTestDescID": "role_test_desc_100007",
+    "RoleTestActivityDescID": "role_test_activity_desc_100007",
+    "CrossTag": 1,
+    "LevelUpTemplate": 1,
+    "CounterattackType": [],
+    "AIType": 1,
+    "AttributeGroup": [
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        280
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        5,
+        0.35
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        7,
+        2.8
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        3.6
+      ],
+      [
+        64,
+        1.3
+      ],
+      [
+        70,
+        0
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        8,
+        3.64
+      ],
+      [
+        9,
+        1200
+      ],
+      [
+        10,
+        100
+      ],
+      [
+        56,
+        1.72
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        15,
+        1
+      ],
+      [
+        14,
+        9
+      ],
+      [
+        42,
+        6
+      ],
+      [
+        43,
+        7
+      ]
+    ],
+    "AttributeGrowthFactor": [
+      [
+        2,
+        0.72
+      ],
+      [
+        3,
+        2.16
+      ],
+      [
+        1,
+        1.05
+      ],
+      [
+        17,
+        0.962
+      ]
+    ],
+    "ShootDistanceScale": [
+      0.86,
+      0.75,
+      0.68
+    ],
+    "InvestigateStrength": "1:300,2:300",
+    "InvestigateFrequency": 2,
+    "CoverType": 1,
+    "CoverStrength": 299,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05
+  },
+  {
+    "RoleID": 100008,
+    "NameID": "A00008",
+    "NameRead": "艾丽卡",
+    "StartStar": 5,
+    "ExchangePiece": 101008,
+    "ExchangeCount": 1,
+    "WeaponId": 32,
+    "MoveShootType": 1,
+    "Job": 3,
+    "ProvideJob": [],
+    "Army": 2,
+    "FacDetail": 2,
+    "BirthDay": 968515200,
+    "EmojiEyeBowsType": "1",
+    "EmojiEyesColor": "#72c5cd",
+    "EmojiEyeBowsColor": "",
+    "DefaultEmojiImgId": 5,
+    "DefaultDisplayEmojiId": 100008,
+    "CharacterTraitDesc": [
+      "CharacterTraitDesc_18",
+      "CharacterTraitDesc_10"
+    ],
+    "RoleTestLevelID": 340008,
+    "RoleTestDescID": "role_test_desc_100008",
+    "RoleTestActivityDescID": "role_test_activity_desc_100008",
+    "CrossTag": 1,
+    "LevelUpTemplate": 1,
+    "CounterattackType": [],
+    "AIType": 1,
+    "AttributeGroup": [
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        280
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        5,
+        0.35
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        7,
+        2.8
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        3.6
+      ],
+      [
+        64,
+        1.3
+      ],
+      [
+        70,
+        0
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        8,
+        3.64
+      ],
+      [
+        9,
+        1200
+      ],
+      [
+        10,
+        100
+      ],
+      [
+        56,
+        1.55
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        15,
+        1
+      ],
+      [
+        14,
+        9
+      ],
+      [
+        42,
+        6
+      ],
+      [
+        43,
+        7
+      ]
+    ],
+    "AttributeGrowthFactor": [
+      [
+        2,
+        0.72
+      ],
+      [
+        3,
+        2.16
+      ],
+      [
+        1,
+        1.05
+      ],
+      [
+        17,
+        0.962
+      ]
+    ],
+    "ShootDistanceScale": [
+      0.86,
+      0.75,
+      0.68
+    ],
+    "InvestigateStrength": "1:300,2:300",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 299,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05
+  },
+  {
+    "RoleID": 100009,
+    "NameID": "A00009",
+    "NameRead": "汉娜",
+    "StartStar": 5,
+    "ExchangePiece": 101009,
+    "ExchangeCount": 1,
+    "WeaponId": 41,
+    "MoveShootType": 0,
+    "Job": 4,
+    "ProvideJob": [],
+    "Army": 2,
+    "FacDetail": 2,
+    "BirthDay": 963331200,
+    "EmojiEyeBowsType": "1",
+    "EmojiEyesColor": "#CD6969",
+    "EmojiEyeBowsColor": "",
+    "DefaultEmojiImgId": 2,
+    "DefaultDisplayEmojiId": 100009,
+    "CharacterTraitDesc": [
+      "CharacterTraitDesc_11",
+      "CharacterTraitDesc_12"
+    ],
+    "RoleTestLevelID": 340009,
+    "RoleTestDescID": "role_test_desc_100009",
+    "RoleTestActivityDescID": "role_test_activity_desc_100009",
+    "CrossTag": 1,
+    "LevelUpTemplate": 1,
+    "CounterattackType": [],
+    "AIType": 1,
+    "AttributeGroup": [
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        280
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        5,
+        0.35
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        7,
+        2.2
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        3.6
+      ],
+      [
+        64,
+        1.3
+      ],
+      [
+        70,
+        0
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        8,
+        2.86
+      ],
+      [
+        9,
+        1200
+      ],
+      [
+        10,
+        100
+      ],
+      [
+        56,
+        1.6
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        15,
+        0
+      ],
+      [
+        14,
+        10
+      ],
+      [
+        42,
+        4
+      ],
+      [
+        43,
+        5
+      ]
+    ],
+    "AttributeGrowthFactor": [
+      [
+        2,
+        0.96
+      ],
+      [
+        3,
+        1.44
+      ],
+      [
+        1,
+        1.05
+      ],
+      [
+        17,
+        1.04
+      ]
+    ],
+    "ShootDistanceScale": [
+      0.8,
+      0.72,
+      0.64,
+      0.52
+    ],
+    "InvestigateStrength": "1:200,2:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 299,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05
+  },
+  {
+    "RoleID": 100010,
+    "NameID": "A00010",
+    "NameRead": "西尔维亚",
+    "StartStar": 5,
+    "ExchangePiece": 101010,
+    "ExchangeCount": 1,
+    "WeaponId": 37,
+    "MoveShootType": 1,
+    "Job": 1,
+    "ProvideJob": [],
+    "Army": 2,
+    "FacDetail": 2,
+    "BirthDay": 968947200,
+    "EmojiEyeBowsType": "1",
+    "EmojiEyesColor": "#90A5DA",
+    "EmojiEyeBowsColor": "",
+    "DefaultEmojiImgId": 5,
+    "DefaultDisplayEmojiId": 100010,
+    "CharacterTraitDesc": [
+      "CharacterTraitDesc_29",
+      "CharacterTraitDesc_13"
+    ],
+    "RoleTestLevelID": 340010,
+    "RoleTestDescID": "role_test_desc_100010",
+    "RoleTestActivityDescID": "role_test_activity_desc_100010",
+    "CrossTag": 1,
+    "LevelUpTemplate": 1,
+    "CounterattackType": [],
+    "AIType": 1,
+    "AttributeGroup": [
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        280
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        5,
+        0.35
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        7,
+        2.7
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        3.6
+      ],
+      [
+        64,
+        1.3
+      ],
+      [
+        70,
+        0
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        8,
+        3.51
+      ],
+      [
+        9,
+        1200
+      ],
+      [
+        10,
+        100
+      ],
+      [
+        56,
+        1.69
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        15,
+        1
+      ],
+      [
+        14,
+        8
+      ],
+      [
+        42,
+        3
+      ],
+      [
+        43,
+        4
+      ]
+    ],
+    "AttributeGrowthFactor": [
+      [
+        2,
+        0.84
+      ],
+      [
+        3,
+        2.04
+      ],
+      [
+        1,
+        1.05
+      ],
+      [
+        17,
+        0.997
+      ]
+    ],
+    "ShootDistanceScale": [
+      0.85,
+      0.74,
+      0.68
+    ],
+    "InvestigateStrength": "1:200,2:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 299,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05
+  },
+  {
+    "RoleID": 100011,
+    "NameID": "A00011",
+    "NameRead": "卡露拉",
+    "StartStar": 4,
+    "ExchangePiece": 101011,
+    "ExchangeCount": 1,
+    "WeaponId": 26,
+    "MoveShootType": 0,
+    "Job": 0,
+    "ProvideJob": [
+      2,
+      1,
+      4,
+      5,
+      6
+    ],
+    "Army": 3,
+    "FacDetail": 3,
+    "BirthDay": 952012800,
+    "EmojiEyeBowsType": "1",
+    "EmojiEyesColor": "#b48ac2",
+    "EmojiEyeBowsColor": "",
+    "DefaultEmojiImgId": 1,
+    "DefaultDisplayEmojiId": 100011,
+    "CharacterTraitDesc": [
+      "CharacterTraitDesc_14",
+      "CharacterTraitDesc_13"
+    ],
+    "RoleTestLevelID": 0,
+    "RoleTestDescID": "",
+    "RoleTestActivityDescID": "",
+    "CrossTag": 1,
+    "LevelUpTemplate": 1,
+    "CounterattackType": [],
+    "AIType": 1,
+    "AttributeGroup": [
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        250
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        5,
+        0.32
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        7,
+        2.4
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        3.6
+      ],
+      [
+        64,
+        1.3
+      ],
+      [
+        70,
+        0
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        8,
+        3.12
+      ],
+      [
+        9,
+        1000
+      ],
+      [
+        10,
+        100
+      ],
+      [
+        56,
+        1.67
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        15,
+        0
+      ],
+      [
+        14,
+        4
+      ],
+      [
+        42,
+        4
+      ],
+      [
+        43,
+        5
+      ]
+    ],
+    "AttributeGrowthFactor": [
+      [
+        2,
+        0.7
+      ],
+      [
+        3,
+        1.3
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        17,
+        3.443
+      ]
+    ],
+    "ShootDistanceScale": [
+      0.9,
+      0.86,
+      0.84,
+      0.78
+    ],
+    "InvestigateStrength": "1:200,2:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 299,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05
+  },
+  {
+    "RoleID": 100012,
+    "NameID": "A00012",
+    "NameRead": "璐比",
+    "StartStar": 5,
+    "ExchangePiece": 101012,
+    "ExchangeCount": 1,
+    "WeaponId": 14,
+    "MoveShootType": 0,
+    "Job": 2,
+    "ProvideJob": [],
+    "Army": 3,
+    "FacDetail": 3,
+    "BirthDay": 975600000,
+    "EmojiEyeBowsType": "1",
+    "EmojiEyesColor": "#EAA5EA",
+    "EmojiEyeBowsColor": "",
+    "DefaultEmojiImgId": 2,
+    "DefaultDisplayEmojiId": 100012,
+    "CharacterTraitDesc": [
+      "CharacterTraitDesc_12"
+    ],
+    "RoleTestLevelID": 0,
+    "RoleTestDescID": "",
+    "RoleTestActivityDescID": "",
+    "CrossTag": 1,
+    "LevelUpTemplate": 1,
+    "CounterattackType": [],
+    "AIType": 1,
+    "AttributeGroup": [
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        280
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        5,
+        0.35
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        7,
+        2.5
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        3.6
+      ],
+      [
+        64,
+        1.3
+      ],
+      [
+        70,
+        0
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        8,
+        3.25
+      ],
+      [
+        9,
+        1200
+      ],
+      [
+        10,
+        100
+      ],
+      [
+        56,
+        1.52
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        15,
+        0
+      ],
+      [
+        14,
+        1
+      ],
+      [
+        42,
+        5
+      ],
+      [
+        43,
+        6
+      ]
+    ],
+    "AttributeGrowthFactor": [
+      [
+        2,
+        0.6
+      ],
+      [
+        3,
+        1.2
+      ],
+      [
+        1,
+        1.05
+      ],
+      [
+        17,
+        7.156
+      ]
+    ],
+    "ShootDistanceScale": [
+      0.95,
+      0.93,
+      0.91,
+      0.88,
+      0.85,
+      0.82
+    ],
+    "InvestigateStrength": "1:200,2:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 299,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05
+  },
+  {
+    "RoleID": 100013,
+    "NameID": "A00013",
+    "NameRead": "梅梅",
+    "StartStar": 3,
+    "ExchangePiece": 101013,
+    "ExchangeCount": 1,
+    "WeaponId": 30,
+    "MoveShootType": 1,
+    "Job": 1,
+    "ProvideJob": [],
+    "Army": 3,
+    "FacDetail": 3,
+    "BirthDay": 969811200,
+    "EmojiEyeBowsType": "1",
+    "EmojiEyesColor": "#F1B9C6",
+    "EmojiEyeBowsColor": "",
+    "DefaultEmojiImgId": 3,
+    "DefaultDisplayEmojiId": 100013,
+    "CharacterTraitDesc": [
+      "CharacterTraitDesc_2",
+      "CharacterTraitDesc_15"
+    ],
+    "RoleTestLevelID": 0,
+    "RoleTestDescID": "",
+    "RoleTestActivityDescID": "",
+    "CrossTag": 1,
+    "LevelUpTemplate": 1,
+    "CounterattackType": [],
+    "AIType": 1,
+    "AttributeGroup": [
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        200
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        5,
+        0.3
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        7,
+        2.7
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        3.6
+      ],
+      [
+        64,
+        1.3
+      ],
+      [
+        70,
+        0
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        8,
+        3.51
+      ],
+      [
+        9,
+        800
+      ],
+      [
+        10,
+        100
+      ],
+      [
+        56,
+        1.45
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        15,
+        1
+      ],
+      [
+        14,
+        8
+      ],
+      [
+        42,
+        3
+      ],
+      [
+        43,
+        4
+      ]
+    ],
+    "AttributeGrowthFactor": [
+      [
+        2,
+        0.56
+      ],
+      [
+        3,
+        1.36
+      ],
+      [
+        1,
+        0.9
+      ],
+      [
+        17,
+        1.005
+      ]
+    ],
+    "ShootDistanceScale": [
+      0.85,
+      0.74,
+      0.68
+    ],
+    "InvestigateStrength": "1:200,2:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 299,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05
+  },
+  {
+    "RoleID": 100014,
+    "NameID": "A00014",
+    "NameRead": "提可",
+    "StartStar": 3,
+    "ExchangePiece": 101014,
+    "ExchangeCount": 1,
+    "WeaponId": 27,
+    "MoveShootType": 0,
+    "Job": 4,
+    "ProvideJob": [],
+    "Army": 3,
+    "FacDetail": 3,
+    "BirthDay": 953654400,
+    "EmojiEyeBowsType": "1",
+    "EmojiEyesColor": "#72c5cd",
+    "EmojiEyeBowsColor": "",
+    "DefaultEmojiImgId": 1,
+    "DefaultDisplayEmojiId": 100014,
+    "CharacterTraitDesc": [
+      "CharacterTraitDesc_29"
+    ],
+    "RoleTestLevelID": 0,
+    "RoleTestDescID": "",
+    "RoleTestActivityDescID": "",
+    "CrossTag": 1,
+    "LevelUpTemplate": 1,
+    "CounterattackType": [],
+    "AIType": 1,
+    "AttributeGroup": [
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        200
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        5,
+        0.3
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        7,
+        2.2
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        3.6
+      ],
+      [
+        64,
+        1.3
+      ],
+      [
+        70,
+        0
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        8,
+        2.86
+      ],
+      [
+        9,
+        800
+      ],
+      [
+        10,
+        100
+      ],
+      [
+        56,
+        1.63
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        15,
+        0
+      ],
+      [
+        14,
+        10
+      ],
+      [
+        42,
+        4
+      ],
+      [
+        43,
+        5
+      ]
+    ],
+    "AttributeGrowthFactor": [
+      [
+        2,
+        0.64
+      ],
+      [
+        3,
+        0.96
+      ],
+      [
+        1,
+        0.9
+      ],
+      [
+        17,
+        1.044
+      ]
+    ],
+    "ShootDistanceScale": [
+      0.8,
+      0.72,
+      0.64,
+      0.52
+    ],
+    "InvestigateStrength": "1:200,2:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 299,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05
+  },
+  {
+    "RoleID": 100016,
+    "NameID": "A00016",
+    "NameRead": "柯贝尔",
+    "StartStar": 4,
+    "ExchangePiece": 101016,
+    "ExchangeCount": 1,
+    "WeaponId": 25,
+    "MoveShootType": 1,
+    "Job": 1,
+    "ProvideJob": [],
+    "Army": 1,
+    "FacDetail": 1,
+    "BirthDay": 966355200,
+    "EmojiEyeBowsType": "2",
+    "EmojiEyesColor": "#D29749",
+    "EmojiEyeBowsColor": "#514A45",
+    "DefaultEmojiImgId": 6,
+    "DefaultDisplayEmojiId": 100016,
+    "CharacterTraitDesc": [
+      "CharacterTraitDesc_15",
+      "CharacterTraitDesc_37"
+    ],
+    "RoleTestLevelID": 0,
+    "RoleTestDescID": "",
+    "RoleTestActivityDescID": "",
+    "CrossTag": 1,
+    "LevelUpTemplate": 1,
+    "CounterattackType": [],
+    "AIType": 1,
+    "AttributeGroup": [
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        250
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        5,
+        0.32
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        7,
+        2.7
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        3.6
+      ],
+      [
+        64,
+        1.3
+      ],
+      [
+        70,
+        0
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        8,
+        3.51
+      ],
+      [
+        9,
+        1000
+      ],
+      [
+        10,
+        100
+      ],
+      [
+        56,
+        1.6
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        15,
+        1
+      ],
+      [
+        14,
+        8
+      ],
+      [
+        42,
+        3
+      ],
+      [
+        43,
+        4
+      ]
+    ],
+    "AttributeGrowthFactor": [
+      [
+        2,
+        0.7
+      ],
+      [
+        3,
+        1.7
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        17,
+        1
+      ]
+    ],
+    "ShootDistanceScale": [
+      0.85,
+      0.74,
+      0.68
+    ],
+    "InvestigateStrength": "1:200,2:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 299,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05
+  },
+  {
+    "RoleID": 100021,
+    "NameID": "A00021",
+    "NameRead": "莫丽安",
+    "StartStar": 5,
+    "ExchangePiece": 101021,
+    "ExchangeCount": 1,
+    "WeaponId": 22,
+    "MoveShootType": 0,
+    "Job": 2,
+    "ProvideJob": [],
+    "Army": 4,
+    "FacDetail": 4,
+    "BirthDay": 964022400,
+    "EmojiEyeBowsType": "1",
+    "EmojiEyesColor": "#92DCF6",
+    "EmojiEyeBowsColor": "",
+    "DefaultEmojiImgId": 1,
+    "DefaultDisplayEmojiId": 100021,
+    "CharacterTraitDesc": [
+      "CharacterTraitDesc_18",
+      "CharacterTraitDesc_17"
+    ],
+    "RoleTestLevelID": 340021,
+    "RoleTestDescID": "role_test_desc_100021",
+    "RoleTestActivityDescID": "role_test_activity_desc_100021",
+    "CrossTag": 1,
+    "LevelUpTemplate": 1,
+    "CounterattackType": [],
+    "AIType": 1,
+    "AttributeGroup": [
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        280
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        5,
+        0.35
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        7,
+        2.5
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        3.6
+      ],
+      [
+        64,
+        1.3
+      ],
+      [
+        70,
+        0
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        8,
+        3.25
+      ],
+      [
+        9,
+        1200
+      ],
+      [
+        10,
+        100
+      ],
+      [
+        56,
+        1.72
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        15,
+        0
+      ],
+      [
+        14,
+        1
+      ],
+      [
+        42,
+        5
+      ],
+      [
+        43,
+        6
+      ]
+    ],
+    "AttributeGrowthFactor": [
+      [
+        2,
+        0.6
+      ],
+      [
+        3,
+        1.2
+      ],
+      [
+        1,
+        1.05
+      ],
+      [
+        17,
+        7.156
+      ]
+    ],
+    "ShootDistanceScale": [
+      0.95,
+      0.93,
+      0.91,
+      0.88,
+      0.85,
+      0.82
+    ],
+    "InvestigateStrength": "1:200,2:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 299,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05
+  },
+  {
+    "RoleID": 100022,
+    "NameID": "A00022",
+    "NameRead": "蜜儿",
+    "StartStar": 3,
+    "ExchangePiece": 101022,
+    "ExchangeCount": 1,
+    "WeaponId": 54,
+    "MoveShootType": 0,
+    "Job": 1,
+    "ProvideJob": [],
+    "Army": 4,
+    "FacDetail": 4,
+    "BirthDay": 955900800,
+    "EmojiEyeBowsType": "1",
+    "EmojiEyesColor": "#D2C1CB",
+    "EmojiEyeBowsColor": "",
+    "DefaultEmojiImgId": 5,
+    "DefaultDisplayEmojiId": 100022,
+    "CharacterTraitDesc": [
+      "CharacterTraitDesc_19"
+    ],
+    "RoleTestLevelID": 0,
+    "RoleTestDescID": "",
+    "RoleTestActivityDescID": "",
+    "CrossTag": 1,
+    "LevelUpTemplate": 1,
+    "CounterattackType": [],
+    "AIType": 1,
+    "AttributeGroup": [
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        200
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        5,
+        0.3
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        7,
+        2.4
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        3.6
+      ],
+      [
+        64,
+        1.3
+      ],
+      [
+        70,
+        0
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        8,
+        3.12
+      ],
+      [
+        9,
+        800
+      ],
+      [
+        10,
+        100
+      ],
+      [
+        56,
+        1.65
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        15,
+        0
+      ],
+      [
+        14,
+        4
+      ],
+      [
+        42,
+        4
+      ],
+      [
+        43,
+        5
+      ]
+    ],
+    "AttributeGrowthFactor": [
+      [
+        2,
+        0.56
+      ],
+      [
+        3,
+        1.36
+      ],
+      [
+        1,
+        0.9
+      ],
+      [
+        17,
+        2.693
+      ]
+    ],
+    "ShootDistanceScale": [
+      0.9,
+      0.86,
+      0.84,
+      0.78
+    ],
+    "InvestigateStrength": "1:200,2:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 299,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05
+  },
+  {
+    "RoleID": 100024,
+    "NameID": "A00024",
+    "NameRead": "盖尔菲斯特",
+    "StartStar": 3,
+    "ExchangePiece": 101024,
+    "ExchangeCount": 1,
+    "WeaponId": 57,
+    "MoveShootType": 0,
+    "Job": 4,
+    "ProvideJob": [],
+    "Army": 4,
+    "FacDetail": 4,
+    "BirthDay": 947433600,
+    "EmojiEyeBowsType": "1",
+    "EmojiEyesColor": "#74A4BF",
+    "EmojiEyeBowsColor": "",
+    "DefaultEmojiImgId": 2,
+    "DefaultDisplayEmojiId": 100024,
+    "CharacterTraitDesc": [
+      "CharacterTraitDesc_12"
+    ],
+    "RoleTestLevelID": 0,
+    "RoleTestDescID": "",
+    "RoleTestActivityDescID": "",
+    "CrossTag": 1,
+    "LevelUpTemplate": 1,
+    "CounterattackType": [],
+    "AIType": 1,
+    "AttributeGroup": [
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        200
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        5,
+        0.3
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        7,
+        2.2
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        3.6
+      ],
+      [
+        64,
+        1.3
+      ],
+      [
+        70,
+        0
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        8,
+        2.86
+      ],
+      [
+        9,
+        800
+      ],
+      [
+        10,
+        100
+      ],
+      [
+        56,
+        1.83
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        15,
+        0
+      ],
+      [
+        14,
+        10
+      ],
+      [
+        42,
+        4
+      ],
+      [
+        43,
+        5
+      ]
+    ],
+    "AttributeGrowthFactor": [
+      [
+        2,
+        0.64
+      ],
+      [
+        3,
+        0.96
+      ],
+      [
+        1,
+        0.9
+      ],
+      [
+        17,
+        1.044
+      ]
+    ],
+    "ShootDistanceScale": [
+      0.8,
+      0.72,
+      0.64,
+      0.52
+    ],
+    "InvestigateStrength": "1:200,2:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 299,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05
+  },
+  {
+    "RoleID": 100025,
+    "NameID": "A00025",
+    "NameRead": "安吉拉",
+    "StartStar": 5,
+    "ExchangePiece": 101025,
+    "ExchangeCount": 1,
+    "WeaponId": 31,
+    "MoveShootType": 0,
+    "Job": 0,
+    "ProvideJob": [
+      1,
+      4,
+      5,
+      5,
+      6
+    ],
+    "Army": 4,
+    "FacDetail": 4,
+    "BirthDay": 957110400,
+    "EmojiEyeBowsType": "1",
+    "EmojiEyesColor": "#90A5DA",
+    "EmojiEyeBowsColor": "",
+    "DefaultEmojiImgId": 5,
+    "DefaultDisplayEmojiId": 100025,
+    "CharacterTraitDesc": [
+      "CharacterTraitDesc_20",
+      "CharacterTraitDesc_15"
+    ],
+    "RoleTestLevelID": 340025,
+    "RoleTestDescID": "role_test_desc_100025",
+    "RoleTestActivityDescID": "role_test_activity_desc_100025",
+    "CrossTag": 1,
+    "LevelUpTemplate": 1,
+    "CounterattackType": [],
+    "AIType": 1,
+    "AttributeGroup": [
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        280
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        5,
+        0.35
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        7,
+        2.4
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        3.6
+      ],
+      [
+        64,
+        1.3
+      ],
+      [
+        70,
+        0
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        8,
+        3.12
+      ],
+      [
+        9,
+        1200
+      ],
+      [
+        10,
+        100
+      ],
+      [
+        56,
+        1.77
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        15,
+        0
+      ],
+      [
+        14,
+        4
+      ],
+      [
+        42,
+        4
+      ],
+      [
+        43,
+        5
+      ]
+    ],
+    "AttributeGrowthFactor": [
+      [
+        2,
+        0.84
+      ],
+      [
+        3,
+        1.56
+      ],
+      [
+        1,
+        1.05
+      ],
+      [
+        17,
+        3.445
+      ]
+    ],
+    "ShootDistanceScale": [
+      0.9,
+      0.86,
+      0.84,
+      0.78
+    ],
+    "InvestigateStrength": "1:200,2:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 299,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05
+  },
+  {
+    "RoleID": 100026,
+    "NameID": "A00026",
+    "NameRead": "莱奥妮",
+    "StartStar": 5,
+    "ExchangePiece": 101026,
+    "ExchangeCount": 1,
+    "WeaponId": 53,
+    "MoveShootType": 0,
+    "Job": 0,
+    "ProvideJob": [
+      1,
+      2,
+      5,
+      5,
+      6
+    ],
+    "Army": 5,
+    "FacDetail": 5,
+    "BirthDay": 973872000,
+    "EmojiEyeBowsType": "1",
+    "EmojiEyesColor": "#EDBE5E",
+    "EmojiEyeBowsColor": "",
+    "DefaultEmojiImgId": 2,
+    "DefaultDisplayEmojiId": 100026,
+    "CharacterTraitDesc": [
+      "CharacterTraitDesc_5",
+      "CharacterTraitDesc_18"
+    ],
+    "RoleTestLevelID": 340026,
+    "RoleTestDescID": "role_test_desc_100026",
+    "RoleTestActivityDescID": "role_test_activity_desc_100026",
+    "CrossTag": 1,
+    "LevelUpTemplate": 1,
+    "CounterattackType": [],
+    "AIType": 1,
+    "AttributeGroup": [
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        280
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        5,
+        0.35
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        7,
+        2.5
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        3.6
+      ],
+      [
+        64,
+        1.3
+      ],
+      [
+        70,
+        0
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        8,
+        3.25
+      ],
+      [
+        9,
+        1200
+      ],
+      [
+        10,
+        100
+      ],
+      [
+        56,
+        1.72
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        15,
+        0
+      ],
+      [
+        14,
+        1
+      ],
+      [
+        42,
+        5
+      ],
+      [
+        43,
+        6
+      ]
+    ],
+    "AttributeGrowthFactor": [
+      [
+        2,
+        0.84
+      ],
+      [
+        3,
+        1.56
+      ],
+      [
+        1,
+        1.05
+      ],
+      [
+        17,
+        7.156
+      ]
+    ],
+    "ShootDistanceScale": [
+      0.95,
+      0.93,
+      0.91,
+      0.88,
+      0.85,
+      0.82
+    ],
+    "InvestigateStrength": "1:200,2:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 299,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05
+  },
+  {
+    "RoleID": 100027,
+    "NameID": "A00027",
+    "NameRead": "桃瑞斯",
+    "StartStar": 4,
+    "ExchangePiece": 101027,
+    "ExchangeCount": 1,
+    "WeaponId": 64,
+    "MoveShootType": 0,
+    "Job": 2,
+    "ProvideJob": [],
+    "Army": 5,
+    "FacDetail": 5,
+    "BirthDay": 956937600,
+    "EmojiEyeBowsType": "1",
+    "EmojiEyesColor": "#7BC6E7",
+    "EmojiEyeBowsColor": "",
+    "DefaultEmojiImgId": 5,
+    "DefaultDisplayEmojiId": 100027,
+    "CharacterTraitDesc": [
+      "CharacterTraitDesc_12"
+    ],
+    "RoleTestLevelID": 0,
+    "RoleTestDescID": "",
+    "RoleTestActivityDescID": "",
+    "CrossTag": 1,
+    "LevelUpTemplate": 1,
+    "CounterattackType": [],
+    "AIType": 1,
+    "AttributeGroup": [
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        250
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        5,
+        0.32
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        7,
+        2.5
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        3.6
+      ],
+      [
+        64,
+        1.3
+      ],
+      [
+        70,
+        0
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        8,
+        3.25
+      ],
+      [
+        9,
+        1000
+      ],
+      [
+        10,
+        100
+      ],
+      [
+        56,
+        1.64
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        15,
+        0
+      ],
+      [
+        14,
+        1
+      ],
+      [
+        42,
+        5
+      ],
+      [
+        43,
+        6
+      ]
+    ],
+    "AttributeGrowthFactor": [
+      [
+        2,
+        0.5
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        17,
+        7.155
+      ]
+    ],
+    "ShootDistanceScale": [
+      0.95,
+      0.93,
+      0.91,
+      0.88,
+      0.85,
+      0.82
+    ],
+    "InvestigateStrength": "1:200,2:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 299,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05
+  },
+  {
+    "RoleID": 100028,
+    "NameID": "A00028",
+    "NameRead": "尤奈",
+    "StartStar": 3,
+    "ExchangePiece": 101028,
+    "ExchangeCount": 1,
+    "WeaponId": 63,
+    "MoveShootType": 1,
+    "Job": 3,
+    "ProvideJob": [],
+    "Army": 5,
+    "FacDetail": 5,
+    "BirthDay": 960220800,
+    "EmojiEyeBowsType": "1",
+    "EmojiEyesColor": "#CF433C",
+    "EmojiEyeBowsColor": "",
+    "DefaultEmojiImgId": 3,
+    "DefaultDisplayEmojiId": 100028,
+    "CharacterTraitDesc": [
+      "CharacterTraitDesc_21",
+      "CharacterTraitDesc_3"
+    ],
+    "RoleTestLevelID": 0,
+    "RoleTestDescID": "",
+    "RoleTestActivityDescID": "",
+    "CrossTag": 1,
+    "LevelUpTemplate": 1,
+    "CounterattackType": [],
+    "AIType": 1,
+    "AttributeGroup": [
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        200
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        5,
+        0.3
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        7,
+        2.7
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        3.6
+      ],
+      [
+        64,
+        1.3
+      ],
+      [
+        70,
+        0
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        8,
+        3.51
+      ],
+      [
+        9,
+        800
+      ],
+      [
+        10,
+        100
+      ],
+      [
+        56,
+        1.57
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        15,
+        1
+      ],
+      [
+        14,
+        8
+      ],
+      [
+        42,
+        6
+      ],
+      [
+        43,
+        7
+      ]
+    ],
+    "AttributeGrowthFactor": [
+      [
+        2,
+        0.48
+      ],
+      [
+        3,
+        1.44
+      ],
+      [
+        1,
+        0.9
+      ],
+      [
+        17,
+        1.005
+      ]
+    ],
+    "ShootDistanceScale": [
+      0.85,
+      0.74,
+      0.68
+    ],
+    "InvestigateStrength": "1:300,2:300",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 299,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05
+  },
+  {
+    "RoleID": 100029,
+    "NameID": "A00029",
+    "NameRead": "克默",
+    "StartStar": 5,
+    "ExchangePiece": 101029,
+    "ExchangeCount": 1,
+    "WeaponId": 48,
+    "MoveShootType": 0,
+    "Job": 1,
+    "ProvideJob": [],
+    "Army": 5,
+    "FacDetail": 5,
+    "BirthDay": 969552000,
+    "EmojiEyeBowsType": "1",
+    "EmojiEyesColor": "#D2BEB3",
+    "EmojiEyeBowsColor": "",
+    "DefaultEmojiImgId": 4,
+    "DefaultDisplayEmojiId": 100029,
+    "CharacterTraitDesc": [
+      "CharacterTraitDesc_22",
+      "CharacterTraitDesc_17"
+    ],
+    "RoleTestLevelID": 340029,
+    "RoleTestDescID": "role_test_desc_100029",
+    "RoleTestActivityDescID": "role_test_activity_desc_100029",
+    "CrossTag": 1,
+    "LevelUpTemplate": 1,
+    "CounterattackType": [],
+    "AIType": 1,
+    "AttributeGroup": [
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        280
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        5,
+        0.35
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        7,
+        2.5
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        3.6
+      ],
+      [
+        64,
+        1.3
+      ],
+      [
+        70,
+        0
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        8,
+        3.25
+      ],
+      [
+        9,
+        1200
+      ],
+      [
+        10,
+        100
+      ],
+      [
+        56,
+        1.72
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        15,
+        0
+      ],
+      [
+        14,
+        1
+      ],
+      [
+        42,
+        5
+      ],
+      [
+        43,
+        6
+      ]
+    ],
+    "AttributeGrowthFactor": [
+      [
+        2,
+        0.84
+      ],
+      [
+        3,
+        2.04
+      ],
+      [
+        1,
+        1.05
+      ],
+      [
+        17,
+        6.967
+      ]
+    ],
+    "ShootDistanceScale": [
+      0.92,
+      0.89,
+      0.86,
+      0.84,
+      0.82
+    ],
+    "InvestigateStrength": "1:200,2:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 299,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05
+  },
+  {
+    "RoleID": 100030,
+    "NameID": "A00030",
+    "NameRead": "贝尔撒克逊",
+    "StartStar": 5,
+    "ExchangePiece": 101030,
+    "ExchangeCount": 1,
+    "WeaponId": 58,
+    "MoveShootType": 0,
+    "Job": 2,
+    "ProvideJob": [],
+    "Army": 5,
+    "FacDetail": 5,
+    "BirthDay": 973526400,
+    "EmojiEyeBowsType": "2",
+    "EmojiEyesColor": "#FDDE83",
+    "EmojiEyeBowsColor": "#DDCDA9",
+    "DefaultEmojiImgId": 6,
+    "DefaultDisplayEmojiId": 100030,
+    "CharacterTraitDesc": [
+      "CharacterTraitDesc_12",
+      "CharacterTraitDesc_23"
+    ],
+    "RoleTestLevelID": 340030,
+    "RoleTestDescID": "role_test_desc_100030",
+    "RoleTestActivityDescID": "role_test_activity_desc_100030",
+    "CrossTag": 1,
+    "LevelUpTemplate": 1,
+    "CounterattackType": [],
+    "AIType": 1,
+    "AttributeGroup": [
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        280
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        5,
+        0.35
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        7,
+        2.2
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        3.6
+      ],
+      [
+        64,
+        1.3
+      ],
+      [
+        70,
+        0
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        8,
+        2.86
+      ],
+      [
+        9,
+        1200
+      ],
+      [
+        10,
+        100
+      ],
+      [
+        56,
+        1.47
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        15,
+        0
+      ],
+      [
+        14,
+        1
+      ],
+      [
+        42,
+        5
+      ],
+      [
+        43,
+        6
+      ]
+    ],
+    "AttributeGrowthFactor": [
+      [
+        2,
+        0.6
+      ],
+      [
+        3,
+        1.2
+      ],
+      [
+        1,
+        1.05
+      ],
+      [
+        17,
+        12.637
+      ]
+    ],
+    "ShootDistanceScale": [
+      0.94,
+      0.92,
+      0.9,
+      0.86,
+      0.84,
+      0.82
+    ],
+    "InvestigateStrength": "1:200,2:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 299,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05
+  },
+  {
+    "RoleID": 100031,
+    "NameID": "A00031",
+    "NameRead": "瓦娜莱特",
+    "StartStar": 5,
+    "ExchangePiece": 101031,
+    "ExchangeCount": 1,
+    "WeaponId": 13,
+    "MoveShootType": 0,
+    "Job": 0,
+    "ProvideJob": [
+      3,
+      4,
+      5,
+      5,
+      6
+    ],
+    "Army": 6,
+    "FacDetail": 6,
+    "BirthDay": 970588800,
+    "EmojiEyeBowsType": "1",
+    "EmojiEyesColor": "#F4D39E",
+    "EmojiEyeBowsColor": "",
+    "DefaultEmojiImgId": 1,
+    "DefaultDisplayEmojiId": 100031,
+    "CharacterTraitDesc": [
+      "CharacterTraitDesc_17",
+      "CharacterTraitDesc_1"
+    ],
+    "RoleTestLevelID": 340031,
+    "RoleTestDescID": "role_test_desc_100031",
+    "RoleTestActivityDescID": "role_test_activity_desc_100031",
+    "CrossTag": 1,
+    "LevelUpTemplate": 1,
+    "CounterattackType": [],
+    "AIType": 1,
+    "AttributeGroup": [
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        280
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        5,
+        0.35
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        7,
+        2.7
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        3.6
+      ],
+      [
+        64,
+        1.3
+      ],
+      [
+        70,
+        0
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        8,
+        3.51
+      ],
+      [
+        9,
+        1200
+      ],
+      [
+        10,
+        100
+      ],
+      [
+        56,
+        1.6
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        15,
+        0
+      ],
+      [
+        14,
+        1
+      ],
+      [
+        42,
+        5
+      ],
+      [
+        43,
+        6
+      ]
+    ],
+    "AttributeGrowthFactor": [
+      [
+        2,
+        0.84
+      ],
+      [
+        3,
+        1.56
+      ],
+      [
+        1,
+        1.05
+      ],
+      [
+        17,
+        8.643
+      ]
+    ],
+    "ShootDistanceScale": [
+      0.95,
+      0.92,
+      0.89,
+      0.86,
+      0.82
+    ],
+    "InvestigateStrength": "1:200,2:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 299,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05
+  },
+  {
+    "RoleID": 100032,
+    "NameID": "A00032",
+    "NameRead": "阿兰西",
+    "StartStar": 4,
+    "ExchangePiece": 101032,
+    "ExchangeCount": 1,
+    "WeaponId": 24,
+    "MoveShootType": 0,
+    "Job": 1,
+    "ProvideJob": [],
+    "Army": 6,
+    "FacDetail": 6,
+    "BirthDay": 951667200,
+    "EmojiEyeBowsType": "1",
+    "EmojiEyesColor": "#D56C68",
+    "EmojiEyeBowsColor": "",
+    "DefaultEmojiImgId": 3,
+    "DefaultDisplayEmojiId": 100032,
+    "CharacterTraitDesc": [
+      "CharacterTraitDesc_18",
+      "CharacterTraitDesc_17"
+    ],
+    "RoleTestLevelID": 0,
+    "RoleTestDescID": "",
+    "RoleTestActivityDescID": "",
+    "CrossTag": 1,
+    "LevelUpTemplate": 1,
+    "CounterattackType": [],
+    "AIType": 1,
+    "AttributeGroup": [
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        250
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        5,
+        0.32
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        7,
+        2.5
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        3.6
+      ],
+      [
+        64,
+        1.3
+      ],
+      [
+        70,
+        0
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        8,
+        3.25
+      ],
+      [
+        9,
+        1000
+      ],
+      [
+        10,
+        100
+      ],
+      [
+        56,
+        1.63
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        15,
+        0
+      ],
+      [
+        14,
+        1
+      ],
+      [
+        42,
+        5
+      ],
+      [
+        43,
+        6
+      ]
+    ],
+    "AttributeGrowthFactor": [
+      [
+        2,
+        0.7
+      ],
+      [
+        3,
+        1.7
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        17,
+        6.969
+      ]
+    ],
+    "ShootDistanceScale": [
+      0.92,
+      0.89,
+      0.86,
+      0.84,
+      0.82
+    ],
+    "InvestigateStrength": "1:200,2:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 299,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05
+  },
+  {
+    "RoleID": 100033,
+    "NameID": "A00033",
+    "NameRead": "弦乐",
+    "StartStar": 4,
+    "ExchangePiece": 101033,
+    "ExchangeCount": 1,
+    "WeaponId": 23,
+    "MoveShootType": 1,
+    "Job": 3,
+    "ProvideJob": [],
+    "Army": 6,
+    "FacDetail": 6,
+    "BirthDay": 962640000,
+    "EmojiEyeBowsType": "1",
+    "EmojiEyesColor": "#ECC67F",
+    "EmojiEyeBowsColor": "",
+    "DefaultEmojiImgId": 4,
+    "DefaultDisplayEmojiId": 100033,
+    "CharacterTraitDesc": [
+      "CharacterTraitDesc_12",
+      "CharacterTraitDesc_17"
+    ],
+    "RoleTestLevelID": 0,
+    "RoleTestDescID": "",
+    "RoleTestActivityDescID": "",
+    "CrossTag": 1,
+    "LevelUpTemplate": 1,
+    "CounterattackType": [],
+    "AIType": 1,
+    "AttributeGroup": [
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        250
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        5,
+        0.32
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        7,
+        2.8
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        3.6
+      ],
+      [
+        64,
+        1.3
+      ],
+      [
+        70,
+        0
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        8,
+        3.64
+      ],
+      [
+        9,
+        1000
+      ],
+      [
+        10,
+        100
+      ],
+      [
+        56,
+        1.63
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        15,
+        1
+      ],
+      [
+        14,
+        9
+      ],
+      [
+        42,
+        6
+      ],
+      [
+        43,
+        7
+      ]
+    ],
+    "AttributeGrowthFactor": [
+      [
+        2,
+        0.6
+      ],
+      [
+        3,
+        1.8
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        17,
+        0.887
+      ]
+    ],
+    "ShootDistanceScale": [
+      0.86,
+      0.75,
+      0.68
+    ],
+    "InvestigateStrength": "1:300,2:300",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 299,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05
+  },
+  {
+    "RoleID": 100034,
+    "NameID": "A00034",
+    "NameRead": "伊丽莎白",
+    "StartStar": 3,
+    "ExchangePiece": 101034,
+    "ExchangeCount": 1,
+    "WeaponId": 19,
+    "MoveShootType": 0,
+    "Job": 2,
+    "ProvideJob": [],
+    "Army": 6,
+    "FacDetail": 6,
+    "BirthDay": 947865600,
+    "EmojiEyeBowsType": "1",
+    "EmojiEyesColor": "#F6DC88",
+    "EmojiEyeBowsColor": "",
+    "DefaultEmojiImgId": 2,
+    "DefaultDisplayEmojiId": 100034,
+    "CharacterTraitDesc": [
+      "CharacterTraitDesc_12",
+      "CharacterTraitDesc_31"
+    ],
+    "RoleTestLevelID": 0,
+    "RoleTestDescID": "",
+    "RoleTestActivityDescID": "",
+    "CrossTag": 1,
+    "LevelUpTemplate": 1,
+    "CounterattackType": [],
+    "AIType": 1,
+    "AttributeGroup": [
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        200
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        5,
+        0.3
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        7,
+        2.5
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        3.6
+      ],
+      [
+        64,
+        1.3
+      ],
+      [
+        70,
+        0
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        8,
+        3.25
+      ],
+      [
+        9,
+        800
+      ],
+      [
+        10,
+        100
+      ],
+      [
+        56,
+        1.6
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        15,
+        0
+      ],
+      [
+        14,
+        1
+      ],
+      [
+        42,
+        5
+      ],
+      [
+        43,
+        6
+      ]
+    ],
+    "AttributeGrowthFactor": [
+      [
+        2,
+        0.4
+      ],
+      [
+        3,
+        0.8
+      ],
+      [
+        1,
+        0.9
+      ],
+      [
+        17,
+        7.152
+      ]
+    ],
+    "ShootDistanceScale": [
+      0.95,
+      0.93,
+      0.91,
+      0.88,
+      0.85,
+      0.82
+    ],
+    "InvestigateStrength": "1:200,2:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 299,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05
+  },
+  {
+    "RoleID": 100035,
+    "NameID": "A00035",
+    "NameRead": "巴里",
+    "StartStar": 4,
+    "ExchangePiece": 101035,
+    "ExchangeCount": 1,
+    "WeaponId": 41,
+    "MoveShootType": 0,
+    "Job": 4,
+    "ProvideJob": [],
+    "Army": 6,
+    "FacDetail": 6,
+    "BirthDay": 954172800,
+    "EmojiEyeBowsType": "1",
+    "EmojiEyesColor": "#A2715F",
+    "EmojiEyeBowsColor": "",
+    "DefaultEmojiImgId": 4,
+    "DefaultDisplayEmojiId": 100035,
+    "CharacterTraitDesc": [
+      "CharacterTraitDesc_18",
+      "CharacterTraitDesc_19"
+    ],
+    "RoleTestLevelID": 0,
+    "RoleTestDescID": "",
+    "RoleTestActivityDescID": "",
+    "CrossTag": 1,
+    "LevelUpTemplate": 1,
+    "CounterattackType": [],
+    "AIType": 1,
+    "AttributeGroup": [
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        250
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        5,
+        0.32
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        7,
+        2.2
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        3.6
+      ],
+      [
+        64,
+        1.3
+      ],
+      [
+        70,
+        0
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        8,
+        2.86
+      ],
+      [
+        9,
+        1000
+      ],
+      [
+        10,
+        100
+      ],
+      [
+        56,
+        1.67
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        15,
+        0
+      ],
+      [
+        14,
+        10
+      ],
+      [
+        42,
+        4
+      ],
+      [
+        43,
+        5
+      ]
+    ],
+    "AttributeGrowthFactor": [
+      [
+        2,
+        0.8
+      ],
+      [
+        3,
+        1.2
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        17,
+        1.041
+      ]
+    ],
+    "ShootDistanceScale": [
+      0.8,
+      0.72,
+      0.64,
+      0.52
+    ],
+    "InvestigateStrength": "1:200,2:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 299,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05
+  },
+  {
+    "RoleID": 100047,
+    "NameID": "A00047",
+    "NameRead": "纳努莉",
+    "StartStar": 5,
+    "ExchangePiece": 101047,
+    "ExchangeCount": 1,
+    "WeaponId": 8,
+    "MoveShootType": 0,
+    "Job": 4,
+    "ProvideJob": [],
+    "Army": 34,
+    "FacDetail": 34,
+    "BirthDay": 956332800,
+    "EmojiEyeBowsType": "1",
+    "EmojiEyesColor": "#ECC67F",
+    "EmojiEyeBowsColor": "",
+    "DefaultEmojiImgId": 2,
+    "DefaultDisplayEmojiId": 100047,
+    "CharacterTraitDesc": [
+      "CharacterTraitDesc_21",
+      "CharacterTraitDesc_18"
+    ],
+    "RoleTestLevelID": 340047,
+    "RoleTestDescID": "role_test_desc_100047",
+    "RoleTestActivityDescID": "role_test_activity_desc_100047",
+    "CrossTag": 1,
+    "LevelUpTemplate": 1,
+    "CounterattackType": [],
+    "AIType": 1,
+    "AttributeGroup": [
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        280
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        5,
+        0.35
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        7,
+        2.2
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        3.6
+      ],
+      [
+        64,
+        1.3
+      ],
+      [
+        70,
+        0
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        8,
+        2.86
+      ],
+      [
+        9,
+        1200
+      ],
+      [
+        10,
+        100
+      ],
+      [
+        56,
+        1.72
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        15,
+        0
+      ],
+      [
+        14,
+        10
+      ],
+      [
+        42,
+        4
+      ],
+      [
+        43,
+        5
+      ]
+    ],
+    "AttributeGrowthFactor": [
+      [
+        2,
+        0.96
+      ],
+      [
+        3,
+        1.44
+      ],
+      [
+        1,
+        1.05
+      ],
+      [
+        17,
+        1.04
+      ]
+    ],
+    "ShootDistanceScale": [
+      0.8,
+      0.72,
+      0.64,
+      0.52
+    ],
+    "InvestigateStrength": "1:200,2:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 299,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05
+  },
+  {
+    "RoleID": 100051,
+    "NameID": "A00051",
+    "NameRead": "希尔芙",
+    "StartStar": 4,
+    "ExchangePiece": 101051,
+    "ExchangeCount": 1,
+    "WeaponId": 67,
+    "MoveShootType": 1,
+    "Job": 0,
+    "ProvideJob": [
+      4,
+      3,
+      2,
+      5,
+      6
+    ],
+    "Army": 8,
+    "FacDetail": 8,
+    "BirthDay": 969292800,
+    "EmojiEyeBowsType": "2",
+    "EmojiEyesColor": "#FFCB82",
+    "EmojiEyeBowsColor": "#D6909B",
+    "DefaultEmojiImgId": 7,
+    "DefaultDisplayEmojiId": 100051,
+    "CharacterTraitDesc": [
+      "CharacterTraitDesc_14",
+      "CharacterTraitDesc_5"
+    ],
+    "RoleTestLevelID": 0,
+    "RoleTestDescID": "",
+    "RoleTestActivityDescID": "",
+    "CrossTag": 1,
+    "LevelUpTemplate": 1,
+    "CounterattackType": [],
+    "AIType": 1,
+    "AttributeGroup": [
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        250
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        5,
+        0.32
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        7,
+        2.7
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        3.6
+      ],
+      [
+        64,
+        1.3
+      ],
+      [
+        70,
+        0
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        8,
+        3.51
+      ],
+      [
+        9,
+        1000
+      ],
+      [
+        10,
+        100
+      ],
+      [
+        56,
+        1.46
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        15,
+        1
+      ],
+      [
+        14,
+        8
+      ],
+      [
+        42,
+        3
+      ],
+      [
+        43,
+        4
+      ]
+    ],
+    "AttributeGrowthFactor": [
+      [
+        2,
+        0.7
+      ],
+      [
+        3,
+        1.3
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        17,
+        1
+      ]
+    ],
+    "ShootDistanceScale": [
+      0.85,
+      0.74,
+      0.68
+    ],
+    "InvestigateStrength": "1:200,2:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 299,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05
+  },
+  {
+    "RoleID": 100052,
+    "NameID": "A00052",
+    "NameRead": "温莎",
+    "StartStar": 4,
+    "ExchangePiece": 101052,
+    "ExchangeCount": 1,
+    "WeaponId": 36,
+    "MoveShootType": 0,
+    "Job": 1,
+    "ProvideJob": [],
+    "Army": 8,
+    "FacDetail": 8,
+    "BirthDay": 961689600,
+    "EmojiEyeBowsType": "1",
+    "EmojiEyesColor": "#9A9D94",
+    "EmojiEyeBowsColor": "",
+    "DefaultEmojiImgId": 2,
+    "DefaultDisplayEmojiId": 100052,
+    "CharacterTraitDesc": [
+      "CharacterTraitDesc_19",
+      "CharacterTraitDesc_18"
+    ],
+    "RoleTestLevelID": 0,
+    "RoleTestDescID": "",
+    "RoleTestActivityDescID": "",
+    "CrossTag": 1,
+    "LevelUpTemplate": 1,
+    "CounterattackType": [],
+    "AIType": 1,
+    "AttributeGroup": [
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        250
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        5,
+        0.32
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        7,
+        2.4
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        3.6
+      ],
+      [
+        64,
+        1.3
+      ],
+      [
+        70,
+        0
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        8,
+        3.12
+      ],
+      [
+        9,
+        1000
+      ],
+      [
+        10,
+        100
+      ],
+      [
+        56,
+        1.6
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        15,
+        0
+      ],
+      [
+        14,
+        4
+      ],
+      [
+        42,
+        4
+      ],
+      [
+        43,
+        5
+      ]
+    ],
+    "AttributeGrowthFactor": [
+      [
+        2,
+        0.7
+      ],
+      [
+        3,
+        1.7
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        17,
+        2.691
+      ]
+    ],
+    "ShootDistanceScale": [
+      0.9,
+      0.86,
+      0.84,
+      0.78
+    ],
+    "InvestigateStrength": "1:200,2:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 299,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05
+  },
+  {
+    "RoleID": 100053,
+    "NameID": "A00053",
+    "NameRead": "内莉",
+    "StartStar": 3,
+    "ExchangePiece": 101053,
+    "ExchangeCount": 1,
+    "WeaponId": 49,
+    "MoveShootType": 1,
+    "Job": 3,
+    "ProvideJob": [],
+    "Army": 8,
+    "FacDetail": 8,
+    "BirthDay": 962294400,
+    "EmojiEyeBowsType": "1",
+    "EmojiEyesColor": "#7EBDCF",
+    "EmojiEyeBowsColor": "",
+    "DefaultEmojiImgId": 2,
+    "DefaultDisplayEmojiId": 100053,
+    "CharacterTraitDesc": [
+      "CharacterTraitDesc_12"
+    ],
+    "RoleTestLevelID": 0,
+    "RoleTestDescID": "",
+    "RoleTestActivityDescID": "",
+    "CrossTag": 1,
+    "LevelUpTemplate": 1,
+    "CounterattackType": [],
+    "AIType": 1,
+    "AttributeGroup": [
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        200
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        5,
+        0.3
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        7,
+        2.8
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        3.6
+      ],
+      [
+        64,
+        1.3
+      ],
+      [
+        70,
+        0
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        8,
+        3.64
+      ],
+      [
+        9,
+        800
+      ],
+      [
+        10,
+        100
+      ],
+      [
+        56,
+        1.76
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        15,
+        1
+      ],
+      [
+        14,
+        9
+      ],
+      [
+        42,
+        6
+      ],
+      [
+        43,
+        7
+      ]
+    ],
+    "AttributeGrowthFactor": [
+      [
+        2,
+        0.48
+      ],
+      [
+        3,
+        1.44
+      ],
+      [
+        1,
+        0.9
+      ],
+      [
+        17,
+        0.954
+      ]
+    ],
+    "ShootDistanceScale": [
+      0.86,
+      0.75,
+      0.68
+    ],
+    "InvestigateStrength": "1:300,2:300",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 299,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05
+  },
+  {
+    "RoleID": 100054,
+    "NameID": "A00054",
+    "NameRead": "拉丽妲",
+    "StartStar": 5,
+    "ExchangePiece": 101054,
+    "ExchangeCount": 1,
+    "WeaponId": 65,
+    "MoveShootType": 0,
+    "Job": 4,
+    "ProvideJob": [],
+    "Army": 8,
+    "FacDetail": 8,
+    "BirthDay": 970156800,
+    "EmojiEyeBowsType": "1",
+    "EmojiEyesColor": "#92A3B7",
+    "EmojiEyeBowsColor": "",
+    "DefaultEmojiImgId": 5,
+    "DefaultDisplayEmojiId": 100054,
+    "CharacterTraitDesc": [
+      "CharacterTraitDesc_12",
+      "CharacterTraitDesc_18"
+    ],
+    "RoleTestLevelID": 340054,
+    "RoleTestDescID": "role_test_desc_100054",
+    "RoleTestActivityDescID": "role_test_activity_desc_100054",
+    "CrossTag": 1,
+    "LevelUpTemplate": 1,
+    "CounterattackType": [],
+    "AIType": 1,
+    "AttributeGroup": [
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        280
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        5,
+        0.35
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        7,
+        2.2
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        3.6
+      ],
+      [
+        64,
+        1.3
+      ],
+      [
+        70,
+        0
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        8,
+        2.86
+      ],
+      [
+        9,
+        1200
+      ],
+      [
+        10,
+        100
+      ],
+      [
+        56,
+        1.64
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        15,
+        0
+      ],
+      [
+        14,
+        10
+      ],
+      [
+        42,
+        4
+      ],
+      [
+        43,
+        5
+      ]
+    ],
+    "AttributeGrowthFactor": [
+      [
+        2,
+        0.96
+      ],
+      [
+        3,
+        1.44
+      ],
+      [
+        1,
+        1.05
+      ],
+      [
+        17,
+        1.04
+      ]
+    ],
+    "ShootDistanceScale": [
+      0.8,
+      0.72,
+      0.64,
+      0.52
+    ],
+    "InvestigateStrength": "1:200,2:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 299,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05
+  },
+  {
+    "RoleID": 100061,
+    "NameID": "A00061",
+    "NameRead": "巴琳",
+    "StartStar": 3,
+    "ExchangePiece": 101061,
+    "ExchangeCount": 1,
+    "WeaponId": 14,
+    "MoveShootType": 0,
+    "Job": 2,
+    "ProvideJob": [],
+    "Army": 10,
+    "FacDetail": 10,
+    "BirthDay": 962726400,
+    "EmojiEyeBowsType": "",
+    "EmojiEyesColor": "",
+    "EmojiEyeBowsColor": "",
+    "DefaultEmojiImgId": 1,
+    "DefaultDisplayEmojiId": 100061,
+    "CharacterTraitDesc": [
+      "CharacterTraitDesc_18",
+      "CharacterTraitDesc_19"
+    ],
+    "RoleTestLevelID": 0,
+    "RoleTestDescID": "",
+    "RoleTestActivityDescID": "",
+    "CrossTag": 1,
+    "LevelUpTemplate": 1,
+    "CounterattackType": [],
+    "AIType": 1,
+    "AttributeGroup": [
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        200
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        5,
+        0.3
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        7,
+        2.5
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        3.6
+      ],
+      [
+        64,
+        1.3
+      ],
+      [
+        70,
+        0
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        8,
+        3.25
+      ],
+      [
+        9,
+        800
+      ],
+      [
+        10,
+        100
+      ],
+      [
+        56,
+        1.63
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        15,
+        0
+      ],
+      [
+        14,
+        1
+      ],
+      [
+        42,
+        5
+      ],
+      [
+        43,
+        6
+      ]
+    ],
+    "AttributeGrowthFactor": [
+      [
+        2,
+        0.4
+      ],
+      [
+        3,
+        0.8
+      ],
+      [
+        1,
+        0.9
+      ],
+      [
+        17,
+        7.152
+      ]
+    ],
+    "ShootDistanceScale": [
+      0.95,
+      0.93,
+      0.91,
+      0.88,
+      0.85,
+      0.82
+    ],
+    "InvestigateStrength": "1:200,2:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 299,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05
+  },
+  {
+    "RoleID": 100062,
+    "NameID": "A00062",
+    "NameRead": "夏希",
+    "StartStar": 3,
+    "ExchangePiece": 101062,
+    "ExchangeCount": 1,
+    "WeaponId": 41,
+    "MoveShootType": 0,
+    "Job": 4,
+    "ProvideJob": [],
+    "Army": 10,
+    "FacDetail": 10,
+    "BirthDay": 952617600,
+    "EmojiEyeBowsType": "",
+    "EmojiEyesColor": "",
+    "EmojiEyeBowsColor": "",
+    "DefaultEmojiImgId": 1,
+    "DefaultDisplayEmojiId": 100062,
+    "CharacterTraitDesc": [
+      "CharacterTraitDesc_5"
+    ],
+    "RoleTestLevelID": 0,
+    "RoleTestDescID": "",
+    "RoleTestActivityDescID": "",
+    "CrossTag": 1,
+    "LevelUpTemplate": 1,
+    "CounterattackType": [],
+    "AIType": 1,
+    "AttributeGroup": [
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        200
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        5,
+        0.3
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        7,
+        2.2
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        3.6
+      ],
+      [
+        64,
+        1.3
+      ],
+      [
+        70,
+        0
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        8,
+        2.86
+      ],
+      [
+        9,
+        800
+      ],
+      [
+        10,
+        100
+      ],
+      [
+        56,
+        1.7
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        15,
+        0
+      ],
+      [
+        14,
+        10
+      ],
+      [
+        42,
+        4
+      ],
+      [
+        43,
+        5
+      ]
+    ],
+    "AttributeGrowthFactor": [
+      [
+        2,
+        0.64
+      ],
+      [
+        3,
+        0.96
+      ],
+      [
+        1,
+        0.9
+      ],
+      [
+        17,
+        1.044
+      ]
+    ],
+    "ShootDistanceScale": [
+      0.8,
+      0.72,
+      0.64,
+      0.52
+    ],
+    "InvestigateStrength": "1:200,2:200",
+    "InvestigateFrequency": 2,
+    "CoverType": 1,
+    "CoverStrength": 299,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05
+  },
+  {
+    "RoleID": 100063,
+    "NameID": "A00063",
+    "NameRead": "莱拉",
+    "StartStar": 3,
+    "ExchangePiece": 101063,
+    "ExchangeCount": 1,
+    "WeaponId": 83,
+    "MoveShootType": 0,
+    "Job": 4,
+    "ProvideJob": [],
+    "Army": 32,
+    "FacDetail": 32,
+    "BirthDay": 966009600,
+    "EmojiEyeBowsType": "",
+    "EmojiEyesColor": "",
+    "EmojiEyeBowsColor": "",
+    "DefaultEmojiImgId": 1,
+    "DefaultDisplayEmojiId": 100063,
+    "CharacterTraitDesc": [
+      "CharacterTraitDesc_13",
+      "CharacterTraitDesc_14"
+    ],
+    "RoleTestLevelID": 0,
+    "RoleTestDescID": "",
+    "RoleTestActivityDescID": "",
+    "CrossTag": 1,
+    "LevelUpTemplate": 1,
+    "CounterattackType": [],
+    "AIType": 1,
+    "AttributeGroup": [
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        200
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        5,
+        0.3
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        7,
+        2.2
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        3.6
+      ],
+      [
+        64,
+        1.3
+      ],
+      [
+        70,
+        0
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        8,
+        2.86
+      ],
+      [
+        9,
+        800
+      ],
+      [
+        10,
+        100
+      ],
+      [
+        56,
+        1.6
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        15,
+        0
+      ],
+      [
+        14,
+        10
+      ],
+      [
+        42,
+        4
+      ],
+      [
+        43,
+        5
+      ]
+    ],
+    "AttributeGrowthFactor": [
+      [
+        2,
+        0.64
+      ],
+      [
+        3,
+        0.96
+      ],
+      [
+        1,
+        0.9
+      ],
+      [
+        17,
+        1.044
+      ]
+    ],
+    "ShootDistanceScale": [
+      0.8,
+      0.72,
+      0.64,
+      0.52
+    ],
+    "InvestigateStrength": "1:200,2:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 299,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05
+  },
+  {
+    "RoleID": 100064,
+    "NameID": "A00064",
+    "NameRead": "辛西娅",
+    "StartStar": 3,
+    "ExchangePiece": 101064,
+    "ExchangeCount": 1,
+    "WeaponId": 68,
+    "MoveShootType": 1,
+    "Job": 3,
+    "ProvideJob": [],
+    "Army": 32,
+    "FacDetail": 32,
+    "BirthDay": 977414400,
+    "EmojiEyeBowsType": "",
+    "EmojiEyesColor": "",
+    "EmojiEyeBowsColor": "",
+    "DefaultEmojiImgId": 1,
+    "DefaultDisplayEmojiId": 100064,
+    "CharacterTraitDesc": [
+      "CharacterTraitDesc_1",
+      "CharacterTraitDesc_14"
+    ],
+    "RoleTestLevelID": 0,
+    "RoleTestDescID": "",
+    "RoleTestActivityDescID": "",
+    "CrossTag": 1,
+    "LevelUpTemplate": 1,
+    "CounterattackType": [],
+    "AIType": 1,
+    "AttributeGroup": [
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        200
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        5,
+        0.3
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        7,
+        2.7
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        3.6
+      ],
+      [
+        64,
+        1.3
+      ],
+      [
+        70,
+        0
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        8,
+        3.51
+      ],
+      [
+        9,
+        800
+      ],
+      [
+        10,
+        100
+      ],
+      [
+        56,
+        1.6
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        15,
+        1
+      ],
+      [
+        14,
+        8
+      ],
+      [
+        42,
+        6
+      ],
+      [
+        43,
+        7
+      ]
+    ],
+    "AttributeGrowthFactor": [
+      [
+        2,
+        0.48
+      ],
+      [
+        3,
+        1.44
+      ],
+      [
+        1,
+        0.9
+      ],
+      [
+        17,
+        1.005
+      ]
+    ],
+    "ShootDistanceScale": [
+      0.85,
+      0.74,
+      0.68
+    ],
+    "InvestigateStrength": "1:300,2:300",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 299,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05
+  },
+  {
+    "RoleID": 100071,
+    "NameID": "A00071",
+    "NameRead": "拿忒剌",
+    "StartStar": 3,
+    "ExchangePiece": 101071,
+    "ExchangeCount": 1,
+    "WeaponId": 19,
+    "MoveShootType": 0,
+    "Job": 2,
+    "ProvideJob": [],
+    "Army": 6,
+    "FacDetail": 6,
+    "BirthDay": 946656000,
+    "EmojiEyeBowsType": "",
+    "EmojiEyesColor": "",
+    "EmojiEyeBowsColor": "",
+    "DefaultEmojiImgId": 1,
+    "DefaultDisplayEmojiId": 100071,
+    "CharacterTraitDesc": [
+      "CharacterTraitDesc_18"
+    ],
+    "RoleTestLevelID": 0,
+    "RoleTestDescID": "",
+    "RoleTestActivityDescID": "",
+    "CrossTag": 1,
+    "LevelUpTemplate": 1,
+    "CounterattackType": [],
+    "AIType": 1,
+    "AttributeGroup": [
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        200
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        5,
+        0.3
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        7,
+        2.5
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        3.6
+      ],
+      [
+        64,
+        1.3
+      ],
+      [
+        70,
+        0
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        8,
+        3.25
+      ],
+      [
+        9,
+        800
+      ],
+      [
+        10,
+        100
+      ],
+      [
+        56,
+        1.72
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        15,
+        0
+      ],
+      [
+        14,
+        1
+      ],
+      [
+        42,
+        5
+      ],
+      [
+        43,
+        6
+      ]
+    ],
+    "AttributeGrowthFactor": [
+      [
+        2,
+        0.4
+      ],
+      [
+        3,
+        0.8
+      ],
+      [
+        1,
+        0.9
+      ],
+      [
+        17,
+        7.152
+      ]
+    ],
+    "ShootDistanceScale": [
+      0.95,
+      0.93,
+      0.91,
+      0.88,
+      0.85,
+      0.82
+    ],
+    "InvestigateStrength": "1:200,2:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 299,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05
+  },
+  {
+    "RoleID": 100072,
+    "NameID": "A00072",
+    "NameRead": "杜杜哈娜",
+    "StartStar": 3,
+    "ExchangePiece": 101072,
+    "ExchangeCount": 1,
+    "WeaponId": 25,
+    "MoveShootType": 1,
+    "Job": 3,
+    "ProvideJob": [],
+    "Army": 6,
+    "FacDetail": 6,
+    "BirthDay": 946656000,
+    "EmojiEyeBowsType": "1",
+    "EmojiEyesColor": "#615A5A",
+    "EmojiEyeBowsColor": "",
+    "DefaultEmojiImgId": 1,
+    "DefaultDisplayEmojiId": 100072,
+    "CharacterTraitDesc": [
+      "CharacterTraitDesc_12"
+    ],
+    "RoleTestLevelID": 0,
+    "RoleTestDescID": "",
+    "RoleTestActivityDescID": "",
+    "CrossTag": 1,
+    "LevelUpTemplate": 1,
+    "CounterattackType": [],
+    "AIType": 1,
+    "AttributeGroup": [
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        200
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        5,
+        0.3
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        7,
+        2.7
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        3.6
+      ],
+      [
+        64,
+        1.3
+      ],
+      [
+        70,
+        0
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        8,
+        3.51
+      ],
+      [
+        9,
+        800
+      ],
+      [
+        10,
+        100
+      ],
+      [
+        56,
+        1.72
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        15,
+        1
+      ],
+      [
+        14,
+        8
+      ],
+      [
+        42,
+        6
+      ],
+      [
+        43,
+        7
+      ]
+    ],
+    "AttributeGrowthFactor": [
+      [
+        2,
+        0.48
+      ],
+      [
+        3,
+        1.44
+      ],
+      [
+        1,
+        0.9
+      ],
+      [
+        17,
+        1.005
+      ]
+    ],
+    "ShootDistanceScale": [
+      0.85,
+      0.74,
+      0.68
+    ],
+    "InvestigateStrength": "1:300,2:300",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 299,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05
+  },
+  {
+    "RoleID": 100078,
+    "NameID": "A00078",
+    "NameRead": "清芳",
+    "StartStar": 4,
+    "ExchangePiece": 101078,
+    "ExchangeCount": 1,
+    "WeaponId": 86,
+    "MoveShootType": 0,
+    "Job": 2,
+    "ProvideJob": [],
+    "Army": 33,
+    "FacDetail": 33,
+    "BirthDay": 950198400,
+    "EmojiEyeBowsType": "1",
+    "EmojiEyesColor": "#CD5B8E",
+    "EmojiEyeBowsColor": "",
+    "DefaultEmojiImgId": 1,
+    "DefaultDisplayEmojiId": 100078,
+    "CharacterTraitDesc": [
+      "CharacterTraitDesc_36",
+      "CharacterTraitDesc_39"
+    ],
+    "RoleTestLevelID": 0,
+    "RoleTestDescID": "",
+    "RoleTestActivityDescID": "",
+    "CrossTag": 1,
+    "LevelUpTemplate": 1,
+    "CounterattackType": [],
+    "AIType": 1,
+    "AttributeGroup": [
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        250
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        5,
+        0.32
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        7,
+        2.5
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        3.6
+      ],
+      [
+        64,
+        1.3
+      ],
+      [
+        70,
+        0
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        8,
+        3.25
+      ],
+      [
+        9,
+        1000
+      ],
+      [
+        10,
+        100
+      ],
+      [
+        56,
+        1.6
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        15,
+        0
+      ],
+      [
+        14,
+        1
+      ],
+      [
+        42,
+        5
+      ],
+      [
+        43,
+        6
+      ]
+    ],
+    "AttributeGrowthFactor": [
+      [
+        2,
+        0.5
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        17,
+        7.155
+      ]
+    ],
+    "ShootDistanceScale": [
+      0.95,
+      0.93,
+      0.91,
+      0.88,
+      0.85,
+      0.82
+    ],
+    "InvestigateStrength": "1:200,2:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 299,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05
+  },
+  {
+    "RoleID": 100081,
+    "NameID": "A00081",
+    "NameRead": "伊尔米拉",
+    "StartStar": 4,
+    "ExchangePiece": 101081,
+    "ExchangeCount": 1,
+    "WeaponId": 34,
+    "MoveShootType": 1,
+    "Job": 3,
+    "ProvideJob": [],
+    "Army": 11,
+    "FacDetail": 11,
+    "BirthDay": 949939200,
+    "EmojiEyeBowsType": "1",
+    "EmojiEyesColor": "#E79C7C",
+    "EmojiEyeBowsColor": "",
+    "DefaultEmojiImgId": 3,
+    "DefaultDisplayEmojiId": 100081,
+    "CharacterTraitDesc": [
+      "CharacterTraitDesc_17",
+      "CharacterTraitDesc_27"
+    ],
+    "RoleTestLevelID": 0,
+    "RoleTestDescID": "",
+    "RoleTestActivityDescID": "",
+    "CrossTag": 1,
+    "LevelUpTemplate": 1,
+    "CounterattackType": [],
+    "AIType": 1,
+    "AttributeGroup": [
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        250
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        5,
+        0.32
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        7,
+        2.7
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        3.6
+      ],
+      [
+        64,
+        1.3
+      ],
+      [
+        70,
+        0
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        8,
+        3.51
+      ],
+      [
+        9,
+        1000
+      ],
+      [
+        10,
+        100
+      ],
+      [
+        56,
+        1.62
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        15,
+        1
+      ],
+      [
+        14,
+        8
+      ],
+      [
+        42,
+        6
+      ],
+      [
+        43,
+        7
+      ]
+    ],
+    "AttributeGrowthFactor": [
+      [
+        2,
+        0.6
+      ],
+      [
+        3,
+        1.8
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        17,
+        1
+      ]
+    ],
+    "ShootDistanceScale": [
+      0.85,
+      0.74,
+      0.68
+    ],
+    "InvestigateStrength": "1:300,2:300",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 299,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05
+  },
+  {
+    "RoleID": 100082,
+    "NameID": "A00082",
+    "NameRead": "达佳娜",
+    "StartStar": 5,
+    "ExchangePiece": 101082,
+    "ExchangeCount": 1,
+    "WeaponId": 29,
+    "MoveShootType": 1,
+    "Job": 1,
+    "ProvideJob": [],
+    "Army": 11,
+    "FacDetail": 11,
+    "BirthDay": 961862400,
+    "EmojiEyeBowsType": "2",
+    "EmojiEyesColor": "#D56F7D",
+    "EmojiEyeBowsColor": "#AEB3C7",
+    "DefaultEmojiImgId": 10,
+    "DefaultDisplayEmojiId": 100082,
+    "CharacterTraitDesc": [
+      "CharacterTraitDesc_3",
+      "CharacterTraitDesc_13"
+    ],
+    "RoleTestLevelID": 340082,
+    "RoleTestDescID": "role_test_desc_100082",
+    "RoleTestActivityDescID": "role_test_activity_desc_100082",
+    "CrossTag": 1,
+    "LevelUpTemplate": 1,
+    "CounterattackType": [],
+    "AIType": 1,
+    "AttributeGroup": [
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        280
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        5,
+        0.35
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        7,
+        2.7
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        3.6
+      ],
+      [
+        64,
+        1.3
+      ],
+      [
+        70,
+        0
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        8,
+        3.51
+      ],
+      [
+        9,
+        1200
+      ],
+      [
+        10,
+        100
+      ],
+      [
+        56,
+        1.72
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        15,
+        1
+      ],
+      [
+        14,
+        8
+      ],
+      [
+        42,
+        3
+      ],
+      [
+        43,
+        4
+      ]
+    ],
+    "AttributeGrowthFactor": [
+      [
+        2,
+        0.84
+      ],
+      [
+        3,
+        2.04
+      ],
+      [
+        1,
+        1.05
+      ],
+      [
+        17,
+        0.997
+      ]
+    ],
+    "ShootDistanceScale": [
+      0.85,
+      0.74,
+      0.68
+    ],
+    "InvestigateStrength": "1:200,2:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 299,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05
+  },
+  {
+    "RoleID": 100083,
+    "NameID": "A00083",
+    "NameRead": "玛尔塔",
+    "StartStar": 4,
+    "ExchangePiece": 101083,
+    "ExchangeCount": 1,
+    "WeaponId": 33,
+    "MoveShootType": 1,
+    "Job": 1,
+    "ProvideJob": [],
+    "Army": 11,
+    "FacDetail": 11,
+    "BirthDay": 957110400,
+    "EmojiEyeBowsType": "1",
+    "EmojiEyesColor": "#EAB557",
+    "EmojiEyeBowsColor": "",
+    "DefaultEmojiImgId": 1,
+    "DefaultDisplayEmojiId": 100083,
+    "CharacterTraitDesc": [
+      "CharacterTraitDesc_22",
+      "CharacterTraitDesc_18"
+    ],
+    "RoleTestLevelID": 0,
+    "RoleTestDescID": "",
+    "RoleTestActivityDescID": "",
+    "CrossTag": 1,
+    "LevelUpTemplate": 1,
+    "CounterattackType": [],
+    "AIType": 1,
+    "AttributeGroup": [
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        250
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        5,
+        0.32
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        7,
+        2.7
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        3.6
+      ],
+      [
+        64,
+        1.3
+      ],
+      [
+        70,
+        0
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        8,
+        3.51
+      ],
+      [
+        9,
+        1000
+      ],
+      [
+        10,
+        100
+      ],
+      [
+        56,
+        1.66
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        15,
+        1
+      ],
+      [
+        14,
+        8
+      ],
+      [
+        42,
+        3
+      ],
+      [
+        43,
+        4
+      ]
+    ],
+    "AttributeGrowthFactor": [
+      [
+        2,
+        0.7
+      ],
+      [
+        3,
+        1.7
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        17,
+        1
+      ]
+    ],
+    "ShootDistanceScale": [
+      0.85,
+      0.74,
+      0.68
+    ],
+    "InvestigateStrength": "1:200,2:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 299,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05
+  },
+  {
+    "RoleID": 100084,
+    "NameID": "A00084",
+    "NameRead": "史黛拉",
+    "StartStar": 5,
+    "ExchangePiece": 101084,
+    "ExchangeCount": 1,
+    "WeaponId": 43,
+    "MoveShootType": 0,
+    "Job": 0,
+    "ProvideJob": [
+      2,
+      1,
+      5,
+      5,
+      6
+    ],
+    "Army": 11,
+    "FacDetail": 11,
+    "BirthDay": 968169600,
+    "EmojiEyeBowsType": "1",
+    "EmojiEyesColor": "#B8A0A0",
+    "EmojiEyeBowsColor": "",
+    "DefaultEmojiImgId": 2,
+    "DefaultDisplayEmojiId": 100084,
+    "CharacterTraitDesc": [
+      "CharacterTraitDesc_17",
+      "CharacterTraitDesc_18"
+    ],
+    "RoleTestLevelID": 340084,
+    "RoleTestDescID": "role_test_desc_100084",
+    "RoleTestActivityDescID": "role_test_activity_desc_100084",
+    "CrossTag": 1,
+    "LevelUpTemplate": 1,
+    "CounterattackType": [],
+    "AIType": 1,
+    "AttributeGroup": [
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        280
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        5,
+        0.35
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        7,
+        2.5
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        3.6
+      ],
+      [
+        64,
+        1.3
+      ],
+      [
+        70,
+        0
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        8,
+        3.25
+      ],
+      [
+        9,
+        1200
+      ],
+      [
+        10,
+        100
+      ],
+      [
+        56,
+        1.6
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        15,
+        0
+      ],
+      [
+        14,
+        1
+      ],
+      [
+        42,
+        5
+      ],
+      [
+        43,
+        6
+      ]
+    ],
+    "AttributeGrowthFactor": [
+      [
+        2,
+        0.84
+      ],
+      [
+        3,
+        1.56
+      ],
+      [
+        1,
+        1.05
+      ],
+      [
+        17,
+        7.156
+      ]
+    ],
+    "ShootDistanceScale": [
+      0.95,
+      0.93,
+      0.91,
+      0.88,
+      0.85,
+      0.82
+    ],
+    "InvestigateStrength": "1:200,2:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 299,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05
+  },
+  {
+    "RoleID": 100085,
+    "NameID": "A00085",
+    "NameRead": "苏扎娜",
+    "StartStar": 5,
+    "ExchangePiece": 101085,
+    "ExchangeCount": 1,
+    "WeaponId": 55,
+    "MoveShootType": 0,
+    "Job": 2,
+    "ProvideJob": [],
+    "Army": 11,
+    "FacDetail": 11,
+    "BirthDay": 964627200,
+    "EmojiEyeBowsType": "1",
+    "EmojiEyesColor": "#C02427",
+    "EmojiEyeBowsColor": "",
+    "DefaultEmojiImgId": 4,
+    "DefaultDisplayEmojiId": 100085,
+    "CharacterTraitDesc": [
+      "CharacterTraitDesc_12",
+      "CharacterTraitDesc_29"
+    ],
+    "RoleTestLevelID": 340085,
+    "RoleTestDescID": "role_test_desc_100085",
+    "RoleTestActivityDescID": "role_test_activity_desc_100085",
+    "CrossTag": 1,
+    "LevelUpTemplate": 1,
+    "CounterattackType": [],
+    "AIType": 1,
+    "AttributeGroup": [
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        280
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        5,
+        0.35
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        7,
+        2.5
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        3.6
+      ],
+      [
+        64,
+        1.3
+      ],
+      [
+        70,
+        0
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        8,
+        3.25
+      ],
+      [
+        9,
+        1200
+      ],
+      [
+        10,
+        100
+      ],
+      [
+        56,
+        1.72
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        15,
+        0
+      ],
+      [
+        14,
+        1
+      ],
+      [
+        42,
+        5
+      ],
+      [
+        43,
+        6
+      ]
+    ],
+    "AttributeGrowthFactor": [
+      [
+        2,
+        0.6
+      ],
+      [
+        3,
+        1.2
+      ],
+      [
+        1,
+        1.05
+      ],
+      [
+        17,
+        7.156
+      ]
+    ],
+    "ShootDistanceScale": [
+      0.95,
+      0.93,
+      0.91,
+      0.88,
+      0.85,
+      0.82
+    ],
+    "InvestigateStrength": "1:200,2:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 299,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05
+  },
+  {
+    "RoleID": 100086,
+    "NameID": "A00086",
+    "NameRead": "阿巴比尔",
+    "StartStar": 4,
+    "ExchangePiece": 101086,
+    "ExchangeCount": 1,
+    "WeaponId": 50,
+    "MoveShootType": 0,
+    "Job": 0,
+    "ProvideJob": [
+      4,
+      3,
+      5,
+      5,
+      6
+    ],
+    "Army": 12,
+    "FacDetail": 12,
+    "BirthDay": 953395200,
+    "EmojiEyeBowsType": "1",
+    "EmojiEyesColor": "#FBD3A0",
+    "EmojiEyeBowsColor": "",
+    "DefaultEmojiImgId": 2,
+    "DefaultDisplayEmojiId": 100086,
+    "CharacterTraitDesc": [
+      "CharacterTraitDesc_18"
+    ],
+    "RoleTestLevelID": 0,
+    "RoleTestDescID": "",
+    "RoleTestActivityDescID": "",
+    "CrossTag": 1,
+    "LevelUpTemplate": 1,
+    "CounterattackType": [],
+    "AIType": 1,
+    "AttributeGroup": [
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        250
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        5,
+        0.32
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        7,
+        2.5
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        3.6
+      ],
+      [
+        64,
+        1.3
+      ],
+      [
+        70,
+        0
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        8,
+        3.25
+      ],
+      [
+        9,
+        1000
+      ],
+      [
+        10,
+        100
+      ],
+      [
+        56,
+        1.72
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        15,
+        0
+      ],
+      [
+        14,
+        1
+      ],
+      [
+        42,
+        5
+      ],
+      [
+        43,
+        6
+      ]
+    ],
+    "AttributeGrowthFactor": [
+      [
+        2,
+        0.7
+      ],
+      [
+        3,
+        1.3
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        17,
+        7.155
+      ]
+    ],
+    "ShootDistanceScale": [
+      0.95,
+      0.93,
+      0.91,
+      0.88,
+      0.85,
+      0.82
+    ],
+    "InvestigateStrength": "1:200,2:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 299,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05
+  },
+  {
+    "RoleID": 100087,
+    "NameID": "A00087",
+    "NameRead": "波拉",
+    "StartStar": 4,
+    "ExchangePiece": 101087,
+    "ExchangeCount": 1,
+    "WeaponId": 18,
+    "MoveShootType": 1,
+    "Job": 4,
+    "ProvideJob": [],
+    "Army": 12,
+    "FacDetail": 12,
+    "BirthDay": 970761600,
+    "EmojiEyeBowsType": "2",
+    "EmojiEyesColor": "#BF4046",
+    "EmojiEyeBowsColor": "#8B1128",
+    "DefaultEmojiImgId": 8,
+    "DefaultDisplayEmojiId": 100087,
+    "CharacterTraitDesc": [
+      "CharacterTraitDesc_12",
+      "CharacterTraitDesc_29"
+    ],
+    "RoleTestLevelID": 0,
+    "RoleTestDescID": "",
+    "RoleTestActivityDescID": "",
+    "CrossTag": 1,
+    "LevelUpTemplate": 1,
+    "CounterattackType": [],
+    "AIType": 1,
+    "AttributeGroup": [
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        250
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        5,
+        0.32
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        7,
+        2.8
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        3.6
+      ],
+      [
+        64,
+        1.3
+      ],
+      [
+        70,
+        0
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        8,
+        3.64
+      ],
+      [
+        9,
+        1000
+      ],
+      [
+        10,
+        100
+      ],
+      [
+        56,
+        1.65
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        15,
+        1
+      ],
+      [
+        14,
+        9
+      ],
+      [
+        42,
+        3
+      ],
+      [
+        43,
+        4
+      ]
+    ],
+    "AttributeGrowthFactor": [
+      [
+        2,
+        0.8
+      ],
+      [
+        3,
+        1.2
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        17,
+        0.959
+      ]
+    ],
+    "ShootDistanceScale": [
+      0.86,
+      0.75,
+      0.68
+    ],
+    "InvestigateStrength": "1:200,2:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 299,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05
+  },
+  {
+    "RoleID": 100088,
+    "NameID": "A00088",
+    "NameRead": "尤利娅",
+    "StartStar": 5,
+    "ExchangePiece": 101088,
+    "ExchangeCount": 1,
+    "WeaponId": 11,
+    "MoveShootType": 0,
+    "Job": 4,
+    "ProvideJob": [],
+    "Army": 12,
+    "FacDetail": 12,
+    "BirthDay": 956851200,
+    "EmojiEyeBowsType": "1",
+    "EmojiEyesColor": "#E08B66",
+    "EmojiEyeBowsColor": "",
+    "DefaultEmojiImgId": 4,
+    "DefaultDisplayEmojiId": 100088,
+    "CharacterTraitDesc": [
+      "CharacterTraitDesc_12",
+      "CharacterTraitDesc_30"
+    ],
+    "RoleTestLevelID": 340088,
+    "RoleTestDescID": "role_test_desc_100088",
+    "RoleTestActivityDescID": "role_test_activity_desc_100088",
+    "CrossTag": 1,
+    "LevelUpTemplate": 1,
+    "CounterattackType": [],
+    "AIType": 1,
+    "AttributeGroup": [
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        280
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        5,
+        0.35
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        7,
+        2.2
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        3.6
+      ],
+      [
+        64,
+        1.3
+      ],
+      [
+        70,
+        0
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        8,
+        2.86
+      ],
+      [
+        9,
+        1200
+      ],
+      [
+        10,
+        100
+      ],
+      [
+        56,
+        1.72
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        15,
+        0
+      ],
+      [
+        14,
+        1
+      ],
+      [
+        42,
+        5
+      ],
+      [
+        43,
+        6
+      ]
+    ],
+    "AttributeGrowthFactor": [
+      [
+        2,
+        0.6
+      ],
+      [
+        3,
+        1.2
+      ],
+      [
+        1,
+        1.05
+      ],
+      [
+        17,
+        18.96
+      ]
+    ],
+    "ShootDistanceScale": [
+      0.92,
+      0.88,
+      0.86,
+      0.83,
+      0.8
+    ],
+    "InvestigateStrength": "1:200,2:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 299,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05
+  },
+  {
+    "RoleID": 100089,
+    "NameID": "A00089",
+    "NameRead": "费尔福莱",
+    "StartStar": 4,
+    "ExchangePiece": 101089,
+    "ExchangeCount": 1,
+    "WeaponId": 45,
+    "MoveShootType": 0,
+    "Job": 3,
+    "ProvideJob": [],
+    "Army": 12,
+    "FacDetail": 12,
+    "BirthDay": 958838400,
+    "EmojiEyeBowsType": "1",
+    "EmojiEyesColor": "#6EC3A6",
+    "EmojiEyeBowsColor": "",
+    "DefaultEmojiImgId": 3,
+    "DefaultDisplayEmojiId": 100089,
+    "CharacterTraitDesc": [
+      "CharacterTraitDesc_30",
+      "CharacterTraitDesc_4"
+    ],
+    "RoleTestLevelID": 0,
+    "RoleTestDescID": "",
+    "RoleTestActivityDescID": "",
+    "CrossTag": 1,
+    "LevelUpTemplate": 1,
+    "CounterattackType": [],
+    "AIType": 1,
+    "AttributeGroup": [
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        250
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        5,
+        0.32
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        7,
+        2.7
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        3.6
+      ],
+      [
+        64,
+        1.3
+      ],
+      [
+        70,
+        0
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        8,
+        3.51
+      ],
+      [
+        9,
+        1000
+      ],
+      [
+        10,
+        100
+      ],
+      [
+        56,
+        1.72
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        15,
+        0
+      ],
+      [
+        14,
+        1
+      ],
+      [
+        42,
+        6
+      ],
+      [
+        43,
+        7
+      ]
+    ],
+    "AttributeGrowthFactor": [
+      [
+        2,
+        0.6
+      ],
+      [
+        3,
+        1.8
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        17,
+        8.175
+      ]
+    ],
+    "ShootDistanceScale": [
+      0.92,
+      0.88,
+      0.85
+    ],
+    "InvestigateStrength": "1:300,2:300",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 299,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05
+  },
+  {
+    "RoleID": 100090,
+    "NameID": "A00090",
+    "NameRead": "特丽莎",
+    "StartStar": 4,
+    "ExchangePiece": 101090,
+    "ExchangeCount": 1,
+    "WeaponId": 59,
+    "MoveShootType": 0,
+    "Job": 1,
+    "ProvideJob": [],
+    "Army": 12,
+    "FacDetail": 12,
+    "BirthDay": 959788800,
+    "EmojiEyeBowsType": "1",
+    "EmojiEyesColor": "",
+    "EmojiEyeBowsColor": "",
+    "DefaultEmojiImgId": 11,
+    "DefaultDisplayEmojiId": 100090,
+    "CharacterTraitDesc": [
+      "CharacterTraitDesc_17",
+      "CharacterTraitDesc_2"
+    ],
+    "RoleTestLevelID": 0,
+    "RoleTestDescID": "",
+    "RoleTestActivityDescID": "",
+    "CrossTag": 1,
+    "LevelUpTemplate": 1,
+    "CounterattackType": [],
+    "AIType": 1,
+    "AttributeGroup": [
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        250
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        5,
+        0.32
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        7,
+        2.5
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        3.6
+      ],
+      [
+        64,
+        1.3
+      ],
+      [
+        70,
+        0
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        8,
+        3.25
+      ],
+      [
+        9,
+        1000
+      ],
+      [
+        10,
+        100
+      ],
+      [
+        56,
+        1.72
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        15,
+        0
+      ],
+      [
+        14,
+        1
+      ],
+      [
+        42,
+        5
+      ],
+      [
+        43,
+        6
+      ]
+    ],
+    "AttributeGrowthFactor": [
+      [
+        2,
+        0.7
+      ],
+      [
+        3,
+        1.7
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        17,
+        7.155
+      ]
+    ],
+    "ShootDistanceScale": [
+      0.95,
+      0.93,
+      0.91,
+      0.88,
+      0.85,
+      0.82
+    ],
+    "InvestigateStrength": "1:200,2:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 299,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05
+  },
+  {
+    "RoleID": 100093,
+    "NameID": "A00093",
+    "NameRead": "贝拉",
+    "StartStar": 5,
+    "ExchangePiece": 101093,
+    "ExchangeCount": 1,
+    "WeaponId": 66,
+    "MoveShootType": 1,
+    "Job": 0,
+    "ProvideJob": [
+      2,
+      1,
+      5,
+      5,
+      6
+    ],
+    "Army": 14,
+    "FacDetail": 14,
+    "BirthDay": 968515200,
+    "EmojiEyeBowsType": "1",
+    "EmojiEyesColor": "#D66D69",
+    "EmojiEyeBowsColor": "",
+    "DefaultEmojiImgId": 2,
+    "DefaultDisplayEmojiId": 100093,
+    "CharacterTraitDesc": [
+      "CharacterTraitDesc_1",
+      "CharacterTraitDesc_18"
+    ],
+    "RoleTestLevelID": 340093,
+    "RoleTestDescID": "role_test_desc_100093",
+    "RoleTestActivityDescID": "role_test_activity_desc_100093",
+    "CrossTag": 1,
+    "LevelUpTemplate": 1,
+    "CounterattackType": [],
+    "AIType": 1,
+    "AttributeGroup": [
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        280
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        5,
+        0.35
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        7,
+        2.7
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        3.6
+      ],
+      [
+        64,
+        1.3
+      ],
+      [
+        70,
+        0
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        8,
+        3.51
+      ],
+      [
+        9,
+        1200
+      ],
+      [
+        10,
+        100
+      ],
+      [
+        56,
+        1.66
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        15,
+        1
+      ],
+      [
+        14,
+        8
+      ],
+      [
+        42,
+        3
+      ],
+      [
+        43,
+        4
+      ]
+    ],
+    "AttributeGrowthFactor": [
+      [
+        2,
+        0.84
+      ],
+      [
+        3,
+        1.56
+      ],
+      [
+        1,
+        1.05
+      ],
+      [
+        17,
+        0.997
+      ]
+    ],
+    "ShootDistanceScale": [
+      0.85,
+      0.74,
+      0.68
+    ],
+    "InvestigateStrength": "1:200,2:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 299,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05
+  },
+  {
+    "RoleID": 100094,
+    "NameID": "A00094",
+    "NameRead": "嘉比莉露",
+    "StartStar": 5,
+    "ExchangePiece": 101094,
+    "ExchangeCount": 1,
+    "WeaponId": 46,
+    "MoveShootType": 0,
+    "Job": 2,
+    "ProvideJob": [],
+    "Army": 14,
+    "FacDetail": 14,
+    "BirthDay": 961776000,
+    "EmojiEyeBowsType": "1",
+    "EmojiEyesColor": "#DEA4B2",
+    "EmojiEyeBowsColor": "",
+    "DefaultEmojiImgId": 4,
+    "DefaultDisplayEmojiId": 100094,
+    "CharacterTraitDesc": [
+      "CharacterTraitDesc_12",
+      "CharacterTraitDesc_19"
+    ],
+    "RoleTestLevelID": 340094,
+    "RoleTestDescID": "role_test_desc_100094",
+    "RoleTestActivityDescID": "role_test_activity_desc_100094",
+    "CrossTag": 1,
+    "LevelUpTemplate": 1,
+    "CounterattackType": [],
+    "AIType": 1,
+    "AttributeGroup": [
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        280
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        5,
+        0.35
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        7,
+        2.5
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        3.6
+      ],
+      [
+        64,
+        1.3
+      ],
+      [
+        70,
+        0
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        8,
+        3.25
+      ],
+      [
+        9,
+        1200
+      ],
+      [
+        10,
+        100
+      ],
+      [
+        56,
+        1.56
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        15,
+        0
+      ],
+      [
+        14,
+        1
+      ],
+      [
+        42,
+        5
+      ],
+      [
+        43,
+        6
+      ]
+    ],
+    "AttributeGrowthFactor": [
+      [
+        2,
+        0.6
+      ],
+      [
+        3,
+        1.2
+      ],
+      [
+        1,
+        1.05
+      ],
+      [
+        17,
+        7.156
+      ]
+    ],
+    "ShootDistanceScale": [
+      0.95,
+      0.93,
+      0.91,
+      0.88,
+      0.85,
+      0.82
+    ],
+    "InvestigateStrength": "1:200,2:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 299,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05
+  },
+  {
+    "RoleID": 100095,
+    "NameID": "A00095",
+    "NameRead": "曼普雷蒂",
+    "StartStar": 5,
+    "ExchangePiece": 101095,
+    "ExchangeCount": 1,
+    "WeaponId": 69,
+    "MoveShootType": 1,
+    "Job": 1,
+    "ProvideJob": [],
+    "Army": 14,
+    "FacDetail": 14,
+    "BirthDay": 969984000,
+    "EmojiEyeBowsType": "1",
+    "EmojiEyesColor": "#EBA351",
+    "EmojiEyeBowsColor": "",
+    "DefaultEmojiImgId": 3,
+    "DefaultDisplayEmojiId": 100095,
+    "CharacterTraitDesc": [
+      "CharacterTraitDesc_15",
+      "CharacterTraitDesc_33"
+    ],
+    "RoleTestLevelID": 340095,
+    "RoleTestDescID": "role_test_desc_100095",
+    "RoleTestActivityDescID": "role_test_activity_desc_100095",
+    "CrossTag": 1,
+    "LevelUpTemplate": 1,
+    "CounterattackType": [],
+    "AIType": 1,
+    "AttributeGroup": [
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        280
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        5,
+        0.35
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        7,
+        2.7
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        3.6
+      ],
+      [
+        64,
+        1.3
+      ],
+      [
+        70,
+        0
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        8,
+        3.51
+      ],
+      [
+        9,
+        1200
+      ],
+      [
+        10,
+        100
+      ],
+      [
+        56,
+        1.72
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        15,
+        1
+      ],
+      [
+        14,
+        8
+      ],
+      [
+        42,
+        3
+      ],
+      [
+        43,
+        4
+      ]
+    ],
+    "AttributeGrowthFactor": [
+      [
+        2,
+        0.84
+      ],
+      [
+        3,
+        2.04
+      ],
+      [
+        1,
+        1.05
+      ],
+      [
+        17,
+        1.003
+      ]
+    ],
+    "ShootDistanceScale": [
+      0.85,
+      0.74,
+      0.68
+    ],
+    "InvestigateStrength": "1:200,2:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 299,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05
+  },
+  {
+    "RoleID": 100096,
+    "NameID": "A00096",
+    "NameRead": "娜塔莎",
+    "StartStar": 5,
+    "ExchangePiece": 101096,
+    "ExchangeCount": 1,
+    "WeaponId": 35,
+    "MoveShootType": 1,
+    "Job": 3,
+    "ProvideJob": [],
+    "Army": 15,
+    "FacDetail": 15,
+    "BirthDay": 974563200,
+    "EmojiEyeBowsType": "1",
+    "EmojiEyesColor": "#C7C7C7",
+    "EmojiEyeBowsColor": "",
+    "DefaultEmojiImgId": 2,
+    "DefaultDisplayEmojiId": 100096,
+    "CharacterTraitDesc": [
+      "CharacterTraitDesc_12",
+      "CharacterTraitDesc_18"
+    ],
+    "RoleTestLevelID": 340096,
+    "RoleTestDescID": "role_test_desc_100096",
+    "RoleTestActivityDescID": "role_test_activity_desc_100096",
+    "CrossTag": 1,
+    "LevelUpTemplate": 1,
+    "CounterattackType": [],
+    "AIType": 1,
+    "AttributeGroup": [
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        280
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        5,
+        0.35
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        7,
+        2.8
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        3.6
+      ],
+      [
+        64,
+        1.3
+      ],
+      [
+        70,
+        0
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        8,
+        3.64
+      ],
+      [
+        9,
+        1200
+      ],
+      [
+        10,
+        100
+      ],
+      [
+        56,
+        1.63
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        15,
+        1
+      ],
+      [
+        14,
+        9
+      ],
+      [
+        42,
+        6
+      ],
+      [
+        43,
+        7
+      ]
+    ],
+    "AttributeGrowthFactor": [
+      [
+        2,
+        0.72
+      ],
+      [
+        3,
+        2.16
+      ],
+      [
+        1,
+        1.05
+      ],
+      [
+        17,
+        0.962
+      ]
+    ],
+    "ShootDistanceScale": [
+      0.86,
+      0.75,
+      0.68
+    ],
+    "InvestigateStrength": "1:300,2:300",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 299,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05
+  },
+  {
+    "RoleID": 100098,
+    "NameID": "A00098",
+    "NameRead": "菲丽芭",
+    "StartStar": 5,
+    "ExchangePiece": 101098,
+    "ExchangeCount": 1,
+    "WeaponId": 60,
+    "MoveShootType": 0,
+    "Job": 4,
+    "ProvideJob": [],
+    "Army": 15,
+    "FacDetail": 15,
+    "BirthDay": 949248000,
+    "EmojiEyeBowsType": "1",
+    "EmojiEyesColor": "#A7AD7F",
+    "EmojiEyeBowsColor": "",
+    "DefaultEmojiImgId": 2,
+    "DefaultDisplayEmojiId": 100098,
+    "CharacterTraitDesc": [
+      "CharacterTraitDesc_18",
+      "CharacterTraitDesc_20"
+    ],
+    "RoleTestLevelID": 340098,
+    "RoleTestDescID": "role_test_desc_100098",
+    "RoleTestActivityDescID": "role_test_activity_desc_100098",
+    "CrossTag": 1,
+    "LevelUpTemplate": 1,
+    "CounterattackType": [],
+    "AIType": 1,
+    "AttributeGroup": [
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        280
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        5,
+        0.35
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        7,
+        2.2
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        3.6
+      ],
+      [
+        64,
+        1.3
+      ],
+      [
+        70,
+        0
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        8,
+        2.86
+      ],
+      [
+        9,
+        1200
+      ],
+      [
+        10,
+        100
+      ],
+      [
+        56,
+        1.63
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        15,
+        0
+      ],
+      [
+        14,
+        10
+      ],
+      [
+        42,
+        4
+      ],
+      [
+        43,
+        5
+      ]
+    ],
+    "AttributeGrowthFactor": [
+      [
+        2,
+        0.96
+      ],
+      [
+        3,
+        1.44
+      ],
+      [
+        1,
+        1.05
+      ],
+      [
+        17,
+        1.04
+      ]
+    ],
+    "ShootDistanceScale": [
+      0.8,
+      0.72,
+      0.64,
+      0.52
+    ],
+    "InvestigateStrength": "1:200,2:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 299,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05
+  },
+  {
+    "RoleID": 100099,
+    "NameID": "A00099",
+    "NameRead": "埃内斯塔",
+    "StartStar": 4,
+    "ExchangePiece": 101099,
+    "ExchangeCount": 1,
+    "WeaponId": 52,
+    "MoveShootType": 0,
+    "Job": 3,
+    "ProvideJob": [],
+    "Army": 15,
+    "FacDetail": 15,
+    "BirthDay": 946656000,
+    "EmojiEyeBowsType": "1",
+    "EmojiEyesColor": "#75B196",
+    "EmojiEyeBowsColor": "",
+    "DefaultEmojiImgId": 1,
+    "DefaultDisplayEmojiId": 100099,
+    "CharacterTraitDesc": [
+      "CharacterTraitDesc_18",
+      "CharacterTraitDesc_20"
+    ],
+    "RoleTestLevelID": 0,
+    "RoleTestDescID": "",
+    "RoleTestActivityDescID": "",
+    "CrossTag": 1,
+    "LevelUpTemplate": 1,
+    "CounterattackType": [],
+    "AIType": 1,
+    "AttributeGroup": [
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        250
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        5,
+        0.32
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        7,
+        2.7
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        3.6
+      ],
+      [
+        64,
+        1.3
+      ],
+      [
+        70,
+        0
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        8,
+        3.51
+      ],
+      [
+        9,
+        1000
+      ],
+      [
+        10,
+        100
+      ],
+      [
+        56,
+        1.72
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        15,
+        0
+      ],
+      [
+        14,
+        9
+      ],
+      [
+        42,
+        6
+      ],
+      [
+        43,
+        7
+      ]
+    ],
+    "AttributeGrowthFactor": [
+      [
+        2,
+        0.6
+      ],
+      [
+        3,
+        1.8
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        17,
+        0.897
+      ]
+    ],
+    "ShootDistanceScale": [
+      0.85,
+      0.75,
+      0.68
+    ],
+    "InvestigateStrength": "1:300,2:300",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 299,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05
+  },
+  {
+    "RoleID": 100101,
+    "NameID": "A00101",
+    "NameRead": "伊斯塔",
+    "StartStar": 4,
+    "ExchangePiece": 101101,
+    "ExchangeCount": 1,
+    "WeaponId": 28,
+    "MoveShootType": 0,
+    "Job": 4,
+    "ProvideJob": [],
+    "Army": 12,
+    "FacDetail": 12,
+    "BirthDay": 963072000,
+    "EmojiEyeBowsType": "1",
+    "EmojiEyesColor": "#CD7EAD",
+    "EmojiEyeBowsColor": "",
+    "DefaultEmojiImgId": 3,
+    "DefaultDisplayEmojiId": 100101,
+    "CharacterTraitDesc": [
+      "CharacterTraitDesc_12",
+      "CharacterTraitDesc_22"
+    ],
+    "RoleTestLevelID": 0,
+    "RoleTestDescID": "",
+    "RoleTestActivityDescID": "",
+    "CrossTag": 1,
+    "LevelUpTemplate": 1,
+    "CounterattackType": [],
+    "AIType": 1,
+    "AttributeGroup": [
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        250
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        5,
+        0.32
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        7,
+        2.2
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        3.6
+      ],
+      [
+        64,
+        1.3
+      ],
+      [
+        70,
+        0
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        8,
+        2.86
+      ],
+      [
+        9,
+        1000
+      ],
+      [
+        10,
+        100
+      ],
+      [
+        56,
+        1.72
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        15,
+        0
+      ],
+      [
+        14,
+        10
+      ],
+      [
+        42,
+        4
+      ],
+      [
+        43,
+        5
+      ]
+    ],
+    "AttributeGrowthFactor": [
+      [
+        2,
+        0.8
+      ],
+      [
+        3,
+        1.2
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        17,
+        1.041
+      ]
+    ],
+    "ShootDistanceScale": [
+      0.8,
+      0.72,
+      0.64,
+      0.52
+    ],
+    "InvestigateStrength": "1:200,2:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 299,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05
+  },
+  {
+    "RoleID": 100103,
+    "NameID": "A00103",
+    "NameRead": "蕾贝卡",
+    "StartStar": 4,
+    "ExchangePiece": 101103,
+    "ExchangeCount": 1,
+    "WeaponId": 61,
+    "MoveShootType": 0,
+    "Job": 3,
+    "ProvideJob": [],
+    "Army": 13,
+    "FacDetail": 13,
+    "BirthDay": 950976000,
+    "EmojiEyeBowsType": "1",
+    "EmojiEyesColor": "#F66654",
+    "EmojiEyeBowsColor": "",
+    "DefaultEmojiImgId": 2,
+    "DefaultDisplayEmojiId": 100103,
+    "CharacterTraitDesc": [
+      "CharacterTraitDesc_12",
+      "CharacterTraitDesc_36"
+    ],
+    "RoleTestLevelID": 0,
+    "RoleTestDescID": "",
+    "RoleTestActivityDescID": "",
+    "CrossTag": 1,
+    "LevelUpTemplate": 1,
+    "CounterattackType": [],
+    "AIType": 1,
+    "AttributeGroup": [
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        250
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        5,
+        0.32
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        7,
+        2.5
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        3.6
+      ],
+      [
+        64,
+        1.3
+      ],
+      [
+        70,
+        0
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        8,
+        3.25
+      ],
+      [
+        9,
+        1000
+      ],
+      [
+        10,
+        100
+      ],
+      [
+        56,
+        1.65
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        15,
+        0
+      ],
+      [
+        14,
+        1
+      ],
+      [
+        42,
+        6
+      ],
+      [
+        43,
+        7
+      ]
+    ],
+    "AttributeGrowthFactor": [
+      [
+        2,
+        0.6
+      ],
+      [
+        3,
+        1.8
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        17,
+        6.969
+      ]
+    ],
+    "ShootDistanceScale": [
+      0.92,
+      0.89,
+      0.86,
+      0.84,
+      0.82
+    ],
+    "InvestigateStrength": "1:300,2:300",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 299,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05
+  },
+  {
+    "RoleID": 100105,
+    "NameID": "A00105",
+    "NameRead": "博格娜",
+    "StartStar": 4,
+    "ExchangePiece": 101105,
+    "ExchangeCount": 1,
+    "WeaponId": 52,
+    "MoveShootType": 0,
+    "Job": 3,
+    "ProvideJob": [],
+    "Army": 16,
+    "FacDetail": 16,
+    "BirthDay": 953395200,
+    "EmojiEyeBowsType": "1",
+    "EmojiEyesColor": "#69B2D1",
+    "EmojiEyeBowsColor": "",
+    "DefaultEmojiImgId": 5,
+    "DefaultDisplayEmojiId": 100105,
+    "CharacterTraitDesc": [
+      "CharacterTraitDesc_30",
+      "CharacterTraitDesc_18"
+    ],
+    "RoleTestLevelID": 0,
+    "RoleTestDescID": "",
+    "RoleTestActivityDescID": "",
+    "CrossTag": 1,
+    "LevelUpTemplate": 1,
+    "CounterattackType": [],
+    "AIType": 1,
+    "AttributeGroup": [
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        250
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        5,
+        0.32
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        7,
+        2.7
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        3.6
+      ],
+      [
+        64,
+        1.3
+      ],
+      [
+        70,
+        0
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        8,
+        3.51
+      ],
+      [
+        9,
+        1000
+      ],
+      [
+        10,
+        100
+      ],
+      [
+        56,
+        1.72
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        15,
+        0
+      ],
+      [
+        14,
+        9
+      ],
+      [
+        42,
+        6
+      ],
+      [
+        43,
+        7
+      ]
+    ],
+    "AttributeGrowthFactor": [
+      [
+        2,
+        0.6
+      ],
+      [
+        3,
+        1.8
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        17,
+        0.897
+      ]
+    ],
+    "ShootDistanceScale": [
+      0.85,
+      0.75,
+      0.68
+    ],
+    "InvestigateStrength": "1:300,2:300",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 299,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05
+  },
+  {
+    "RoleID": 100106,
+    "NameID": "A00106",
+    "NameRead": "茨木姬",
+    "StartStar": 4,
+    "ExchangePiece": 101106,
+    "ExchangeCount": 1,
+    "WeaponId": 44,
+    "MoveShootType": 0,
+    "Job": 4,
+    "ProvideJob": [],
+    "Army": 13,
+    "FacDetail": 13,
+    "BirthDay": 955555200,
+    "EmojiEyeBowsType": "1",
+    "EmojiEyesColor": "#9CCFC8",
+    "EmojiEyeBowsColor": "",
+    "DefaultEmojiImgId": 5,
+    "DefaultDisplayEmojiId": 100106,
+    "CharacterTraitDesc": [
+      "CharacterTraitDesc_26",
+      "CharacterTraitDesc_33"
+    ],
+    "RoleTestLevelID": 0,
+    "RoleTestDescID": "",
+    "RoleTestActivityDescID": "",
+    "CrossTag": 1,
+    "LevelUpTemplate": 1,
+    "CounterattackType": [],
+    "AIType": 1,
+    "AttributeGroup": [
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        250
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        5,
+        0.32
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        7,
+        2.2
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        3.6
+      ],
+      [
+        64,
+        1.3
+      ],
+      [
+        70,
+        0
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        8,
+        2.86
+      ],
+      [
+        9,
+        1000
+      ],
+      [
+        10,
+        100
+      ],
+      [
+        56,
+        1.72
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        15,
+        0
+      ],
+      [
+        14,
+        10
+      ],
+      [
+        42,
+        4
+      ],
+      [
+        43,
+        5
+      ]
+    ],
+    "AttributeGrowthFactor": [
+      [
+        2,
+        0.8
+      ],
+      [
+        3,
+        1.2
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        17,
+        1.041
+      ]
+    ],
+    "ShootDistanceScale": [
+      0.8,
+      0.72,
+      0.64,
+      0.52
+    ],
+    "InvestigateStrength": "1:200,2:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 299,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05
+  },
+  {
+    "RoleID": 100107,
+    "NameID": "A00107",
+    "NameRead": "蒂亚娜",
+    "StartStar": 3,
+    "ExchangePiece": 101107,
+    "ExchangeCount": 1,
+    "WeaponId": 62,
+    "MoveShootType": 0,
+    "Job": 3,
+    "ProvideJob": [],
+    "Army": 13,
+    "FacDetail": 13,
+    "BirthDay": 969033600,
+    "EmojiEyeBowsType": "1",
+    "EmojiEyesColor": "#6EBFFE",
+    "EmojiEyeBowsColor": "",
+    "DefaultEmojiImgId": 2,
+    "DefaultDisplayEmojiId": 100107,
+    "CharacterTraitDesc": [
+      "CharacterTraitDesc_18"
+    ],
+    "RoleTestLevelID": 0,
+    "RoleTestDescID": "",
+    "RoleTestActivityDescID": "",
+    "CrossTag": 1,
+    "LevelUpTemplate": 1,
+    "CounterattackType": [],
+    "AIType": 1,
+    "AttributeGroup": [
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        200
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        5,
+        0.3
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        7,
+        2.7
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        3.6
+      ],
+      [
+        64,
+        1.3
+      ],
+      [
+        70,
+        0
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        8,
+        3.51
+      ],
+      [
+        9,
+        800
+      ],
+      [
+        10,
+        100
+      ],
+      [
+        56,
+        1.72
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        15,
+        0
+      ],
+      [
+        14,
+        9
+      ],
+      [
+        42,
+        6
+      ],
+      [
+        43,
+        7
+      ]
+    ],
+    "AttributeGrowthFactor": [
+      [
+        2,
+        0.48
+      ],
+      [
+        3,
+        1.44
+      ],
+      [
+        1,
+        0.9
+      ],
+      [
+        17,
+        0.902
+      ]
+    ],
+    "ShootDistanceScale": [
+      0.85,
+      0.75,
+      0.68
+    ],
+    "InvestigateStrength": "1:300,2:300",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 299,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05
+  },
+  {
+    "RoleID": 100108,
+    "NameID": "A00108",
+    "NameRead": "贝内迪塔",
+    "StartStar": 4,
+    "ExchangePiece": 101108,
+    "ExchangeCount": 1,
+    "WeaponId": 44,
+    "MoveShootType": 0,
+    "Job": 4,
+    "ProvideJob": [],
+    "Army": 16,
+    "FacDetail": 16,
+    "BirthDay": 967910400,
+    "EmojiEyeBowsType": "1",
+    "EmojiEyesColor": "#F17245",
+    "EmojiEyeBowsColor": "",
+    "DefaultEmojiImgId": 1,
+    "DefaultDisplayEmojiId": 100108,
+    "CharacterTraitDesc": [
+      "CharacterTraitDesc_26",
+      "CharacterTraitDesc_29"
+    ],
+    "RoleTestLevelID": 0,
+    "RoleTestDescID": "",
+    "RoleTestActivityDescID": "",
+    "CrossTag": 1,
+    "LevelUpTemplate": 1,
+    "CounterattackType": [],
+    "AIType": 1,
+    "AttributeGroup": [
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        250
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        5,
+        0.32
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        7,
+        2.2
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        3.6
+      ],
+      [
+        64,
+        1.3
+      ],
+      [
+        70,
+        0
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        8,
+        2.86
+      ],
+      [
+        9,
+        1000
+      ],
+      [
+        10,
+        100
+      ],
+      [
+        56,
+        1.72
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        15,
+        0
+      ],
+      [
+        14,
+        10
+      ],
+      [
+        42,
+        4
+      ],
+      [
+        43,
+        5
+      ]
+    ],
+    "AttributeGrowthFactor": [
+      [
+        2,
+        0.8
+      ],
+      [
+        3,
+        1.2
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        17,
+        1.041
+      ]
+    ],
+    "ShootDistanceScale": [
+      0.8,
+      0.72,
+      0.64,
+      0.52
+    ],
+    "InvestigateStrength": "1:200,2:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 299,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05
+  },
+  {
+    "RoleID": 100406,
+    "NameID": "AA00006",
+    "NameRead": "朱利亚斯(NVA)",
+    "StartStar": 5,
+    "ExchangePiece": 101406,
+    "ExchangeCount": 1,
+    "WeaponId": 71,
+    "MoveShootType": 0,
+    "Job": 2,
+    "ProvideJob": [],
+    "Army": 17,
+    "FacDetail": 17,
+    "BirthDay": 951408000,
+    "EmojiEyeBowsType": "1",
+    "EmojiEyesColor": "#ce8e82",
+    "EmojiEyeBowsColor": "",
+    "DefaultEmojiImgId": 5,
+    "DefaultDisplayEmojiId": 100406,
+    "CharacterTraitDesc": [
+      "CharacterTraitDesc_12",
+      "CharacterTraitDesc_17"
+    ],
+    "RoleTestLevelID": 340406,
+    "RoleTestDescID": "role_test_desc_100406",
+    "RoleTestActivityDescID": "role_test_activity_desc_100406",
+    "CrossTag": 1,
+    "LevelUpTemplate": 1,
+    "CounterattackType": [],
+    "AIType": 1,
+    "AttributeGroup": [
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        280
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        5,
+        0.35
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        7,
+        2.5
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        3.6
+      ],
+      [
+        64,
+        1.3
+      ],
+      [
+        70,
+        0
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        8,
+        3.25
+      ],
+      [
+        9,
+        1200
+      ],
+      [
+        10,
+        100
+      ],
+      [
+        56,
+        1.72
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        15,
+        0
+      ],
+      [
+        14,
+        1
+      ],
+      [
+        42,
+        5
+      ],
+      [
+        43,
+        6
+      ]
+    ],
+    "AttributeGrowthFactor": [
+      [
+        2,
+        0.6
+      ],
+      [
+        3,
+        1.2
+      ],
+      [
+        1,
+        1.05
+      ],
+      [
+        17,
+        7.156
+      ]
+    ],
+    "ShootDistanceScale": [
+      0.95,
+      0.93,
+      0.91,
+      0.88,
+      0.85,
+      0.82
+    ],
+    "InvestigateStrength": "1:200,2:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 299,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05
+  },
+  {
+    "RoleID": 100407,
+    "NameID": "AA00007",
+    "NameRead": "芙利丝(NVA)",
+    "StartStar": 5,
+    "ExchangePiece": 101407,
+    "ExchangeCount": 1,
+    "WeaponId": 14,
+    "MoveShootType": 0,
+    "Job": 0,
+    "ProvideJob": [
+      3,
+      4,
+      5,
+      5,
+      6
+    ],
+    "Army": 17,
+    "FacDetail": 17,
+    "BirthDay": 954518400,
+    "EmojiEyeBowsType": "1",
+    "EmojiEyesColor": "#7CB4CB",
+    "EmojiEyeBowsColor": "",
+    "DefaultEmojiImgId": 2,
+    "DefaultDisplayEmojiId": 100407,
+    "CharacterTraitDesc": [
+      "CharacterTraitDesc_13",
+      "CharacterTraitDesc_14"
+    ],
+    "RoleTestLevelID": 340407,
+    "RoleTestDescID": "role_test_desc_100407",
+    "RoleTestActivityDescID": "role_test_activity_desc_100407",
+    "CrossTag": 1,
+    "LevelUpTemplate": 1,
+    "CounterattackType": [],
+    "AIType": 1,
+    "AttributeGroup": [
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        280
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        5,
+        0.35
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        7,
+        2.5
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        3.6
+      ],
+      [
+        64,
+        1.3
+      ],
+      [
+        70,
+        0
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        8,
+        3.25
+      ],
+      [
+        9,
+        1200
+      ],
+      [
+        10,
+        100
+      ],
+      [
+        56,
+        1.72
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        15,
+        0
+      ],
+      [
+        14,
+        1
+      ],
+      [
+        42,
+        5
+      ],
+      [
+        43,
+        6
+      ]
+    ],
+    "AttributeGrowthFactor": [
+      [
+        2,
+        0.84
+      ],
+      [
+        3,
+        1.56
+      ],
+      [
+        1,
+        1.05
+      ],
+      [
+        17,
+        7.156
+      ]
+    ],
+    "ShootDistanceScale": [
+      0.95,
+      0.93,
+      0.91,
+      0.88,
+      0.85,
+      0.82
+    ],
+    "InvestigateStrength": "1:200,2:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 299,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05
+  },
+  {
+    "RoleID": 100408,
+    "NameID": "AA00008",
+    "NameRead": "艾丽卡(NVA)",
+    "StartStar": 5,
+    "ExchangePiece": 101408,
+    "ExchangeCount": 1,
+    "WeaponId": 37,
+    "MoveShootType": 1,
+    "Job": 4,
+    "ProvideJob": [],
+    "Army": 17,
+    "FacDetail": 17,
+    "BirthDay": 968515200,
+    "EmojiEyeBowsType": "1",
+    "EmojiEyesColor": "#72c5cd",
+    "EmojiEyeBowsColor": "",
+    "DefaultEmojiImgId": 5,
+    "DefaultDisplayEmojiId": 100408,
+    "CharacterTraitDesc": [
+      "CharacterTraitDesc_7"
+    ],
+    "RoleTestLevelID": 340408,
+    "RoleTestDescID": "role_test_desc_100408",
+    "RoleTestActivityDescID": "role_test_activity_desc_100408",
+    "CrossTag": 1,
+    "LevelUpTemplate": 1,
+    "CounterattackType": [],
+    "AIType": 1,
+    "AttributeGroup": [
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        280
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        5,
+        0.35
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        7,
+        2.7
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        3.6
+      ],
+      [
+        64,
+        1.3
+      ],
+      [
+        70,
+        0
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        8,
+        3.51
+      ],
+      [
+        9,
+        1200
+      ],
+      [
+        10,
+        100
+      ],
+      [
+        56,
+        1.72
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        15,
+        1
+      ],
+      [
+        14,
+        8
+      ],
+      [
+        42,
+        3
+      ],
+      [
+        43,
+        4
+      ]
+    ],
+    "AttributeGrowthFactor": [
+      [
+        2,
+        0.96
+      ],
+      [
+        3,
+        1.44
+      ],
+      [
+        1,
+        1.05
+      ],
+      [
+        17,
+        0.997
+      ]
+    ],
+    "ShootDistanceScale": [
+      0.85,
+      0.74,
+      0.68
+    ],
+    "InvestigateStrength": "1:200,2:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 299,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05
+  },
+  {
+    "RoleID": 100409,
+    "NameID": "AA00009",
+    "NameRead": "汉娜(NVA)",
+    "StartStar": 5,
+    "ExchangePiece": 101409,
+    "ExchangeCount": 1,
+    "WeaponId": 8,
+    "MoveShootType": 0,
+    "Job": 1,
+    "ProvideJob": [],
+    "Army": 17,
+    "FacDetail": 17,
+    "BirthDay": 963331200,
+    "EmojiEyeBowsType": "1",
+    "EmojiEyesColor": "#CD6969",
+    "EmojiEyeBowsColor": "",
+    "DefaultEmojiImgId": 2,
+    "DefaultDisplayEmojiId": 100409,
+    "CharacterTraitDesc": [
+      "CharacterTraitDesc_15",
+      "CharacterTraitDesc_37"
+    ],
+    "RoleTestLevelID": 340409,
+    "RoleTestDescID": "role_test_desc_100409",
+    "RoleTestActivityDescID": "role_test_activity_desc_100409",
+    "CrossTag": 1,
+    "LevelUpTemplate": 1,
+    "CounterattackType": [],
+    "AIType": 1,
+    "AttributeGroup": [
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        280
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        5,
+        0.35
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        7,
+        2.2
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        3.6
+      ],
+      [
+        64,
+        1.3
+      ],
+      [
+        70,
+        0
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        8,
+        2.86
+      ],
+      [
+        9,
+        1200
+      ],
+      [
+        10,
+        100
+      ],
+      [
+        56,
+        1.72
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        15,
+        0
+      ],
+      [
+        14,
+        10
+      ],
+      [
+        42,
+        4
+      ],
+      [
+        43,
+        5
+      ]
+    ],
+    "AttributeGrowthFactor": [
+      [
+        2,
+        0.84
+      ],
+      [
+        3,
+        2.04
+      ],
+      [
+        1,
+        1.05
+      ],
+      [
+        17,
+        1.04
+      ]
+    ],
+    "ShootDistanceScale": [
+      0.8,
+      0.72,
+      0.64,
+      0.52
+    ],
+    "InvestigateStrength": "1:200,2:200",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 299,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05
+  },
+  {
+    "RoleID": 100410,
+    "NameID": "AA00010",
+    "NameRead": "西尔维亚(NVA)",
+    "StartStar": 5,
+    "ExchangePiece": 101410,
+    "ExchangeCount": 1,
+    "WeaponId": 37,
+    "MoveShootType": 1,
+    "Job": 3,
+    "ProvideJob": [],
+    "Army": 17,
+    "FacDetail": 17,
+    "BirthDay": 968947200,
+    "EmojiEyeBowsType": "1",
+    "EmojiEyesColor": "#90A5DA",
+    "EmojiEyeBowsColor": "",
+    "DefaultEmojiImgId": 5,
+    "DefaultDisplayEmojiId": 100410,
+    "CharacterTraitDesc": [
+      "CharacterTraitDesc_6",
+      "CharacterTraitDesc_12"
+    ],
+    "RoleTestLevelID": 340410,
+    "RoleTestDescID": "role_test_desc_100410",
+    "RoleTestActivityDescID": "role_test_activity_desc_100410",
+    "CrossTag": 1,
+    "LevelUpTemplate": 1,
+    "CounterattackType": [],
+    "AIType": 1,
+    "AttributeGroup": [
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        280
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        5,
+        0.35
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        7,
+        2.7
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        66,
+        3.6
+      ],
+      [
+        64,
+        1.3
+      ],
+      [
+        70,
+        0
+      ],
+      [
+        45,
+        0.6
+      ],
+      [
+        8,
+        3.51
+      ],
+      [
+        9,
+        1200
+      ],
+      [
+        10,
+        100
+      ],
+      [
+        56,
+        1.72
+      ],
+      [
+        11,
+        0.08
+      ],
+      [
+        12,
+        1.5
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        58,
+        100
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        62,
+        0
+      ],
+      [
+        15,
+        1
+      ],
+      [
+        14,
+        8
+      ],
+      [
+        42,
+        6
+      ],
+      [
+        43,
+        7
+      ]
+    ],
+    "AttributeGrowthFactor": [
+      [
+        2,
+        0.72
+      ],
+      [
+        3,
+        2.16
+      ],
+      [
+        1,
+        1.05
+      ],
+      [
+        17,
+        0.997
+      ]
+    ],
+    "ShootDistanceScale": [
+      0.85,
+      0.74,
+      0.68
+    ],
+    "InvestigateStrength": "1:300,2:300",
+    "InvestigateFrequency": 1,
+    "CoverType": 1,
+    "CoverStrength": 299,
+    "LegionPveParam": 1,
+    "LegionPveAttackParam": 2e-05,
+    "LegionPveDefenceParam": 1e-05,
+    "LegionPveHpParam": 2e-05
+  }
+]

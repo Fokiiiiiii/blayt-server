@@ -1,0 +1,1865 @@
+[
+  {
+    "Id": 9010101,
+    "Name": "空月补给",
+    "ProductTypes": 2,
+    "Currency": "JPY",
+    "NowPriceRMB": 800,
+    "NowPriceDollar": 420,
+    "ItemType": 0,
+    "ItemID": [
+      1230001
+    ],
+    "ItemCount": [
+      1
+    ],
+    "IsFirstDouble": 0,
+    "ExtraItemCount": [],
+    "MaxCount": 0,
+    "ShowInShop": false,
+    "AppleBuyType": 0,
+    "PhxhProductID": "9010101",
+    "AppleProductID": "9010101",
+    "HarmonyProductID": "PHXH_Harmony_CurrencyShop_9010101",
+    "NameLocal": "CurrencyShop_GoodsName_9010101",
+    "IconPath": "",
+    "BgShortPath": "",
+    "BgLongPath": ""
+  },
+  {
+    "Id": 9030001,
+    "Name": "机动部队动员包Ⅰ",
+    "ProductTypes": 4,
+    "Currency": "JPY",
+    "NowPriceRMB": 160,
+    "NowPriceDollar": 84,
+    "ItemType": 0,
+    "ItemID": [
+      40001
+    ],
+    "ItemCount": [
+      1
+    ],
+    "IsFirstDouble": 0,
+    "ExtraItemCount": [],
+    "MaxCount": 1,
+    "ShowInShop": false,
+    "AppleBuyType": 0,
+    "PhxhProductID": "9030001",
+    "AppleProductID": "9030001",
+    "HarmonyProductID": "PHXH_Harmony_CurrencyShop_9030001",
+    "NameLocal": "CurrencyShop_GoodsName_9030001",
+    "IconPath": "",
+    "BgShortPath": "",
+    "BgLongPath": ""
+  },
+  {
+    "Id": 9030002,
+    "Name": "机动部队动员包Ⅱ",
+    "ProductTypes": 4,
+    "Currency": "JPY",
+    "NowPriceRMB": 160,
+    "NowPriceDollar": 84,
+    "ItemType": 0,
+    "ItemID": [
+      40002
+    ],
+    "ItemCount": [
+      1
+    ],
+    "IsFirstDouble": 0,
+    "ExtraItemCount": [],
+    "MaxCount": 1,
+    "ShowInShop": false,
+    "AppleBuyType": 0,
+    "PhxhProductID": "9030002",
+    "AppleProductID": "9030002",
+    "HarmonyProductID": "PHXH_Harmony_CurrencyShop_9030002",
+    "NameLocal": "CurrencyShop_GoodsName_9030002",
+    "IconPath": "",
+    "BgShortPath": "",
+    "BgLongPath": ""
+  },
+  {
+    "Id": 9030003,
+    "Name": "机动部队动员包Ⅲ",
+    "ProductTypes": 4,
+    "Currency": "JPY",
+    "NowPriceRMB": 160,
+    "NowPriceDollar": 84,
+    "ItemType": 0,
+    "ItemID": [
+      40003
+    ],
+    "ItemCount": [
+      1
+    ],
+    "IsFirstDouble": 0,
+    "ExtraItemCount": [],
+    "MaxCount": 1,
+    "ShowInShop": false,
+    "AppleBuyType": 0,
+    "PhxhProductID": "9030003",
+    "AppleProductID": "9030003",
+    "HarmonyProductID": "PHXH_Harmony_CurrencyShop_9030003",
+    "NameLocal": "CurrencyShop_GoodsName_9030003",
+    "IconPath": "",
+    "BgShortPath": "",
+    "BgLongPath": ""
+  },
+  {
+    "Id": 9030004,
+    "Name": "五星自选指挥礼包",
+    "ProductTypes": 4,
+    "Currency": "JPY",
+    "NowPriceRMB": 2400,
+    "NowPriceDollar": 1344,
+    "ItemType": 0,
+    "ItemID": [
+      40004
+    ],
+    "ItemCount": [
+      1
+    ],
+    "IsFirstDouble": 0,
+    "ExtraItemCount": [],
+    "MaxCount": 1,
+    "ShowInShop": false,
+    "AppleBuyType": 0,
+    "PhxhProductID": "9030004",
+    "AppleProductID": "9030004",
+    "HarmonyProductID": "PHXH_Harmony_CurrencyShop_9030004",
+    "NameLocal": "CurrencyShop_GoodsName_9030004",
+    "IconPath": "",
+    "BgShortPath": "",
+    "BgLongPath": ""
+  },
+  {
+    "Id": 9030005,
+    "Name": "周末特惠礼包A",
+    "ProductTypes": 4,
+    "Currency": "JPY",
+    "NowPriceRMB": 160,
+    "NowPriceDollar": 84,
+    "ItemType": 0,
+    "ItemID": [
+      40005
+    ],
+    "ItemCount": [
+      1
+    ],
+    "IsFirstDouble": 0,
+    "ExtraItemCount": [],
+    "MaxCount": 0,
+    "ShowInShop": false,
+    "AppleBuyType": 0,
+    "PhxhProductID": "9030005",
+    "AppleProductID": "90501010",
+    "HarmonyProductID": "PHXH_Harmony_CurrencyShop_9050101",
+    "NameLocal": "CurrencyShop_GoodsName_9030005",
+    "IconPath": "",
+    "BgShortPath": "",
+    "BgLongPath": ""
+  },
+  {
+    "Id": 9030006,
+    "Name": "周末特惠礼包B",
+    "ProductTypes": 4,
+    "Currency": "JPY",
+    "NowPriceRMB": 800,
+    "NowPriceDollar": 420,
+    "ItemType": 0,
+    "ItemID": [
+      40006
+    ],
+    "ItemCount": [
+      1
+    ],
+    "IsFirstDouble": 0,
+    "ExtraItemCount": [],
+    "MaxCount": 0,
+    "ShowInShop": false,
+    "AppleBuyType": 0,
+    "PhxhProductID": "9030006",
+    "AppleProductID": "9050102",
+    "HarmonyProductID": "PHXH_Harmony_CurrencyShop_9050102",
+    "NameLocal": "CurrencyShop_GoodsName_9030006",
+    "IconPath": "",
+    "BgShortPath": "",
+    "BgLongPath": ""
+  },
+  {
+    "Id": 9030007,
+    "Name": "周末特惠礼包C",
+    "ProductTypes": 4,
+    "Currency": "JPY",
+    "NowPriceRMB": 2400,
+    "NowPriceDollar": 1372,
+    "ItemType": 0,
+    "ItemID": [
+      40007
+    ],
+    "ItemCount": [
+      1
+    ],
+    "IsFirstDouble": 0,
+    "ExtraItemCount": [],
+    "MaxCount": 0,
+    "ShowInShop": false,
+    "AppleBuyType": 0,
+    "PhxhProductID": "9030007",
+    "AppleProductID": "9050104",
+    "HarmonyProductID": "PHXH_Harmony_CurrencyShop_9050104",
+    "NameLocal": "CurrencyShop_GoodsName_9030007",
+    "IconPath": "",
+    "BgShortPath": "",
+    "BgLongPath": ""
+  },
+  {
+    "Id": 9030008,
+    "Name": "周末特惠礼包D",
+    "ProductTypes": 4,
+    "Currency": "JPY",
+    "NowPriceRMB": 3200,
+    "NowPriceDollar": 1792,
+    "ItemType": 0,
+    "ItemID": [
+      40008
+    ],
+    "ItemCount": [
+      1
+    ],
+    "IsFirstDouble": 0,
+    "ExtraItemCount": [],
+    "MaxCount": 0,
+    "ShowInShop": false,
+    "AppleBuyType": 0,
+    "PhxhProductID": "9030008",
+    "AppleProductID": "9050105",
+    "HarmonyProductID": "PHXH_Harmony_CurrencyShop_9050105",
+    "NameLocal": "CurrencyShop_GoodsName_9030008",
+    "IconPath": "",
+    "BgShortPath": "",
+    "BgLongPath": ""
+  },
+  {
+    "Id": 9030013,
+    "Name": "周末例行补给命令",
+    "ProductTypes": 4,
+    "Currency": "JPY",
+    "NowPriceRMB": 160,
+    "NowPriceDollar": 84,
+    "ItemType": 0,
+    "ItemID": [
+      40013
+    ],
+    "ItemCount": [
+      1
+    ],
+    "IsFirstDouble": 0,
+    "ExtraItemCount": [],
+    "MaxCount": 0,
+    "ShowInShop": false,
+    "AppleBuyType": 0,
+    "PhxhProductID": "9030013",
+    "AppleProductID": "90501010",
+    "HarmonyProductID": "PHXH_Harmony_CurrencyShop_9050101",
+    "NameLocal": "CurrencyShop_GoodsName_9030013",
+    "IconPath": "",
+    "BgShortPath": "",
+    "BgLongPath": ""
+  },
+  {
+    "Id": 9030014,
+    "Name": "周末特别补给命令",
+    "ProductTypes": 4,
+    "Currency": "JPY",
+    "NowPriceRMB": 800,
+    "NowPriceDollar": 420,
+    "ItemType": 0,
+    "ItemID": [
+      40014
+    ],
+    "ItemCount": [
+      1
+    ],
+    "IsFirstDouble": 0,
+    "ExtraItemCount": [],
+    "MaxCount": 0,
+    "ShowInShop": false,
+    "AppleBuyType": 0,
+    "PhxhProductID": "9030014",
+    "AppleProductID": "9050102",
+    "HarmonyProductID": "PHXH_Harmony_CurrencyShop_9050102",
+    "NameLocal": "CurrencyShop_GoodsName_9030014",
+    "IconPath": "",
+    "BgShortPath": "",
+    "BgLongPath": ""
+  },
+  {
+    "Id": 9030015,
+    "Name": "周末紧急补给命令",
+    "ProductTypes": 4,
+    "Currency": "JPY",
+    "NowPriceRMB": 1700,
+    "NowPriceDollar": 952,
+    "ItemType": 0,
+    "ItemID": [
+      40015
+    ],
+    "ItemCount": [
+      1
+    ],
+    "IsFirstDouble": 0,
+    "ExtraItemCount": [],
+    "MaxCount": 0,
+    "ShowInShop": false,
+    "AppleBuyType": 0,
+    "PhxhProductID": "9030015",
+    "AppleProductID": "9050103",
+    "HarmonyProductID": "PHXH_Harmony_CurrencyShop_9050103",
+    "NameLocal": "CurrencyShop_GoodsName_9030015",
+    "IconPath": "",
+    "BgShortPath": "",
+    "BgLongPath": ""
+  },
+  {
+    "Id": 9030016,
+    "Name": "周末最高补给命令",
+    "ProductTypes": 4,
+    "Currency": "JPY",
+    "NowPriceRMB": 3200,
+    "NowPriceDollar": 1792,
+    "ItemType": 0,
+    "ItemID": [
+      40016
+    ],
+    "ItemCount": [
+      1
+    ],
+    "IsFirstDouble": 0,
+    "ExtraItemCount": [],
+    "MaxCount": 0,
+    "ShowInShop": false,
+    "AppleBuyType": 0,
+    "PhxhProductID": "9030016",
+    "AppleProductID": "9050105",
+    "HarmonyProductID": "PHXH_Harmony_CurrencyShop_9050105",
+    "NameLocal": "CurrencyShop_GoodsName_9030016",
+    "IconPath": "",
+    "BgShortPath": "",
+    "BgLongPath": ""
+  },
+  {
+    "Id": 9030105,
+    "Name": "安泰红眼航班套票A",
+    "ProductTypes": 4,
+    "Currency": "JPY",
+    "NowPriceRMB": 800,
+    "NowPriceDollar": 420,
+    "ItemType": 0,
+    "ItemID": [
+      40105
+    ],
+    "ItemCount": [
+      1
+    ],
+    "IsFirstDouble": 0,
+    "ExtraItemCount": [],
+    "MaxCount": 0,
+    "ShowInShop": false,
+    "AppleBuyType": 0,
+    "PhxhProductID": "9030105",
+    "AppleProductID": "9030105",
+    "HarmonyProductID": "PHXH_Harmony_CurrencyShop_9030105",
+    "NameLocal": "CurrencyShop_GoodsName_9030105",
+    "IconPath": "",
+    "BgShortPath": "",
+    "BgLongPath": ""
+  },
+  {
+    "Id": 9030106,
+    "Name": "安泰红眼航班套票B",
+    "ProductTypes": 4,
+    "Currency": "JPY",
+    "NowPriceRMB": 800,
+    "NowPriceDollar": 420,
+    "ItemType": 0,
+    "ItemID": [
+      40106
+    ],
+    "ItemCount": [
+      1
+    ],
+    "IsFirstDouble": 0,
+    "ExtraItemCount": [],
+    "MaxCount": 0,
+    "ShowInShop": false,
+    "AppleBuyType": 0,
+    "PhxhProductID": "9030106",
+    "AppleProductID": "9030106",
+    "HarmonyProductID": "PHXH_Harmony_CurrencyShop_9030106",
+    "NameLocal": "CurrencyShop_GoodsName_9030106",
+    "IconPath": "",
+    "BgShortPath": "",
+    "BgLongPath": ""
+  },
+  {
+    "Id": 9030107,
+    "Name": "安泰经济舱套票",
+    "ProductTypes": 4,
+    "Currency": "JPY",
+    "NowPriceRMB": 1700,
+    "NowPriceDollar": 952,
+    "ItemType": 0,
+    "ItemID": [
+      40107
+    ],
+    "ItemCount": [
+      1
+    ],
+    "IsFirstDouble": 0,
+    "ExtraItemCount": [],
+    "MaxCount": 0,
+    "ShowInShop": false,
+    "AppleBuyType": 0,
+    "PhxhProductID": "9030107",
+    "AppleProductID": "9030107",
+    "HarmonyProductID": "PHXH_Harmony_CurrencyShop_9030107",
+    "NameLocal": "CurrencyShop_GoodsName_9030107",
+    "IconPath": "",
+    "BgShortPath": "",
+    "BgLongPath": ""
+  },
+  {
+    "Id": 9030108,
+    "Name": "安泰超级经济舱套票",
+    "ProductTypes": 4,
+    "Currency": "JPY",
+    "NowPriceRMB": 2400,
+    "NowPriceDollar": 1372,
+    "ItemType": 0,
+    "ItemID": [
+      40108
+    ],
+    "ItemCount": [
+      1
+    ],
+    "IsFirstDouble": 0,
+    "ExtraItemCount": [],
+    "MaxCount": 0,
+    "ShowInShop": false,
+    "AppleBuyType": 0,
+    "PhxhProductID": "9030108",
+    "AppleProductID": "9030108",
+    "HarmonyProductID": "PHXH_Harmony_CurrencyShop_9030108",
+    "NameLocal": "CurrencyShop_GoodsName_9030108",
+    "IconPath": "",
+    "BgShortPath": "",
+    "BgLongPath": ""
+  },
+  {
+    "Id": 9030109,
+    "Name": "安泰团体包机方案A",
+    "ProductTypes": 4,
+    "Currency": "JPY",
+    "NowPriceRMB": 4800,
+    "NowPriceDollar": 2772,
+    "ItemType": 0,
+    "ItemID": [
+      40109
+    ],
+    "ItemCount": [
+      1
+    ],
+    "IsFirstDouble": 0,
+    "ExtraItemCount": [],
+    "MaxCount": 0,
+    "ShowInShop": false,
+    "AppleBuyType": 0,
+    "PhxhProductID": "9030109",
+    "AppleProductID": "9030109",
+    "HarmonyProductID": "PHXH_Harmony_CurrencyShop_9030109",
+    "NameLocal": "CurrencyShop_GoodsName_9030109",
+    "IconPath": "",
+    "BgShortPath": "",
+    "BgLongPath": ""
+  },
+  {
+    "Id": 9030110,
+    "Name": "安泰团体包机方案B",
+    "ProductTypes": 4,
+    "Currency": "JPY",
+    "NowPriceRMB": 8000,
+    "NowPriceDollar": 4592,
+    "ItemType": 0,
+    "ItemID": [
+      40110
+    ],
+    "ItemCount": [
+      1
+    ],
+    "IsFirstDouble": 0,
+    "ExtraItemCount": [],
+    "MaxCount": 0,
+    "ShowInShop": false,
+    "AppleBuyType": 0,
+    "PhxhProductID": "9030110",
+    "AppleProductID": "9030110",
+    "HarmonyProductID": "PHXH_Harmony_CurrencyShop_9030110",
+    "NameLocal": "CurrencyShop_GoodsName_9030110",
+    "IconPath": "",
+    "BgShortPath": "",
+    "BgLongPath": ""
+  },
+  {
+    "Id": 9030113,
+    "Name": "紧急动员命令A",
+    "ProductTypes": 4,
+    "Currency": "JPY",
+    "NowPriceRMB": 160,
+    "NowPriceDollar": 84,
+    "ItemType": 0,
+    "ItemID": [
+      40113
+    ],
+    "ItemCount": [
+      1
+    ],
+    "IsFirstDouble": 0,
+    "ExtraItemCount": [],
+    "MaxCount": 0,
+    "ShowInShop": false,
+    "AppleBuyType": 0,
+    "PhxhProductID": "9030113",
+    "AppleProductID": "90501010",
+    "HarmonyProductID": "PHXH_Harmony_CurrencyShop_9050101",
+    "NameLocal": "CurrencyShop_GoodsName_9030113",
+    "IconPath": "",
+    "BgShortPath": "",
+    "BgLongPath": ""
+  },
+  {
+    "Id": 9030114,
+    "Name": "紧急动员命令B",
+    "ProductTypes": 4,
+    "Currency": "JPY",
+    "NowPriceRMB": 800,
+    "NowPriceDollar": 420,
+    "ItemType": 0,
+    "ItemID": [
+      40114
+    ],
+    "ItemCount": [
+      1
+    ],
+    "IsFirstDouble": 0,
+    "ExtraItemCount": [],
+    "MaxCount": 0,
+    "ShowInShop": false,
+    "AppleBuyType": 0,
+    "PhxhProductID": "9030114",
+    "AppleProductID": "9050102",
+    "HarmonyProductID": "PHXH_Harmony_CurrencyShop_9050102",
+    "NameLocal": "CurrencyShop_GoodsName_9030114",
+    "IconPath": "",
+    "BgShortPath": "",
+    "BgLongPath": ""
+  },
+  {
+    "Id": 9030115,
+    "Name": "紧急动员命令C",
+    "ProductTypes": 4,
+    "Currency": "JPY",
+    "NowPriceRMB": 1700,
+    "NowPriceDollar": 952,
+    "ItemType": 0,
+    "ItemID": [
+      40115
+    ],
+    "ItemCount": [
+      1
+    ],
+    "IsFirstDouble": 0,
+    "ExtraItemCount": [],
+    "MaxCount": 0,
+    "ShowInShop": false,
+    "AppleBuyType": 0,
+    "PhxhProductID": "9030115",
+    "AppleProductID": "9050103",
+    "HarmonyProductID": "PHXH_Harmony_CurrencyShop_9050103",
+    "NameLocal": "CurrencyShop_GoodsName_9030115",
+    "IconPath": "",
+    "BgShortPath": "",
+    "BgLongPath": ""
+  },
+  {
+    "Id": 9030116,
+    "Name": "紧急动员命令D",
+    "ProductTypes": 4,
+    "Currency": "JPY",
+    "NowPriceRMB": 2400,
+    "NowPriceDollar": 1372,
+    "ItemType": 0,
+    "ItemID": [
+      40116
+    ],
+    "ItemCount": [
+      1
+    ],
+    "IsFirstDouble": 0,
+    "ExtraItemCount": [],
+    "MaxCount": 0,
+    "ShowInShop": false,
+    "AppleBuyType": 0,
+    "PhxhProductID": "9030116",
+    "AppleProductID": "9050104",
+    "HarmonyProductID": "PHXH_Harmony_CurrencyShop_9050104",
+    "NameLocal": "CurrencyShop_GoodsName_9030116",
+    "IconPath": "",
+    "BgShortPath": "",
+    "BgLongPath": ""
+  },
+  {
+    "Id": 9030201,
+    "Name": "2DAY战备包·联合领",
+    "ProductTypes": 4,
+    "Currency": "JPY",
+    "NowPriceRMB": 800,
+    "NowPriceDollar": 420,
+    "ItemType": 0,
+    "ItemID": [
+      40201
+    ],
+    "ItemCount": [
+      1
+    ],
+    "IsFirstDouble": 0,
+    "ExtraItemCount": [],
+    "MaxCount": 0,
+    "ShowInShop": false,
+    "AppleBuyType": 0,
+    "PhxhProductID": "9030201",
+    "AppleProductID": "9030201",
+    "HarmonyProductID": "PHXH_Harmony_CurrencyShop_9030201",
+    "NameLocal": "CurrencyShop_GoodsName_9030201",
+    "IconPath": "",
+    "BgShortPath": "",
+    "BgLongPath": ""
+  },
+  {
+    "Id": 9030202,
+    "Name": "2DAY战备包·协约",
+    "ProductTypes": 4,
+    "Currency": "JPY",
+    "NowPriceRMB": 800,
+    "NowPriceDollar": 420,
+    "ItemType": 0,
+    "ItemID": [
+      40202
+    ],
+    "ItemCount": [
+      1
+    ],
+    "IsFirstDouble": 0,
+    "ExtraItemCount": [],
+    "MaxCount": 0,
+    "ShowInShop": false,
+    "AppleBuyType": 0,
+    "PhxhProductID": "9030202",
+    "AppleProductID": "9030202",
+    "HarmonyProductID": "PHXH_Harmony_CurrencyShop_9030202",
+    "NameLocal": "CurrencyShop_GoodsName_9030202",
+    "IconPath": "",
+    "BgShortPath": "",
+    "BgLongPath": ""
+  },
+  {
+    "Id": 9030203,
+    "Name": "2DAY战备包·扎拉布",
+    "ProductTypes": 4,
+    "Currency": "JPY",
+    "NowPriceRMB": 800,
+    "NowPriceDollar": 420,
+    "ItemType": 0,
+    "ItemID": [
+      40203
+    ],
+    "ItemCount": [
+      1
+    ],
+    "IsFirstDouble": 0,
+    "ExtraItemCount": [],
+    "MaxCount": 0,
+    "ShowInShop": false,
+    "AppleBuyType": 0,
+    "PhxhProductID": "9030203",
+    "AppleProductID": "9030203",
+    "HarmonyProductID": "PHXH_Harmony_CurrencyShop_9030203",
+    "NameLocal": "CurrencyShop_GoodsName_9030203",
+    "IconPath": "",
+    "BgShortPath": "",
+    "BgLongPath": ""
+  },
+  {
+    "Id": 9030204,
+    "Name": "2DAY战备包·露维拉",
+    "ProductTypes": 4,
+    "Currency": "JPY",
+    "NowPriceRMB": 800,
+    "NowPriceDollar": 420,
+    "ItemType": 0,
+    "ItemID": [
+      40204
+    ],
+    "ItemCount": [
+      1
+    ],
+    "IsFirstDouble": 0,
+    "ExtraItemCount": [],
+    "MaxCount": 0,
+    "ShowInShop": false,
+    "AppleBuyType": 0,
+    "PhxhProductID": "9030204",
+    "AppleProductID": "9030204",
+    "HarmonyProductID": "PHXH_Harmony_CurrencyShop_9030204",
+    "NameLocal": "CurrencyShop_GoodsName_9030204",
+    "IconPath": "",
+    "BgShortPath": "",
+    "BgLongPath": ""
+  },
+  {
+    "Id": 9030205,
+    "Name": "3DAY战备包·联合领",
+    "ProductTypes": 4,
+    "Currency": "JPY",
+    "NowPriceRMB": 1700,
+    "NowPriceDollar": 952,
+    "ItemType": 0,
+    "ItemID": [
+      40205
+    ],
+    "ItemCount": [
+      1
+    ],
+    "IsFirstDouble": 0,
+    "ExtraItemCount": [],
+    "MaxCount": 0,
+    "ShowInShop": false,
+    "AppleBuyType": 0,
+    "PhxhProductID": "9030205",
+    "AppleProductID": "9030205",
+    "HarmonyProductID": "PHXH_Harmony_CurrencyShop_9030205",
+    "NameLocal": "CurrencyShop_GoodsName_9030205",
+    "IconPath": "",
+    "BgShortPath": "",
+    "BgLongPath": ""
+  },
+  {
+    "Id": 9030206,
+    "Name": "3DAY战备包·协约",
+    "ProductTypes": 4,
+    "Currency": "JPY",
+    "NowPriceRMB": 1700,
+    "NowPriceDollar": 952,
+    "ItemType": 0,
+    "ItemID": [
+      40206
+    ],
+    "ItemCount": [
+      1
+    ],
+    "IsFirstDouble": 0,
+    "ExtraItemCount": [],
+    "MaxCount": 0,
+    "ShowInShop": false,
+    "AppleBuyType": 0,
+    "PhxhProductID": "9030206",
+    "AppleProductID": "9030206",
+    "HarmonyProductID": "PHXH_Harmony_CurrencyShop_9030206",
+    "NameLocal": "CurrencyShop_GoodsName_9030206",
+    "IconPath": "",
+    "BgShortPath": "",
+    "BgLongPath": ""
+  },
+  {
+    "Id": 9030207,
+    "Name": "3DAY战备包·扎拉布",
+    "ProductTypes": 4,
+    "Currency": "JPY",
+    "NowPriceRMB": 1700,
+    "NowPriceDollar": 952,
+    "ItemType": 0,
+    "ItemID": [
+      40207
+    ],
+    "ItemCount": [
+      1
+    ],
+    "IsFirstDouble": 0,
+    "ExtraItemCount": [],
+    "MaxCount": 0,
+    "ShowInShop": false,
+    "AppleBuyType": 0,
+    "PhxhProductID": "9030207",
+    "AppleProductID": "9030207",
+    "HarmonyProductID": "PHXH_Harmony_CurrencyShop_9030207",
+    "NameLocal": "CurrencyShop_GoodsName_9030207",
+    "IconPath": "",
+    "BgShortPath": "",
+    "BgLongPath": ""
+  },
+  {
+    "Id": 9030208,
+    "Name": "3DAY战备包·露维拉",
+    "ProductTypes": 4,
+    "Currency": "JPY",
+    "NowPriceRMB": 1700,
+    "NowPriceDollar": 952,
+    "ItemType": 0,
+    "ItemID": [
+      40208
+    ],
+    "ItemCount": [
+      1
+    ],
+    "IsFirstDouble": 0,
+    "ExtraItemCount": [],
+    "MaxCount": 0,
+    "ShowInShop": false,
+    "AppleBuyType": 0,
+    "PhxhProductID": "9030208",
+    "AppleProductID": "9030208",
+    "HarmonyProductID": "PHXH_Harmony_CurrencyShop_9030208",
+    "NameLocal": "CurrencyShop_GoodsName_9030208",
+    "IconPath": "",
+    "BgShortPath": "",
+    "BgLongPath": ""
+  },
+  {
+    "Id": 9030209,
+    "Name": "全天候联合战备礼包",
+    "ProductTypes": 4,
+    "Currency": "JPY",
+    "NowPriceRMB": 4800,
+    "NowPriceDollar": 2772,
+    "ItemType": 0,
+    "ItemID": [
+      40209
+    ],
+    "ItemCount": [
+      1
+    ],
+    "IsFirstDouble": 0,
+    "ExtraItemCount": [],
+    "MaxCount": 0,
+    "ShowInShop": false,
+    "AppleBuyType": 0,
+    "PhxhProductID": "9030209",
+    "AppleProductID": "9030209",
+    "HarmonyProductID": "PHXH_Harmony_CurrencyShop_9030209",
+    "NameLocal": "CurrencyShop_GoodsName_9030209",
+    "IconPath": "",
+    "BgShortPath": "",
+    "BgLongPath": ""
+  },
+  {
+    "Id": 9030210,
+    "Name": "作训礼包·指挥",
+    "ProductTypes": 4,
+    "Currency": "JPY",
+    "NowPriceRMB": 800,
+    "NowPriceDollar": 420,
+    "ItemType": 0,
+    "ItemID": [
+      40210
+    ],
+    "ItemCount": [
+      1
+    ],
+    "IsFirstDouble": 0,
+    "ExtraItemCount": [],
+    "MaxCount": 0,
+    "ShowInShop": false,
+    "AppleBuyType": 0,
+    "PhxhProductID": "9030210",
+    "AppleProductID": "9030210",
+    "HarmonyProductID": "PHXH_Harmony_CurrencyShop_9030210",
+    "NameLocal": "CurrencyShop_GoodsName_9030210",
+    "IconPath": "",
+    "BgShortPath": "",
+    "BgLongPath": ""
+  },
+  {
+    "Id": 9030211,
+    "Name": "作训礼包·特射",
+    "ProductTypes": 4,
+    "Currency": "JPY",
+    "NowPriceRMB": 800,
+    "NowPriceDollar": 420,
+    "ItemType": 0,
+    "ItemID": [
+      40211
+    ],
+    "ItemCount": [
+      1
+    ],
+    "IsFirstDouble": 0,
+    "ExtraItemCount": [],
+    "MaxCount": 0,
+    "ShowInShop": false,
+    "AppleBuyType": 0,
+    "PhxhProductID": "9030211",
+    "AppleProductID": "9030211",
+    "HarmonyProductID": "PHXH_Harmony_CurrencyShop_9030211",
+    "NameLocal": "CurrencyShop_GoodsName_9030211",
+    "IconPath": "",
+    "BgShortPath": "",
+    "BgLongPath": ""
+  },
+  {
+    "Id": 9030212,
+    "Name": "作训礼包·压制",
+    "ProductTypes": 4,
+    "Currency": "JPY",
+    "NowPriceRMB": 800,
+    "NowPriceDollar": 420,
+    "ItemType": 0,
+    "ItemID": [
+      40212
+    ],
+    "ItemCount": [
+      1
+    ],
+    "IsFirstDouble": 0,
+    "ExtraItemCount": [],
+    "MaxCount": 0,
+    "ShowInShop": false,
+    "AppleBuyType": 0,
+    "PhxhProductID": "9030212",
+    "AppleProductID": "90302120",
+    "HarmonyProductID": "PHXH_Harmony_CurrencyShop_9030212",
+    "NameLocal": "CurrencyShop_GoodsName_9030212",
+    "IconPath": "",
+    "BgShortPath": "",
+    "BgLongPath": ""
+  },
+  {
+    "Id": 9030213,
+    "Name": "作训礼包·侦查",
+    "ProductTypes": 4,
+    "Currency": "JPY",
+    "NowPriceRMB": 800,
+    "NowPriceDollar": 420,
+    "ItemType": 0,
+    "ItemID": [
+      40213
+    ],
+    "ItemCount": [
+      1
+    ],
+    "IsFirstDouble": 0,
+    "ExtraItemCount": [],
+    "MaxCount": 0,
+    "ShowInShop": false,
+    "AppleBuyType": 0,
+    "PhxhProductID": "9030213",
+    "AppleProductID": "9030213",
+    "HarmonyProductID": "PHXH_Harmony_CurrencyShop_9030213",
+    "NameLocal": "CurrencyShop_GoodsName_9030213",
+    "IconPath": "",
+    "BgShortPath": "",
+    "BgLongPath": ""
+  },
+  {
+    "Id": 9030214,
+    "Name": "作训礼包·支援",
+    "ProductTypes": 4,
+    "Currency": "JPY",
+    "NowPriceRMB": 800,
+    "NowPriceDollar": 420,
+    "ItemType": 0,
+    "ItemID": [
+      40214
+    ],
+    "ItemCount": [
+      1
+    ],
+    "IsFirstDouble": 0,
+    "ExtraItemCount": [],
+    "MaxCount": 0,
+    "ShowInShop": false,
+    "AppleBuyType": 0,
+    "PhxhProductID": "9030214",
+    "AppleProductID": "9030214",
+    "HarmonyProductID": "PHXH_Harmony_CurrencyShop_9030214",
+    "NameLocal": "CurrencyShop_GoodsName_9030214",
+    "IconPath": "",
+    "BgShortPath": "",
+    "BgLongPath": ""
+  },
+  {
+    "Id": 9030215,
+    "Name": "作训礼包·全兵种",
+    "ProductTypes": 4,
+    "Currency": "JPY",
+    "NowPriceRMB": 1700,
+    "NowPriceDollar": 952,
+    "ItemType": 0,
+    "ItemID": [
+      40215
+    ],
+    "ItemCount": [
+      1
+    ],
+    "IsFirstDouble": 0,
+    "ExtraItemCount": [],
+    "MaxCount": 0,
+    "ShowInShop": false,
+    "AppleBuyType": 0,
+    "PhxhProductID": "9030215",
+    "AppleProductID": "9030215",
+    "HarmonyProductID": "PHXH_Harmony_CurrencyShop_9030215",
+    "NameLocal": "CurrencyShop_GoodsName_9030215",
+    "IconPath": "",
+    "BgShortPath": "",
+    "BgLongPath": ""
+  },
+  {
+    "Id": 9030216,
+    "Name": "作训礼包·全制式全兵种",
+    "ProductTypes": 4,
+    "Currency": "JPY",
+    "NowPriceRMB": 2400,
+    "NowPriceDollar": 1372,
+    "ItemType": 0,
+    "ItemID": [
+      40216
+    ],
+    "ItemCount": [
+      1
+    ],
+    "IsFirstDouble": 0,
+    "ExtraItemCount": [],
+    "MaxCount": 0,
+    "ShowInShop": false,
+    "AppleBuyType": 0,
+    "PhxhProductID": "9030216",
+    "AppleProductID": "9030216",
+    "HarmonyProductID": "PHXH_Harmony_CurrencyShop_9030216",
+    "NameLocal": "CurrencyShop_GoodsName_9030216",
+    "IconPath": "",
+    "BgShortPath": "",
+    "BgLongPath": ""
+  },
+  {
+    "Id": 9030501,
+    "Name": "侦察幕礼包",
+    "ProductTypes": 4,
+    "Currency": "JPY",
+    "NowPriceRMB": 4800,
+    "NowPriceDollar": 2772,
+    "ItemType": 0,
+    "ItemID": [
+      40501
+    ],
+    "ItemCount": [
+      1
+    ],
+    "IsFirstDouble": 0,
+    "ExtraItemCount": [],
+    "MaxCount": 0,
+    "ShowInShop": false,
+    "AppleBuyType": 0,
+    "PhxhProductID": "9030501",
+    "AppleProductID": "9050106",
+    "HarmonyProductID": "PHXH_Harmony_CurrencyShop_9050106",
+    "NameLocal": "CurrencyShop_GoodsName_9030501",
+    "IconPath": "",
+    "BgShortPath": "",
+    "BgLongPath": ""
+  },
+  {
+    "Id": 9030502,
+    "Name": "临战动员礼包A",
+    "ProductTypes": 4,
+    "Currency": "JPY",
+    "NowPriceRMB": 160,
+    "NowPriceDollar": 84,
+    "ItemType": 0,
+    "ItemID": [
+      40502
+    ],
+    "ItemCount": [
+      1
+    ],
+    "IsFirstDouble": 0,
+    "ExtraItemCount": [],
+    "MaxCount": 0,
+    "ShowInShop": false,
+    "AppleBuyType": 0,
+    "PhxhProductID": "9030502",
+    "AppleProductID": "90501010",
+    "HarmonyProductID": "PHXH_Harmony_CurrencyShop_9050101",
+    "NameLocal": "CurrencyShop_GoodsName_9030502",
+    "IconPath": "",
+    "BgShortPath": "",
+    "BgLongPath": ""
+  },
+  {
+    "Id": 9030503,
+    "Name": "临战动员礼包B",
+    "ProductTypes": 4,
+    "Currency": "JPY",
+    "NowPriceRMB": 800,
+    "NowPriceDollar": 420,
+    "ItemType": 0,
+    "ItemID": [
+      40503
+    ],
+    "ItemCount": [
+      1
+    ],
+    "IsFirstDouble": 0,
+    "ExtraItemCount": [],
+    "MaxCount": 0,
+    "ShowInShop": false,
+    "AppleBuyType": 0,
+    "PhxhProductID": "9030503",
+    "AppleProductID": "9050102",
+    "HarmonyProductID": "PHXH_Harmony_CurrencyShop_9050102",
+    "NameLocal": "CurrencyShop_GoodsName_9030503",
+    "IconPath": "",
+    "BgShortPath": "",
+    "BgLongPath": ""
+  },
+  {
+    "Id": 9030504,
+    "Name": "临战动员礼包C",
+    "ProductTypes": 4,
+    "Currency": "JPY",
+    "NowPriceRMB": 2400,
+    "NowPriceDollar": 1372,
+    "ItemType": 0,
+    "ItemID": [
+      40504
+    ],
+    "ItemCount": [
+      1
+    ],
+    "IsFirstDouble": 0,
+    "ExtraItemCount": [],
+    "MaxCount": 0,
+    "ShowInShop": false,
+    "AppleBuyType": 0,
+    "PhxhProductID": "9030504",
+    "AppleProductID": "9050104",
+    "HarmonyProductID": "PHXH_Harmony_CurrencyShop_9050104",
+    "NameLocal": "CurrencyShop_GoodsName_9030504",
+    "IconPath": "",
+    "BgShortPath": "",
+    "BgLongPath": ""
+  },
+  {
+    "Id": 9030505,
+    "Name": "临战动员礼包D",
+    "ProductTypes": 4,
+    "Currency": "JPY",
+    "NowPriceRMB": 4800,
+    "NowPriceDollar": 2772,
+    "ItemType": 0,
+    "ItemID": [
+      40505
+    ],
+    "ItemCount": [
+      1
+    ],
+    "IsFirstDouble": 0,
+    "ExtraItemCount": [],
+    "MaxCount": 0,
+    "ShowInShop": false,
+    "AppleBuyType": 0,
+    "PhxhProductID": "9030505",
+    "AppleProductID": "9050106",
+    "HarmonyProductID": "PHXH_Harmony_CurrencyShop_9050106",
+    "NameLocal": "CurrencyShop_GoodsName_9030505",
+    "IconPath": "",
+    "BgShortPath": "",
+    "BgLongPath": ""
+  },
+  {
+    "Id": 9030506,
+    "Name": "临战动员礼包E",
+    "ProductTypes": 4,
+    "Currency": "JPY",
+    "NowPriceRMB": 8000,
+    "NowPriceDollar": 4592,
+    "ItemType": 0,
+    "ItemID": [
+      40506
+    ],
+    "ItemCount": [
+      1
+    ],
+    "IsFirstDouble": 0,
+    "ExtraItemCount": [],
+    "MaxCount": 0,
+    "ShowInShop": false,
+    "AppleBuyType": 0,
+    "PhxhProductID": "9030506",
+    "AppleProductID": "9050107",
+    "HarmonyProductID": "PHXH_Harmony_CurrencyShop_9050107",
+    "NameLocal": "CurrencyShop_GoodsName_9030506",
+    "IconPath": "",
+    "BgShortPath": "",
+    "BgLongPath": ""
+  },
+  {
+    "Id": 9030507,
+    "Name": "预备役动员礼包A",
+    "ProductTypes": 4,
+    "Currency": "JPY",
+    "NowPriceRMB": 160,
+    "NowPriceDollar": 84,
+    "ItemType": 0,
+    "ItemID": [
+      40507
+    ],
+    "ItemCount": [
+      1
+    ],
+    "IsFirstDouble": 0,
+    "ExtraItemCount": [],
+    "MaxCount": 0,
+    "ShowInShop": false,
+    "AppleBuyType": 0,
+    "PhxhProductID": "9030507",
+    "AppleProductID": "90501010",
+    "HarmonyProductID": "PHXH_Harmony_CurrencyShop_9050101",
+    "NameLocal": "CurrencyShop_GoodsName_9030507",
+    "IconPath": "",
+    "BgShortPath": "",
+    "BgLongPath": ""
+  },
+  {
+    "Id": 9030508,
+    "Name": "预备役动员礼包B",
+    "ProductTypes": 4,
+    "Currency": "JPY",
+    "NowPriceRMB": 800,
+    "NowPriceDollar": 420,
+    "ItemType": 0,
+    "ItemID": [
+      40508
+    ],
+    "ItemCount": [
+      1
+    ],
+    "IsFirstDouble": 0,
+    "ExtraItemCount": [],
+    "MaxCount": 0,
+    "ShowInShop": false,
+    "AppleBuyType": 0,
+    "PhxhProductID": "9030508",
+    "AppleProductID": "9050102",
+    "HarmonyProductID": "PHXH_Harmony_CurrencyShop_9050102",
+    "NameLocal": "CurrencyShop_GoodsName_9030508",
+    "IconPath": "",
+    "BgShortPath": "",
+    "BgLongPath": ""
+  },
+  {
+    "Id": 9030509,
+    "Name": "预备役动员礼包C",
+    "ProductTypes": 4,
+    "Currency": "JPY",
+    "NowPriceRMB": 1700,
+    "NowPriceDollar": 952,
+    "ItemType": 0,
+    "ItemID": [
+      40509
+    ],
+    "ItemCount": [
+      1
+    ],
+    "IsFirstDouble": 0,
+    "ExtraItemCount": [],
+    "MaxCount": 0,
+    "ShowInShop": false,
+    "AppleBuyType": 0,
+    "PhxhProductID": "9030509",
+    "AppleProductID": "9050103",
+    "HarmonyProductID": "PHXH_Harmony_CurrencyShop_9050103",
+    "NameLocal": "CurrencyShop_GoodsName_9030509",
+    "IconPath": "",
+    "BgShortPath": "",
+    "BgLongPath": ""
+  },
+  {
+    "Id": 9030510,
+    "Name": "预备役动员礼包D",
+    "ProductTypes": 4,
+    "Currency": "JPY",
+    "NowPriceRMB": 3200,
+    "NowPriceDollar": 1792,
+    "ItemType": 0,
+    "ItemID": [
+      40510
+    ],
+    "ItemCount": [
+      1
+    ],
+    "IsFirstDouble": 0,
+    "ExtraItemCount": [],
+    "MaxCount": 0,
+    "ShowInShop": false,
+    "AppleBuyType": 0,
+    "PhxhProductID": "9030510",
+    "AppleProductID": "9050105",
+    "HarmonyProductID": "PHXH_Harmony_CurrencyShop_9050105",
+    "NameLocal": "CurrencyShop_GoodsName_9030510",
+    "IconPath": "",
+    "BgShortPath": "",
+    "BgLongPath": ""
+  },
+  {
+    "Id": 9040101,
+    "Name": "埃琳娜-钟声响起之前",
+    "ProductTypes": 10,
+    "Currency": "JPY",
+    "NowPriceRMB": 1700,
+    "NowPriceDollar": 952,
+    "ItemType": 0,
+    "ItemID": [
+      20000103
+    ],
+    "ItemCount": [
+      1
+    ],
+    "IsFirstDouble": 0,
+    "ExtraItemCount": [],
+    "MaxCount": 0,
+    "ShowInShop": false,
+    "AppleBuyType": 0,
+    "PhxhProductID": "9040101",
+    "AppleProductID": "9040101",
+    "HarmonyProductID": "PHXH_Harmony_CurrencyShop_9040101",
+    "NameLocal": "CurrencyShop_GoodsName_9040101",
+    "IconPath": "",
+    "BgShortPath": "",
+    "BgLongPath": ""
+  },
+  {
+    "Id": 9040102,
+    "Name": "史黛拉-宾茨假日",
+    "ProductTypes": 10,
+    "Currency": "JPY",
+    "NowPriceRMB": 1700,
+    "NowPriceDollar": 952,
+    "ItemType": 0,
+    "ItemID": [
+      20008403
+    ],
+    "ItemCount": [
+      1
+    ],
+    "IsFirstDouble": 0,
+    "ExtraItemCount": [],
+    "MaxCount": 0,
+    "ShowInShop": false,
+    "AppleBuyType": 0,
+    "PhxhProductID": "9040102",
+    "AppleProductID": "9050103",
+    "HarmonyProductID": "PHXH_Harmony_CurrencyShop_9050103",
+    "NameLocal": "CurrencyShop_GoodsName_9040102",
+    "IconPath": "",
+    "BgShortPath": "",
+    "BgLongPath": ""
+  },
+  {
+    "Id": 9040201,
+    "Name": "芙利丝-“汽锤”86",
+    "ProductTypes": 10,
+    "Currency": "JPY",
+    "NowPriceRMB": 1700,
+    "NowPriceDollar": 952,
+    "ItemType": 0,
+    "ItemID": [
+      20000703
+    ],
+    "ItemCount": [
+      1
+    ],
+    "IsFirstDouble": 0,
+    "ExtraItemCount": [],
+    "MaxCount": 0,
+    "ShowInShop": false,
+    "AppleBuyType": 0,
+    "PhxhProductID": "9040201",
+    "AppleProductID": "9050103",
+    "HarmonyProductID": "PHXH_Harmony_CurrencyShop_9050103",
+    "NameLocal": "CurrencyShop_GoodsName_9040201",
+    "IconPath": "",
+    "BgShortPath": "",
+    "BgLongPath": ""
+  },
+  {
+    "Id": 9050101,
+    "Name": "信用点数*60",
+    "ProductTypes": 1,
+    "Currency": "JPY",
+    "NowPriceRMB": 160,
+    "NowPriceDollar": 84,
+    "ItemType": 0,
+    "ItemID": [
+      11
+    ],
+    "ItemCount": [
+      60
+    ],
+    "IsFirstDouble": 1,
+    "ExtraItemCount": [],
+    "MaxCount": 0,
+    "ShowInShop": true,
+    "AppleBuyType": 0,
+    "PhxhProductID": "9050101",
+    "AppleProductID": "90501010",
+    "HarmonyProductID": "PHXH_Harmony_CurrencyShop_9050101",
+    "NameLocal": "CurrencyShop_GoodsName_9050101",
+    "IconPath": "Assets/Art_Out/UI/Texture/Icon/Card/Icon_Credit_01.png",
+    "BgShortPath": "Assets/Art_Out/UI/Texture/Icon/Shop/UI_shop_commodity_di_02.png",
+    "BgLongPath": ""
+  },
+  {
+    "Id": 9050102,
+    "Name": "信用点数*300",
+    "ProductTypes": 1,
+    "Currency": "JPY",
+    "NowPriceRMB": 800,
+    "NowPriceDollar": 420,
+    "ItemType": 0,
+    "ItemID": [
+      11
+    ],
+    "ItemCount": [
+      300
+    ],
+    "IsFirstDouble": 1,
+    "ExtraItemCount": [],
+    "MaxCount": 0,
+    "ShowInShop": true,
+    "AppleBuyType": 0,
+    "PhxhProductID": "9050102",
+    "AppleProductID": "9050102",
+    "HarmonyProductID": "PHXH_Harmony_CurrencyShop_9050102",
+    "NameLocal": "CurrencyShop_GoodsName_9050102",
+    "IconPath": "Assets/Art_Out/UI/Texture/Icon/Card/Icon_Credit_02.png",
+    "BgShortPath": "Assets/Art_Out/UI/Texture/Icon/Shop/UI_shop_commodity_di_02.png",
+    "BgLongPath": ""
+  },
+  {
+    "Id": 9050103,
+    "Name": "信用点数*680",
+    "ProductTypes": 1,
+    "Currency": "JPY",
+    "NowPriceRMB": 1700,
+    "NowPriceDollar": 952,
+    "ItemType": 0,
+    "ItemID": [
+      11
+    ],
+    "ItemCount": [
+      680
+    ],
+    "IsFirstDouble": 1,
+    "ExtraItemCount": [],
+    "MaxCount": 0,
+    "ShowInShop": true,
+    "AppleBuyType": 0,
+    "PhxhProductID": "9050103",
+    "AppleProductID": "9050103",
+    "HarmonyProductID": "PHXH_Harmony_CurrencyShop_9050103",
+    "NameLocal": "CurrencyShop_GoodsName_9050103",
+    "IconPath": "Assets/Art_Out/UI/Texture/Icon/Card/Icon_Credit_03.png",
+    "BgShortPath": "Assets/Art_Out/UI/Texture/Icon/Shop/UI_shop_commodity_di_03.png",
+    "BgLongPath": ""
+  },
+  {
+    "Id": 9050104,
+    "Name": "信用点数*980",
+    "ProductTypes": 1,
+    "Currency": "JPY",
+    "NowPriceRMB": 2400,
+    "NowPriceDollar": 1372,
+    "ItemType": 0,
+    "ItemID": [
+      11
+    ],
+    "ItemCount": [
+      980
+    ],
+    "IsFirstDouble": 1,
+    "ExtraItemCount": [],
+    "MaxCount": 0,
+    "ShowInShop": true,
+    "AppleBuyType": 0,
+    "PhxhProductID": "9050104",
+    "AppleProductID": "9050104",
+    "HarmonyProductID": "PHXH_Harmony_CurrencyShop_9050104",
+    "NameLocal": "CurrencyShop_GoodsName_9050104",
+    "IconPath": "Assets/Art_Out/UI/Texture/Icon/Card/Icon_Credit_04.png",
+    "BgShortPath": "Assets/Art_Out/UI/Texture/Icon/Shop/UI_shop_commodity_di_03.png",
+    "BgLongPath": ""
+  },
+  {
+    "Id": 9050105,
+    "Name": "信用点数*1280",
+    "ProductTypes": 1,
+    "Currency": "JPY",
+    "NowPriceRMB": 3200,
+    "NowPriceDollar": 1792,
+    "ItemType": 0,
+    "ItemID": [
+      11
+    ],
+    "ItemCount": [
+      1280
+    ],
+    "IsFirstDouble": 1,
+    "ExtraItemCount": [],
+    "MaxCount": 0,
+    "ShowInShop": true,
+    "AppleBuyType": 0,
+    "PhxhProductID": "9050105",
+    "AppleProductID": "9050105",
+    "HarmonyProductID": "PHXH_Harmony_CurrencyShop_9050105",
+    "NameLocal": "CurrencyShop_GoodsName_9050105",
+    "IconPath": "Assets/Art_Out/UI/Texture/Icon/Card/Icon_Credit_05.png",
+    "BgShortPath": "Assets/Art_Out/UI/Texture/Icon/Shop/UI_shop_commodity_di_03.png",
+    "BgLongPath": ""
+  },
+  {
+    "Id": 9050106,
+    "Name": "信用点数*1980",
+    "ProductTypes": 1,
+    "Currency": "JPY",
+    "NowPriceRMB": 4800,
+    "NowPriceDollar": 2772,
+    "ItemType": 0,
+    "ItemID": [
+      11
+    ],
+    "ItemCount": [
+      1980
+    ],
+    "IsFirstDouble": 1,
+    "ExtraItemCount": [],
+    "MaxCount": 0,
+    "ShowInShop": true,
+    "AppleBuyType": 0,
+    "PhxhProductID": "9050106",
+    "AppleProductID": "9050106",
+    "HarmonyProductID": "PHXH_Harmony_CurrencyShop_9050106",
+    "NameLocal": "CurrencyShop_GoodsName_9050106",
+    "IconPath": "Assets/Art_Out/UI/Texture/Icon/Card/Icon_Credit_06.png",
+    "BgShortPath": "Assets/Art_Out/UI/Texture/Icon/Shop/UI_shop_commodity_di_03.png",
+    "BgLongPath": ""
+  },
+  {
+    "Id": 9050107,
+    "Name": "信用点数*3280",
+    "ProductTypes": 1,
+    "Currency": "JPY",
+    "NowPriceRMB": 8000,
+    "NowPriceDollar": 4592,
+    "ItemType": 0,
+    "ItemID": [
+      11
+    ],
+    "ItemCount": [
+      3280
+    ],
+    "IsFirstDouble": 1,
+    "ExtraItemCount": [],
+    "MaxCount": 0,
+    "ShowInShop": true,
+    "AppleBuyType": 0,
+    "PhxhProductID": "9050107",
+    "AppleProductID": "9050107",
+    "HarmonyProductID": "PHXH_Harmony_CurrencyShop_9050107",
+    "NameLocal": "CurrencyShop_GoodsName_9050107",
+    "IconPath": "Assets/Art_Out/UI/Texture/Icon/Card/Icon_Credit_07.png",
+    "BgShortPath": "Assets/Art_Out/UI/Texture/Icon/Shop/UI_shop_commodity_di_04.png",
+    "BgLongPath": ""
+  },
+  {
+    "Id": 9050108,
+    "Name": "信用点数*6480",
+    "ProductTypes": 1,
+    "Currency": "JPY",
+    "NowPriceRMB": 15000,
+    "NowPriceDollar": 9072,
+    "ItemType": 0,
+    "ItemID": [
+      11
+    ],
+    "ItemCount": [
+      6480
+    ],
+    "IsFirstDouble": 1,
+    "ExtraItemCount": [],
+    "MaxCount": 0,
+    "ShowInShop": true,
+    "AppleBuyType": 0,
+    "PhxhProductID": "9050108",
+    "AppleProductID": "9050108",
+    "HarmonyProductID": "PHXH_Harmony_CurrencyShop_9050108",
+    "NameLocal": "CurrencyShop_GoodsName_9050108",
+    "IconPath": "Assets/Art_Out/UI/Texture/Icon/Card/Icon_Credit_08.png",
+    "BgShortPath": "Assets/Art_Out/UI/Texture/Icon/Shop/UI_shop_commodity_di_04.png",
+    "BgLongPath": ""
+  },
+  {
+    "Id": 9060101,
+    "Name": "1日高级账号",
+    "ProductTypes": 5,
+    "Currency": "JPY",
+    "NowPriceRMB": 60,
+    "NowPriceDollar": 28,
+    "ItemType": 0,
+    "ItemID": [
+      1230002
+    ],
+    "ItemCount": [
+      1
+    ],
+    "IsFirstDouble": 0,
+    "ExtraItemCount": [],
+    "MaxCount": 0,
+    "ShowInShop": false,
+    "AppleBuyType": 0,
+    "PhxhProductID": "9060101",
+    "AppleProductID": "9060101",
+    "HarmonyProductID": "PHXH_Harmony_CurrencyShop_9060101",
+    "NameLocal": "CurrencyShop_GoodsName_9060101",
+    "IconPath": "Assets/Art_Out/UI/Texture/AdvanceAccount/Icon_vip_big_1.png",
+    "BgShortPath": "Assets/Art_Out/UI/Texture/Icon/Shop/UI_shop_commodity_di_05.png",
+    "BgLongPath": "Assets/Art_Out/UI/Texture/Icon/Shop/UI_shop_window_card_di_05.png"
+  },
+  {
+    "Id": 9060102,
+    "Name": "3日高级账号",
+    "ProductTypes": 5,
+    "Currency": "JPY",
+    "NowPriceRMB": 160,
+    "NowPriceDollar": 70,
+    "ItemType": 0,
+    "ItemID": [
+      1230003
+    ],
+    "ItemCount": [
+      1
+    ],
+    "IsFirstDouble": 0,
+    "ExtraItemCount": [],
+    "MaxCount": 0,
+    "ShowInShop": false,
+    "AppleBuyType": 0,
+    "PhxhProductID": "9060102",
+    "AppleProductID": "9060102",
+    "HarmonyProductID": "PHXH_Harmony_CurrencyShop_9060102",
+    "NameLocal": "CurrencyShop_GoodsName_9060102",
+    "IconPath": "Assets/Art_Out/UI/Texture/AdvanceAccount/Icon_vip_big_3.png",
+    "BgShortPath": "Assets/Art_Out/UI/Texture/Icon/Shop/UI_shop_commodity_di_05.png",
+    "BgLongPath": "Assets/Art_Out/UI/Texture/Icon/Shop/UI_shop_window_card_di_05.png"
+  },
+  {
+    "Id": 9060103,
+    "Name": "7日高级账号",
+    "ProductTypes": 5,
+    "Currency": "JPY",
+    "NowPriceRMB": 320,
+    "NowPriceDollar": 140,
+    "ItemType": 0,
+    "ItemID": [
+      1230004
+    ],
+    "ItemCount": [
+      1
+    ],
+    "IsFirstDouble": 0,
+    "ExtraItemCount": [],
+    "MaxCount": 0,
+    "ShowInShop": false,
+    "AppleBuyType": 0,
+    "PhxhProductID": "9060103",
+    "AppleProductID": "9060103",
+    "HarmonyProductID": "PHXH_Harmony_CurrencyShop_9060103",
+    "NameLocal": "CurrencyShop_GoodsName_9060103",
+    "IconPath": "Assets/Art_Out/UI/Texture/AdvanceAccount/Icon_vip_big_7.png",
+    "BgShortPath": "Assets/Art_Out/UI/Texture/Icon/Shop/UI_shop_commodity_di_05.png",
+    "BgLongPath": "Assets/Art_Out/UI/Texture/Icon/Shop/UI_shop_window_card_di_05.png"
+  },
+  {
+    "Id": 9060104,
+    "Name": "30日高级账号",
+    "ProductTypes": 5,
+    "Currency": "JPY",
+    "NowPriceRMB": 800,
+    "NowPriceDollar": 420,
+    "ItemType": 0,
+    "ItemID": [
+      1230005
+    ],
+    "ItemCount": [
+      1
+    ],
+    "IsFirstDouble": 0,
+    "ExtraItemCount": [],
+    "MaxCount": 0,
+    "ShowInShop": false,
+    "AppleBuyType": 0,
+    "PhxhProductID": "9060104",
+    "AppleProductID": "9060104",
+    "HarmonyProductID": "PHXH_Harmony_CurrencyShop_9060104",
+    "NameLocal": "CurrencyShop_GoodsName_9060104",
+    "IconPath": "Assets/Art_Out/UI/Texture/AdvanceAccount/Icon_vip_big_30.png",
+    "BgShortPath": "Assets/Art_Out/UI/Texture/Icon/Shop/UI_shop_commodity_di_05.png",
+    "BgLongPath": "Assets/Art_Out/UI/Texture/Icon/Shop/UI_shop_window_card_di_05.png"
+  },
+  {
+    "Id": 9060105,
+    "Name": "90日高级账号",
+    "ProductTypes": 5,
+    "Currency": "JPY",
+    "NowPriceRMB": 1920,
+    "NowPriceDollar": 1120,
+    "ItemType": 0,
+    "ItemID": [
+      1230006
+    ],
+    "ItemCount": [
+      1
+    ],
+    "IsFirstDouble": 0,
+    "ExtraItemCount": [],
+    "MaxCount": 0,
+    "ShowInShop": false,
+    "AppleBuyType": 0,
+    "PhxhProductID": "9060105",
+    "AppleProductID": "9060105",
+    "HarmonyProductID": "PHXH_Harmony_CurrencyShop_9060105",
+    "NameLocal": "CurrencyShop_GoodsName_9060105",
+    "IconPath": "Assets/Art_Out/UI/Texture/AdvanceAccount/Icon_vip_big_90.png",
+    "BgShortPath": "Assets/Art_Out/UI/Texture/Icon/Shop/UI_shop_commodity_di_05.png",
+    "BgLongPath": "Assets/Art_Out/UI/Texture/Icon/Shop/UI_shop_window_card_di_05.png"
+  },
+  {
+    "Id": 9060106,
+    "Name": "180日高级账号",
+    "ProductTypes": 5,
+    "Currency": "JPY",
+    "NowPriceRMB": 2880,
+    "NowPriceDollar": 1680,
+    "ItemType": 0,
+    "ItemID": [
+      1230007
+    ],
+    "ItemCount": [
+      1
+    ],
+    "IsFirstDouble": 0,
+    "ExtraItemCount": [],
+    "MaxCount": 0,
+    "ShowInShop": false,
+    "AppleBuyType": 0,
+    "PhxhProductID": "9060106",
+    "AppleProductID": "9060106",
+    "HarmonyProductID": "PHXH_Harmony_CurrencyShop_9060106",
+    "NameLocal": "CurrencyShop_GoodsName_9060106",
+    "IconPath": "Assets/Art_Out/UI/Texture/AdvanceAccount/Icon_vip_big_180.png",
+    "BgShortPath": "Assets/Art_Out/UI/Texture/Icon/Shop/UI_shop_commodity_di_05.png",
+    "BgLongPath": "Assets/Art_Out/UI/Texture/Icon/Shop/UI_shop_window_card_di_05.png"
+  },
+  {
+    "Id": 8100101,
+    "Name": "高级战令",
+    "ProductTypes": 3,
+    "Currency": "JPY",
+    "NowPriceRMB": 1700,
+    "NowPriceDollar": 952,
+    "ItemType": 0,
+    "ItemID": [
+      1220002
+    ],
+    "ItemCount": [
+      1
+    ],
+    "IsFirstDouble": 0,
+    "ExtraItemCount": [],
+    "MaxCount": 0,
+    "ShowInShop": false,
+    "AppleBuyType": 0,
+    "PhxhProductID": "8100101",
+    "AppleProductID": "8100101",
+    "HarmonyProductID": "PHXH_Harmony_CurrencyShop_8100101",
+    "NameLocal": "CurrencyShop_GoodsName_8100101",
+    "IconPath": "",
+    "BgShortPath": "",
+    "BgLongPath": ""
+  },
+  {
+    "Id": 8100102,
+    "Name": "豪华战令",
+    "ProductTypes": 3,
+    "Currency": "JPY",
+    "NowPriceRMB": 2400,
+    "NowPriceDollar": 1372,
+    "ItemType": 0,
+    "ItemID": [
+      1220003
+    ],
+    "ItemCount": [
+      1
+    ],
+    "IsFirstDouble": 0,
+    "ExtraItemCount": [],
+    "MaxCount": 0,
+    "ShowInShop": false,
+    "AppleBuyType": 0,
+    "PhxhProductID": "8100102",
+    "AppleProductID": "8100102",
+    "HarmonyProductID": "PHXH_Harmony_CurrencyShop_8100102",
+    "NameLocal": "CurrencyShop_GoodsName_8100102",
+    "IconPath": "",
+    "BgShortPath": "",
+    "BgLongPath": ""
+  },
+  {
+    "Id": 8100103,
+    "Name": "升级豪华战令",
+    "ProductTypes": 3,
+    "Currency": "JPY",
+    "NowPriceRMB": 700,
+    "NowPriceDollar": 420,
+    "ItemType": 0,
+    "ItemID": [
+      1220004
+    ],
+    "ItemCount": [
+      1
+    ],
+    "IsFirstDouble": 0,
+    "ExtraItemCount": [],
+    "MaxCount": 0,
+    "ShowInShop": false,
+    "AppleBuyType": 0,
+    "PhxhProductID": "8100103",
+    "AppleProductID": "8100103",
+    "HarmonyProductID": "PHXH_Harmony_CurrencyShop_8100103",
+    "NameLocal": "CurrencyShop_GoodsName_8100103",
+    "IconPath": "",
+    "BgShortPath": "",
+    "BgLongPath": ""
+  }
+]

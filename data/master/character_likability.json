@@ -1,0 +1,10814 @@
+[
+  {
+    "RoleID": 100001,
+    "LikabilityLevel": 0,
+    "LikabilityExp": 0,
+    "FavorRewardDesc": "",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100001,
+    "LikabilityLevel": 1,
+    "LikabilityExp": 120,
+    "FavorRewardDesc": "Likability_100001_Reward_Lv1",
+    "RewardItems": [],
+    "ParagraphID": [
+      1
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100001,
+    "LikabilityLevel": 2,
+    "LikabilityExp": 180,
+    "FavorRewardDesc": "Likability_100001_Reward_Lv2",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      13,
+      36
+    ]
+  },
+  {
+    "RoleID": 100001,
+    "LikabilityLevel": 3,
+    "LikabilityExp": 260,
+    "FavorRewardDesc": "Likability_100001_Reward_Lv3",
+    "RewardItems": [],
+    "ParagraphID": [
+      2
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100001,
+    "LikabilityLevel": 4,
+    "LikabilityExp": 390,
+    "FavorRewardDesc": "Likability_100001_Reward_Lv4",
+    "RewardItems": [],
+    "ParagraphID": [
+      3
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100001,
+    "LikabilityLevel": 5,
+    "LikabilityExp": 570,
+    "FavorRewardDesc": "Likability_100001_Reward_Lv5",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      8,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ]
+  },
+  {
+    "RoleID": 100001,
+    "LikabilityLevel": 6,
+    "LikabilityExp": 840,
+    "FavorRewardDesc": "Likability_100001_Reward_Lv6",
+    "RewardItems": [
+      {
+        "Id": 10000102,
+        "Count": 1
+      }
+    ],
+    "ParagraphID": [],
+    "DialogueID": [
+      11,
+      12
+    ]
+  },
+  {
+    "RoleID": 100001,
+    "LikabilityLevel": 7,
+    "LikabilityExp": 1240,
+    "FavorRewardDesc": "Likability_100001_Reward_Lv7",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      9,
+      37,
+      38,
+      39,
+      40
+    ]
+  },
+  {
+    "RoleID": 100001,
+    "LikabilityLevel": 8,
+    "LikabilityExp": 1820,
+    "FavorRewardDesc": "Likability_100001_Reward_Lv8",
+    "RewardItems": [],
+    "ParagraphID": [
+      4
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100001,
+    "LikabilityLevel": 9,
+    "LikabilityExp": 2670,
+    "FavorRewardDesc": "Likability_100001_Reward_Lv9",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      10,
+      14,
+      15
+    ]
+  },
+  {
+    "RoleID": 100001,
+    "LikabilityLevel": 10,
+    "LikabilityExp": 3910,
+    "FavorRewardDesc": "Likability_100001_Reward_Lv10",
+    "RewardItems": [],
+    "ParagraphID": [
+      5
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100002,
+    "LikabilityLevel": 0,
+    "LikabilityExp": 0,
+    "FavorRewardDesc": "",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100002,
+    "LikabilityLevel": 1,
+    "LikabilityExp": 120,
+    "FavorRewardDesc": "Likability_100002_Reward_Lv1",
+    "RewardItems": [],
+    "ParagraphID": [
+      1
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100002,
+    "LikabilityLevel": 2,
+    "LikabilityExp": 180,
+    "FavorRewardDesc": "Likability_100002_Reward_Lv2",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      13,
+      36
+    ]
+  },
+  {
+    "RoleID": 100002,
+    "LikabilityLevel": 3,
+    "LikabilityExp": 260,
+    "FavorRewardDesc": "Likability_100002_Reward_Lv3",
+    "RewardItems": [],
+    "ParagraphID": [
+      2
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100002,
+    "LikabilityLevel": 4,
+    "LikabilityExp": 390,
+    "FavorRewardDesc": "Likability_100002_Reward_Lv4",
+    "RewardItems": [],
+    "ParagraphID": [
+      3
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100002,
+    "LikabilityLevel": 5,
+    "LikabilityExp": 570,
+    "FavorRewardDesc": "Likability_100002_Reward_Lv5",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      8,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ]
+  },
+  {
+    "RoleID": 100002,
+    "LikabilityLevel": 6,
+    "LikabilityExp": 840,
+    "FavorRewardDesc": "Likability_100002_Reward_Lv6",
+    "RewardItems": [
+      {
+        "Id": 10000202,
+        "Count": 1
+      }
+    ],
+    "ParagraphID": [],
+    "DialogueID": [
+      11,
+      12
+    ]
+  },
+  {
+    "RoleID": 100002,
+    "LikabilityLevel": 7,
+    "LikabilityExp": 1240,
+    "FavorRewardDesc": "Likability_100002_Reward_Lv7",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      9,
+      37,
+      38,
+      39,
+      40
+    ]
+  },
+  {
+    "RoleID": 100002,
+    "LikabilityLevel": 8,
+    "LikabilityExp": 1820,
+    "FavorRewardDesc": "Likability_100002_Reward_Lv8",
+    "RewardItems": [],
+    "ParagraphID": [
+      4
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100002,
+    "LikabilityLevel": 9,
+    "LikabilityExp": 2670,
+    "FavorRewardDesc": "Likability_100002_Reward_Lv9",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      10,
+      14,
+      15
+    ]
+  },
+  {
+    "RoleID": 100002,
+    "LikabilityLevel": 10,
+    "LikabilityExp": 3910,
+    "FavorRewardDesc": "Likability_100002_Reward_Lv10",
+    "RewardItems": [],
+    "ParagraphID": [
+      5
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100003,
+    "LikabilityLevel": 0,
+    "LikabilityExp": 0,
+    "FavorRewardDesc": "",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100003,
+    "LikabilityLevel": 1,
+    "LikabilityExp": 120,
+    "FavorRewardDesc": "Likability_100003_Reward_Lv1",
+    "RewardItems": [],
+    "ParagraphID": [
+      1
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100003,
+    "LikabilityLevel": 2,
+    "LikabilityExp": 180,
+    "FavorRewardDesc": "Likability_100003_Reward_Lv2",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      13,
+      36
+    ]
+  },
+  {
+    "RoleID": 100003,
+    "LikabilityLevel": 3,
+    "LikabilityExp": 260,
+    "FavorRewardDesc": "Likability_100003_Reward_Lv3",
+    "RewardItems": [],
+    "ParagraphID": [
+      2
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100003,
+    "LikabilityLevel": 4,
+    "LikabilityExp": 390,
+    "FavorRewardDesc": "Likability_100003_Reward_Lv4",
+    "RewardItems": [],
+    "ParagraphID": [
+      3
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100003,
+    "LikabilityLevel": 5,
+    "LikabilityExp": 570,
+    "FavorRewardDesc": "Likability_100003_Reward_Lv5",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      8,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ]
+  },
+  {
+    "RoleID": 100003,
+    "LikabilityLevel": 6,
+    "LikabilityExp": 840,
+    "FavorRewardDesc": "Likability_100003_Reward_Lv6",
+    "RewardItems": [
+      {
+        "Id": 10000302,
+        "Count": 1
+      }
+    ],
+    "ParagraphID": [],
+    "DialogueID": [
+      11,
+      12
+    ]
+  },
+  {
+    "RoleID": 100003,
+    "LikabilityLevel": 7,
+    "LikabilityExp": 1240,
+    "FavorRewardDesc": "Likability_100003_Reward_Lv7",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      9,
+      37,
+      38,
+      39,
+      40
+    ]
+  },
+  {
+    "RoleID": 100003,
+    "LikabilityLevel": 8,
+    "LikabilityExp": 1820,
+    "FavorRewardDesc": "Likability_100003_Reward_Lv8",
+    "RewardItems": [],
+    "ParagraphID": [
+      4
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100003,
+    "LikabilityLevel": 9,
+    "LikabilityExp": 2670,
+    "FavorRewardDesc": "Likability_100003_Reward_Lv9",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      10,
+      14,
+      15
+    ]
+  },
+  {
+    "RoleID": 100003,
+    "LikabilityLevel": 10,
+    "LikabilityExp": 3910,
+    "FavorRewardDesc": "Likability_100003_Reward_Lv10",
+    "RewardItems": [],
+    "ParagraphID": [
+      5
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100004,
+    "LikabilityLevel": 0,
+    "LikabilityExp": 0,
+    "FavorRewardDesc": "",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100004,
+    "LikabilityLevel": 1,
+    "LikabilityExp": 120,
+    "FavorRewardDesc": "Likability_100004_Reward_Lv1",
+    "RewardItems": [],
+    "ParagraphID": [
+      1
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100004,
+    "LikabilityLevel": 2,
+    "LikabilityExp": 180,
+    "FavorRewardDesc": "Likability_100004_Reward_Lv2",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      13,
+      36
+    ]
+  },
+  {
+    "RoleID": 100004,
+    "LikabilityLevel": 3,
+    "LikabilityExp": 260,
+    "FavorRewardDesc": "Likability_100004_Reward_Lv3",
+    "RewardItems": [],
+    "ParagraphID": [
+      2
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100004,
+    "LikabilityLevel": 4,
+    "LikabilityExp": 390,
+    "FavorRewardDesc": "Likability_100004_Reward_Lv4",
+    "RewardItems": [],
+    "ParagraphID": [
+      3
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100004,
+    "LikabilityLevel": 5,
+    "LikabilityExp": 570,
+    "FavorRewardDesc": "Likability_100004_Reward_Lv5",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      8,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ]
+  },
+  {
+    "RoleID": 100004,
+    "LikabilityLevel": 6,
+    "LikabilityExp": 840,
+    "FavorRewardDesc": "Likability_100004_Reward_Lv6",
+    "RewardItems": [
+      {
+        "Id": 10000402,
+        "Count": 1
+      }
+    ],
+    "ParagraphID": [],
+    "DialogueID": [
+      11,
+      12
+    ]
+  },
+  {
+    "RoleID": 100004,
+    "LikabilityLevel": 7,
+    "LikabilityExp": 1240,
+    "FavorRewardDesc": "Likability_100004_Reward_Lv7",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      9,
+      37,
+      38,
+      39,
+      40
+    ]
+  },
+  {
+    "RoleID": 100004,
+    "LikabilityLevel": 8,
+    "LikabilityExp": 1820,
+    "FavorRewardDesc": "Likability_100004_Reward_Lv8",
+    "RewardItems": [],
+    "ParagraphID": [
+      4
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100004,
+    "LikabilityLevel": 9,
+    "LikabilityExp": 2670,
+    "FavorRewardDesc": "Likability_100004_Reward_Lv9",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      10,
+      14,
+      15
+    ]
+  },
+  {
+    "RoleID": 100004,
+    "LikabilityLevel": 10,
+    "LikabilityExp": 3910,
+    "FavorRewardDesc": "Likability_100004_Reward_Lv10",
+    "RewardItems": [],
+    "ParagraphID": [
+      5
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100005,
+    "LikabilityLevel": 0,
+    "LikabilityExp": 0,
+    "FavorRewardDesc": "",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100005,
+    "LikabilityLevel": 1,
+    "LikabilityExp": 120,
+    "FavorRewardDesc": "Likability_100005_Reward_Lv1",
+    "RewardItems": [],
+    "ParagraphID": [
+      1
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100005,
+    "LikabilityLevel": 2,
+    "LikabilityExp": 180,
+    "FavorRewardDesc": "Likability_100005_Reward_Lv2",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      13,
+      36
+    ]
+  },
+  {
+    "RoleID": 100005,
+    "LikabilityLevel": 3,
+    "LikabilityExp": 260,
+    "FavorRewardDesc": "Likability_100005_Reward_Lv3",
+    "RewardItems": [],
+    "ParagraphID": [
+      2
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100005,
+    "LikabilityLevel": 4,
+    "LikabilityExp": 390,
+    "FavorRewardDesc": "Likability_100005_Reward_Lv4",
+    "RewardItems": [],
+    "ParagraphID": [
+      3
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100005,
+    "LikabilityLevel": 5,
+    "LikabilityExp": 570,
+    "FavorRewardDesc": "Likability_100005_Reward_Lv5",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      8,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ]
+  },
+  {
+    "RoleID": 100005,
+    "LikabilityLevel": 6,
+    "LikabilityExp": 840,
+    "FavorRewardDesc": "Likability_100005_Reward_Lv6",
+    "RewardItems": [
+      {
+        "Id": 10000502,
+        "Count": 1
+      }
+    ],
+    "ParagraphID": [],
+    "DialogueID": [
+      11,
+      12
+    ]
+  },
+  {
+    "RoleID": 100005,
+    "LikabilityLevel": 7,
+    "LikabilityExp": 1240,
+    "FavorRewardDesc": "Likability_100005_Reward_Lv7",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      9,
+      37,
+      38,
+      39,
+      40
+    ]
+  },
+  {
+    "RoleID": 100005,
+    "LikabilityLevel": 8,
+    "LikabilityExp": 1820,
+    "FavorRewardDesc": "Likability_100005_Reward_Lv8",
+    "RewardItems": [],
+    "ParagraphID": [
+      4
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100005,
+    "LikabilityLevel": 9,
+    "LikabilityExp": 2670,
+    "FavorRewardDesc": "Likability_100005_Reward_Lv9",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      10,
+      14,
+      15
+    ]
+  },
+  {
+    "RoleID": 100005,
+    "LikabilityLevel": 10,
+    "LikabilityExp": 3910,
+    "FavorRewardDesc": "Likability_100005_Reward_Lv10",
+    "RewardItems": [],
+    "ParagraphID": [
+      5
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100006,
+    "LikabilityLevel": 0,
+    "LikabilityExp": 0,
+    "FavorRewardDesc": "",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100006,
+    "LikabilityLevel": 1,
+    "LikabilityExp": 120,
+    "FavorRewardDesc": "Likability_100006_Reward_Lv1",
+    "RewardItems": [],
+    "ParagraphID": [
+      1
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100006,
+    "LikabilityLevel": 2,
+    "LikabilityExp": 180,
+    "FavorRewardDesc": "Likability_100006_Reward_Lv2",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      13,
+      36
+    ]
+  },
+  {
+    "RoleID": 100006,
+    "LikabilityLevel": 3,
+    "LikabilityExp": 260,
+    "FavorRewardDesc": "Likability_100006_Reward_Lv3",
+    "RewardItems": [],
+    "ParagraphID": [
+      2
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100006,
+    "LikabilityLevel": 4,
+    "LikabilityExp": 390,
+    "FavorRewardDesc": "Likability_100006_Reward_Lv4",
+    "RewardItems": [],
+    "ParagraphID": [
+      3
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100006,
+    "LikabilityLevel": 5,
+    "LikabilityExp": 570,
+    "FavorRewardDesc": "Likability_100006_Reward_Lv5",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      8,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ]
+  },
+  {
+    "RoleID": 100006,
+    "LikabilityLevel": 6,
+    "LikabilityExp": 840,
+    "FavorRewardDesc": "Likability_100006_Reward_Lv6",
+    "RewardItems": [
+      {
+        "Id": 10000602,
+        "Count": 1
+      }
+    ],
+    "ParagraphID": [],
+    "DialogueID": [
+      11,
+      12
+    ]
+  },
+  {
+    "RoleID": 100006,
+    "LikabilityLevel": 7,
+    "LikabilityExp": 1240,
+    "FavorRewardDesc": "Likability_100006_Reward_Lv7",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      9,
+      37,
+      38,
+      39,
+      40
+    ]
+  },
+  {
+    "RoleID": 100006,
+    "LikabilityLevel": 8,
+    "LikabilityExp": 1820,
+    "FavorRewardDesc": "Likability_100006_Reward_Lv8",
+    "RewardItems": [],
+    "ParagraphID": [
+      4
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100006,
+    "LikabilityLevel": 9,
+    "LikabilityExp": 2670,
+    "FavorRewardDesc": "Likability_100006_Reward_Lv9",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      10,
+      14,
+      15
+    ]
+  },
+  {
+    "RoleID": 100006,
+    "LikabilityLevel": 10,
+    "LikabilityExp": 3910,
+    "FavorRewardDesc": "Likability_100006_Reward_Lv10",
+    "RewardItems": [],
+    "ParagraphID": [
+      5
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100007,
+    "LikabilityLevel": 0,
+    "LikabilityExp": 0,
+    "FavorRewardDesc": "",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100007,
+    "LikabilityLevel": 1,
+    "LikabilityExp": 120,
+    "FavorRewardDesc": "Likability_100007_Reward_Lv1",
+    "RewardItems": [],
+    "ParagraphID": [
+      1
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100007,
+    "LikabilityLevel": 2,
+    "LikabilityExp": 180,
+    "FavorRewardDesc": "Likability_100007_Reward_Lv2",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      13,
+      36
+    ]
+  },
+  {
+    "RoleID": 100007,
+    "LikabilityLevel": 3,
+    "LikabilityExp": 260,
+    "FavorRewardDesc": "Likability_100007_Reward_Lv3",
+    "RewardItems": [],
+    "ParagraphID": [
+      2
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100007,
+    "LikabilityLevel": 4,
+    "LikabilityExp": 390,
+    "FavorRewardDesc": "Likability_100007_Reward_Lv4",
+    "RewardItems": [],
+    "ParagraphID": [
+      3
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100007,
+    "LikabilityLevel": 5,
+    "LikabilityExp": 570,
+    "FavorRewardDesc": "Likability_100007_Reward_Lv5",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      8,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ]
+  },
+  {
+    "RoleID": 100007,
+    "LikabilityLevel": 6,
+    "LikabilityExp": 840,
+    "FavorRewardDesc": "Likability_100007_Reward_Lv6",
+    "RewardItems": [
+      {
+        "Id": 10000702,
+        "Count": 1
+      }
+    ],
+    "ParagraphID": [],
+    "DialogueID": [
+      11,
+      12
+    ]
+  },
+  {
+    "RoleID": 100007,
+    "LikabilityLevel": 7,
+    "LikabilityExp": 1240,
+    "FavorRewardDesc": "Likability_100007_Reward_Lv7",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      9,
+      37,
+      38,
+      39,
+      40
+    ]
+  },
+  {
+    "RoleID": 100007,
+    "LikabilityLevel": 8,
+    "LikabilityExp": 1820,
+    "FavorRewardDesc": "Likability_100007_Reward_Lv8",
+    "RewardItems": [],
+    "ParagraphID": [
+      4
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100007,
+    "LikabilityLevel": 9,
+    "LikabilityExp": 2670,
+    "FavorRewardDesc": "Likability_100007_Reward_Lv9",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      10,
+      14,
+      15
+    ]
+  },
+  {
+    "RoleID": 100007,
+    "LikabilityLevel": 10,
+    "LikabilityExp": 3910,
+    "FavorRewardDesc": "Likability_100007_Reward_Lv10",
+    "RewardItems": [],
+    "ParagraphID": [
+      5
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100008,
+    "LikabilityLevel": 0,
+    "LikabilityExp": 0,
+    "FavorRewardDesc": "",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100008,
+    "LikabilityLevel": 1,
+    "LikabilityExp": 120,
+    "FavorRewardDesc": "Likability_100008_Reward_Lv1",
+    "RewardItems": [],
+    "ParagraphID": [
+      1
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100008,
+    "LikabilityLevel": 2,
+    "LikabilityExp": 180,
+    "FavorRewardDesc": "Likability_100008_Reward_Lv2",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      13,
+      36
+    ]
+  },
+  {
+    "RoleID": 100008,
+    "LikabilityLevel": 3,
+    "LikabilityExp": 260,
+    "FavorRewardDesc": "Likability_100008_Reward_Lv3",
+    "RewardItems": [],
+    "ParagraphID": [
+      2
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100008,
+    "LikabilityLevel": 4,
+    "LikabilityExp": 390,
+    "FavorRewardDesc": "Likability_100008_Reward_Lv4",
+    "RewardItems": [],
+    "ParagraphID": [
+      3
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100008,
+    "LikabilityLevel": 5,
+    "LikabilityExp": 570,
+    "FavorRewardDesc": "Likability_100008_Reward_Lv5",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      8,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ]
+  },
+  {
+    "RoleID": 100008,
+    "LikabilityLevel": 6,
+    "LikabilityExp": 840,
+    "FavorRewardDesc": "Likability_100008_Reward_Lv6",
+    "RewardItems": [
+      {
+        "Id": 10000802,
+        "Count": 1
+      }
+    ],
+    "ParagraphID": [],
+    "DialogueID": [
+      11,
+      12
+    ]
+  },
+  {
+    "RoleID": 100008,
+    "LikabilityLevel": 7,
+    "LikabilityExp": 1240,
+    "FavorRewardDesc": "Likability_100008_Reward_Lv7",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      9,
+      37,
+      38,
+      39,
+      40
+    ]
+  },
+  {
+    "RoleID": 100008,
+    "LikabilityLevel": 8,
+    "LikabilityExp": 1820,
+    "FavorRewardDesc": "Likability_100008_Reward_Lv8",
+    "RewardItems": [],
+    "ParagraphID": [
+      4
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100008,
+    "LikabilityLevel": 9,
+    "LikabilityExp": 2670,
+    "FavorRewardDesc": "Likability_100008_Reward_Lv9",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      10,
+      14,
+      15
+    ]
+  },
+  {
+    "RoleID": 100008,
+    "LikabilityLevel": 10,
+    "LikabilityExp": 3910,
+    "FavorRewardDesc": "Likability_100008_Reward_Lv10",
+    "RewardItems": [],
+    "ParagraphID": [
+      5
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100009,
+    "LikabilityLevel": 0,
+    "LikabilityExp": 0,
+    "FavorRewardDesc": "",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100009,
+    "LikabilityLevel": 1,
+    "LikabilityExp": 120,
+    "FavorRewardDesc": "Likability_100009_Reward_Lv1",
+    "RewardItems": [],
+    "ParagraphID": [
+      1
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100009,
+    "LikabilityLevel": 2,
+    "LikabilityExp": 180,
+    "FavorRewardDesc": "Likability_100009_Reward_Lv2",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      13,
+      36
+    ]
+  },
+  {
+    "RoleID": 100009,
+    "LikabilityLevel": 3,
+    "LikabilityExp": 260,
+    "FavorRewardDesc": "Likability_100009_Reward_Lv3",
+    "RewardItems": [],
+    "ParagraphID": [
+      2
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100009,
+    "LikabilityLevel": 4,
+    "LikabilityExp": 390,
+    "FavorRewardDesc": "Likability_100009_Reward_Lv4",
+    "RewardItems": [],
+    "ParagraphID": [
+      3
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100009,
+    "LikabilityLevel": 5,
+    "LikabilityExp": 570,
+    "FavorRewardDesc": "Likability_100009_Reward_Lv5",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      8,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ]
+  },
+  {
+    "RoleID": 100009,
+    "LikabilityLevel": 6,
+    "LikabilityExp": 840,
+    "FavorRewardDesc": "Likability_100009_Reward_Lv6",
+    "RewardItems": [
+      {
+        "Id": 10000902,
+        "Count": 1
+      }
+    ],
+    "ParagraphID": [],
+    "DialogueID": [
+      11,
+      12
+    ]
+  },
+  {
+    "RoleID": 100009,
+    "LikabilityLevel": 7,
+    "LikabilityExp": 1240,
+    "FavorRewardDesc": "Likability_100009_Reward_Lv7",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      9,
+      37,
+      38,
+      39,
+      40
+    ]
+  },
+  {
+    "RoleID": 100009,
+    "LikabilityLevel": 8,
+    "LikabilityExp": 1820,
+    "FavorRewardDesc": "Likability_100009_Reward_Lv8",
+    "RewardItems": [],
+    "ParagraphID": [
+      4
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100009,
+    "LikabilityLevel": 9,
+    "LikabilityExp": 2670,
+    "FavorRewardDesc": "Likability_100009_Reward_Lv9",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      10,
+      14,
+      15
+    ]
+  },
+  {
+    "RoleID": 100009,
+    "LikabilityLevel": 10,
+    "LikabilityExp": 3910,
+    "FavorRewardDesc": "Likability_100009_Reward_Lv10",
+    "RewardItems": [],
+    "ParagraphID": [
+      5
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100010,
+    "LikabilityLevel": 0,
+    "LikabilityExp": 0,
+    "FavorRewardDesc": "",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100010,
+    "LikabilityLevel": 1,
+    "LikabilityExp": 120,
+    "FavorRewardDesc": "Likability_100010_Reward_Lv1",
+    "RewardItems": [],
+    "ParagraphID": [
+      1
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100010,
+    "LikabilityLevel": 2,
+    "LikabilityExp": 180,
+    "FavorRewardDesc": "Likability_100010_Reward_Lv2",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      13,
+      36
+    ]
+  },
+  {
+    "RoleID": 100010,
+    "LikabilityLevel": 3,
+    "LikabilityExp": 260,
+    "FavorRewardDesc": "Likability_100010_Reward_Lv3",
+    "RewardItems": [],
+    "ParagraphID": [
+      2
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100010,
+    "LikabilityLevel": 4,
+    "LikabilityExp": 390,
+    "FavorRewardDesc": "Likability_100010_Reward_Lv4",
+    "RewardItems": [],
+    "ParagraphID": [
+      3
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100010,
+    "LikabilityLevel": 5,
+    "LikabilityExp": 570,
+    "FavorRewardDesc": "Likability_100010_Reward_Lv5",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      8,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ]
+  },
+  {
+    "RoleID": 100010,
+    "LikabilityLevel": 6,
+    "LikabilityExp": 840,
+    "FavorRewardDesc": "Likability_100010_Reward_Lv6",
+    "RewardItems": [
+      {
+        "Id": 10001002,
+        "Count": 1
+      }
+    ],
+    "ParagraphID": [],
+    "DialogueID": [
+      11,
+      12
+    ]
+  },
+  {
+    "RoleID": 100010,
+    "LikabilityLevel": 7,
+    "LikabilityExp": 1240,
+    "FavorRewardDesc": "Likability_100010_Reward_Lv7",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      9,
+      37,
+      38,
+      39,
+      40
+    ]
+  },
+  {
+    "RoleID": 100010,
+    "LikabilityLevel": 8,
+    "LikabilityExp": 1820,
+    "FavorRewardDesc": "Likability_100010_Reward_Lv8",
+    "RewardItems": [],
+    "ParagraphID": [
+      4
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100010,
+    "LikabilityLevel": 9,
+    "LikabilityExp": 2670,
+    "FavorRewardDesc": "Likability_100010_Reward_Lv9",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      10,
+      14,
+      15
+    ]
+  },
+  {
+    "RoleID": 100010,
+    "LikabilityLevel": 10,
+    "LikabilityExp": 3910,
+    "FavorRewardDesc": "Likability_100010_Reward_Lv10",
+    "RewardItems": [],
+    "ParagraphID": [
+      5
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100011,
+    "LikabilityLevel": 0,
+    "LikabilityExp": 0,
+    "FavorRewardDesc": "",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100011,
+    "LikabilityLevel": 1,
+    "LikabilityExp": 120,
+    "FavorRewardDesc": "Likability_100011_Reward_Lv1",
+    "RewardItems": [],
+    "ParagraphID": [
+      1
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100011,
+    "LikabilityLevel": 2,
+    "LikabilityExp": 180,
+    "FavorRewardDesc": "Likability_100011_Reward_Lv2",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      13,
+      36
+    ]
+  },
+  {
+    "RoleID": 100011,
+    "LikabilityLevel": 3,
+    "LikabilityExp": 260,
+    "FavorRewardDesc": "Likability_100011_Reward_Lv3",
+    "RewardItems": [],
+    "ParagraphID": [
+      2
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100011,
+    "LikabilityLevel": 4,
+    "LikabilityExp": 390,
+    "FavorRewardDesc": "Likability_100011_Reward_Lv4",
+    "RewardItems": [],
+    "ParagraphID": [
+      3
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100011,
+    "LikabilityLevel": 5,
+    "LikabilityExp": 570,
+    "FavorRewardDesc": "Likability_100011_Reward_Lv5",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      8,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ]
+  },
+  {
+    "RoleID": 100011,
+    "LikabilityLevel": 6,
+    "LikabilityExp": 840,
+    "FavorRewardDesc": "Likability_100011_Reward_Lv6",
+    "RewardItems": [
+      {
+        "Id": 10001102,
+        "Count": 1
+      }
+    ],
+    "ParagraphID": [],
+    "DialogueID": [
+      11,
+      12
+    ]
+  },
+  {
+    "RoleID": 100011,
+    "LikabilityLevel": 7,
+    "LikabilityExp": 1240,
+    "FavorRewardDesc": "Likability_100011_Reward_Lv7",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      9,
+      37,
+      38,
+      39,
+      40
+    ]
+  },
+  {
+    "RoleID": 100011,
+    "LikabilityLevel": 8,
+    "LikabilityExp": 1820,
+    "FavorRewardDesc": "Likability_100011_Reward_Lv8",
+    "RewardItems": [],
+    "ParagraphID": [
+      4
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100011,
+    "LikabilityLevel": 9,
+    "LikabilityExp": 2670,
+    "FavorRewardDesc": "Likability_100011_Reward_Lv9",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      10,
+      14,
+      15
+    ]
+  },
+  {
+    "RoleID": 100011,
+    "LikabilityLevel": 10,
+    "LikabilityExp": 3910,
+    "FavorRewardDesc": "Likability_100011_Reward_Lv10",
+    "RewardItems": [],
+    "ParagraphID": [
+      5
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100012,
+    "LikabilityLevel": 0,
+    "LikabilityExp": 0,
+    "FavorRewardDesc": "",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100012,
+    "LikabilityLevel": 1,
+    "LikabilityExp": 120,
+    "FavorRewardDesc": "Likability_100012_Reward_Lv1",
+    "RewardItems": [],
+    "ParagraphID": [
+      1
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100012,
+    "LikabilityLevel": 2,
+    "LikabilityExp": 180,
+    "FavorRewardDesc": "Likability_100012_Reward_Lv2",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      13,
+      36
+    ]
+  },
+  {
+    "RoleID": 100012,
+    "LikabilityLevel": 3,
+    "LikabilityExp": 260,
+    "FavorRewardDesc": "Likability_100012_Reward_Lv3",
+    "RewardItems": [],
+    "ParagraphID": [
+      2
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100012,
+    "LikabilityLevel": 4,
+    "LikabilityExp": 390,
+    "FavorRewardDesc": "Likability_100012_Reward_Lv4",
+    "RewardItems": [],
+    "ParagraphID": [
+      3
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100012,
+    "LikabilityLevel": 5,
+    "LikabilityExp": 570,
+    "FavorRewardDesc": "Likability_100012_Reward_Lv5",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      8,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ]
+  },
+  {
+    "RoleID": 100012,
+    "LikabilityLevel": 6,
+    "LikabilityExp": 840,
+    "FavorRewardDesc": "Likability_100012_Reward_Lv6",
+    "RewardItems": [
+      {
+        "Id": 10001202,
+        "Count": 1
+      }
+    ],
+    "ParagraphID": [],
+    "DialogueID": [
+      11,
+      12
+    ]
+  },
+  {
+    "RoleID": 100012,
+    "LikabilityLevel": 7,
+    "LikabilityExp": 1240,
+    "FavorRewardDesc": "Likability_100012_Reward_Lv7",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      9,
+      37,
+      38,
+      39,
+      40
+    ]
+  },
+  {
+    "RoleID": 100012,
+    "LikabilityLevel": 8,
+    "LikabilityExp": 1820,
+    "FavorRewardDesc": "Likability_100012_Reward_Lv8",
+    "RewardItems": [],
+    "ParagraphID": [
+      4
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100012,
+    "LikabilityLevel": 9,
+    "LikabilityExp": 2670,
+    "FavorRewardDesc": "Likability_100012_Reward_Lv9",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      10,
+      14,
+      15
+    ]
+  },
+  {
+    "RoleID": 100012,
+    "LikabilityLevel": 10,
+    "LikabilityExp": 3910,
+    "FavorRewardDesc": "Likability_100012_Reward_Lv10",
+    "RewardItems": [],
+    "ParagraphID": [
+      5
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100013,
+    "LikabilityLevel": 0,
+    "LikabilityExp": 0,
+    "FavorRewardDesc": "",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100013,
+    "LikabilityLevel": 1,
+    "LikabilityExp": 120,
+    "FavorRewardDesc": "Likability_100013_Reward_Lv1",
+    "RewardItems": [],
+    "ParagraphID": [
+      1
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100013,
+    "LikabilityLevel": 2,
+    "LikabilityExp": 180,
+    "FavorRewardDesc": "Likability_100013_Reward_Lv2",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      13,
+      36
+    ]
+  },
+  {
+    "RoleID": 100013,
+    "LikabilityLevel": 3,
+    "LikabilityExp": 260,
+    "FavorRewardDesc": "Likability_100013_Reward_Lv3",
+    "RewardItems": [],
+    "ParagraphID": [
+      2
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100013,
+    "LikabilityLevel": 4,
+    "LikabilityExp": 390,
+    "FavorRewardDesc": "Likability_100013_Reward_Lv4",
+    "RewardItems": [],
+    "ParagraphID": [
+      3
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100013,
+    "LikabilityLevel": 5,
+    "LikabilityExp": 570,
+    "FavorRewardDesc": "Likability_100013_Reward_Lv5",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      8,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ]
+  },
+  {
+    "RoleID": 100013,
+    "LikabilityLevel": 6,
+    "LikabilityExp": 840,
+    "FavorRewardDesc": "Likability_100013_Reward_Lv6",
+    "RewardItems": [
+      {
+        "Id": 10001302,
+        "Count": 1
+      }
+    ],
+    "ParagraphID": [],
+    "DialogueID": [
+      11,
+      12
+    ]
+  },
+  {
+    "RoleID": 100013,
+    "LikabilityLevel": 7,
+    "LikabilityExp": 1240,
+    "FavorRewardDesc": "Likability_100013_Reward_Lv7",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      9,
+      37,
+      38,
+      39,
+      40
+    ]
+  },
+  {
+    "RoleID": 100013,
+    "LikabilityLevel": 8,
+    "LikabilityExp": 1820,
+    "FavorRewardDesc": "Likability_100013_Reward_Lv8",
+    "RewardItems": [],
+    "ParagraphID": [
+      4
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100013,
+    "LikabilityLevel": 9,
+    "LikabilityExp": 2670,
+    "FavorRewardDesc": "Likability_100013_Reward_Lv9",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      10,
+      14,
+      15
+    ]
+  },
+  {
+    "RoleID": 100013,
+    "LikabilityLevel": 10,
+    "LikabilityExp": 3910,
+    "FavorRewardDesc": "Likability_100013_Reward_Lv10",
+    "RewardItems": [],
+    "ParagraphID": [
+      5
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100014,
+    "LikabilityLevel": 0,
+    "LikabilityExp": 0,
+    "FavorRewardDesc": "",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100014,
+    "LikabilityLevel": 1,
+    "LikabilityExp": 120,
+    "FavorRewardDesc": "Likability_100014_Reward_Lv1",
+    "RewardItems": [],
+    "ParagraphID": [
+      1
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100014,
+    "LikabilityLevel": 2,
+    "LikabilityExp": 180,
+    "FavorRewardDesc": "Likability_100014_Reward_Lv2",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      13,
+      36
+    ]
+  },
+  {
+    "RoleID": 100014,
+    "LikabilityLevel": 3,
+    "LikabilityExp": 260,
+    "FavorRewardDesc": "Likability_100014_Reward_Lv3",
+    "RewardItems": [],
+    "ParagraphID": [
+      2
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100014,
+    "LikabilityLevel": 4,
+    "LikabilityExp": 390,
+    "FavorRewardDesc": "Likability_100014_Reward_Lv4",
+    "RewardItems": [],
+    "ParagraphID": [
+      3
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100014,
+    "LikabilityLevel": 5,
+    "LikabilityExp": 570,
+    "FavorRewardDesc": "Likability_100014_Reward_Lv5",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      8,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ]
+  },
+  {
+    "RoleID": 100014,
+    "LikabilityLevel": 6,
+    "LikabilityExp": 840,
+    "FavorRewardDesc": "Likability_100014_Reward_Lv6",
+    "RewardItems": [
+      {
+        "Id": 10001402,
+        "Count": 1
+      }
+    ],
+    "ParagraphID": [],
+    "DialogueID": [
+      11,
+      12
+    ]
+  },
+  {
+    "RoleID": 100014,
+    "LikabilityLevel": 7,
+    "LikabilityExp": 1240,
+    "FavorRewardDesc": "Likability_100014_Reward_Lv7",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      9,
+      37,
+      38,
+      39,
+      40
+    ]
+  },
+  {
+    "RoleID": 100014,
+    "LikabilityLevel": 8,
+    "LikabilityExp": 1820,
+    "FavorRewardDesc": "Likability_100014_Reward_Lv8",
+    "RewardItems": [],
+    "ParagraphID": [
+      4
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100014,
+    "LikabilityLevel": 9,
+    "LikabilityExp": 2670,
+    "FavorRewardDesc": "Likability_100014_Reward_Lv9",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      10,
+      14,
+      15
+    ]
+  },
+  {
+    "RoleID": 100014,
+    "LikabilityLevel": 10,
+    "LikabilityExp": 3910,
+    "FavorRewardDesc": "Likability_100014_Reward_Lv10",
+    "RewardItems": [],
+    "ParagraphID": [
+      5
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100016,
+    "LikabilityLevel": 0,
+    "LikabilityExp": 0,
+    "FavorRewardDesc": "",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100016,
+    "LikabilityLevel": 1,
+    "LikabilityExp": 120,
+    "FavorRewardDesc": "Likability_100016_Reward_Lv1",
+    "RewardItems": [],
+    "ParagraphID": [
+      1
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100016,
+    "LikabilityLevel": 2,
+    "LikabilityExp": 180,
+    "FavorRewardDesc": "Likability_100016_Reward_Lv2",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      13,
+      36
+    ]
+  },
+  {
+    "RoleID": 100016,
+    "LikabilityLevel": 3,
+    "LikabilityExp": 260,
+    "FavorRewardDesc": "Likability_100016_Reward_Lv3",
+    "RewardItems": [],
+    "ParagraphID": [
+      2
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100016,
+    "LikabilityLevel": 4,
+    "LikabilityExp": 390,
+    "FavorRewardDesc": "Likability_100016_Reward_Lv4",
+    "RewardItems": [],
+    "ParagraphID": [
+      3
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100016,
+    "LikabilityLevel": 5,
+    "LikabilityExp": 570,
+    "FavorRewardDesc": "Likability_100016_Reward_Lv5",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      8,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ]
+  },
+  {
+    "RoleID": 100016,
+    "LikabilityLevel": 6,
+    "LikabilityExp": 840,
+    "FavorRewardDesc": "Likability_100016_Reward_Lv6",
+    "RewardItems": [
+      {
+        "Id": 10001602,
+        "Count": 1
+      }
+    ],
+    "ParagraphID": [],
+    "DialogueID": [
+      11,
+      12
+    ]
+  },
+  {
+    "RoleID": 100016,
+    "LikabilityLevel": 7,
+    "LikabilityExp": 1240,
+    "FavorRewardDesc": "Likability_100016_Reward_Lv7",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      9,
+      37,
+      38,
+      39,
+      40
+    ]
+  },
+  {
+    "RoleID": 100016,
+    "LikabilityLevel": 8,
+    "LikabilityExp": 1820,
+    "FavorRewardDesc": "Likability_100016_Reward_Lv8",
+    "RewardItems": [],
+    "ParagraphID": [
+      4
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100016,
+    "LikabilityLevel": 9,
+    "LikabilityExp": 2670,
+    "FavorRewardDesc": "Likability_100016_Reward_Lv9",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      10,
+      14,
+      15
+    ]
+  },
+  {
+    "RoleID": 100016,
+    "LikabilityLevel": 10,
+    "LikabilityExp": 3910,
+    "FavorRewardDesc": "Likability_100016_Reward_Lv10",
+    "RewardItems": [],
+    "ParagraphID": [
+      5
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100021,
+    "LikabilityLevel": 0,
+    "LikabilityExp": 0,
+    "FavorRewardDesc": "",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100021,
+    "LikabilityLevel": 1,
+    "LikabilityExp": 120,
+    "FavorRewardDesc": "Likability_100021_Reward_Lv1",
+    "RewardItems": [],
+    "ParagraphID": [
+      1
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100021,
+    "LikabilityLevel": 2,
+    "LikabilityExp": 180,
+    "FavorRewardDesc": "Likability_100021_Reward_Lv2",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      13,
+      36
+    ]
+  },
+  {
+    "RoleID": 100021,
+    "LikabilityLevel": 3,
+    "LikabilityExp": 260,
+    "FavorRewardDesc": "Likability_100021_Reward_Lv3",
+    "RewardItems": [],
+    "ParagraphID": [
+      2
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100021,
+    "LikabilityLevel": 4,
+    "LikabilityExp": 390,
+    "FavorRewardDesc": "Likability_100021_Reward_Lv4",
+    "RewardItems": [],
+    "ParagraphID": [
+      3
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100021,
+    "LikabilityLevel": 5,
+    "LikabilityExp": 570,
+    "FavorRewardDesc": "Likability_100021_Reward_Lv5",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      8,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ]
+  },
+  {
+    "RoleID": 100021,
+    "LikabilityLevel": 6,
+    "LikabilityExp": 840,
+    "FavorRewardDesc": "Likability_100021_Reward_Lv6",
+    "RewardItems": [
+      {
+        "Id": 10002102,
+        "Count": 1
+      }
+    ],
+    "ParagraphID": [],
+    "DialogueID": [
+      11,
+      12
+    ]
+  },
+  {
+    "RoleID": 100021,
+    "LikabilityLevel": 7,
+    "LikabilityExp": 1240,
+    "FavorRewardDesc": "Likability_100021_Reward_Lv7",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      9,
+      37,
+      38,
+      39,
+      40
+    ]
+  },
+  {
+    "RoleID": 100021,
+    "LikabilityLevel": 8,
+    "LikabilityExp": 1820,
+    "FavorRewardDesc": "Likability_100021_Reward_Lv8",
+    "RewardItems": [],
+    "ParagraphID": [
+      4
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100021,
+    "LikabilityLevel": 9,
+    "LikabilityExp": 2670,
+    "FavorRewardDesc": "Likability_100021_Reward_Lv9",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      10,
+      14,
+      15
+    ]
+  },
+  {
+    "RoleID": 100021,
+    "LikabilityLevel": 10,
+    "LikabilityExp": 3910,
+    "FavorRewardDesc": "Likability_100021_Reward_Lv10",
+    "RewardItems": [],
+    "ParagraphID": [
+      5
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100022,
+    "LikabilityLevel": 0,
+    "LikabilityExp": 0,
+    "FavorRewardDesc": "",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100022,
+    "LikabilityLevel": 1,
+    "LikabilityExp": 120,
+    "FavorRewardDesc": "Likability_100022_Reward_Lv1",
+    "RewardItems": [],
+    "ParagraphID": [
+      1
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100022,
+    "LikabilityLevel": 2,
+    "LikabilityExp": 180,
+    "FavorRewardDesc": "Likability_100022_Reward_Lv2",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      13,
+      36
+    ]
+  },
+  {
+    "RoleID": 100022,
+    "LikabilityLevel": 3,
+    "LikabilityExp": 260,
+    "FavorRewardDesc": "Likability_100022_Reward_Lv3",
+    "RewardItems": [],
+    "ParagraphID": [
+      2
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100022,
+    "LikabilityLevel": 4,
+    "LikabilityExp": 390,
+    "FavorRewardDesc": "Likability_100022_Reward_Lv4",
+    "RewardItems": [],
+    "ParagraphID": [
+      3
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100022,
+    "LikabilityLevel": 5,
+    "LikabilityExp": 570,
+    "FavorRewardDesc": "Likability_100022_Reward_Lv5",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      8,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ]
+  },
+  {
+    "RoleID": 100022,
+    "LikabilityLevel": 6,
+    "LikabilityExp": 840,
+    "FavorRewardDesc": "Likability_100022_Reward_Lv6",
+    "RewardItems": [
+      {
+        "Id": 10002202,
+        "Count": 1
+      }
+    ],
+    "ParagraphID": [],
+    "DialogueID": [
+      11,
+      12
+    ]
+  },
+  {
+    "RoleID": 100022,
+    "LikabilityLevel": 7,
+    "LikabilityExp": 1240,
+    "FavorRewardDesc": "Likability_100022_Reward_Lv7",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      9,
+      37,
+      38,
+      39,
+      40
+    ]
+  },
+  {
+    "RoleID": 100022,
+    "LikabilityLevel": 8,
+    "LikabilityExp": 1820,
+    "FavorRewardDesc": "Likability_100022_Reward_Lv8",
+    "RewardItems": [],
+    "ParagraphID": [
+      4
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100022,
+    "LikabilityLevel": 9,
+    "LikabilityExp": 2670,
+    "FavorRewardDesc": "Likability_100022_Reward_Lv9",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      10,
+      14,
+      15
+    ]
+  },
+  {
+    "RoleID": 100022,
+    "LikabilityLevel": 10,
+    "LikabilityExp": 3910,
+    "FavorRewardDesc": "Likability_100022_Reward_Lv10",
+    "RewardItems": [],
+    "ParagraphID": [
+      5
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100024,
+    "LikabilityLevel": 0,
+    "LikabilityExp": 0,
+    "FavorRewardDesc": "",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100024,
+    "LikabilityLevel": 1,
+    "LikabilityExp": 120,
+    "FavorRewardDesc": "Likability_100024_Reward_Lv1",
+    "RewardItems": [],
+    "ParagraphID": [
+      1
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100024,
+    "LikabilityLevel": 2,
+    "LikabilityExp": 180,
+    "FavorRewardDesc": "Likability_100024_Reward_Lv2",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      13,
+      36
+    ]
+  },
+  {
+    "RoleID": 100024,
+    "LikabilityLevel": 3,
+    "LikabilityExp": 260,
+    "FavorRewardDesc": "Likability_100024_Reward_Lv3",
+    "RewardItems": [],
+    "ParagraphID": [
+      2
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100024,
+    "LikabilityLevel": 4,
+    "LikabilityExp": 390,
+    "FavorRewardDesc": "Likability_100024_Reward_Lv4",
+    "RewardItems": [],
+    "ParagraphID": [
+      3
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100024,
+    "LikabilityLevel": 5,
+    "LikabilityExp": 570,
+    "FavorRewardDesc": "Likability_100024_Reward_Lv5",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      8,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ]
+  },
+  {
+    "RoleID": 100024,
+    "LikabilityLevel": 6,
+    "LikabilityExp": 840,
+    "FavorRewardDesc": "Likability_100024_Reward_Lv6",
+    "RewardItems": [
+      {
+        "Id": 10002402,
+        "Count": 1
+      }
+    ],
+    "ParagraphID": [],
+    "DialogueID": [
+      11,
+      12
+    ]
+  },
+  {
+    "RoleID": 100024,
+    "LikabilityLevel": 7,
+    "LikabilityExp": 1240,
+    "FavorRewardDesc": "Likability_100024_Reward_Lv7",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      9,
+      37,
+      38,
+      39,
+      40
+    ]
+  },
+  {
+    "RoleID": 100024,
+    "LikabilityLevel": 8,
+    "LikabilityExp": 1820,
+    "FavorRewardDesc": "Likability_100024_Reward_Lv8",
+    "RewardItems": [],
+    "ParagraphID": [
+      4
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100024,
+    "LikabilityLevel": 9,
+    "LikabilityExp": 2670,
+    "FavorRewardDesc": "Likability_100024_Reward_Lv9",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      10,
+      14,
+      15
+    ]
+  },
+  {
+    "RoleID": 100024,
+    "LikabilityLevel": 10,
+    "LikabilityExp": 3910,
+    "FavorRewardDesc": "Likability_100024_Reward_Lv10",
+    "RewardItems": [],
+    "ParagraphID": [
+      5
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100025,
+    "LikabilityLevel": 0,
+    "LikabilityExp": 0,
+    "FavorRewardDesc": "",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100025,
+    "LikabilityLevel": 1,
+    "LikabilityExp": 120,
+    "FavorRewardDesc": "Likability_100025_Reward_Lv1",
+    "RewardItems": [],
+    "ParagraphID": [
+      1
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100025,
+    "LikabilityLevel": 2,
+    "LikabilityExp": 180,
+    "FavorRewardDesc": "Likability_100025_Reward_Lv2",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      13,
+      36
+    ]
+  },
+  {
+    "RoleID": 100025,
+    "LikabilityLevel": 3,
+    "LikabilityExp": 260,
+    "FavorRewardDesc": "Likability_100025_Reward_Lv3",
+    "RewardItems": [],
+    "ParagraphID": [
+      2
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100025,
+    "LikabilityLevel": 4,
+    "LikabilityExp": 390,
+    "FavorRewardDesc": "Likability_100025_Reward_Lv4",
+    "RewardItems": [],
+    "ParagraphID": [
+      3
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100025,
+    "LikabilityLevel": 5,
+    "LikabilityExp": 570,
+    "FavorRewardDesc": "Likability_100025_Reward_Lv5",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      8,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ]
+  },
+  {
+    "RoleID": 100025,
+    "LikabilityLevel": 6,
+    "LikabilityExp": 840,
+    "FavorRewardDesc": "Likability_100025_Reward_Lv6",
+    "RewardItems": [
+      {
+        "Id": 10002502,
+        "Count": 1
+      }
+    ],
+    "ParagraphID": [],
+    "DialogueID": [
+      11,
+      12
+    ]
+  },
+  {
+    "RoleID": 100025,
+    "LikabilityLevel": 7,
+    "LikabilityExp": 1240,
+    "FavorRewardDesc": "Likability_100025_Reward_Lv7",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      9,
+      37,
+      38,
+      39,
+      40
+    ]
+  },
+  {
+    "RoleID": 100025,
+    "LikabilityLevel": 8,
+    "LikabilityExp": 1820,
+    "FavorRewardDesc": "Likability_100025_Reward_Lv8",
+    "RewardItems": [],
+    "ParagraphID": [
+      4
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100025,
+    "LikabilityLevel": 9,
+    "LikabilityExp": 2670,
+    "FavorRewardDesc": "Likability_100025_Reward_Lv9",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      10,
+      14,
+      15
+    ]
+  },
+  {
+    "RoleID": 100025,
+    "LikabilityLevel": 10,
+    "LikabilityExp": 3910,
+    "FavorRewardDesc": "Likability_100025_Reward_Lv10",
+    "RewardItems": [],
+    "ParagraphID": [
+      5
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100026,
+    "LikabilityLevel": 0,
+    "LikabilityExp": 0,
+    "FavorRewardDesc": "",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100026,
+    "LikabilityLevel": 1,
+    "LikabilityExp": 120,
+    "FavorRewardDesc": "Likability_100026_Reward_Lv1",
+    "RewardItems": [],
+    "ParagraphID": [
+      1
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100026,
+    "LikabilityLevel": 2,
+    "LikabilityExp": 180,
+    "FavorRewardDesc": "Likability_100026_Reward_Lv2",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      13,
+      36
+    ]
+  },
+  {
+    "RoleID": 100026,
+    "LikabilityLevel": 3,
+    "LikabilityExp": 260,
+    "FavorRewardDesc": "Likability_100026_Reward_Lv3",
+    "RewardItems": [],
+    "ParagraphID": [
+      2
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100026,
+    "LikabilityLevel": 4,
+    "LikabilityExp": 390,
+    "FavorRewardDesc": "Likability_100026_Reward_Lv4",
+    "RewardItems": [],
+    "ParagraphID": [
+      3
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100026,
+    "LikabilityLevel": 5,
+    "LikabilityExp": 570,
+    "FavorRewardDesc": "Likability_100026_Reward_Lv5",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      8,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ]
+  },
+  {
+    "RoleID": 100026,
+    "LikabilityLevel": 6,
+    "LikabilityExp": 840,
+    "FavorRewardDesc": "Likability_100026_Reward_Lv6",
+    "RewardItems": [
+      {
+        "Id": 10002602,
+        "Count": 1
+      }
+    ],
+    "ParagraphID": [],
+    "DialogueID": [
+      11,
+      12
+    ]
+  },
+  {
+    "RoleID": 100026,
+    "LikabilityLevel": 7,
+    "LikabilityExp": 1240,
+    "FavorRewardDesc": "Likability_100026_Reward_Lv7",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      9,
+      37,
+      38,
+      39,
+      40
+    ]
+  },
+  {
+    "RoleID": 100026,
+    "LikabilityLevel": 8,
+    "LikabilityExp": 1820,
+    "FavorRewardDesc": "Likability_100026_Reward_Lv8",
+    "RewardItems": [],
+    "ParagraphID": [
+      4
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100026,
+    "LikabilityLevel": 9,
+    "LikabilityExp": 2670,
+    "FavorRewardDesc": "Likability_100026_Reward_Lv9",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      10,
+      14,
+      15
+    ]
+  },
+  {
+    "RoleID": 100026,
+    "LikabilityLevel": 10,
+    "LikabilityExp": 3910,
+    "FavorRewardDesc": "Likability_100026_Reward_Lv10",
+    "RewardItems": [],
+    "ParagraphID": [
+      5
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100027,
+    "LikabilityLevel": 0,
+    "LikabilityExp": 0,
+    "FavorRewardDesc": "",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100027,
+    "LikabilityLevel": 1,
+    "LikabilityExp": 120,
+    "FavorRewardDesc": "Likability_100027_Reward_Lv1",
+    "RewardItems": [],
+    "ParagraphID": [
+      1
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100027,
+    "LikabilityLevel": 2,
+    "LikabilityExp": 180,
+    "FavorRewardDesc": "Likability_100027_Reward_Lv2",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      13,
+      36
+    ]
+  },
+  {
+    "RoleID": 100027,
+    "LikabilityLevel": 3,
+    "LikabilityExp": 260,
+    "FavorRewardDesc": "Likability_100027_Reward_Lv3",
+    "RewardItems": [],
+    "ParagraphID": [
+      2
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100027,
+    "LikabilityLevel": 4,
+    "LikabilityExp": 390,
+    "FavorRewardDesc": "Likability_100027_Reward_Lv4",
+    "RewardItems": [],
+    "ParagraphID": [
+      3
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100027,
+    "LikabilityLevel": 5,
+    "LikabilityExp": 570,
+    "FavorRewardDesc": "Likability_100027_Reward_Lv5",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      8,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ]
+  },
+  {
+    "RoleID": 100027,
+    "LikabilityLevel": 6,
+    "LikabilityExp": 840,
+    "FavorRewardDesc": "Likability_100027_Reward_Lv6",
+    "RewardItems": [
+      {
+        "Id": 10002702,
+        "Count": 1
+      }
+    ],
+    "ParagraphID": [],
+    "DialogueID": [
+      11,
+      12
+    ]
+  },
+  {
+    "RoleID": 100027,
+    "LikabilityLevel": 7,
+    "LikabilityExp": 1240,
+    "FavorRewardDesc": "Likability_100027_Reward_Lv7",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      9,
+      37,
+      38,
+      39,
+      40
+    ]
+  },
+  {
+    "RoleID": 100027,
+    "LikabilityLevel": 8,
+    "LikabilityExp": 1820,
+    "FavorRewardDesc": "Likability_100027_Reward_Lv8",
+    "RewardItems": [],
+    "ParagraphID": [
+      4
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100027,
+    "LikabilityLevel": 9,
+    "LikabilityExp": 2670,
+    "FavorRewardDesc": "Likability_100027_Reward_Lv9",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      10,
+      14,
+      15
+    ]
+  },
+  {
+    "RoleID": 100027,
+    "LikabilityLevel": 10,
+    "LikabilityExp": 3910,
+    "FavorRewardDesc": "Likability_100027_Reward_Lv10",
+    "RewardItems": [],
+    "ParagraphID": [
+      5
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100028,
+    "LikabilityLevel": 0,
+    "LikabilityExp": 0,
+    "FavorRewardDesc": "",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100028,
+    "LikabilityLevel": 1,
+    "LikabilityExp": 120,
+    "FavorRewardDesc": "Likability_100028_Reward_Lv1",
+    "RewardItems": [],
+    "ParagraphID": [
+      1
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100028,
+    "LikabilityLevel": 2,
+    "LikabilityExp": 180,
+    "FavorRewardDesc": "Likability_100028_Reward_Lv2",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      13,
+      36
+    ]
+  },
+  {
+    "RoleID": 100028,
+    "LikabilityLevel": 3,
+    "LikabilityExp": 260,
+    "FavorRewardDesc": "Likability_100028_Reward_Lv3",
+    "RewardItems": [],
+    "ParagraphID": [
+      2
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100028,
+    "LikabilityLevel": 4,
+    "LikabilityExp": 390,
+    "FavorRewardDesc": "Likability_100028_Reward_Lv4",
+    "RewardItems": [],
+    "ParagraphID": [
+      3
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100028,
+    "LikabilityLevel": 5,
+    "LikabilityExp": 570,
+    "FavorRewardDesc": "Likability_100028_Reward_Lv5",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      8,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ]
+  },
+  {
+    "RoleID": 100028,
+    "LikabilityLevel": 6,
+    "LikabilityExp": 840,
+    "FavorRewardDesc": "Likability_100028_Reward_Lv6",
+    "RewardItems": [
+      {
+        "Id": 10002802,
+        "Count": 1
+      }
+    ],
+    "ParagraphID": [],
+    "DialogueID": [
+      11,
+      12
+    ]
+  },
+  {
+    "RoleID": 100028,
+    "LikabilityLevel": 7,
+    "LikabilityExp": 1240,
+    "FavorRewardDesc": "Likability_100028_Reward_Lv7",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      9,
+      37,
+      38,
+      39,
+      40
+    ]
+  },
+  {
+    "RoleID": 100028,
+    "LikabilityLevel": 8,
+    "LikabilityExp": 1820,
+    "FavorRewardDesc": "Likability_100028_Reward_Lv8",
+    "RewardItems": [],
+    "ParagraphID": [
+      4
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100028,
+    "LikabilityLevel": 9,
+    "LikabilityExp": 2670,
+    "FavorRewardDesc": "Likability_100028_Reward_Lv9",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      10,
+      14,
+      15
+    ]
+  },
+  {
+    "RoleID": 100028,
+    "LikabilityLevel": 10,
+    "LikabilityExp": 3910,
+    "FavorRewardDesc": "Likability_100028_Reward_Lv10",
+    "RewardItems": [],
+    "ParagraphID": [
+      5
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100029,
+    "LikabilityLevel": 0,
+    "LikabilityExp": 0,
+    "FavorRewardDesc": "",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100029,
+    "LikabilityLevel": 1,
+    "LikabilityExp": 120,
+    "FavorRewardDesc": "Likability_100029_Reward_Lv1",
+    "RewardItems": [],
+    "ParagraphID": [
+      1
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100029,
+    "LikabilityLevel": 2,
+    "LikabilityExp": 180,
+    "FavorRewardDesc": "Likability_100029_Reward_Lv2",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      13,
+      36
+    ]
+  },
+  {
+    "RoleID": 100029,
+    "LikabilityLevel": 3,
+    "LikabilityExp": 260,
+    "FavorRewardDesc": "Likability_100029_Reward_Lv3",
+    "RewardItems": [],
+    "ParagraphID": [
+      2
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100029,
+    "LikabilityLevel": 4,
+    "LikabilityExp": 390,
+    "FavorRewardDesc": "Likability_100029_Reward_Lv4",
+    "RewardItems": [],
+    "ParagraphID": [
+      3
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100029,
+    "LikabilityLevel": 5,
+    "LikabilityExp": 570,
+    "FavorRewardDesc": "Likability_100029_Reward_Lv5",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      8,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ]
+  },
+  {
+    "RoleID": 100029,
+    "LikabilityLevel": 6,
+    "LikabilityExp": 840,
+    "FavorRewardDesc": "Likability_100029_Reward_Lv6",
+    "RewardItems": [
+      {
+        "Id": 10002902,
+        "Count": 1
+      }
+    ],
+    "ParagraphID": [],
+    "DialogueID": [
+      11,
+      12
+    ]
+  },
+  {
+    "RoleID": 100029,
+    "LikabilityLevel": 7,
+    "LikabilityExp": 1240,
+    "FavorRewardDesc": "Likability_100029_Reward_Lv7",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      9,
+      37,
+      38,
+      39,
+      40
+    ]
+  },
+  {
+    "RoleID": 100029,
+    "LikabilityLevel": 8,
+    "LikabilityExp": 1820,
+    "FavorRewardDesc": "Likability_100029_Reward_Lv8",
+    "RewardItems": [],
+    "ParagraphID": [
+      4
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100029,
+    "LikabilityLevel": 9,
+    "LikabilityExp": 2670,
+    "FavorRewardDesc": "Likability_100029_Reward_Lv9",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      10,
+      14,
+      15
+    ]
+  },
+  {
+    "RoleID": 100029,
+    "LikabilityLevel": 10,
+    "LikabilityExp": 3910,
+    "FavorRewardDesc": "Likability_100029_Reward_Lv10",
+    "RewardItems": [],
+    "ParagraphID": [
+      5
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100030,
+    "LikabilityLevel": 0,
+    "LikabilityExp": 0,
+    "FavorRewardDesc": "",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100030,
+    "LikabilityLevel": 1,
+    "LikabilityExp": 120,
+    "FavorRewardDesc": "Likability_100030_Reward_Lv1",
+    "RewardItems": [],
+    "ParagraphID": [
+      1
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100030,
+    "LikabilityLevel": 2,
+    "LikabilityExp": 180,
+    "FavorRewardDesc": "Likability_100030_Reward_Lv2",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      13,
+      36
+    ]
+  },
+  {
+    "RoleID": 100030,
+    "LikabilityLevel": 3,
+    "LikabilityExp": 260,
+    "FavorRewardDesc": "Likability_100030_Reward_Lv3",
+    "RewardItems": [],
+    "ParagraphID": [
+      2
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100030,
+    "LikabilityLevel": 4,
+    "LikabilityExp": 390,
+    "FavorRewardDesc": "Likability_100030_Reward_Lv4",
+    "RewardItems": [],
+    "ParagraphID": [
+      3
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100030,
+    "LikabilityLevel": 5,
+    "LikabilityExp": 570,
+    "FavorRewardDesc": "Likability_100030_Reward_Lv5",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      8,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ]
+  },
+  {
+    "RoleID": 100030,
+    "LikabilityLevel": 6,
+    "LikabilityExp": 840,
+    "FavorRewardDesc": "Likability_100030_Reward_Lv6",
+    "RewardItems": [
+      {
+        "Id": 10003002,
+        "Count": 1
+      }
+    ],
+    "ParagraphID": [],
+    "DialogueID": [
+      11,
+      12
+    ]
+  },
+  {
+    "RoleID": 100030,
+    "LikabilityLevel": 7,
+    "LikabilityExp": 1240,
+    "FavorRewardDesc": "Likability_100030_Reward_Lv7",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      9,
+      37,
+      38,
+      39,
+      40
+    ]
+  },
+  {
+    "RoleID": 100030,
+    "LikabilityLevel": 8,
+    "LikabilityExp": 1820,
+    "FavorRewardDesc": "Likability_100030_Reward_Lv8",
+    "RewardItems": [],
+    "ParagraphID": [
+      4
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100030,
+    "LikabilityLevel": 9,
+    "LikabilityExp": 2670,
+    "FavorRewardDesc": "Likability_100030_Reward_Lv9",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      10,
+      14,
+      15
+    ]
+  },
+  {
+    "RoleID": 100030,
+    "LikabilityLevel": 10,
+    "LikabilityExp": 3910,
+    "FavorRewardDesc": "Likability_100030_Reward_Lv10",
+    "RewardItems": [],
+    "ParagraphID": [
+      5
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100031,
+    "LikabilityLevel": 0,
+    "LikabilityExp": 0,
+    "FavorRewardDesc": "",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100031,
+    "LikabilityLevel": 1,
+    "LikabilityExp": 120,
+    "FavorRewardDesc": "Likability_100031_Reward_Lv1",
+    "RewardItems": [],
+    "ParagraphID": [
+      1
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100031,
+    "LikabilityLevel": 2,
+    "LikabilityExp": 180,
+    "FavorRewardDesc": "Likability_100031_Reward_Lv2",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      13,
+      36
+    ]
+  },
+  {
+    "RoleID": 100031,
+    "LikabilityLevel": 3,
+    "LikabilityExp": 260,
+    "FavorRewardDesc": "Likability_100031_Reward_Lv3",
+    "RewardItems": [],
+    "ParagraphID": [
+      2
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100031,
+    "LikabilityLevel": 4,
+    "LikabilityExp": 390,
+    "FavorRewardDesc": "Likability_100031_Reward_Lv4",
+    "RewardItems": [],
+    "ParagraphID": [
+      3
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100031,
+    "LikabilityLevel": 5,
+    "LikabilityExp": 570,
+    "FavorRewardDesc": "Likability_100031_Reward_Lv5",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      8,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ]
+  },
+  {
+    "RoleID": 100031,
+    "LikabilityLevel": 6,
+    "LikabilityExp": 840,
+    "FavorRewardDesc": "Likability_100031_Reward_Lv6",
+    "RewardItems": [
+      {
+        "Id": 10003102,
+        "Count": 1
+      }
+    ],
+    "ParagraphID": [],
+    "DialogueID": [
+      11,
+      12
+    ]
+  },
+  {
+    "RoleID": 100031,
+    "LikabilityLevel": 7,
+    "LikabilityExp": 1240,
+    "FavorRewardDesc": "Likability_100031_Reward_Lv7",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      9,
+      37,
+      38,
+      39,
+      40
+    ]
+  },
+  {
+    "RoleID": 100031,
+    "LikabilityLevel": 8,
+    "LikabilityExp": 1820,
+    "FavorRewardDesc": "Likability_100031_Reward_Lv8",
+    "RewardItems": [],
+    "ParagraphID": [
+      4
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100031,
+    "LikabilityLevel": 9,
+    "LikabilityExp": 2670,
+    "FavorRewardDesc": "Likability_100031_Reward_Lv9",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      10,
+      14,
+      15
+    ]
+  },
+  {
+    "RoleID": 100031,
+    "LikabilityLevel": 10,
+    "LikabilityExp": 3910,
+    "FavorRewardDesc": "Likability_100031_Reward_Lv10",
+    "RewardItems": [],
+    "ParagraphID": [
+      5
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100032,
+    "LikabilityLevel": 0,
+    "LikabilityExp": 0,
+    "FavorRewardDesc": "",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100032,
+    "LikabilityLevel": 1,
+    "LikabilityExp": 120,
+    "FavorRewardDesc": "Likability_100032_Reward_Lv1",
+    "RewardItems": [],
+    "ParagraphID": [
+      1
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100032,
+    "LikabilityLevel": 2,
+    "LikabilityExp": 180,
+    "FavorRewardDesc": "Likability_100032_Reward_Lv2",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      13,
+      36
+    ]
+  },
+  {
+    "RoleID": 100032,
+    "LikabilityLevel": 3,
+    "LikabilityExp": 260,
+    "FavorRewardDesc": "Likability_100032_Reward_Lv3",
+    "RewardItems": [],
+    "ParagraphID": [
+      2
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100032,
+    "LikabilityLevel": 4,
+    "LikabilityExp": 390,
+    "FavorRewardDesc": "Likability_100032_Reward_Lv4",
+    "RewardItems": [],
+    "ParagraphID": [
+      3
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100032,
+    "LikabilityLevel": 5,
+    "LikabilityExp": 570,
+    "FavorRewardDesc": "Likability_100032_Reward_Lv5",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      8,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ]
+  },
+  {
+    "RoleID": 100032,
+    "LikabilityLevel": 6,
+    "LikabilityExp": 840,
+    "FavorRewardDesc": "Likability_100032_Reward_Lv6",
+    "RewardItems": [
+      {
+        "Id": 10003202,
+        "Count": 1
+      }
+    ],
+    "ParagraphID": [],
+    "DialogueID": [
+      11,
+      12
+    ]
+  },
+  {
+    "RoleID": 100032,
+    "LikabilityLevel": 7,
+    "LikabilityExp": 1240,
+    "FavorRewardDesc": "Likability_100032_Reward_Lv7",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      9,
+      37,
+      38,
+      39,
+      40
+    ]
+  },
+  {
+    "RoleID": 100032,
+    "LikabilityLevel": 8,
+    "LikabilityExp": 1820,
+    "FavorRewardDesc": "Likability_100032_Reward_Lv8",
+    "RewardItems": [],
+    "ParagraphID": [
+      4
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100032,
+    "LikabilityLevel": 9,
+    "LikabilityExp": 2670,
+    "FavorRewardDesc": "Likability_100032_Reward_Lv9",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      10,
+      14,
+      15
+    ]
+  },
+  {
+    "RoleID": 100032,
+    "LikabilityLevel": 10,
+    "LikabilityExp": 3910,
+    "FavorRewardDesc": "Likability_100032_Reward_Lv10",
+    "RewardItems": [],
+    "ParagraphID": [
+      5
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100033,
+    "LikabilityLevel": 0,
+    "LikabilityExp": 0,
+    "FavorRewardDesc": "",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100033,
+    "LikabilityLevel": 1,
+    "LikabilityExp": 120,
+    "FavorRewardDesc": "Likability_100033_Reward_Lv1",
+    "RewardItems": [],
+    "ParagraphID": [
+      1
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100033,
+    "LikabilityLevel": 2,
+    "LikabilityExp": 180,
+    "FavorRewardDesc": "Likability_100033_Reward_Lv2",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      13,
+      36
+    ]
+  },
+  {
+    "RoleID": 100033,
+    "LikabilityLevel": 3,
+    "LikabilityExp": 260,
+    "FavorRewardDesc": "Likability_100033_Reward_Lv3",
+    "RewardItems": [],
+    "ParagraphID": [
+      2
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100033,
+    "LikabilityLevel": 4,
+    "LikabilityExp": 390,
+    "FavorRewardDesc": "Likability_100033_Reward_Lv4",
+    "RewardItems": [],
+    "ParagraphID": [
+      3
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100033,
+    "LikabilityLevel": 5,
+    "LikabilityExp": 570,
+    "FavorRewardDesc": "Likability_100033_Reward_Lv5",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      8,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ]
+  },
+  {
+    "RoleID": 100033,
+    "LikabilityLevel": 6,
+    "LikabilityExp": 840,
+    "FavorRewardDesc": "Likability_100033_Reward_Lv6",
+    "RewardItems": [
+      {
+        "Id": 10003302,
+        "Count": 1
+      }
+    ],
+    "ParagraphID": [],
+    "DialogueID": [
+      11,
+      12
+    ]
+  },
+  {
+    "RoleID": 100033,
+    "LikabilityLevel": 7,
+    "LikabilityExp": 1240,
+    "FavorRewardDesc": "Likability_100033_Reward_Lv7",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      9,
+      37,
+      38,
+      39,
+      40
+    ]
+  },
+  {
+    "RoleID": 100033,
+    "LikabilityLevel": 8,
+    "LikabilityExp": 1820,
+    "FavorRewardDesc": "Likability_100033_Reward_Lv8",
+    "RewardItems": [],
+    "ParagraphID": [
+      4
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100033,
+    "LikabilityLevel": 9,
+    "LikabilityExp": 2670,
+    "FavorRewardDesc": "Likability_100033_Reward_Lv9",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      10,
+      14,
+      15
+    ]
+  },
+  {
+    "RoleID": 100033,
+    "LikabilityLevel": 10,
+    "LikabilityExp": 3910,
+    "FavorRewardDesc": "Likability_100033_Reward_Lv10",
+    "RewardItems": [],
+    "ParagraphID": [
+      5
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100034,
+    "LikabilityLevel": 0,
+    "LikabilityExp": 0,
+    "FavorRewardDesc": "",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100034,
+    "LikabilityLevel": 1,
+    "LikabilityExp": 120,
+    "FavorRewardDesc": "Likability_100034_Reward_Lv1",
+    "RewardItems": [],
+    "ParagraphID": [
+      1
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100034,
+    "LikabilityLevel": 2,
+    "LikabilityExp": 180,
+    "FavorRewardDesc": "Likability_100034_Reward_Lv2",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      13,
+      36
+    ]
+  },
+  {
+    "RoleID": 100034,
+    "LikabilityLevel": 3,
+    "LikabilityExp": 260,
+    "FavorRewardDesc": "Likability_100034_Reward_Lv3",
+    "RewardItems": [],
+    "ParagraphID": [
+      2
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100034,
+    "LikabilityLevel": 4,
+    "LikabilityExp": 390,
+    "FavorRewardDesc": "Likability_100034_Reward_Lv4",
+    "RewardItems": [],
+    "ParagraphID": [
+      3
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100034,
+    "LikabilityLevel": 5,
+    "LikabilityExp": 570,
+    "FavorRewardDesc": "Likability_100034_Reward_Lv5",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      8,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ]
+  },
+  {
+    "RoleID": 100034,
+    "LikabilityLevel": 6,
+    "LikabilityExp": 840,
+    "FavorRewardDesc": "Likability_100034_Reward_Lv6",
+    "RewardItems": [
+      {
+        "Id": 10003402,
+        "Count": 1
+      }
+    ],
+    "ParagraphID": [],
+    "DialogueID": [
+      11,
+      12
+    ]
+  },
+  {
+    "RoleID": 100034,
+    "LikabilityLevel": 7,
+    "LikabilityExp": 1240,
+    "FavorRewardDesc": "Likability_100034_Reward_Lv7",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      9,
+      37,
+      38,
+      39,
+      40
+    ]
+  },
+  {
+    "RoleID": 100034,
+    "LikabilityLevel": 8,
+    "LikabilityExp": 1820,
+    "FavorRewardDesc": "Likability_100034_Reward_Lv8",
+    "RewardItems": [],
+    "ParagraphID": [
+      4
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100034,
+    "LikabilityLevel": 9,
+    "LikabilityExp": 2670,
+    "FavorRewardDesc": "Likability_100034_Reward_Lv9",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      10,
+      14,
+      15
+    ]
+  },
+  {
+    "RoleID": 100034,
+    "LikabilityLevel": 10,
+    "LikabilityExp": 3910,
+    "FavorRewardDesc": "Likability_100034_Reward_Lv10",
+    "RewardItems": [],
+    "ParagraphID": [
+      5
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100035,
+    "LikabilityLevel": 0,
+    "LikabilityExp": 0,
+    "FavorRewardDesc": "",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100035,
+    "LikabilityLevel": 1,
+    "LikabilityExp": 120,
+    "FavorRewardDesc": "Likability_100035_Reward_Lv1",
+    "RewardItems": [],
+    "ParagraphID": [
+      1
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100035,
+    "LikabilityLevel": 2,
+    "LikabilityExp": 180,
+    "FavorRewardDesc": "Likability_100035_Reward_Lv2",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      13,
+      36
+    ]
+  },
+  {
+    "RoleID": 100035,
+    "LikabilityLevel": 3,
+    "LikabilityExp": 260,
+    "FavorRewardDesc": "Likability_100035_Reward_Lv3",
+    "RewardItems": [],
+    "ParagraphID": [
+      2
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100035,
+    "LikabilityLevel": 4,
+    "LikabilityExp": 390,
+    "FavorRewardDesc": "Likability_100035_Reward_Lv4",
+    "RewardItems": [],
+    "ParagraphID": [
+      3
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100035,
+    "LikabilityLevel": 5,
+    "LikabilityExp": 570,
+    "FavorRewardDesc": "Likability_100035_Reward_Lv5",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      8,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ]
+  },
+  {
+    "RoleID": 100035,
+    "LikabilityLevel": 6,
+    "LikabilityExp": 840,
+    "FavorRewardDesc": "Likability_100035_Reward_Lv6",
+    "RewardItems": [
+      {
+        "Id": 10003502,
+        "Count": 1
+      }
+    ],
+    "ParagraphID": [],
+    "DialogueID": [
+      11,
+      12
+    ]
+  },
+  {
+    "RoleID": 100035,
+    "LikabilityLevel": 7,
+    "LikabilityExp": 1240,
+    "FavorRewardDesc": "Likability_100035_Reward_Lv7",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      9,
+      37,
+      38,
+      39,
+      40
+    ]
+  },
+  {
+    "RoleID": 100035,
+    "LikabilityLevel": 8,
+    "LikabilityExp": 1820,
+    "FavorRewardDesc": "Likability_100035_Reward_Lv8",
+    "RewardItems": [],
+    "ParagraphID": [
+      4
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100035,
+    "LikabilityLevel": 9,
+    "LikabilityExp": 2670,
+    "FavorRewardDesc": "Likability_100035_Reward_Lv9",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      10,
+      14,
+      15
+    ]
+  },
+  {
+    "RoleID": 100035,
+    "LikabilityLevel": 10,
+    "LikabilityExp": 3910,
+    "FavorRewardDesc": "Likability_100035_Reward_Lv10",
+    "RewardItems": [],
+    "ParagraphID": [
+      5
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100047,
+    "LikabilityLevel": 0,
+    "LikabilityExp": 0,
+    "FavorRewardDesc": "",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100047,
+    "LikabilityLevel": 1,
+    "LikabilityExp": 120,
+    "FavorRewardDesc": "Likability_100047_Reward_Lv1",
+    "RewardItems": [],
+    "ParagraphID": [
+      1
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100047,
+    "LikabilityLevel": 2,
+    "LikabilityExp": 180,
+    "FavorRewardDesc": "Likability_100047_Reward_Lv2",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      13,
+      36
+    ]
+  },
+  {
+    "RoleID": 100047,
+    "LikabilityLevel": 3,
+    "LikabilityExp": 260,
+    "FavorRewardDesc": "Likability_100047_Reward_Lv3",
+    "RewardItems": [],
+    "ParagraphID": [
+      2
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100047,
+    "LikabilityLevel": 4,
+    "LikabilityExp": 390,
+    "FavorRewardDesc": "Likability_100047_Reward_Lv4",
+    "RewardItems": [],
+    "ParagraphID": [
+      3
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100047,
+    "LikabilityLevel": 5,
+    "LikabilityExp": 570,
+    "FavorRewardDesc": "Likability_100047_Reward_Lv5",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      8,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ]
+  },
+  {
+    "RoleID": 100047,
+    "LikabilityLevel": 6,
+    "LikabilityExp": 840,
+    "FavorRewardDesc": "Likability_100047_Reward_Lv6",
+    "RewardItems": [
+      {
+        "Id": 10004702,
+        "Count": 1
+      }
+    ],
+    "ParagraphID": [],
+    "DialogueID": [
+      11,
+      12
+    ]
+  },
+  {
+    "RoleID": 100047,
+    "LikabilityLevel": 7,
+    "LikabilityExp": 1240,
+    "FavorRewardDesc": "Likability_100047_Reward_Lv7",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      9,
+      37,
+      38,
+      39,
+      40
+    ]
+  },
+  {
+    "RoleID": 100047,
+    "LikabilityLevel": 8,
+    "LikabilityExp": 1820,
+    "FavorRewardDesc": "Likability_100047_Reward_Lv8",
+    "RewardItems": [],
+    "ParagraphID": [
+      4
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100047,
+    "LikabilityLevel": 9,
+    "LikabilityExp": 2670,
+    "FavorRewardDesc": "Likability_100047_Reward_Lv9",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      10,
+      14,
+      15
+    ]
+  },
+  {
+    "RoleID": 100047,
+    "LikabilityLevel": 10,
+    "LikabilityExp": 3910,
+    "FavorRewardDesc": "Likability_100047_Reward_Lv10",
+    "RewardItems": [],
+    "ParagraphID": [
+      5
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100051,
+    "LikabilityLevel": 0,
+    "LikabilityExp": 0,
+    "FavorRewardDesc": "",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100051,
+    "LikabilityLevel": 1,
+    "LikabilityExp": 120,
+    "FavorRewardDesc": "Likability_100051_Reward_Lv1",
+    "RewardItems": [],
+    "ParagraphID": [
+      1
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100051,
+    "LikabilityLevel": 2,
+    "LikabilityExp": 180,
+    "FavorRewardDesc": "Likability_100051_Reward_Lv2",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      13,
+      36
+    ]
+  },
+  {
+    "RoleID": 100051,
+    "LikabilityLevel": 3,
+    "LikabilityExp": 260,
+    "FavorRewardDesc": "Likability_100051_Reward_Lv3",
+    "RewardItems": [],
+    "ParagraphID": [
+      2
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100051,
+    "LikabilityLevel": 4,
+    "LikabilityExp": 390,
+    "FavorRewardDesc": "Likability_100051_Reward_Lv4",
+    "RewardItems": [],
+    "ParagraphID": [
+      3
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100051,
+    "LikabilityLevel": 5,
+    "LikabilityExp": 570,
+    "FavorRewardDesc": "Likability_100051_Reward_Lv5",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      8,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ]
+  },
+  {
+    "RoleID": 100051,
+    "LikabilityLevel": 6,
+    "LikabilityExp": 840,
+    "FavorRewardDesc": "Likability_100051_Reward_Lv6",
+    "RewardItems": [
+      {
+        "Id": 10005102,
+        "Count": 1
+      }
+    ],
+    "ParagraphID": [],
+    "DialogueID": [
+      11,
+      12
+    ]
+  },
+  {
+    "RoleID": 100051,
+    "LikabilityLevel": 7,
+    "LikabilityExp": 1240,
+    "FavorRewardDesc": "Likability_100051_Reward_Lv7",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      9,
+      37,
+      38,
+      39,
+      40
+    ]
+  },
+  {
+    "RoleID": 100051,
+    "LikabilityLevel": 8,
+    "LikabilityExp": 1820,
+    "FavorRewardDesc": "Likability_100051_Reward_Lv8",
+    "RewardItems": [],
+    "ParagraphID": [
+      4
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100051,
+    "LikabilityLevel": 9,
+    "LikabilityExp": 2670,
+    "FavorRewardDesc": "Likability_100051_Reward_Lv9",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      10,
+      14,
+      15
+    ]
+  },
+  {
+    "RoleID": 100051,
+    "LikabilityLevel": 10,
+    "LikabilityExp": 3910,
+    "FavorRewardDesc": "Likability_100051_Reward_Lv10",
+    "RewardItems": [],
+    "ParagraphID": [
+      5
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100052,
+    "LikabilityLevel": 0,
+    "LikabilityExp": 0,
+    "FavorRewardDesc": "",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100052,
+    "LikabilityLevel": 1,
+    "LikabilityExp": 120,
+    "FavorRewardDesc": "Likability_100052_Reward_Lv1",
+    "RewardItems": [],
+    "ParagraphID": [
+      1
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100052,
+    "LikabilityLevel": 2,
+    "LikabilityExp": 180,
+    "FavorRewardDesc": "Likability_100052_Reward_Lv2",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      13,
+      36
+    ]
+  },
+  {
+    "RoleID": 100052,
+    "LikabilityLevel": 3,
+    "LikabilityExp": 260,
+    "FavorRewardDesc": "Likability_100052_Reward_Lv3",
+    "RewardItems": [],
+    "ParagraphID": [
+      2
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100052,
+    "LikabilityLevel": 4,
+    "LikabilityExp": 390,
+    "FavorRewardDesc": "Likability_100052_Reward_Lv4",
+    "RewardItems": [],
+    "ParagraphID": [
+      3
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100052,
+    "LikabilityLevel": 5,
+    "LikabilityExp": 570,
+    "FavorRewardDesc": "Likability_100052_Reward_Lv5",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      8,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ]
+  },
+  {
+    "RoleID": 100052,
+    "LikabilityLevel": 6,
+    "LikabilityExp": 840,
+    "FavorRewardDesc": "Likability_100052_Reward_Lv6",
+    "RewardItems": [
+      {
+        "Id": 10005202,
+        "Count": 1
+      }
+    ],
+    "ParagraphID": [],
+    "DialogueID": [
+      11,
+      12
+    ]
+  },
+  {
+    "RoleID": 100052,
+    "LikabilityLevel": 7,
+    "LikabilityExp": 1240,
+    "FavorRewardDesc": "Likability_100052_Reward_Lv7",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      9,
+      37,
+      38,
+      39,
+      40
+    ]
+  },
+  {
+    "RoleID": 100052,
+    "LikabilityLevel": 8,
+    "LikabilityExp": 1820,
+    "FavorRewardDesc": "Likability_100052_Reward_Lv8",
+    "RewardItems": [],
+    "ParagraphID": [
+      4
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100052,
+    "LikabilityLevel": 9,
+    "LikabilityExp": 2670,
+    "FavorRewardDesc": "Likability_100052_Reward_Lv9",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      10,
+      14,
+      15
+    ]
+  },
+  {
+    "RoleID": 100052,
+    "LikabilityLevel": 10,
+    "LikabilityExp": 3910,
+    "FavorRewardDesc": "Likability_100052_Reward_Lv10",
+    "RewardItems": [],
+    "ParagraphID": [
+      5
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100053,
+    "LikabilityLevel": 0,
+    "LikabilityExp": 0,
+    "FavorRewardDesc": "",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100053,
+    "LikabilityLevel": 1,
+    "LikabilityExp": 120,
+    "FavorRewardDesc": "Likability_100053_Reward_Lv1",
+    "RewardItems": [],
+    "ParagraphID": [
+      1
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100053,
+    "LikabilityLevel": 2,
+    "LikabilityExp": 180,
+    "FavorRewardDesc": "Likability_100053_Reward_Lv2",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      13,
+      36
+    ]
+  },
+  {
+    "RoleID": 100053,
+    "LikabilityLevel": 3,
+    "LikabilityExp": 260,
+    "FavorRewardDesc": "Likability_100053_Reward_Lv3",
+    "RewardItems": [],
+    "ParagraphID": [
+      2
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100053,
+    "LikabilityLevel": 4,
+    "LikabilityExp": 390,
+    "FavorRewardDesc": "Likability_100053_Reward_Lv4",
+    "RewardItems": [],
+    "ParagraphID": [
+      3
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100053,
+    "LikabilityLevel": 5,
+    "LikabilityExp": 570,
+    "FavorRewardDesc": "Likability_100053_Reward_Lv5",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      8,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ]
+  },
+  {
+    "RoleID": 100053,
+    "LikabilityLevel": 6,
+    "LikabilityExp": 840,
+    "FavorRewardDesc": "Likability_100053_Reward_Lv6",
+    "RewardItems": [
+      {
+        "Id": 10005302,
+        "Count": 1
+      }
+    ],
+    "ParagraphID": [],
+    "DialogueID": [
+      11,
+      12
+    ]
+  },
+  {
+    "RoleID": 100053,
+    "LikabilityLevel": 7,
+    "LikabilityExp": 1240,
+    "FavorRewardDesc": "Likability_100053_Reward_Lv7",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      9,
+      37,
+      38,
+      39,
+      40
+    ]
+  },
+  {
+    "RoleID": 100053,
+    "LikabilityLevel": 8,
+    "LikabilityExp": 1820,
+    "FavorRewardDesc": "Likability_100053_Reward_Lv8",
+    "RewardItems": [],
+    "ParagraphID": [
+      4
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100053,
+    "LikabilityLevel": 9,
+    "LikabilityExp": 2670,
+    "FavorRewardDesc": "Likability_100053_Reward_Lv9",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      10,
+      14,
+      15
+    ]
+  },
+  {
+    "RoleID": 100053,
+    "LikabilityLevel": 10,
+    "LikabilityExp": 3910,
+    "FavorRewardDesc": "Likability_100053_Reward_Lv10",
+    "RewardItems": [],
+    "ParagraphID": [
+      5
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100054,
+    "LikabilityLevel": 0,
+    "LikabilityExp": 0,
+    "FavorRewardDesc": "",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100054,
+    "LikabilityLevel": 1,
+    "LikabilityExp": 120,
+    "FavorRewardDesc": "Likability_100054_Reward_Lv1",
+    "RewardItems": [],
+    "ParagraphID": [
+      1
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100054,
+    "LikabilityLevel": 2,
+    "LikabilityExp": 180,
+    "FavorRewardDesc": "Likability_100054_Reward_Lv2",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      13,
+      36
+    ]
+  },
+  {
+    "RoleID": 100054,
+    "LikabilityLevel": 3,
+    "LikabilityExp": 260,
+    "FavorRewardDesc": "Likability_100054_Reward_Lv3",
+    "RewardItems": [],
+    "ParagraphID": [
+      2
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100054,
+    "LikabilityLevel": 4,
+    "LikabilityExp": 390,
+    "FavorRewardDesc": "Likability_100054_Reward_Lv4",
+    "RewardItems": [],
+    "ParagraphID": [
+      3
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100054,
+    "LikabilityLevel": 5,
+    "LikabilityExp": 570,
+    "FavorRewardDesc": "Likability_100054_Reward_Lv5",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      8,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ]
+  },
+  {
+    "RoleID": 100054,
+    "LikabilityLevel": 6,
+    "LikabilityExp": 840,
+    "FavorRewardDesc": "Likability_100054_Reward_Lv6",
+    "RewardItems": [
+      {
+        "Id": 10005402,
+        "Count": 1
+      }
+    ],
+    "ParagraphID": [],
+    "DialogueID": [
+      11,
+      12
+    ]
+  },
+  {
+    "RoleID": 100054,
+    "LikabilityLevel": 7,
+    "LikabilityExp": 1240,
+    "FavorRewardDesc": "Likability_100054_Reward_Lv7",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      9,
+      37,
+      38,
+      39,
+      40
+    ]
+  },
+  {
+    "RoleID": 100054,
+    "LikabilityLevel": 8,
+    "LikabilityExp": 1820,
+    "FavorRewardDesc": "Likability_100054_Reward_Lv8",
+    "RewardItems": [],
+    "ParagraphID": [
+      4
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100054,
+    "LikabilityLevel": 9,
+    "LikabilityExp": 2670,
+    "FavorRewardDesc": "Likability_100054_Reward_Lv9",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      10,
+      14,
+      15
+    ]
+  },
+  {
+    "RoleID": 100054,
+    "LikabilityLevel": 10,
+    "LikabilityExp": 3910,
+    "FavorRewardDesc": "Likability_100054_Reward_Lv10",
+    "RewardItems": [],
+    "ParagraphID": [
+      5
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100061,
+    "LikabilityLevel": 0,
+    "LikabilityExp": 0,
+    "FavorRewardDesc": "",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100061,
+    "LikabilityLevel": 1,
+    "LikabilityExp": 120,
+    "FavorRewardDesc": "Likability_100061_Reward_Lv1",
+    "RewardItems": [],
+    "ParagraphID": [
+      1
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100061,
+    "LikabilityLevel": 2,
+    "LikabilityExp": 180,
+    "FavorRewardDesc": "Likability_100061_Reward_Lv2",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      13,
+      36
+    ]
+  },
+  {
+    "RoleID": 100061,
+    "LikabilityLevel": 3,
+    "LikabilityExp": 260,
+    "FavorRewardDesc": "Likability_100061_Reward_Lv3",
+    "RewardItems": [],
+    "ParagraphID": [
+      2
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100061,
+    "LikabilityLevel": 4,
+    "LikabilityExp": 390,
+    "FavorRewardDesc": "Likability_100061_Reward_Lv4",
+    "RewardItems": [],
+    "ParagraphID": [
+      3
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100061,
+    "LikabilityLevel": 5,
+    "LikabilityExp": 570,
+    "FavorRewardDesc": "Likability_100061_Reward_Lv5",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      8,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ]
+  },
+  {
+    "RoleID": 100061,
+    "LikabilityLevel": 6,
+    "LikabilityExp": 840,
+    "FavorRewardDesc": "Likability_100061_Reward_Lv6",
+    "RewardItems": [
+      {
+        "Id": 10006102,
+        "Count": 1
+      }
+    ],
+    "ParagraphID": [],
+    "DialogueID": [
+      11,
+      12
+    ]
+  },
+  {
+    "RoleID": 100061,
+    "LikabilityLevel": 7,
+    "LikabilityExp": 1240,
+    "FavorRewardDesc": "Likability_100061_Reward_Lv7",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      9,
+      37,
+      38,
+      39,
+      40
+    ]
+  },
+  {
+    "RoleID": 100061,
+    "LikabilityLevel": 8,
+    "LikabilityExp": 1820,
+    "FavorRewardDesc": "Likability_100061_Reward_Lv8",
+    "RewardItems": [],
+    "ParagraphID": [
+      4
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100061,
+    "LikabilityLevel": 9,
+    "LikabilityExp": 2670,
+    "FavorRewardDesc": "Likability_100061_Reward_Lv9",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      10,
+      14,
+      15
+    ]
+  },
+  {
+    "RoleID": 100061,
+    "LikabilityLevel": 10,
+    "LikabilityExp": 3910,
+    "FavorRewardDesc": "Likability_100061_Reward_Lv10",
+    "RewardItems": [],
+    "ParagraphID": [
+      5
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100062,
+    "LikabilityLevel": 0,
+    "LikabilityExp": 0,
+    "FavorRewardDesc": "",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100062,
+    "LikabilityLevel": 1,
+    "LikabilityExp": 120,
+    "FavorRewardDesc": "Likability_100062_Reward_Lv1",
+    "RewardItems": [],
+    "ParagraphID": [
+      1
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100062,
+    "LikabilityLevel": 2,
+    "LikabilityExp": 180,
+    "FavorRewardDesc": "Likability_100062_Reward_Lv2",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      13,
+      36
+    ]
+  },
+  {
+    "RoleID": 100062,
+    "LikabilityLevel": 3,
+    "LikabilityExp": 260,
+    "FavorRewardDesc": "Likability_100062_Reward_Lv3",
+    "RewardItems": [],
+    "ParagraphID": [
+      2
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100062,
+    "LikabilityLevel": 4,
+    "LikabilityExp": 390,
+    "FavorRewardDesc": "Likability_100062_Reward_Lv4",
+    "RewardItems": [],
+    "ParagraphID": [
+      3
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100062,
+    "LikabilityLevel": 5,
+    "LikabilityExp": 570,
+    "FavorRewardDesc": "Likability_100062_Reward_Lv5",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      8,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ]
+  },
+  {
+    "RoleID": 100062,
+    "LikabilityLevel": 6,
+    "LikabilityExp": 840,
+    "FavorRewardDesc": "Likability_100062_Reward_Lv6",
+    "RewardItems": [
+      {
+        "Id": 10006202,
+        "Count": 1
+      }
+    ],
+    "ParagraphID": [],
+    "DialogueID": [
+      11,
+      12
+    ]
+  },
+  {
+    "RoleID": 100062,
+    "LikabilityLevel": 7,
+    "LikabilityExp": 1240,
+    "FavorRewardDesc": "Likability_100062_Reward_Lv7",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      9,
+      37,
+      38,
+      39,
+      40
+    ]
+  },
+  {
+    "RoleID": 100062,
+    "LikabilityLevel": 8,
+    "LikabilityExp": 1820,
+    "FavorRewardDesc": "Likability_100062_Reward_Lv8",
+    "RewardItems": [],
+    "ParagraphID": [
+      4
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100062,
+    "LikabilityLevel": 9,
+    "LikabilityExp": 2670,
+    "FavorRewardDesc": "Likability_100062_Reward_Lv9",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      10,
+      14,
+      15
+    ]
+  },
+  {
+    "RoleID": 100062,
+    "LikabilityLevel": 10,
+    "LikabilityExp": 3910,
+    "FavorRewardDesc": "Likability_100062_Reward_Lv10",
+    "RewardItems": [],
+    "ParagraphID": [
+      5
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100063,
+    "LikabilityLevel": 0,
+    "LikabilityExp": 0,
+    "FavorRewardDesc": "",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100063,
+    "LikabilityLevel": 1,
+    "LikabilityExp": 120,
+    "FavorRewardDesc": "Likability_100063_Reward_Lv1",
+    "RewardItems": [],
+    "ParagraphID": [
+      1
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100063,
+    "LikabilityLevel": 2,
+    "LikabilityExp": 180,
+    "FavorRewardDesc": "Likability_100063_Reward_Lv2",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      13,
+      36
+    ]
+  },
+  {
+    "RoleID": 100063,
+    "LikabilityLevel": 3,
+    "LikabilityExp": 260,
+    "FavorRewardDesc": "Likability_100063_Reward_Lv3",
+    "RewardItems": [],
+    "ParagraphID": [
+      2
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100063,
+    "LikabilityLevel": 4,
+    "LikabilityExp": 390,
+    "FavorRewardDesc": "Likability_100063_Reward_Lv4",
+    "RewardItems": [],
+    "ParagraphID": [
+      3
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100063,
+    "LikabilityLevel": 5,
+    "LikabilityExp": 570,
+    "FavorRewardDesc": "Likability_100063_Reward_Lv5",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      8,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ]
+  },
+  {
+    "RoleID": 100063,
+    "LikabilityLevel": 6,
+    "LikabilityExp": 840,
+    "FavorRewardDesc": "Likability_100063_Reward_Lv6",
+    "RewardItems": [
+      {
+        "Id": 10006302,
+        "Count": 1
+      }
+    ],
+    "ParagraphID": [],
+    "DialogueID": [
+      11,
+      12
+    ]
+  },
+  {
+    "RoleID": 100063,
+    "LikabilityLevel": 7,
+    "LikabilityExp": 1240,
+    "FavorRewardDesc": "Likability_100063_Reward_Lv7",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      9,
+      37,
+      38,
+      39,
+      40
+    ]
+  },
+  {
+    "RoleID": 100063,
+    "LikabilityLevel": 8,
+    "LikabilityExp": 1820,
+    "FavorRewardDesc": "Likability_100063_Reward_Lv8",
+    "RewardItems": [],
+    "ParagraphID": [
+      4
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100063,
+    "LikabilityLevel": 9,
+    "LikabilityExp": 2670,
+    "FavorRewardDesc": "Likability_100063_Reward_Lv9",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      10,
+      14,
+      15
+    ]
+  },
+  {
+    "RoleID": 100063,
+    "LikabilityLevel": 10,
+    "LikabilityExp": 3910,
+    "FavorRewardDesc": "Likability_100063_Reward_Lv10",
+    "RewardItems": [],
+    "ParagraphID": [
+      5
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100064,
+    "LikabilityLevel": 0,
+    "LikabilityExp": 0,
+    "FavorRewardDesc": "",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100064,
+    "LikabilityLevel": 1,
+    "LikabilityExp": 120,
+    "FavorRewardDesc": "Likability_100064_Reward_Lv1",
+    "RewardItems": [],
+    "ParagraphID": [
+      1
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100064,
+    "LikabilityLevel": 2,
+    "LikabilityExp": 180,
+    "FavorRewardDesc": "Likability_100064_Reward_Lv2",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      13,
+      36
+    ]
+  },
+  {
+    "RoleID": 100064,
+    "LikabilityLevel": 3,
+    "LikabilityExp": 260,
+    "FavorRewardDesc": "Likability_100064_Reward_Lv3",
+    "RewardItems": [],
+    "ParagraphID": [
+      2
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100064,
+    "LikabilityLevel": 4,
+    "LikabilityExp": 390,
+    "FavorRewardDesc": "Likability_100064_Reward_Lv4",
+    "RewardItems": [],
+    "ParagraphID": [
+      3
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100064,
+    "LikabilityLevel": 5,
+    "LikabilityExp": 570,
+    "FavorRewardDesc": "Likability_100064_Reward_Lv5",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      8,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ]
+  },
+  {
+    "RoleID": 100064,
+    "LikabilityLevel": 6,
+    "LikabilityExp": 840,
+    "FavorRewardDesc": "Likability_100064_Reward_Lv6",
+    "RewardItems": [
+      {
+        "Id": 10006402,
+        "Count": 1
+      }
+    ],
+    "ParagraphID": [],
+    "DialogueID": [
+      11,
+      12
+    ]
+  },
+  {
+    "RoleID": 100064,
+    "LikabilityLevel": 7,
+    "LikabilityExp": 1240,
+    "FavorRewardDesc": "Likability_100064_Reward_Lv7",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      9,
+      37,
+      38,
+      39,
+      40
+    ]
+  },
+  {
+    "RoleID": 100064,
+    "LikabilityLevel": 8,
+    "LikabilityExp": 1820,
+    "FavorRewardDesc": "Likability_100064_Reward_Lv8",
+    "RewardItems": [],
+    "ParagraphID": [
+      4
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100064,
+    "LikabilityLevel": 9,
+    "LikabilityExp": 2670,
+    "FavorRewardDesc": "Likability_100064_Reward_Lv9",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      10,
+      14,
+      15
+    ]
+  },
+  {
+    "RoleID": 100064,
+    "LikabilityLevel": 10,
+    "LikabilityExp": 3910,
+    "FavorRewardDesc": "Likability_100064_Reward_Lv10",
+    "RewardItems": [],
+    "ParagraphID": [
+      5
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100071,
+    "LikabilityLevel": 0,
+    "LikabilityExp": 0,
+    "FavorRewardDesc": "",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100071,
+    "LikabilityLevel": 1,
+    "LikabilityExp": 120,
+    "FavorRewardDesc": "Likability_100071_Reward_Lv1",
+    "RewardItems": [],
+    "ParagraphID": [
+      1
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100071,
+    "LikabilityLevel": 2,
+    "LikabilityExp": 180,
+    "FavorRewardDesc": "Likability_100071_Reward_Lv2",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      13,
+      36
+    ]
+  },
+  {
+    "RoleID": 100071,
+    "LikabilityLevel": 3,
+    "LikabilityExp": 260,
+    "FavorRewardDesc": "Likability_100071_Reward_Lv3",
+    "RewardItems": [],
+    "ParagraphID": [
+      2
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100071,
+    "LikabilityLevel": 4,
+    "LikabilityExp": 390,
+    "FavorRewardDesc": "Likability_100071_Reward_Lv4",
+    "RewardItems": [],
+    "ParagraphID": [
+      3
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100071,
+    "LikabilityLevel": 5,
+    "LikabilityExp": 570,
+    "FavorRewardDesc": "Likability_100071_Reward_Lv5",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      8,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ]
+  },
+  {
+    "RoleID": 100071,
+    "LikabilityLevel": 6,
+    "LikabilityExp": 840,
+    "FavorRewardDesc": "Likability_100071_Reward_Lv6",
+    "RewardItems": [
+      {
+        "Id": 10007102,
+        "Count": 1
+      }
+    ],
+    "ParagraphID": [],
+    "DialogueID": [
+      11,
+      12
+    ]
+  },
+  {
+    "RoleID": 100071,
+    "LikabilityLevel": 7,
+    "LikabilityExp": 1240,
+    "FavorRewardDesc": "Likability_100071_Reward_Lv7",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      9,
+      37,
+      38,
+      39,
+      40
+    ]
+  },
+  {
+    "RoleID": 100071,
+    "LikabilityLevel": 8,
+    "LikabilityExp": 1820,
+    "FavorRewardDesc": "Likability_100071_Reward_Lv8",
+    "RewardItems": [],
+    "ParagraphID": [
+      4
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100071,
+    "LikabilityLevel": 9,
+    "LikabilityExp": 2670,
+    "FavorRewardDesc": "Likability_100071_Reward_Lv9",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      10,
+      14,
+      15
+    ]
+  },
+  {
+    "RoleID": 100071,
+    "LikabilityLevel": 10,
+    "LikabilityExp": 3910,
+    "FavorRewardDesc": "Likability_100071_Reward_Lv10",
+    "RewardItems": [],
+    "ParagraphID": [
+      5
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100072,
+    "LikabilityLevel": 0,
+    "LikabilityExp": 0,
+    "FavorRewardDesc": "",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100072,
+    "LikabilityLevel": 1,
+    "LikabilityExp": 120,
+    "FavorRewardDesc": "Likability_100072_Reward_Lv1",
+    "RewardItems": [],
+    "ParagraphID": [
+      1
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100072,
+    "LikabilityLevel": 2,
+    "LikabilityExp": 180,
+    "FavorRewardDesc": "Likability_100072_Reward_Lv2",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      13,
+      36
+    ]
+  },
+  {
+    "RoleID": 100072,
+    "LikabilityLevel": 3,
+    "LikabilityExp": 260,
+    "FavorRewardDesc": "Likability_100072_Reward_Lv3",
+    "RewardItems": [],
+    "ParagraphID": [
+      2
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100072,
+    "LikabilityLevel": 4,
+    "LikabilityExp": 390,
+    "FavorRewardDesc": "Likability_100072_Reward_Lv4",
+    "RewardItems": [],
+    "ParagraphID": [
+      3
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100072,
+    "LikabilityLevel": 5,
+    "LikabilityExp": 570,
+    "FavorRewardDesc": "Likability_100072_Reward_Lv5",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      8,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ]
+  },
+  {
+    "RoleID": 100072,
+    "LikabilityLevel": 6,
+    "LikabilityExp": 840,
+    "FavorRewardDesc": "Likability_100072_Reward_Lv6",
+    "RewardItems": [
+      {
+        "Id": 10007202,
+        "Count": 1
+      }
+    ],
+    "ParagraphID": [],
+    "DialogueID": [
+      11,
+      12
+    ]
+  },
+  {
+    "RoleID": 100072,
+    "LikabilityLevel": 7,
+    "LikabilityExp": 1240,
+    "FavorRewardDesc": "Likability_100072_Reward_Lv7",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      9,
+      37,
+      38,
+      39,
+      40
+    ]
+  },
+  {
+    "RoleID": 100072,
+    "LikabilityLevel": 8,
+    "LikabilityExp": 1820,
+    "FavorRewardDesc": "Likability_100072_Reward_Lv8",
+    "RewardItems": [],
+    "ParagraphID": [
+      4
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100072,
+    "LikabilityLevel": 9,
+    "LikabilityExp": 2670,
+    "FavorRewardDesc": "Likability_100072_Reward_Lv9",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      10,
+      14,
+      15
+    ]
+  },
+  {
+    "RoleID": 100072,
+    "LikabilityLevel": 10,
+    "LikabilityExp": 3910,
+    "FavorRewardDesc": "Likability_100072_Reward_Lv10",
+    "RewardItems": [],
+    "ParagraphID": [
+      5
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100078,
+    "LikabilityLevel": 0,
+    "LikabilityExp": 0,
+    "FavorRewardDesc": "",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100078,
+    "LikabilityLevel": 1,
+    "LikabilityExp": 120,
+    "FavorRewardDesc": "Likability_100078_Reward_Lv1",
+    "RewardItems": [],
+    "ParagraphID": [
+      1
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100078,
+    "LikabilityLevel": 2,
+    "LikabilityExp": 180,
+    "FavorRewardDesc": "Likability_100078_Reward_Lv2",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      13,
+      36
+    ]
+  },
+  {
+    "RoleID": 100078,
+    "LikabilityLevel": 3,
+    "LikabilityExp": 260,
+    "FavorRewardDesc": "Likability_100078_Reward_Lv3",
+    "RewardItems": [],
+    "ParagraphID": [
+      2
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100078,
+    "LikabilityLevel": 4,
+    "LikabilityExp": 390,
+    "FavorRewardDesc": "Likability_100078_Reward_Lv4",
+    "RewardItems": [],
+    "ParagraphID": [
+      3
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100078,
+    "LikabilityLevel": 5,
+    "LikabilityExp": 570,
+    "FavorRewardDesc": "Likability_100078_Reward_Lv5",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      8,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ]
+  },
+  {
+    "RoleID": 100078,
+    "LikabilityLevel": 6,
+    "LikabilityExp": 840,
+    "FavorRewardDesc": "Likability_100078_Reward_Lv6",
+    "RewardItems": [
+      {
+        "Id": 10007802,
+        "Count": 1
+      }
+    ],
+    "ParagraphID": [],
+    "DialogueID": [
+      11,
+      12
+    ]
+  },
+  {
+    "RoleID": 100078,
+    "LikabilityLevel": 7,
+    "LikabilityExp": 1240,
+    "FavorRewardDesc": "Likability_100078_Reward_Lv7",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      9,
+      37,
+      38,
+      39,
+      40
+    ]
+  },
+  {
+    "RoleID": 100078,
+    "LikabilityLevel": 8,
+    "LikabilityExp": 1820,
+    "FavorRewardDesc": "Likability_100078_Reward_Lv8",
+    "RewardItems": [],
+    "ParagraphID": [
+      4
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100078,
+    "LikabilityLevel": 9,
+    "LikabilityExp": 2670,
+    "FavorRewardDesc": "Likability_100078_Reward_Lv9",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      10,
+      14,
+      15
+    ]
+  },
+  {
+    "RoleID": 100078,
+    "LikabilityLevel": 10,
+    "LikabilityExp": 3910,
+    "FavorRewardDesc": "Likability_100078_Reward_Lv10",
+    "RewardItems": [],
+    "ParagraphID": [
+      5
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100081,
+    "LikabilityLevel": 0,
+    "LikabilityExp": 0,
+    "FavorRewardDesc": "",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100081,
+    "LikabilityLevel": 1,
+    "LikabilityExp": 120,
+    "FavorRewardDesc": "Likability_100081_Reward_Lv1",
+    "RewardItems": [],
+    "ParagraphID": [
+      1
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100081,
+    "LikabilityLevel": 2,
+    "LikabilityExp": 180,
+    "FavorRewardDesc": "Likability_100081_Reward_Lv2",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      13,
+      36
+    ]
+  },
+  {
+    "RoleID": 100081,
+    "LikabilityLevel": 3,
+    "LikabilityExp": 260,
+    "FavorRewardDesc": "Likability_100081_Reward_Lv3",
+    "RewardItems": [],
+    "ParagraphID": [
+      2
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100081,
+    "LikabilityLevel": 4,
+    "LikabilityExp": 390,
+    "FavorRewardDesc": "Likability_100081_Reward_Lv4",
+    "RewardItems": [],
+    "ParagraphID": [
+      3
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100081,
+    "LikabilityLevel": 5,
+    "LikabilityExp": 570,
+    "FavorRewardDesc": "Likability_100081_Reward_Lv5",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      8,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ]
+  },
+  {
+    "RoleID": 100081,
+    "LikabilityLevel": 6,
+    "LikabilityExp": 840,
+    "FavorRewardDesc": "Likability_100081_Reward_Lv6",
+    "RewardItems": [
+      {
+        "Id": 10008102,
+        "Count": 1
+      }
+    ],
+    "ParagraphID": [],
+    "DialogueID": [
+      11,
+      12
+    ]
+  },
+  {
+    "RoleID": 100081,
+    "LikabilityLevel": 7,
+    "LikabilityExp": 1240,
+    "FavorRewardDesc": "Likability_100081_Reward_Lv7",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      9,
+      37,
+      38,
+      39,
+      40
+    ]
+  },
+  {
+    "RoleID": 100081,
+    "LikabilityLevel": 8,
+    "LikabilityExp": 1820,
+    "FavorRewardDesc": "Likability_100081_Reward_Lv8",
+    "RewardItems": [],
+    "ParagraphID": [
+      4
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100081,
+    "LikabilityLevel": 9,
+    "LikabilityExp": 2670,
+    "FavorRewardDesc": "Likability_100081_Reward_Lv9",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      10,
+      14,
+      15
+    ]
+  },
+  {
+    "RoleID": 100081,
+    "LikabilityLevel": 10,
+    "LikabilityExp": 3910,
+    "FavorRewardDesc": "Likability_100081_Reward_Lv10",
+    "RewardItems": [],
+    "ParagraphID": [
+      5
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100082,
+    "LikabilityLevel": 0,
+    "LikabilityExp": 0,
+    "FavorRewardDesc": "",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100082,
+    "LikabilityLevel": 1,
+    "LikabilityExp": 120,
+    "FavorRewardDesc": "Likability_100082_Reward_Lv1",
+    "RewardItems": [],
+    "ParagraphID": [
+      1
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100082,
+    "LikabilityLevel": 2,
+    "LikabilityExp": 180,
+    "FavorRewardDesc": "Likability_100082_Reward_Lv2",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      13,
+      36
+    ]
+  },
+  {
+    "RoleID": 100082,
+    "LikabilityLevel": 3,
+    "LikabilityExp": 260,
+    "FavorRewardDesc": "Likability_100082_Reward_Lv3",
+    "RewardItems": [],
+    "ParagraphID": [
+      2
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100082,
+    "LikabilityLevel": 4,
+    "LikabilityExp": 390,
+    "FavorRewardDesc": "Likability_100082_Reward_Lv4",
+    "RewardItems": [],
+    "ParagraphID": [
+      3
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100082,
+    "LikabilityLevel": 5,
+    "LikabilityExp": 570,
+    "FavorRewardDesc": "Likability_100082_Reward_Lv5",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      8,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ]
+  },
+  {
+    "RoleID": 100082,
+    "LikabilityLevel": 6,
+    "LikabilityExp": 840,
+    "FavorRewardDesc": "Likability_100082_Reward_Lv6",
+    "RewardItems": [
+      {
+        "Id": 10008202,
+        "Count": 1
+      }
+    ],
+    "ParagraphID": [],
+    "DialogueID": [
+      11,
+      12
+    ]
+  },
+  {
+    "RoleID": 100082,
+    "LikabilityLevel": 7,
+    "LikabilityExp": 1240,
+    "FavorRewardDesc": "Likability_100082_Reward_Lv7",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      9,
+      37,
+      38,
+      39,
+      40
+    ]
+  },
+  {
+    "RoleID": 100082,
+    "LikabilityLevel": 8,
+    "LikabilityExp": 1820,
+    "FavorRewardDesc": "Likability_100082_Reward_Lv8",
+    "RewardItems": [],
+    "ParagraphID": [
+      4
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100082,
+    "LikabilityLevel": 9,
+    "LikabilityExp": 2670,
+    "FavorRewardDesc": "Likability_100082_Reward_Lv9",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      10,
+      14,
+      15
+    ]
+  },
+  {
+    "RoleID": 100082,
+    "LikabilityLevel": 10,
+    "LikabilityExp": 3910,
+    "FavorRewardDesc": "Likability_100082_Reward_Lv10",
+    "RewardItems": [],
+    "ParagraphID": [
+      5
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100083,
+    "LikabilityLevel": 0,
+    "LikabilityExp": 0,
+    "FavorRewardDesc": "",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100083,
+    "LikabilityLevel": 1,
+    "LikabilityExp": 120,
+    "FavorRewardDesc": "Likability_100083_Reward_Lv1",
+    "RewardItems": [],
+    "ParagraphID": [
+      1
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100083,
+    "LikabilityLevel": 2,
+    "LikabilityExp": 180,
+    "FavorRewardDesc": "Likability_100083_Reward_Lv2",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      13,
+      36
+    ]
+  },
+  {
+    "RoleID": 100083,
+    "LikabilityLevel": 3,
+    "LikabilityExp": 260,
+    "FavorRewardDesc": "Likability_100083_Reward_Lv3",
+    "RewardItems": [],
+    "ParagraphID": [
+      2
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100083,
+    "LikabilityLevel": 4,
+    "LikabilityExp": 390,
+    "FavorRewardDesc": "Likability_100083_Reward_Lv4",
+    "RewardItems": [],
+    "ParagraphID": [
+      3
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100083,
+    "LikabilityLevel": 5,
+    "LikabilityExp": 570,
+    "FavorRewardDesc": "Likability_100083_Reward_Lv5",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      8,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ]
+  },
+  {
+    "RoleID": 100083,
+    "LikabilityLevel": 6,
+    "LikabilityExp": 840,
+    "FavorRewardDesc": "Likability_100083_Reward_Lv6",
+    "RewardItems": [
+      {
+        "Id": 10008302,
+        "Count": 1
+      }
+    ],
+    "ParagraphID": [],
+    "DialogueID": [
+      11,
+      12
+    ]
+  },
+  {
+    "RoleID": 100083,
+    "LikabilityLevel": 7,
+    "LikabilityExp": 1240,
+    "FavorRewardDesc": "Likability_100083_Reward_Lv7",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      9,
+      37,
+      38,
+      39,
+      40
+    ]
+  },
+  {
+    "RoleID": 100083,
+    "LikabilityLevel": 8,
+    "LikabilityExp": 1820,
+    "FavorRewardDesc": "Likability_100083_Reward_Lv8",
+    "RewardItems": [],
+    "ParagraphID": [
+      4
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100083,
+    "LikabilityLevel": 9,
+    "LikabilityExp": 2670,
+    "FavorRewardDesc": "Likability_100083_Reward_Lv9",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      10,
+      14,
+      15
+    ]
+  },
+  {
+    "RoleID": 100083,
+    "LikabilityLevel": 10,
+    "LikabilityExp": 3910,
+    "FavorRewardDesc": "Likability_100083_Reward_Lv10",
+    "RewardItems": [],
+    "ParagraphID": [
+      5
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100084,
+    "LikabilityLevel": 0,
+    "LikabilityExp": 0,
+    "FavorRewardDesc": "",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100084,
+    "LikabilityLevel": 1,
+    "LikabilityExp": 120,
+    "FavorRewardDesc": "Likability_100084_Reward_Lv1",
+    "RewardItems": [],
+    "ParagraphID": [
+      1
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100084,
+    "LikabilityLevel": 2,
+    "LikabilityExp": 180,
+    "FavorRewardDesc": "Likability_100084_Reward_Lv2",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      13,
+      36
+    ]
+  },
+  {
+    "RoleID": 100084,
+    "LikabilityLevel": 3,
+    "LikabilityExp": 260,
+    "FavorRewardDesc": "Likability_100084_Reward_Lv3",
+    "RewardItems": [],
+    "ParagraphID": [
+      2
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100084,
+    "LikabilityLevel": 4,
+    "LikabilityExp": 390,
+    "FavorRewardDesc": "Likability_100084_Reward_Lv4",
+    "RewardItems": [],
+    "ParagraphID": [
+      3
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100084,
+    "LikabilityLevel": 5,
+    "LikabilityExp": 570,
+    "FavorRewardDesc": "Likability_100084_Reward_Lv5",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      8,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ]
+  },
+  {
+    "RoleID": 100084,
+    "LikabilityLevel": 6,
+    "LikabilityExp": 840,
+    "FavorRewardDesc": "Likability_100084_Reward_Lv6",
+    "RewardItems": [
+      {
+        "Id": 10008402,
+        "Count": 1
+      }
+    ],
+    "ParagraphID": [],
+    "DialogueID": [
+      11,
+      12
+    ]
+  },
+  {
+    "RoleID": 100084,
+    "LikabilityLevel": 7,
+    "LikabilityExp": 1240,
+    "FavorRewardDesc": "Likability_100084_Reward_Lv7",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      9,
+      37,
+      38,
+      39,
+      40
+    ]
+  },
+  {
+    "RoleID": 100084,
+    "LikabilityLevel": 8,
+    "LikabilityExp": 1820,
+    "FavorRewardDesc": "Likability_100084_Reward_Lv8",
+    "RewardItems": [],
+    "ParagraphID": [
+      4
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100084,
+    "LikabilityLevel": 9,
+    "LikabilityExp": 2670,
+    "FavorRewardDesc": "Likability_100084_Reward_Lv9",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      10,
+      14,
+      15
+    ]
+  },
+  {
+    "RoleID": 100084,
+    "LikabilityLevel": 10,
+    "LikabilityExp": 3910,
+    "FavorRewardDesc": "Likability_100084_Reward_Lv10",
+    "RewardItems": [],
+    "ParagraphID": [
+      5
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100085,
+    "LikabilityLevel": 0,
+    "LikabilityExp": 0,
+    "FavorRewardDesc": "",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100085,
+    "LikabilityLevel": 1,
+    "LikabilityExp": 120,
+    "FavorRewardDesc": "Likability_100085_Reward_Lv1",
+    "RewardItems": [],
+    "ParagraphID": [
+      1
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100085,
+    "LikabilityLevel": 2,
+    "LikabilityExp": 180,
+    "FavorRewardDesc": "Likability_100085_Reward_Lv2",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      13,
+      36
+    ]
+  },
+  {
+    "RoleID": 100085,
+    "LikabilityLevel": 3,
+    "LikabilityExp": 260,
+    "FavorRewardDesc": "Likability_100085_Reward_Lv3",
+    "RewardItems": [],
+    "ParagraphID": [
+      2
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100085,
+    "LikabilityLevel": 4,
+    "LikabilityExp": 390,
+    "FavorRewardDesc": "Likability_100085_Reward_Lv4",
+    "RewardItems": [],
+    "ParagraphID": [
+      3
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100085,
+    "LikabilityLevel": 5,
+    "LikabilityExp": 570,
+    "FavorRewardDesc": "Likability_100085_Reward_Lv5",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      8,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ]
+  },
+  {
+    "RoleID": 100085,
+    "LikabilityLevel": 6,
+    "LikabilityExp": 840,
+    "FavorRewardDesc": "Likability_100085_Reward_Lv6",
+    "RewardItems": [
+      {
+        "Id": 10008502,
+        "Count": 1
+      }
+    ],
+    "ParagraphID": [],
+    "DialogueID": [
+      11,
+      12
+    ]
+  },
+  {
+    "RoleID": 100085,
+    "LikabilityLevel": 7,
+    "LikabilityExp": 1240,
+    "FavorRewardDesc": "Likability_100085_Reward_Lv7",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      9,
+      37,
+      38,
+      39,
+      40
+    ]
+  },
+  {
+    "RoleID": 100085,
+    "LikabilityLevel": 8,
+    "LikabilityExp": 1820,
+    "FavorRewardDesc": "Likability_100085_Reward_Lv8",
+    "RewardItems": [],
+    "ParagraphID": [
+      4
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100085,
+    "LikabilityLevel": 9,
+    "LikabilityExp": 2670,
+    "FavorRewardDesc": "Likability_100085_Reward_Lv9",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      10,
+      14,
+      15
+    ]
+  },
+  {
+    "RoleID": 100085,
+    "LikabilityLevel": 10,
+    "LikabilityExp": 3910,
+    "FavorRewardDesc": "Likability_100085_Reward_Lv10",
+    "RewardItems": [],
+    "ParagraphID": [
+      5
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100086,
+    "LikabilityLevel": 0,
+    "LikabilityExp": 0,
+    "FavorRewardDesc": "",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100086,
+    "LikabilityLevel": 1,
+    "LikabilityExp": 120,
+    "FavorRewardDesc": "Likability_100086_Reward_Lv1",
+    "RewardItems": [],
+    "ParagraphID": [
+      1
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100086,
+    "LikabilityLevel": 2,
+    "LikabilityExp": 180,
+    "FavorRewardDesc": "Likability_100086_Reward_Lv2",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      13,
+      36
+    ]
+  },
+  {
+    "RoleID": 100086,
+    "LikabilityLevel": 3,
+    "LikabilityExp": 260,
+    "FavorRewardDesc": "Likability_100086_Reward_Lv3",
+    "RewardItems": [],
+    "ParagraphID": [
+      2
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100086,
+    "LikabilityLevel": 4,
+    "LikabilityExp": 390,
+    "FavorRewardDesc": "Likability_100086_Reward_Lv4",
+    "RewardItems": [],
+    "ParagraphID": [
+      3
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100086,
+    "LikabilityLevel": 5,
+    "LikabilityExp": 570,
+    "FavorRewardDesc": "Likability_100086_Reward_Lv5",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      8,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ]
+  },
+  {
+    "RoleID": 100086,
+    "LikabilityLevel": 6,
+    "LikabilityExp": 840,
+    "FavorRewardDesc": "Likability_100086_Reward_Lv6",
+    "RewardItems": [
+      {
+        "Id": 10008602,
+        "Count": 1
+      }
+    ],
+    "ParagraphID": [],
+    "DialogueID": [
+      11,
+      12
+    ]
+  },
+  {
+    "RoleID": 100086,
+    "LikabilityLevel": 7,
+    "LikabilityExp": 1240,
+    "FavorRewardDesc": "Likability_100086_Reward_Lv7",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      9,
+      37,
+      38,
+      39,
+      40
+    ]
+  },
+  {
+    "RoleID": 100086,
+    "LikabilityLevel": 8,
+    "LikabilityExp": 1820,
+    "FavorRewardDesc": "Likability_100086_Reward_Lv8",
+    "RewardItems": [],
+    "ParagraphID": [
+      4
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100086,
+    "LikabilityLevel": 9,
+    "LikabilityExp": 2670,
+    "FavorRewardDesc": "Likability_100086_Reward_Lv9",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      10,
+      14,
+      15
+    ]
+  },
+  {
+    "RoleID": 100086,
+    "LikabilityLevel": 10,
+    "LikabilityExp": 3910,
+    "FavorRewardDesc": "Likability_100086_Reward_Lv10",
+    "RewardItems": [],
+    "ParagraphID": [
+      5
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100087,
+    "LikabilityLevel": 0,
+    "LikabilityExp": 0,
+    "FavorRewardDesc": "",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100087,
+    "LikabilityLevel": 1,
+    "LikabilityExp": 120,
+    "FavorRewardDesc": "Likability_100087_Reward_Lv1",
+    "RewardItems": [],
+    "ParagraphID": [
+      1
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100087,
+    "LikabilityLevel": 2,
+    "LikabilityExp": 180,
+    "FavorRewardDesc": "Likability_100087_Reward_Lv2",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      13,
+      36
+    ]
+  },
+  {
+    "RoleID": 100087,
+    "LikabilityLevel": 3,
+    "LikabilityExp": 260,
+    "FavorRewardDesc": "Likability_100087_Reward_Lv3",
+    "RewardItems": [],
+    "ParagraphID": [
+      2
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100087,
+    "LikabilityLevel": 4,
+    "LikabilityExp": 390,
+    "FavorRewardDesc": "Likability_100087_Reward_Lv4",
+    "RewardItems": [],
+    "ParagraphID": [
+      3
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100087,
+    "LikabilityLevel": 5,
+    "LikabilityExp": 570,
+    "FavorRewardDesc": "Likability_100087_Reward_Lv5",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      8,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ]
+  },
+  {
+    "RoleID": 100087,
+    "LikabilityLevel": 6,
+    "LikabilityExp": 840,
+    "FavorRewardDesc": "Likability_100087_Reward_Lv6",
+    "RewardItems": [
+      {
+        "Id": 10008702,
+        "Count": 1
+      }
+    ],
+    "ParagraphID": [],
+    "DialogueID": [
+      11,
+      12
+    ]
+  },
+  {
+    "RoleID": 100087,
+    "LikabilityLevel": 7,
+    "LikabilityExp": 1240,
+    "FavorRewardDesc": "Likability_100087_Reward_Lv7",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      9,
+      37,
+      38,
+      39,
+      40
+    ]
+  },
+  {
+    "RoleID": 100087,
+    "LikabilityLevel": 8,
+    "LikabilityExp": 1820,
+    "FavorRewardDesc": "Likability_100087_Reward_Lv8",
+    "RewardItems": [],
+    "ParagraphID": [
+      4
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100087,
+    "LikabilityLevel": 9,
+    "LikabilityExp": 2670,
+    "FavorRewardDesc": "Likability_100087_Reward_Lv9",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      10,
+      14,
+      15
+    ]
+  },
+  {
+    "RoleID": 100087,
+    "LikabilityLevel": 10,
+    "LikabilityExp": 3910,
+    "FavorRewardDesc": "Likability_100087_Reward_Lv10",
+    "RewardItems": [],
+    "ParagraphID": [
+      5
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100088,
+    "LikabilityLevel": 0,
+    "LikabilityExp": 0,
+    "FavorRewardDesc": "",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100088,
+    "LikabilityLevel": 1,
+    "LikabilityExp": 120,
+    "FavorRewardDesc": "Likability_100088_Reward_Lv1",
+    "RewardItems": [],
+    "ParagraphID": [
+      1
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100088,
+    "LikabilityLevel": 2,
+    "LikabilityExp": 180,
+    "FavorRewardDesc": "Likability_100088_Reward_Lv2",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      13,
+      36
+    ]
+  },
+  {
+    "RoleID": 100088,
+    "LikabilityLevel": 3,
+    "LikabilityExp": 260,
+    "FavorRewardDesc": "Likability_100088_Reward_Lv3",
+    "RewardItems": [],
+    "ParagraphID": [
+      2
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100088,
+    "LikabilityLevel": 4,
+    "LikabilityExp": 390,
+    "FavorRewardDesc": "Likability_100088_Reward_Lv4",
+    "RewardItems": [],
+    "ParagraphID": [
+      3
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100088,
+    "LikabilityLevel": 5,
+    "LikabilityExp": 570,
+    "FavorRewardDesc": "Likability_100088_Reward_Lv5",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      8,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ]
+  },
+  {
+    "RoleID": 100088,
+    "LikabilityLevel": 6,
+    "LikabilityExp": 840,
+    "FavorRewardDesc": "Likability_100088_Reward_Lv6",
+    "RewardItems": [
+      {
+        "Id": 10008802,
+        "Count": 1
+      }
+    ],
+    "ParagraphID": [],
+    "DialogueID": [
+      11,
+      12
+    ]
+  },
+  {
+    "RoleID": 100088,
+    "LikabilityLevel": 7,
+    "LikabilityExp": 1240,
+    "FavorRewardDesc": "Likability_100088_Reward_Lv7",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      9,
+      37,
+      38,
+      39,
+      40
+    ]
+  },
+  {
+    "RoleID": 100088,
+    "LikabilityLevel": 8,
+    "LikabilityExp": 1820,
+    "FavorRewardDesc": "Likability_100088_Reward_Lv8",
+    "RewardItems": [],
+    "ParagraphID": [
+      4
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100088,
+    "LikabilityLevel": 9,
+    "LikabilityExp": 2670,
+    "FavorRewardDesc": "Likability_100088_Reward_Lv9",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      10,
+      14,
+      15
+    ]
+  },
+  {
+    "RoleID": 100088,
+    "LikabilityLevel": 10,
+    "LikabilityExp": 3910,
+    "FavorRewardDesc": "Likability_100088_Reward_Lv10",
+    "RewardItems": [],
+    "ParagraphID": [
+      5
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100089,
+    "LikabilityLevel": 0,
+    "LikabilityExp": 0,
+    "FavorRewardDesc": "",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100089,
+    "LikabilityLevel": 1,
+    "LikabilityExp": 120,
+    "FavorRewardDesc": "Likability_100089_Reward_Lv1",
+    "RewardItems": [],
+    "ParagraphID": [
+      1
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100089,
+    "LikabilityLevel": 2,
+    "LikabilityExp": 180,
+    "FavorRewardDesc": "Likability_100089_Reward_Lv2",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      13,
+      36
+    ]
+  },
+  {
+    "RoleID": 100089,
+    "LikabilityLevel": 3,
+    "LikabilityExp": 260,
+    "FavorRewardDesc": "Likability_100089_Reward_Lv3",
+    "RewardItems": [],
+    "ParagraphID": [
+      2
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100089,
+    "LikabilityLevel": 4,
+    "LikabilityExp": 390,
+    "FavorRewardDesc": "Likability_100089_Reward_Lv4",
+    "RewardItems": [],
+    "ParagraphID": [
+      3
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100089,
+    "LikabilityLevel": 5,
+    "LikabilityExp": 570,
+    "FavorRewardDesc": "Likability_100089_Reward_Lv5",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      8,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ]
+  },
+  {
+    "RoleID": 100089,
+    "LikabilityLevel": 6,
+    "LikabilityExp": 840,
+    "FavorRewardDesc": "Likability_100089_Reward_Lv6",
+    "RewardItems": [
+      {
+        "Id": 10008902,
+        "Count": 1
+      }
+    ],
+    "ParagraphID": [],
+    "DialogueID": [
+      11,
+      12
+    ]
+  },
+  {
+    "RoleID": 100089,
+    "LikabilityLevel": 7,
+    "LikabilityExp": 1240,
+    "FavorRewardDesc": "Likability_100089_Reward_Lv7",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      9,
+      37,
+      38,
+      39,
+      40
+    ]
+  },
+  {
+    "RoleID": 100089,
+    "LikabilityLevel": 8,
+    "LikabilityExp": 1820,
+    "FavorRewardDesc": "Likability_100089_Reward_Lv8",
+    "RewardItems": [],
+    "ParagraphID": [
+      4
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100089,
+    "LikabilityLevel": 9,
+    "LikabilityExp": 2670,
+    "FavorRewardDesc": "Likability_100089_Reward_Lv9",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      10,
+      14,
+      15
+    ]
+  },
+  {
+    "RoleID": 100089,
+    "LikabilityLevel": 10,
+    "LikabilityExp": 3910,
+    "FavorRewardDesc": "Likability_100089_Reward_Lv10",
+    "RewardItems": [],
+    "ParagraphID": [
+      5
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100090,
+    "LikabilityLevel": 0,
+    "LikabilityExp": 0,
+    "FavorRewardDesc": "",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100090,
+    "LikabilityLevel": 1,
+    "LikabilityExp": 120,
+    "FavorRewardDesc": "Likability_100090_Reward_Lv1",
+    "RewardItems": [],
+    "ParagraphID": [
+      1
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100090,
+    "LikabilityLevel": 2,
+    "LikabilityExp": 180,
+    "FavorRewardDesc": "Likability_100090_Reward_Lv2",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      13,
+      36
+    ]
+  },
+  {
+    "RoleID": 100090,
+    "LikabilityLevel": 3,
+    "LikabilityExp": 260,
+    "FavorRewardDesc": "Likability_100090_Reward_Lv3",
+    "RewardItems": [],
+    "ParagraphID": [
+      2
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100090,
+    "LikabilityLevel": 4,
+    "LikabilityExp": 390,
+    "FavorRewardDesc": "Likability_100090_Reward_Lv4",
+    "RewardItems": [],
+    "ParagraphID": [
+      3
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100090,
+    "LikabilityLevel": 5,
+    "LikabilityExp": 570,
+    "FavorRewardDesc": "Likability_100090_Reward_Lv5",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      8,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ]
+  },
+  {
+    "RoleID": 100090,
+    "LikabilityLevel": 6,
+    "LikabilityExp": 840,
+    "FavorRewardDesc": "Likability_100090_Reward_Lv6",
+    "RewardItems": [
+      {
+        "Id": 10009002,
+        "Count": 1
+      }
+    ],
+    "ParagraphID": [],
+    "DialogueID": [
+      11,
+      12
+    ]
+  },
+  {
+    "RoleID": 100090,
+    "LikabilityLevel": 7,
+    "LikabilityExp": 1240,
+    "FavorRewardDesc": "Likability_100090_Reward_Lv7",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      9,
+      37,
+      38,
+      39,
+      40
+    ]
+  },
+  {
+    "RoleID": 100090,
+    "LikabilityLevel": 8,
+    "LikabilityExp": 1820,
+    "FavorRewardDesc": "Likability_100090_Reward_Lv8",
+    "RewardItems": [],
+    "ParagraphID": [
+      4
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100090,
+    "LikabilityLevel": 9,
+    "LikabilityExp": 2670,
+    "FavorRewardDesc": "Likability_100090_Reward_Lv9",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      10,
+      14,
+      15
+    ]
+  },
+  {
+    "RoleID": 100090,
+    "LikabilityLevel": 10,
+    "LikabilityExp": 3910,
+    "FavorRewardDesc": "Likability_100090_Reward_Lv10",
+    "RewardItems": [],
+    "ParagraphID": [
+      5
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100093,
+    "LikabilityLevel": 0,
+    "LikabilityExp": 0,
+    "FavorRewardDesc": "",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100093,
+    "LikabilityLevel": 1,
+    "LikabilityExp": 120,
+    "FavorRewardDesc": "Likability_100093_Reward_Lv1",
+    "RewardItems": [],
+    "ParagraphID": [
+      1
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100093,
+    "LikabilityLevel": 2,
+    "LikabilityExp": 180,
+    "FavorRewardDesc": "Likability_100093_Reward_Lv2",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      13,
+      36
+    ]
+  },
+  {
+    "RoleID": 100093,
+    "LikabilityLevel": 3,
+    "LikabilityExp": 260,
+    "FavorRewardDesc": "Likability_100093_Reward_Lv3",
+    "RewardItems": [],
+    "ParagraphID": [
+      2
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100093,
+    "LikabilityLevel": 4,
+    "LikabilityExp": 390,
+    "FavorRewardDesc": "Likability_100093_Reward_Lv4",
+    "RewardItems": [],
+    "ParagraphID": [
+      3
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100093,
+    "LikabilityLevel": 5,
+    "LikabilityExp": 570,
+    "FavorRewardDesc": "Likability_100093_Reward_Lv5",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      8,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ]
+  },
+  {
+    "RoleID": 100093,
+    "LikabilityLevel": 6,
+    "LikabilityExp": 840,
+    "FavorRewardDesc": "Likability_100093_Reward_Lv6",
+    "RewardItems": [
+      {
+        "Id": 10009302,
+        "Count": 1
+      }
+    ],
+    "ParagraphID": [],
+    "DialogueID": [
+      11,
+      12
+    ]
+  },
+  {
+    "RoleID": 100093,
+    "LikabilityLevel": 7,
+    "LikabilityExp": 1240,
+    "FavorRewardDesc": "Likability_100093_Reward_Lv7",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      9,
+      37,
+      38,
+      39,
+      40
+    ]
+  },
+  {
+    "RoleID": 100093,
+    "LikabilityLevel": 8,
+    "LikabilityExp": 1820,
+    "FavorRewardDesc": "Likability_100093_Reward_Lv8",
+    "RewardItems": [],
+    "ParagraphID": [
+      4
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100093,
+    "LikabilityLevel": 9,
+    "LikabilityExp": 2670,
+    "FavorRewardDesc": "Likability_100093_Reward_Lv9",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      10,
+      14,
+      15
+    ]
+  },
+  {
+    "RoleID": 100093,
+    "LikabilityLevel": 10,
+    "LikabilityExp": 3910,
+    "FavorRewardDesc": "Likability_100093_Reward_Lv10",
+    "RewardItems": [],
+    "ParagraphID": [
+      5
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100094,
+    "LikabilityLevel": 0,
+    "LikabilityExp": 0,
+    "FavorRewardDesc": "",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100094,
+    "LikabilityLevel": 1,
+    "LikabilityExp": 120,
+    "FavorRewardDesc": "Likability_100094_Reward_Lv1",
+    "RewardItems": [],
+    "ParagraphID": [
+      1
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100094,
+    "LikabilityLevel": 2,
+    "LikabilityExp": 180,
+    "FavorRewardDesc": "Likability_100094_Reward_Lv2",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      13,
+      36
+    ]
+  },
+  {
+    "RoleID": 100094,
+    "LikabilityLevel": 3,
+    "LikabilityExp": 260,
+    "FavorRewardDesc": "Likability_100094_Reward_Lv3",
+    "RewardItems": [],
+    "ParagraphID": [
+      2
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100094,
+    "LikabilityLevel": 4,
+    "LikabilityExp": 390,
+    "FavorRewardDesc": "Likability_100094_Reward_Lv4",
+    "RewardItems": [],
+    "ParagraphID": [
+      3
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100094,
+    "LikabilityLevel": 5,
+    "LikabilityExp": 570,
+    "FavorRewardDesc": "Likability_100094_Reward_Lv5",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      8,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ]
+  },
+  {
+    "RoleID": 100094,
+    "LikabilityLevel": 6,
+    "LikabilityExp": 840,
+    "FavorRewardDesc": "Likability_100094_Reward_Lv6",
+    "RewardItems": [
+      {
+        "Id": 10009402,
+        "Count": 1
+      }
+    ],
+    "ParagraphID": [],
+    "DialogueID": [
+      11,
+      12
+    ]
+  },
+  {
+    "RoleID": 100094,
+    "LikabilityLevel": 7,
+    "LikabilityExp": 1240,
+    "FavorRewardDesc": "Likability_100094_Reward_Lv7",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      9,
+      37,
+      38,
+      39,
+      40
+    ]
+  },
+  {
+    "RoleID": 100094,
+    "LikabilityLevel": 8,
+    "LikabilityExp": 1820,
+    "FavorRewardDesc": "Likability_100094_Reward_Lv8",
+    "RewardItems": [],
+    "ParagraphID": [
+      4
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100094,
+    "LikabilityLevel": 9,
+    "LikabilityExp": 2670,
+    "FavorRewardDesc": "Likability_100094_Reward_Lv9",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      10,
+      14,
+      15
+    ]
+  },
+  {
+    "RoleID": 100094,
+    "LikabilityLevel": 10,
+    "LikabilityExp": 3910,
+    "FavorRewardDesc": "Likability_100094_Reward_Lv10",
+    "RewardItems": [],
+    "ParagraphID": [
+      5
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100095,
+    "LikabilityLevel": 0,
+    "LikabilityExp": 0,
+    "FavorRewardDesc": "",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100095,
+    "LikabilityLevel": 1,
+    "LikabilityExp": 120,
+    "FavorRewardDesc": "Likability_100095_Reward_Lv1",
+    "RewardItems": [],
+    "ParagraphID": [
+      1
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100095,
+    "LikabilityLevel": 2,
+    "LikabilityExp": 180,
+    "FavorRewardDesc": "Likability_100095_Reward_Lv2",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      13,
+      36
+    ]
+  },
+  {
+    "RoleID": 100095,
+    "LikabilityLevel": 3,
+    "LikabilityExp": 260,
+    "FavorRewardDesc": "Likability_100095_Reward_Lv3",
+    "RewardItems": [],
+    "ParagraphID": [
+      2
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100095,
+    "LikabilityLevel": 4,
+    "LikabilityExp": 390,
+    "FavorRewardDesc": "Likability_100095_Reward_Lv4",
+    "RewardItems": [],
+    "ParagraphID": [
+      3
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100095,
+    "LikabilityLevel": 5,
+    "LikabilityExp": 570,
+    "FavorRewardDesc": "Likability_100095_Reward_Lv5",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      8,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ]
+  },
+  {
+    "RoleID": 100095,
+    "LikabilityLevel": 6,
+    "LikabilityExp": 840,
+    "FavorRewardDesc": "Likability_100095_Reward_Lv6",
+    "RewardItems": [
+      {
+        "Id": 10009502,
+        "Count": 1
+      }
+    ],
+    "ParagraphID": [],
+    "DialogueID": [
+      11,
+      12
+    ]
+  },
+  {
+    "RoleID": 100095,
+    "LikabilityLevel": 7,
+    "LikabilityExp": 1240,
+    "FavorRewardDesc": "Likability_100095_Reward_Lv7",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      9,
+      37,
+      38,
+      39,
+      40
+    ]
+  },
+  {
+    "RoleID": 100095,
+    "LikabilityLevel": 8,
+    "LikabilityExp": 1820,
+    "FavorRewardDesc": "Likability_100095_Reward_Lv8",
+    "RewardItems": [],
+    "ParagraphID": [
+      4
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100095,
+    "LikabilityLevel": 9,
+    "LikabilityExp": 2670,
+    "FavorRewardDesc": "Likability_100095_Reward_Lv9",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      10,
+      14,
+      15
+    ]
+  },
+  {
+    "RoleID": 100095,
+    "LikabilityLevel": 10,
+    "LikabilityExp": 3910,
+    "FavorRewardDesc": "Likability_100095_Reward_Lv10",
+    "RewardItems": [],
+    "ParagraphID": [
+      5
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100096,
+    "LikabilityLevel": 0,
+    "LikabilityExp": 0,
+    "FavorRewardDesc": "",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100096,
+    "LikabilityLevel": 1,
+    "LikabilityExp": 120,
+    "FavorRewardDesc": "Likability_100096_Reward_Lv1",
+    "RewardItems": [],
+    "ParagraphID": [
+      1
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100096,
+    "LikabilityLevel": 2,
+    "LikabilityExp": 180,
+    "FavorRewardDesc": "Likability_100096_Reward_Lv2",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      13,
+      36
+    ]
+  },
+  {
+    "RoleID": 100096,
+    "LikabilityLevel": 3,
+    "LikabilityExp": 260,
+    "FavorRewardDesc": "Likability_100096_Reward_Lv3",
+    "RewardItems": [],
+    "ParagraphID": [
+      2
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100096,
+    "LikabilityLevel": 4,
+    "LikabilityExp": 390,
+    "FavorRewardDesc": "Likability_100096_Reward_Lv4",
+    "RewardItems": [],
+    "ParagraphID": [
+      3
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100096,
+    "LikabilityLevel": 5,
+    "LikabilityExp": 570,
+    "FavorRewardDesc": "Likability_100096_Reward_Lv5",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      8,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ]
+  },
+  {
+    "RoleID": 100096,
+    "LikabilityLevel": 6,
+    "LikabilityExp": 840,
+    "FavorRewardDesc": "Likability_100096_Reward_Lv6",
+    "RewardItems": [
+      {
+        "Id": 10009602,
+        "Count": 1
+      }
+    ],
+    "ParagraphID": [],
+    "DialogueID": [
+      11,
+      12
+    ]
+  },
+  {
+    "RoleID": 100096,
+    "LikabilityLevel": 7,
+    "LikabilityExp": 1240,
+    "FavorRewardDesc": "Likability_100096_Reward_Lv7",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      9,
+      37,
+      38,
+      39,
+      40
+    ]
+  },
+  {
+    "RoleID": 100096,
+    "LikabilityLevel": 8,
+    "LikabilityExp": 1820,
+    "FavorRewardDesc": "Likability_100096_Reward_Lv8",
+    "RewardItems": [],
+    "ParagraphID": [
+      4
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100096,
+    "LikabilityLevel": 9,
+    "LikabilityExp": 2670,
+    "FavorRewardDesc": "Likability_100096_Reward_Lv9",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      10,
+      14,
+      15
+    ]
+  },
+  {
+    "RoleID": 100096,
+    "LikabilityLevel": 10,
+    "LikabilityExp": 3910,
+    "FavorRewardDesc": "Likability_100096_Reward_Lv10",
+    "RewardItems": [],
+    "ParagraphID": [
+      5
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100098,
+    "LikabilityLevel": 0,
+    "LikabilityExp": 0,
+    "FavorRewardDesc": "",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100098,
+    "LikabilityLevel": 1,
+    "LikabilityExp": 120,
+    "FavorRewardDesc": "Likability_100098_Reward_Lv1",
+    "RewardItems": [],
+    "ParagraphID": [
+      1
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100098,
+    "LikabilityLevel": 2,
+    "LikabilityExp": 180,
+    "FavorRewardDesc": "Likability_100098_Reward_Lv2",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      13,
+      36
+    ]
+  },
+  {
+    "RoleID": 100098,
+    "LikabilityLevel": 3,
+    "LikabilityExp": 260,
+    "FavorRewardDesc": "Likability_100098_Reward_Lv3",
+    "RewardItems": [],
+    "ParagraphID": [
+      2
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100098,
+    "LikabilityLevel": 4,
+    "LikabilityExp": 390,
+    "FavorRewardDesc": "Likability_100098_Reward_Lv4",
+    "RewardItems": [],
+    "ParagraphID": [
+      3
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100098,
+    "LikabilityLevel": 5,
+    "LikabilityExp": 570,
+    "FavorRewardDesc": "Likability_100098_Reward_Lv5",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      8,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ]
+  },
+  {
+    "RoleID": 100098,
+    "LikabilityLevel": 6,
+    "LikabilityExp": 840,
+    "FavorRewardDesc": "Likability_100098_Reward_Lv6",
+    "RewardItems": [
+      {
+        "Id": 10009802,
+        "Count": 1
+      }
+    ],
+    "ParagraphID": [],
+    "DialogueID": [
+      11,
+      12
+    ]
+  },
+  {
+    "RoleID": 100098,
+    "LikabilityLevel": 7,
+    "LikabilityExp": 1240,
+    "FavorRewardDesc": "Likability_100098_Reward_Lv7",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      9,
+      37,
+      38,
+      39,
+      40
+    ]
+  },
+  {
+    "RoleID": 100098,
+    "LikabilityLevel": 8,
+    "LikabilityExp": 1820,
+    "FavorRewardDesc": "Likability_100098_Reward_Lv8",
+    "RewardItems": [],
+    "ParagraphID": [
+      4
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100098,
+    "LikabilityLevel": 9,
+    "LikabilityExp": 2670,
+    "FavorRewardDesc": "Likability_100098_Reward_Lv9",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      10,
+      14,
+      15
+    ]
+  },
+  {
+    "RoleID": 100098,
+    "LikabilityLevel": 10,
+    "LikabilityExp": 3910,
+    "FavorRewardDesc": "Likability_100098_Reward_Lv10",
+    "RewardItems": [],
+    "ParagraphID": [
+      5
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100099,
+    "LikabilityLevel": 0,
+    "LikabilityExp": 0,
+    "FavorRewardDesc": "",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100099,
+    "LikabilityLevel": 1,
+    "LikabilityExp": 120,
+    "FavorRewardDesc": "Likability_100099_Reward_Lv1",
+    "RewardItems": [],
+    "ParagraphID": [
+      1
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100099,
+    "LikabilityLevel": 2,
+    "LikabilityExp": 180,
+    "FavorRewardDesc": "Likability_100099_Reward_Lv2",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      13,
+      36
+    ]
+  },
+  {
+    "RoleID": 100099,
+    "LikabilityLevel": 3,
+    "LikabilityExp": 260,
+    "FavorRewardDesc": "Likability_100099_Reward_Lv3",
+    "RewardItems": [],
+    "ParagraphID": [
+      2
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100099,
+    "LikabilityLevel": 4,
+    "LikabilityExp": 390,
+    "FavorRewardDesc": "Likability_100099_Reward_Lv4",
+    "RewardItems": [],
+    "ParagraphID": [
+      3
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100099,
+    "LikabilityLevel": 5,
+    "LikabilityExp": 570,
+    "FavorRewardDesc": "Likability_100099_Reward_Lv5",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      8,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ]
+  },
+  {
+    "RoleID": 100099,
+    "LikabilityLevel": 6,
+    "LikabilityExp": 840,
+    "FavorRewardDesc": "Likability_100099_Reward_Lv6",
+    "RewardItems": [
+      {
+        "Id": 10009902,
+        "Count": 1
+      }
+    ],
+    "ParagraphID": [],
+    "DialogueID": [
+      11,
+      12
+    ]
+  },
+  {
+    "RoleID": 100099,
+    "LikabilityLevel": 7,
+    "LikabilityExp": 1240,
+    "FavorRewardDesc": "Likability_100099_Reward_Lv7",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      9,
+      37,
+      38,
+      39,
+      40
+    ]
+  },
+  {
+    "RoleID": 100099,
+    "LikabilityLevel": 8,
+    "LikabilityExp": 1820,
+    "FavorRewardDesc": "Likability_100099_Reward_Lv8",
+    "RewardItems": [],
+    "ParagraphID": [
+      4
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100099,
+    "LikabilityLevel": 9,
+    "LikabilityExp": 2670,
+    "FavorRewardDesc": "Likability_100099_Reward_Lv9",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      10,
+      14,
+      15
+    ]
+  },
+  {
+    "RoleID": 100099,
+    "LikabilityLevel": 10,
+    "LikabilityExp": 3910,
+    "FavorRewardDesc": "Likability_100099_Reward_Lv10",
+    "RewardItems": [],
+    "ParagraphID": [
+      5
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100101,
+    "LikabilityLevel": 0,
+    "LikabilityExp": 0,
+    "FavorRewardDesc": "",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100101,
+    "LikabilityLevel": 1,
+    "LikabilityExp": 120,
+    "FavorRewardDesc": "Likability_100101_Reward_Lv1",
+    "RewardItems": [],
+    "ParagraphID": [
+      1
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100101,
+    "LikabilityLevel": 2,
+    "LikabilityExp": 180,
+    "FavorRewardDesc": "Likability_100101_Reward_Lv2",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      13,
+      36
+    ]
+  },
+  {
+    "RoleID": 100101,
+    "LikabilityLevel": 3,
+    "LikabilityExp": 260,
+    "FavorRewardDesc": "Likability_100101_Reward_Lv3",
+    "RewardItems": [],
+    "ParagraphID": [
+      2
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100101,
+    "LikabilityLevel": 4,
+    "LikabilityExp": 390,
+    "FavorRewardDesc": "Likability_100101_Reward_Lv4",
+    "RewardItems": [],
+    "ParagraphID": [
+      3
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100101,
+    "LikabilityLevel": 5,
+    "LikabilityExp": 570,
+    "FavorRewardDesc": "Likability_100101_Reward_Lv5",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      8,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ]
+  },
+  {
+    "RoleID": 100101,
+    "LikabilityLevel": 6,
+    "LikabilityExp": 840,
+    "FavorRewardDesc": "Likability_100101_Reward_Lv6",
+    "RewardItems": [
+      {
+        "Id": 10010102,
+        "Count": 1
+      }
+    ],
+    "ParagraphID": [],
+    "DialogueID": [
+      11,
+      12
+    ]
+  },
+  {
+    "RoleID": 100101,
+    "LikabilityLevel": 7,
+    "LikabilityExp": 1240,
+    "FavorRewardDesc": "Likability_100101_Reward_Lv7",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      9,
+      37,
+      38,
+      39,
+      40
+    ]
+  },
+  {
+    "RoleID": 100101,
+    "LikabilityLevel": 8,
+    "LikabilityExp": 1820,
+    "FavorRewardDesc": "Likability_100101_Reward_Lv8",
+    "RewardItems": [],
+    "ParagraphID": [
+      4
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100101,
+    "LikabilityLevel": 9,
+    "LikabilityExp": 2670,
+    "FavorRewardDesc": "Likability_100101_Reward_Lv9",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      10,
+      14,
+      15
+    ]
+  },
+  {
+    "RoleID": 100101,
+    "LikabilityLevel": 10,
+    "LikabilityExp": 3910,
+    "FavorRewardDesc": "Likability_100101_Reward_Lv10",
+    "RewardItems": [],
+    "ParagraphID": [
+      5
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100103,
+    "LikabilityLevel": 0,
+    "LikabilityExp": 0,
+    "FavorRewardDesc": "",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100103,
+    "LikabilityLevel": 1,
+    "LikabilityExp": 120,
+    "FavorRewardDesc": "Likability_100103_Reward_Lv1",
+    "RewardItems": [],
+    "ParagraphID": [
+      1
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100103,
+    "LikabilityLevel": 2,
+    "LikabilityExp": 180,
+    "FavorRewardDesc": "Likability_100103_Reward_Lv2",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      13,
+      36
+    ]
+  },
+  {
+    "RoleID": 100103,
+    "LikabilityLevel": 3,
+    "LikabilityExp": 260,
+    "FavorRewardDesc": "Likability_100103_Reward_Lv3",
+    "RewardItems": [],
+    "ParagraphID": [
+      2
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100103,
+    "LikabilityLevel": 4,
+    "LikabilityExp": 390,
+    "FavorRewardDesc": "Likability_100103_Reward_Lv4",
+    "RewardItems": [],
+    "ParagraphID": [
+      3
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100103,
+    "LikabilityLevel": 5,
+    "LikabilityExp": 570,
+    "FavorRewardDesc": "Likability_100103_Reward_Lv5",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      8,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ]
+  },
+  {
+    "RoleID": 100103,
+    "LikabilityLevel": 6,
+    "LikabilityExp": 840,
+    "FavorRewardDesc": "Likability_100103_Reward_Lv6",
+    "RewardItems": [
+      {
+        "Id": 10010302,
+        "Count": 1
+      }
+    ],
+    "ParagraphID": [],
+    "DialogueID": [
+      11,
+      12
+    ]
+  },
+  {
+    "RoleID": 100103,
+    "LikabilityLevel": 7,
+    "LikabilityExp": 1240,
+    "FavorRewardDesc": "Likability_100103_Reward_Lv7",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      9,
+      37,
+      38,
+      39,
+      40
+    ]
+  },
+  {
+    "RoleID": 100103,
+    "LikabilityLevel": 8,
+    "LikabilityExp": 1820,
+    "FavorRewardDesc": "Likability_100103_Reward_Lv8",
+    "RewardItems": [],
+    "ParagraphID": [
+      4
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100103,
+    "LikabilityLevel": 9,
+    "LikabilityExp": 2670,
+    "FavorRewardDesc": "Likability_100103_Reward_Lv9",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      10,
+      14,
+      15
+    ]
+  },
+  {
+    "RoleID": 100103,
+    "LikabilityLevel": 10,
+    "LikabilityExp": 3910,
+    "FavorRewardDesc": "Likability_100103_Reward_Lv10",
+    "RewardItems": [],
+    "ParagraphID": [
+      5
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100105,
+    "LikabilityLevel": 0,
+    "LikabilityExp": 0,
+    "FavorRewardDesc": "",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100105,
+    "LikabilityLevel": 1,
+    "LikabilityExp": 120,
+    "FavorRewardDesc": "Likability_100105_Reward_Lv1",
+    "RewardItems": [],
+    "ParagraphID": [
+      1
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100105,
+    "LikabilityLevel": 2,
+    "LikabilityExp": 180,
+    "FavorRewardDesc": "Likability_100105_Reward_Lv2",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      13,
+      36
+    ]
+  },
+  {
+    "RoleID": 100105,
+    "LikabilityLevel": 3,
+    "LikabilityExp": 260,
+    "FavorRewardDesc": "Likability_100105_Reward_Lv3",
+    "RewardItems": [],
+    "ParagraphID": [
+      2
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100105,
+    "LikabilityLevel": 4,
+    "LikabilityExp": 390,
+    "FavorRewardDesc": "Likability_100105_Reward_Lv4",
+    "RewardItems": [],
+    "ParagraphID": [
+      3
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100105,
+    "LikabilityLevel": 5,
+    "LikabilityExp": 570,
+    "FavorRewardDesc": "Likability_100105_Reward_Lv5",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      8,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ]
+  },
+  {
+    "RoleID": 100105,
+    "LikabilityLevel": 6,
+    "LikabilityExp": 840,
+    "FavorRewardDesc": "Likability_100105_Reward_Lv6",
+    "RewardItems": [
+      {
+        "Id": 10010502,
+        "Count": 1
+      }
+    ],
+    "ParagraphID": [],
+    "DialogueID": [
+      11,
+      12
+    ]
+  },
+  {
+    "RoleID": 100105,
+    "LikabilityLevel": 7,
+    "LikabilityExp": 1240,
+    "FavorRewardDesc": "Likability_100105_Reward_Lv7",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      9,
+      37,
+      38,
+      39,
+      40
+    ]
+  },
+  {
+    "RoleID": 100105,
+    "LikabilityLevel": 8,
+    "LikabilityExp": 1820,
+    "FavorRewardDesc": "Likability_100105_Reward_Lv8",
+    "RewardItems": [],
+    "ParagraphID": [
+      4
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100105,
+    "LikabilityLevel": 9,
+    "LikabilityExp": 2670,
+    "FavorRewardDesc": "Likability_100105_Reward_Lv9",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      10,
+      14,
+      15
+    ]
+  },
+  {
+    "RoleID": 100105,
+    "LikabilityLevel": 10,
+    "LikabilityExp": 3910,
+    "FavorRewardDesc": "Likability_100105_Reward_Lv10",
+    "RewardItems": [],
+    "ParagraphID": [
+      5
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100106,
+    "LikabilityLevel": 0,
+    "LikabilityExp": 0,
+    "FavorRewardDesc": "",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100106,
+    "LikabilityLevel": 1,
+    "LikabilityExp": 120,
+    "FavorRewardDesc": "Likability_100106_Reward_Lv1",
+    "RewardItems": [],
+    "ParagraphID": [
+      1
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100106,
+    "LikabilityLevel": 2,
+    "LikabilityExp": 180,
+    "FavorRewardDesc": "Likability_100106_Reward_Lv2",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      13,
+      36
+    ]
+  },
+  {
+    "RoleID": 100106,
+    "LikabilityLevel": 3,
+    "LikabilityExp": 260,
+    "FavorRewardDesc": "Likability_100106_Reward_Lv3",
+    "RewardItems": [],
+    "ParagraphID": [
+      2
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100106,
+    "LikabilityLevel": 4,
+    "LikabilityExp": 390,
+    "FavorRewardDesc": "Likability_100106_Reward_Lv4",
+    "RewardItems": [],
+    "ParagraphID": [
+      3
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100106,
+    "LikabilityLevel": 5,
+    "LikabilityExp": 570,
+    "FavorRewardDesc": "Likability_100106_Reward_Lv5",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      8,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ]
+  },
+  {
+    "RoleID": 100106,
+    "LikabilityLevel": 6,
+    "LikabilityExp": 840,
+    "FavorRewardDesc": "Likability_100106_Reward_Lv6",
+    "RewardItems": [
+      {
+        "Id": 10010602,
+        "Count": 1
+      }
+    ],
+    "ParagraphID": [],
+    "DialogueID": [
+      11,
+      12
+    ]
+  },
+  {
+    "RoleID": 100106,
+    "LikabilityLevel": 7,
+    "LikabilityExp": 1240,
+    "FavorRewardDesc": "Likability_100106_Reward_Lv7",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      9,
+      37,
+      38,
+      39,
+      40
+    ]
+  },
+  {
+    "RoleID": 100106,
+    "LikabilityLevel": 8,
+    "LikabilityExp": 1820,
+    "FavorRewardDesc": "Likability_100106_Reward_Lv8",
+    "RewardItems": [],
+    "ParagraphID": [
+      4
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100106,
+    "LikabilityLevel": 9,
+    "LikabilityExp": 2670,
+    "FavorRewardDesc": "Likability_100106_Reward_Lv9",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      10,
+      14,
+      15
+    ]
+  },
+  {
+    "RoleID": 100106,
+    "LikabilityLevel": 10,
+    "LikabilityExp": 3910,
+    "FavorRewardDesc": "Likability_100106_Reward_Lv10",
+    "RewardItems": [],
+    "ParagraphID": [
+      5
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100107,
+    "LikabilityLevel": 0,
+    "LikabilityExp": 0,
+    "FavorRewardDesc": "",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100107,
+    "LikabilityLevel": 1,
+    "LikabilityExp": 120,
+    "FavorRewardDesc": "Likability_100107_Reward_Lv1",
+    "RewardItems": [],
+    "ParagraphID": [
+      1
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100107,
+    "LikabilityLevel": 2,
+    "LikabilityExp": 180,
+    "FavorRewardDesc": "Likability_100107_Reward_Lv2",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      13,
+      36
+    ]
+  },
+  {
+    "RoleID": 100107,
+    "LikabilityLevel": 3,
+    "LikabilityExp": 260,
+    "FavorRewardDesc": "Likability_100107_Reward_Lv3",
+    "RewardItems": [],
+    "ParagraphID": [
+      2
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100107,
+    "LikabilityLevel": 4,
+    "LikabilityExp": 390,
+    "FavorRewardDesc": "Likability_100107_Reward_Lv4",
+    "RewardItems": [],
+    "ParagraphID": [
+      3
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100107,
+    "LikabilityLevel": 5,
+    "LikabilityExp": 570,
+    "FavorRewardDesc": "Likability_100107_Reward_Lv5",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      8,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ]
+  },
+  {
+    "RoleID": 100107,
+    "LikabilityLevel": 6,
+    "LikabilityExp": 840,
+    "FavorRewardDesc": "Likability_100107_Reward_Lv6",
+    "RewardItems": [
+      {
+        "Id": 10010702,
+        "Count": 1
+      }
+    ],
+    "ParagraphID": [],
+    "DialogueID": [
+      11,
+      12
+    ]
+  },
+  {
+    "RoleID": 100107,
+    "LikabilityLevel": 7,
+    "LikabilityExp": 1240,
+    "FavorRewardDesc": "Likability_100107_Reward_Lv7",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      9,
+      37,
+      38,
+      39,
+      40
+    ]
+  },
+  {
+    "RoleID": 100107,
+    "LikabilityLevel": 8,
+    "LikabilityExp": 1820,
+    "FavorRewardDesc": "Likability_100107_Reward_Lv8",
+    "RewardItems": [],
+    "ParagraphID": [
+      4
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100107,
+    "LikabilityLevel": 9,
+    "LikabilityExp": 2670,
+    "FavorRewardDesc": "Likability_100107_Reward_Lv9",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      10,
+      14,
+      15
+    ]
+  },
+  {
+    "RoleID": 100107,
+    "LikabilityLevel": 10,
+    "LikabilityExp": 3910,
+    "FavorRewardDesc": "Likability_100107_Reward_Lv10",
+    "RewardItems": [],
+    "ParagraphID": [
+      5
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100108,
+    "LikabilityLevel": 0,
+    "LikabilityExp": 0,
+    "FavorRewardDesc": "",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100108,
+    "LikabilityLevel": 1,
+    "LikabilityExp": 120,
+    "FavorRewardDesc": "Likability_100108_Reward_Lv1",
+    "RewardItems": [],
+    "ParagraphID": [
+      1
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100108,
+    "LikabilityLevel": 2,
+    "LikabilityExp": 180,
+    "FavorRewardDesc": "Likability_100108_Reward_Lv2",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      13,
+      36
+    ]
+  },
+  {
+    "RoleID": 100108,
+    "LikabilityLevel": 3,
+    "LikabilityExp": 260,
+    "FavorRewardDesc": "Likability_100108_Reward_Lv3",
+    "RewardItems": [],
+    "ParagraphID": [
+      2
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100108,
+    "LikabilityLevel": 4,
+    "LikabilityExp": 390,
+    "FavorRewardDesc": "Likability_100108_Reward_Lv4",
+    "RewardItems": [],
+    "ParagraphID": [
+      3
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100108,
+    "LikabilityLevel": 5,
+    "LikabilityExp": 570,
+    "FavorRewardDesc": "Likability_100108_Reward_Lv5",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      8,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ]
+  },
+  {
+    "RoleID": 100108,
+    "LikabilityLevel": 6,
+    "LikabilityExp": 840,
+    "FavorRewardDesc": "Likability_100108_Reward_Lv6",
+    "RewardItems": [
+      {
+        "Id": 10010802,
+        "Count": 1
+      }
+    ],
+    "ParagraphID": [],
+    "DialogueID": [
+      11,
+      12
+    ]
+  },
+  {
+    "RoleID": 100108,
+    "LikabilityLevel": 7,
+    "LikabilityExp": 1240,
+    "FavorRewardDesc": "Likability_100108_Reward_Lv7",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      9,
+      37,
+      38,
+      39,
+      40
+    ]
+  },
+  {
+    "RoleID": 100108,
+    "LikabilityLevel": 8,
+    "LikabilityExp": 1820,
+    "FavorRewardDesc": "Likability_100108_Reward_Lv8",
+    "RewardItems": [],
+    "ParagraphID": [
+      4
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100108,
+    "LikabilityLevel": 9,
+    "LikabilityExp": 2670,
+    "FavorRewardDesc": "Likability_100108_Reward_Lv9",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      10,
+      14,
+      15
+    ]
+  },
+  {
+    "RoleID": 100108,
+    "LikabilityLevel": 10,
+    "LikabilityExp": 3910,
+    "FavorRewardDesc": "Likability_100108_Reward_Lv10",
+    "RewardItems": [],
+    "ParagraphID": [
+      5
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100406,
+    "LikabilityLevel": 0,
+    "LikabilityExp": 0,
+    "FavorRewardDesc": "",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100406,
+    "LikabilityLevel": 1,
+    "LikabilityExp": 120,
+    "FavorRewardDesc": "Likability_100406_Reward_Lv1",
+    "RewardItems": [],
+    "ParagraphID": [
+      1
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100406,
+    "LikabilityLevel": 2,
+    "LikabilityExp": 180,
+    "FavorRewardDesc": "Likability_100406_Reward_Lv2",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      13,
+      36
+    ]
+  },
+  {
+    "RoleID": 100406,
+    "LikabilityLevel": 3,
+    "LikabilityExp": 260,
+    "FavorRewardDesc": "Likability_100406_Reward_Lv3",
+    "RewardItems": [],
+    "ParagraphID": [
+      2
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100406,
+    "LikabilityLevel": 4,
+    "LikabilityExp": 390,
+    "FavorRewardDesc": "Likability_100406_Reward_Lv4",
+    "RewardItems": [],
+    "ParagraphID": [
+      3
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100406,
+    "LikabilityLevel": 5,
+    "LikabilityExp": 570,
+    "FavorRewardDesc": "Likability_100406_Reward_Lv5",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      8,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ]
+  },
+  {
+    "RoleID": 100406,
+    "LikabilityLevel": 6,
+    "LikabilityExp": 840,
+    "FavorRewardDesc": "Likability_100406_Reward_Lv6",
+    "RewardItems": [
+      {
+        "Id": 10040602,
+        "Count": 1
+      }
+    ],
+    "ParagraphID": [],
+    "DialogueID": [
+      11,
+      12
+    ]
+  },
+  {
+    "RoleID": 100406,
+    "LikabilityLevel": 7,
+    "LikabilityExp": 1240,
+    "FavorRewardDesc": "Likability_100406_Reward_Lv7",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      9,
+      37,
+      38,
+      39,
+      40
+    ]
+  },
+  {
+    "RoleID": 100406,
+    "LikabilityLevel": 8,
+    "LikabilityExp": 1820,
+    "FavorRewardDesc": "Likability_100406_Reward_Lv8",
+    "RewardItems": [],
+    "ParagraphID": [
+      4
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100406,
+    "LikabilityLevel": 9,
+    "LikabilityExp": 2670,
+    "FavorRewardDesc": "Likability_100406_Reward_Lv9",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      10,
+      14,
+      15
+    ]
+  },
+  {
+    "RoleID": 100406,
+    "LikabilityLevel": 10,
+    "LikabilityExp": 3910,
+    "FavorRewardDesc": "Likability_100406_Reward_Lv10",
+    "RewardItems": [],
+    "ParagraphID": [
+      5
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100407,
+    "LikabilityLevel": 0,
+    "LikabilityExp": 0,
+    "FavorRewardDesc": "",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100407,
+    "LikabilityLevel": 1,
+    "LikabilityExp": 120,
+    "FavorRewardDesc": "Likability_100407_Reward_Lv1",
+    "RewardItems": [],
+    "ParagraphID": [
+      1
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100407,
+    "LikabilityLevel": 2,
+    "LikabilityExp": 180,
+    "FavorRewardDesc": "Likability_100407_Reward_Lv2",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      13,
+      36
+    ]
+  },
+  {
+    "RoleID": 100407,
+    "LikabilityLevel": 3,
+    "LikabilityExp": 260,
+    "FavorRewardDesc": "Likability_100407_Reward_Lv3",
+    "RewardItems": [],
+    "ParagraphID": [
+      2
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100407,
+    "LikabilityLevel": 4,
+    "LikabilityExp": 390,
+    "FavorRewardDesc": "Likability_100407_Reward_Lv4",
+    "RewardItems": [],
+    "ParagraphID": [
+      3
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100407,
+    "LikabilityLevel": 5,
+    "LikabilityExp": 570,
+    "FavorRewardDesc": "Likability_100407_Reward_Lv5",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      8,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ]
+  },
+  {
+    "RoleID": 100407,
+    "LikabilityLevel": 6,
+    "LikabilityExp": 840,
+    "FavorRewardDesc": "Likability_100407_Reward_Lv6",
+    "RewardItems": [
+      {
+        "Id": 10040702,
+        "Count": 1
+      }
+    ],
+    "ParagraphID": [],
+    "DialogueID": [
+      11,
+      12
+    ]
+  },
+  {
+    "RoleID": 100407,
+    "LikabilityLevel": 7,
+    "LikabilityExp": 1240,
+    "FavorRewardDesc": "Likability_100407_Reward_Lv7",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      9,
+      37,
+      38,
+      39,
+      40
+    ]
+  },
+  {
+    "RoleID": 100407,
+    "LikabilityLevel": 8,
+    "LikabilityExp": 1820,
+    "FavorRewardDesc": "Likability_100407_Reward_Lv8",
+    "RewardItems": [],
+    "ParagraphID": [
+      4
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100407,
+    "LikabilityLevel": 9,
+    "LikabilityExp": 2670,
+    "FavorRewardDesc": "Likability_100407_Reward_Lv9",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      10,
+      14,
+      15
+    ]
+  },
+  {
+    "RoleID": 100407,
+    "LikabilityLevel": 10,
+    "LikabilityExp": 3910,
+    "FavorRewardDesc": "Likability_100407_Reward_Lv10",
+    "RewardItems": [],
+    "ParagraphID": [
+      5
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100408,
+    "LikabilityLevel": 0,
+    "LikabilityExp": 0,
+    "FavorRewardDesc": "",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100408,
+    "LikabilityLevel": 1,
+    "LikabilityExp": 120,
+    "FavorRewardDesc": "Likability_100408_Reward_Lv1",
+    "RewardItems": [],
+    "ParagraphID": [
+      1
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100408,
+    "LikabilityLevel": 2,
+    "LikabilityExp": 180,
+    "FavorRewardDesc": "Likability_100408_Reward_Lv2",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      13,
+      36
+    ]
+  },
+  {
+    "RoleID": 100408,
+    "LikabilityLevel": 3,
+    "LikabilityExp": 260,
+    "FavorRewardDesc": "Likability_100408_Reward_Lv3",
+    "RewardItems": [],
+    "ParagraphID": [
+      2
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100408,
+    "LikabilityLevel": 4,
+    "LikabilityExp": 390,
+    "FavorRewardDesc": "Likability_100408_Reward_Lv4",
+    "RewardItems": [],
+    "ParagraphID": [
+      3
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100408,
+    "LikabilityLevel": 5,
+    "LikabilityExp": 570,
+    "FavorRewardDesc": "Likability_100408_Reward_Lv5",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      8,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ]
+  },
+  {
+    "RoleID": 100408,
+    "LikabilityLevel": 6,
+    "LikabilityExp": 840,
+    "FavorRewardDesc": "Likability_100408_Reward_Lv6",
+    "RewardItems": [
+      {
+        "Id": 10040802,
+        "Count": 1
+      }
+    ],
+    "ParagraphID": [],
+    "DialogueID": [
+      11,
+      12
+    ]
+  },
+  {
+    "RoleID": 100408,
+    "LikabilityLevel": 7,
+    "LikabilityExp": 1240,
+    "FavorRewardDesc": "Likability_100408_Reward_Lv7",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      9,
+      37,
+      38,
+      39,
+      40
+    ]
+  },
+  {
+    "RoleID": 100408,
+    "LikabilityLevel": 8,
+    "LikabilityExp": 1820,
+    "FavorRewardDesc": "Likability_100408_Reward_Lv8",
+    "RewardItems": [],
+    "ParagraphID": [
+      4
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100408,
+    "LikabilityLevel": 9,
+    "LikabilityExp": 2670,
+    "FavorRewardDesc": "Likability_100408_Reward_Lv9",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      10,
+      14,
+      15
+    ]
+  },
+  {
+    "RoleID": 100408,
+    "LikabilityLevel": 10,
+    "LikabilityExp": 3910,
+    "FavorRewardDesc": "Likability_100408_Reward_Lv10",
+    "RewardItems": [],
+    "ParagraphID": [
+      5
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100409,
+    "LikabilityLevel": 0,
+    "LikabilityExp": 0,
+    "FavorRewardDesc": "",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100409,
+    "LikabilityLevel": 1,
+    "LikabilityExp": 120,
+    "FavorRewardDesc": "Likability_100409_Reward_Lv1",
+    "RewardItems": [],
+    "ParagraphID": [
+      1
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100409,
+    "LikabilityLevel": 2,
+    "LikabilityExp": 180,
+    "FavorRewardDesc": "Likability_100409_Reward_Lv2",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      13,
+      36
+    ]
+  },
+  {
+    "RoleID": 100409,
+    "LikabilityLevel": 3,
+    "LikabilityExp": 260,
+    "FavorRewardDesc": "Likability_100409_Reward_Lv3",
+    "RewardItems": [],
+    "ParagraphID": [
+      2
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100409,
+    "LikabilityLevel": 4,
+    "LikabilityExp": 390,
+    "FavorRewardDesc": "Likability_100409_Reward_Lv4",
+    "RewardItems": [],
+    "ParagraphID": [
+      3
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100409,
+    "LikabilityLevel": 5,
+    "LikabilityExp": 570,
+    "FavorRewardDesc": "Likability_100409_Reward_Lv5",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      8,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ]
+  },
+  {
+    "RoleID": 100409,
+    "LikabilityLevel": 6,
+    "LikabilityExp": 840,
+    "FavorRewardDesc": "Likability_100409_Reward_Lv6",
+    "RewardItems": [
+      {
+        "Id": 10040902,
+        "Count": 1
+      }
+    ],
+    "ParagraphID": [],
+    "DialogueID": [
+      11,
+      12
+    ]
+  },
+  {
+    "RoleID": 100409,
+    "LikabilityLevel": 7,
+    "LikabilityExp": 1240,
+    "FavorRewardDesc": "Likability_100409_Reward_Lv7",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      9,
+      37,
+      38,
+      39,
+      40
+    ]
+  },
+  {
+    "RoleID": 100409,
+    "LikabilityLevel": 8,
+    "LikabilityExp": 1820,
+    "FavorRewardDesc": "Likability_100409_Reward_Lv8",
+    "RewardItems": [],
+    "ParagraphID": [
+      4
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100409,
+    "LikabilityLevel": 9,
+    "LikabilityExp": 2670,
+    "FavorRewardDesc": "Likability_100409_Reward_Lv9",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      10,
+      14,
+      15
+    ]
+  },
+  {
+    "RoleID": 100409,
+    "LikabilityLevel": 10,
+    "LikabilityExp": 3910,
+    "FavorRewardDesc": "Likability_100409_Reward_Lv10",
+    "RewardItems": [],
+    "ParagraphID": [
+      5
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100410,
+    "LikabilityLevel": 0,
+    "LikabilityExp": 0,
+    "FavorRewardDesc": "",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100410,
+    "LikabilityLevel": 1,
+    "LikabilityExp": 120,
+    "FavorRewardDesc": "Likability_100410_Reward_Lv1",
+    "RewardItems": [],
+    "ParagraphID": [
+      1
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100410,
+    "LikabilityLevel": 2,
+    "LikabilityExp": 180,
+    "FavorRewardDesc": "Likability_100410_Reward_Lv2",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      13,
+      36
+    ]
+  },
+  {
+    "RoleID": 100410,
+    "LikabilityLevel": 3,
+    "LikabilityExp": 260,
+    "FavorRewardDesc": "Likability_100410_Reward_Lv3",
+    "RewardItems": [],
+    "ParagraphID": [
+      2
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100410,
+    "LikabilityLevel": 4,
+    "LikabilityExp": 390,
+    "FavorRewardDesc": "Likability_100410_Reward_Lv4",
+    "RewardItems": [],
+    "ParagraphID": [
+      3
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100410,
+    "LikabilityLevel": 5,
+    "LikabilityExp": 570,
+    "FavorRewardDesc": "Likability_100410_Reward_Lv5",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      8,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ]
+  },
+  {
+    "RoleID": 100410,
+    "LikabilityLevel": 6,
+    "LikabilityExp": 840,
+    "FavorRewardDesc": "Likability_100410_Reward_Lv6",
+    "RewardItems": [
+      {
+        "Id": 10041002,
+        "Count": 1
+      }
+    ],
+    "ParagraphID": [],
+    "DialogueID": [
+      11,
+      12
+    ]
+  },
+  {
+    "RoleID": 100410,
+    "LikabilityLevel": 7,
+    "LikabilityExp": 1240,
+    "FavorRewardDesc": "Likability_100410_Reward_Lv7",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      9,
+      37,
+      38,
+      39,
+      40
+    ]
+  },
+  {
+    "RoleID": 100410,
+    "LikabilityLevel": 8,
+    "LikabilityExp": 1820,
+    "FavorRewardDesc": "Likability_100410_Reward_Lv8",
+    "RewardItems": [],
+    "ParagraphID": [
+      4
+    ],
+    "DialogueID": []
+  },
+  {
+    "RoleID": 100410,
+    "LikabilityLevel": 9,
+    "LikabilityExp": 2670,
+    "FavorRewardDesc": "Likability_100410_Reward_Lv9",
+    "RewardItems": [],
+    "ParagraphID": [],
+    "DialogueID": [
+      10,
+      14,
+      15
+    ]
+  },
+  {
+    "RoleID": 100410,
+    "LikabilityLevel": 10,
+    "LikabilityExp": 3910,
+    "FavorRewardDesc": "Likability_100410_Reward_Lv10",
+    "RewardItems": [],
+    "ParagraphID": [
+      5
+    ],
+    "DialogueID": []
+  }
+]

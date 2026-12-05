@@ -1,0 +1,231 @@
+[
+  {
+    "Id": 320001,
+    "ListCharacterId": [],
+    "Percentage": 0
+  },
+  {
+    "Id": 41025,
+    "ListCharacterId": [
+      100025
+    ],
+    "Percentage": 0.5
+  },
+  {
+    "Id": 43094,
+    "ListCharacterId": [
+      100094
+    ],
+    "Percentage": 0.5
+  },
+  {
+    "Id": 45088,
+    "ListCharacterId": [
+      100088
+    ],
+    "Percentage": 0.5
+  },
+  {
+    "Id": 44096,
+    "ListCharacterId": [
+      100096
+    ],
+    "Percentage": 0.5
+  },
+  {
+    "Id": 42095,
+    "ListCharacterId": [
+      100095
+    ],
+    "Percentage": 0.5
+  },
+  {
+    "Id": 41084,
+    "ListCharacterId": [
+      100084
+    ],
+    "Percentage": 0.5
+  },
+  {
+    "Id": 43021,
+    "ListCharacterId": [
+      100021
+    ],
+    "Percentage": 0.5
+  },
+  {
+    "Id": 45009,
+    "ListCharacterId": [
+      100009
+    ],
+    "Percentage": 0.5
+  },
+  {
+    "Id": 44008,
+    "ListCharacterId": [
+      100008
+    ],
+    "Percentage": 0.5
+  },
+  {
+    "Id": 42082,
+    "ListCharacterId": [
+      100082
+    ],
+    "Percentage": 0.5
+  },
+  {
+    "Id": 41026,
+    "ListCharacterId": [
+      100026
+    ],
+    "Percentage": 0.5
+  },
+  {
+    "Id": 43085,
+    "ListCharacterId": [
+      100085
+    ],
+    "Percentage": 0.5
+  },
+  {
+    "Id": 45054,
+    "ListCharacterId": [
+      100054
+    ],
+    "Percentage": 0.5
+  },
+  {
+    "Id": 44007,
+    "ListCharacterId": [
+      100007
+    ],
+    "Percentage": 0.5
+  },
+  {
+    "Id": 51010,
+    "ListCharacterId": [
+      100010
+    ],
+    "Percentage": 0.5
+  },
+  {
+    "Id": 55093,
+    "ListCharacterId": [
+      100093
+    ],
+    "Percentage": 0.5
+  },
+  {
+    "Id": 52054,
+    "ListCharacterId": [
+      100054
+    ],
+    "Percentage": 0.5
+  },
+  {
+    "Id": 54047,
+    "ListCharacterId": [
+      100047
+    ],
+    "Percentage": 0.5
+  },
+  {
+    "Id": 51008,
+    "ListCharacterId": [
+      100008
+    ],
+    "Percentage": 0.5
+  },
+  {
+    "Id": 55082,
+    "ListCharacterId": [
+      100082
+    ],
+    "Percentage": 0.5
+  },
+  {
+    "Id": 52029,
+    "ListCharacterId": [
+      100029
+    ],
+    "Percentage": 0.5
+  },
+  {
+    "Id": 54031,
+    "ListCharacterId": [
+      100031
+    ],
+    "Percentage": 0.5
+  },
+  {
+    "Id": 51006,
+    "ListCharacterId": [
+      100006
+    ],
+    "Percentage": 0.5
+  },
+  {
+    "Id": 55098,
+    "ListCharacterId": [
+      100098
+    ],
+    "Percentage": 0.5
+  },
+  {
+    "Id": 52030,
+    "ListCharacterId": [
+      100030
+    ],
+    "Percentage": 0.5
+  },
+  {
+    "Id": 540472,
+    "ListCharacterId": [
+      100047
+    ],
+    "Percentage": 0.5
+  },
+  {
+    "Id": 510102,
+    "ListCharacterId": [
+      100010
+    ],
+    "Percentage": 0.5
+  },
+  {
+    "Id": 55094,
+    "ListCharacterId": [
+      100094
+    ],
+    "Percentage": 0.5
+  },
+  {
+    "Id": 71406,
+    "ListCharacterId": [
+      100406
+    ],
+    "Percentage": 0.5
+  },
+  {
+    "Id": 71409,
+    "ListCharacterId": [
+      100409
+    ],
+    "Percentage": 0.5
+  },
+  {
+    "Id": 71408,
+    "ListCharacterId": [
+      100408
+    ],
+    "Percentage": 0.5
+  },
+  {
+    "Id": 71410,
+    "ListCharacterId": [
+      100410
+    ],
+    "Percentage": 0.5
+  }
+]

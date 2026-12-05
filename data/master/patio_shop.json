@@ -1,0 +1,24 @@
+[
+  {
+    "Id": 10005,
+    "ShopID": [
+      90601,
+      90602
+    ],
+    "ExchangeItem": 0,
+    "ExchangeItemId": 0,
+    "ExchangeItemScale": 0,
+    "MailID": 0
+  },
+  {
+    "Id": 20004,
+    "ShopID": [
+      90701,
+      90702
+    ],
+    "ExchangeItem": 1,
+    "ExchangeItemId": 1004,
+    "ExchangeItemScale": 10,
+    "MailID": 3000011
+  }
+]

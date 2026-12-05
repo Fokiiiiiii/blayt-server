@@ -1,0 +1,76 @@
+[
+  {
+    "ID": 1,
+    "Rewards": [
+      {
+        "Id": 4,
+        "Count": 60
+      },
+      {
+        "Id": 1110001,
+        "Count": 1
+      },
+      {
+        "Id": 2,
+        "Count": 50
+      },
+      {
+        "Id": 4,
+        "Count": 60
+      },
+      {
+        "Id": 1110001,
+        "Count": 1
+      },
+      {
+        "Id": 2,
+        "Count": 50
+      },
+      {
+        "Id": 1220104,
+        "Count": 1
+      }
+    ],
+    "CountID": 7,
+    "TimeID": 24,
+    "PosterPath": "Assets/Art_Out/UI/Texture/UI_Pic_Main/UI_Poster/Special/Poster_Special_A00025.png",
+    "MailID": 3000003
+  },
+  {
+    "ID": 2,
+    "Rewards": [
+      {
+        "Id": 4,
+        "Count": 60
+      },
+      {
+        "Id": 1110001,
+        "Count": 1
+      },
+      {
+        "Id": 2,
+        "Count": 50
+      },
+      {
+        "Id": 4,
+        "Count": 60
+      },
+      {
+        "Id": 1110001,
+        "Count": 1
+      },
+      {
+        "Id": 2,
+        "Count": 50
+      },
+      {
+        "Id": 1220104,
+        "Count": 1
+      }
+    ],
+    "CountID": 7,
+    "TimeID": 24,
+    "PosterPath": "Assets/Art_Out/UI/Texture/UI_Pic_Main/UI_Poster/Special/Poster_Special_A00012.png",
+    "MailID": 3000003
+  }
+]

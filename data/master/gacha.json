@@ -1,0 +1,1820 @@
+[
+  {
+    "Id": 320001,
+    "PoolId": 10001,
+    "SingleCost": {
+      "Id": 2,
+      "Count": 120
+    },
+    "LimitSingleCost": {
+      "Id": 2,
+      "Count": 120
+    },
+    "DailyFreeCount": 0,
+    "LimitOneCount": 0,
+    "BtnDisplay": [
+      1,
+      10
+    ],
+    "MaxCount": 0,
+    "LimitTenCount": 0,
+    "TicketItemID": 1110001,
+    "TenTicketItemID": 1110101,
+    "PoolEndConvertPatioCoin": 0,
+    "PatioCoin": 1120001,
+    "PatioPrice": 200,
+    "PatioItemList": [
+      100001,
+      100006,
+      100007,
+      100008,
+      100009,
+      100010,
+      100012,
+      100021,
+      100025,
+      100026,
+      100029,
+      100030,
+      100031,
+      100054,
+      100082,
+      100084,
+      100093,
+      100094,
+      100096,
+      100098
+    ],
+    "RoleTest": [],
+    "Magnifiers": [],
+    "SortID": 5,
+    "GachaType": "Gacha_Type_01",
+    "GachaGroup": 1,
+    "NameKey": "Gacha_Name_320001",
+    "PriceId": [
+      1110002,
+      1110001,
+      2,
+      11
+    ],
+    "bannerPicPath": "Assets/Art_Out/UI/Texture/DrawPannelNew/DrawPanelBanner/UI_Button_Fullmobilization.png",
+    "PicPath": "DrawMain_pictorial_ordinary.json",
+    "TicketIconPath": "Assets/Art_Out/UI/Texture/Icon/Coin/Icon_Currency_08.png"
+  },
+  {
+    "Id": 41025,
+    "PoolId": 41025,
+    "SingleCost": {
+      "Id": 2,
+      "Count": 120
+    },
+    "LimitSingleCost": {
+      "Id": 2,
+      "Count": 120
+    },
+    "DailyFreeCount": 0,
+    "LimitOneCount": 0,
+    "BtnDisplay": [
+      1,
+      10
+    ],
+    "MaxCount": 0,
+    "LimitTenCount": 0,
+    "TicketItemID": 1110001,
+    "TenTicketItemID": 1110101,
+    "PoolEndConvertPatioCoin": 0,
+    "PatioCoin": 1120002,
+    "PatioPrice": 150,
+    "PatioItemList": [
+      100001,
+      100006,
+      100025,
+      100026,
+      100031,
+      100084,
+      100093
+    ],
+    "RoleTest": [
+      1
+    ],
+    "Magnifiers": [
+      {
+        "x": 100025,
+        "y": -155,
+        "z": -115
+      }
+    ],
+    "SortID": 2,
+    "GachaType": "Gacha_Type_04",
+    "GachaGroup": 2,
+    "NameKey": "Gacha_Name_41025",
+    "PriceId": [
+      1110002,
+      1110001,
+      2,
+      11
+    ],
+    "bannerPicPath": "Assets/Art_Out/UI/Texture/DrawPannelNew/DrawPanelBanner/UI_Button_Job_A00025.png",
+    "PicPath": "Poster_Job_A00025.json",
+    "TicketIconPath": "Assets/Art_Out/UI/Texture/Icon/Coin/Icon_Currency_08.png"
+  },
+  {
+    "Id": 43094,
+    "PoolId": 43094,
+    "SingleCost": {
+      "Id": 2,
+      "Count": 120
+    },
+    "LimitSingleCost": {
+      "Id": 2,
+      "Count": 120
+    },
+    "DailyFreeCount": 0,
+    "LimitOneCount": 0,
+    "BtnDisplay": [
+      1,
+      10
+    ],
+    "MaxCount": 0,
+    "LimitTenCount": 0,
+    "TicketItemID": 1110001,
+    "TenTicketItemID": 1110101,
+    "PoolEndConvertPatioCoin": 0,
+    "PatioCoin": 1120002,
+    "PatioPrice": 150,
+    "PatioItemList": [
+      100012,
+      100021,
+      100030,
+      100094
+    ],
+    "RoleTest": [
+      1
+    ],
+    "Magnifiers": [
+      {
+        "x": 100094,
+        "y": -155,
+        "z": -115
+      }
+    ],
+    "SortID": 2,
+    "GachaType": "Gacha_Type_04",
+    "GachaGroup": 2,
+    "NameKey": "Gacha_Name_43094",
+    "PriceId": [
+      1110002,
+      1110001,
+      2,
+      11
+    ],
+    "bannerPicPath": "Assets/Art_Out/UI/Texture/DrawPannelNew/DrawPanelBanner/UI_Button_Job_A00094.png",
+    "PicPath": "Poster_Job_A00094.json",
+    "TicketIconPath": "Assets/Art_Out/UI/Texture/Icon/Coin/Icon_Currency_08.png"
+  },
+  {
+    "Id": 45088,
+    "PoolId": 45088,
+    "SingleCost": {
+      "Id": 2,
+      "Count": 120
+    },
+    "LimitSingleCost": {
+      "Id": 2,
+      "Count": 120
+    },
+    "DailyFreeCount": 0,
+    "LimitOneCount": 0,
+    "BtnDisplay": [
+      1,
+      10
+    ],
+    "MaxCount": 0,
+    "LimitTenCount": 0,
+    "TicketItemID": 1110001,
+    "TenTicketItemID": 1110101,
+    "PoolEndConvertPatioCoin": 0,
+    "PatioCoin": 1120002,
+    "PatioPrice": 150,
+    "PatioItemList": [
+      100009,
+      100054,
+      100088,
+      100098
+    ],
+    "RoleTest": [
+      1
+    ],
+    "Magnifiers": [
+      {
+        "x": 100088,
+        "y": -155,
+        "z": -115
+      }
+    ],
+    "SortID": 2,
+    "GachaType": "Gacha_Type_04",
+    "GachaGroup": 2,
+    "NameKey": "Gacha_Name_45088",
+    "PriceId": [
+      1110002,
+      1110001,
+      2,
+      11
+    ],
+    "bannerPicPath": "Assets/Art_Out/UI/Texture/DrawPannelNew/DrawPanelBanner/UI_Button_Job_A00088.png",
+    "PicPath": "Poster_Job_A00088.json",
+    "TicketIconPath": "Assets/Art_Out/UI/Texture/Icon/Coin/Icon_Currency_08.png"
+  },
+  {
+    "Id": 44096,
+    "PoolId": 44096,
+    "SingleCost": {
+      "Id": 2,
+      "Count": 120
+    },
+    "LimitSingleCost": {
+      "Id": 2,
+      "Count": 120
+    },
+    "DailyFreeCount": 0,
+    "LimitOneCount": 0,
+    "BtnDisplay": [
+      1,
+      10
+    ],
+    "MaxCount": 0,
+    "LimitTenCount": 0,
+    "TicketItemID": 1110001,
+    "TenTicketItemID": 1110101,
+    "PoolEndConvertPatioCoin": 0,
+    "PatioCoin": 1120002,
+    "PatioPrice": 150,
+    "PatioItemList": [
+      100007,
+      100008,
+      100096
+    ],
+    "RoleTest": [
+      1
+    ],
+    "Magnifiers": [
+      {
+        "x": 100096,
+        "y": -155,
+        "z": -115
+      }
+    ],
+    "SortID": 2,
+    "GachaType": "Gacha_Type_04",
+    "GachaGroup": 2,
+    "NameKey": "Gacha_Name_44096",
+    "PriceId": [
+      1110002,
+      1110001,
+      2,
+      11
+    ],
+    "bannerPicPath": "Assets/Art_Out/UI/Texture/DrawPannelNew/DrawPanelBanner/UI_Button_Job_A00096.png",
+    "PicPath": "Poster_Job_A00096.json",
+    "TicketIconPath": "Assets/Art_Out/UI/Texture/Icon/Coin/Icon_Currency_08.png"
+  },
+  {
+    "Id": 42095,
+    "PoolId": 42095,
+    "SingleCost": {
+      "Id": 2,
+      "Count": 120
+    },
+    "LimitSingleCost": {
+      "Id": 2,
+      "Count": 120
+    },
+    "DailyFreeCount": 0,
+    "LimitOneCount": 0,
+    "BtnDisplay": [
+      1,
+      10
+    ],
+    "MaxCount": 0,
+    "LimitTenCount": 0,
+    "TicketItemID": 1110001,
+    "TenTicketItemID": 1110101,
+    "PoolEndConvertPatioCoin": 0,
+    "PatioCoin": 1120002,
+    "PatioPrice": 150,
+    "PatioItemList": [
+      100010,
+      100029,
+      100082,
+      100095
+    ],
+    "RoleTest": [
+      1
+    ],
+    "Magnifiers": [
+      {
+        "x": 100095,
+        "y": -155,
+        "z": -115
+      }
+    ],
+    "SortID": 2,
+    "GachaType": "Gacha_Type_04",
+    "GachaGroup": 2,
+    "NameKey": "Gacha_Name_42095",
+    "PriceId": [
+      1110002,
+      1110001,
+      2,
+      11
+    ],
+    "bannerPicPath": "Assets/Art_Out/UI/Texture/DrawPannelNew/DrawPanelBanner/UI_Button_Job_A00095.png",
+    "PicPath": "Poster_Job_A00095.json",
+    "TicketIconPath": "Assets/Art_Out/UI/Texture/Icon/Coin/Icon_Currency_08.png"
+  },
+  {
+    "Id": 41084,
+    "PoolId": 41084,
+    "SingleCost": {
+      "Id": 2,
+      "Count": 120
+    },
+    "LimitSingleCost": {
+      "Id": 2,
+      "Count": 120
+    },
+    "DailyFreeCount": 0,
+    "LimitOneCount": 0,
+    "BtnDisplay": [
+      1,
+      10
+    ],
+    "MaxCount": 0,
+    "LimitTenCount": 0,
+    "TicketItemID": 1110001,
+    "TenTicketItemID": 1110101,
+    "PoolEndConvertPatioCoin": 0,
+    "PatioCoin": 1120002,
+    "PatioPrice": 150,
+    "PatioItemList": [
+      100001,
+      100006,
+      100025,
+      100026,
+      100031,
+      100084,
+      100093
+    ],
+    "RoleTest": [
+      1
+    ],
+    "Magnifiers": [
+      {
+        "x": 100084,
+        "y": -155,
+        "z": -115
+      }
+    ],
+    "SortID": 2,
+    "GachaType": "Gacha_Type_04",
+    "GachaGroup": 2,
+    "NameKey": "Gacha_Name_41084",
+    "PriceId": [
+      1110002,
+      1110001,
+      2,
+      11
+    ],
+    "bannerPicPath": "Assets/Art_Out/UI/Texture/DrawPannelNew/DrawPanelBanner/UI_Button_Job_A00084.png",
+    "PicPath": "Poster_Job_A00084.json",
+    "TicketIconPath": "Assets/Art_Out/UI/Texture/Icon/Coin/Icon_Currency_08.png"
+  },
+  {
+    "Id": 43021,
+    "PoolId": 43021,
+    "SingleCost": {
+      "Id": 2,
+      "Count": 120
+    },
+    "LimitSingleCost": {
+      "Id": 2,
+      "Count": 120
+    },
+    "DailyFreeCount": 0,
+    "LimitOneCount": 0,
+    "BtnDisplay": [
+      1,
+      10
+    ],
+    "MaxCount": 0,
+    "LimitTenCount": 0,
+    "TicketItemID": 1110001,
+    "TenTicketItemID": 1110101,
+    "PoolEndConvertPatioCoin": 0,
+    "PatioCoin": 1120002,
+    "PatioPrice": 150,
+    "PatioItemList": [
+      100012,
+      100021,
+      100030,
+      100094
+    ],
+    "RoleTest": [
+      1
+    ],
+    "Magnifiers": [
+      {
+        "x": 100021,
+        "y": -155,
+        "z": -115
+      }
+    ],
+    "SortID": 2,
+    "GachaType": "Gacha_Type_04",
+    "GachaGroup": 2,
+    "NameKey": "Gacha_Name_43021",
+    "PriceId": [
+      1110002,
+      1110001,
+      2,
+      11
+    ],
+    "bannerPicPath": "Assets/Art_Out/UI/Texture/DrawPannelNew/DrawPanelBanner/UI_Button_Job_A00021.png",
+    "PicPath": "Poster_Job_A00021.json",
+    "TicketIconPath": "Assets/Art_Out/UI/Texture/Icon/Coin/Icon_Currency_08.png"
+  },
+  {
+    "Id": 45009,
+    "PoolId": 45009,
+    "SingleCost": {
+      "Id": 2,
+      "Count": 120
+    },
+    "LimitSingleCost": {
+      "Id": 2,
+      "Count": 120
+    },
+    "DailyFreeCount": 0,
+    "LimitOneCount": 0,
+    "BtnDisplay": [
+      1,
+      10
+    ],
+    "MaxCount": 0,
+    "LimitTenCount": 0,
+    "TicketItemID": 1110001,
+    "TenTicketItemID": 1110101,
+    "PoolEndConvertPatioCoin": 0,
+    "PatioCoin": 1120002,
+    "PatioPrice": 150,
+    "PatioItemList": [
+      100009,
+      100047,
+      100054,
+      100088,
+      100098
+    ],
+    "RoleTest": [
+      1
+    ],
+    "Magnifiers": [
+      {
+        "x": 100009,
+        "y": -155,
+        "z": -115
+      }
+    ],
+    "SortID": 2,
+    "GachaType": "Gacha_Type_04",
+    "GachaGroup": 2,
+    "NameKey": "Gacha_Name_45009",
+    "PriceId": [
+      1110002,
+      1110001,
+      2,
+      11
+    ],
+    "bannerPicPath": "Assets/Art_Out/UI/Texture/DrawPannelNew/DrawPanelBanner/UI_Button_Job_A00009.png",
+    "PicPath": "Poster_Job_A00009.json",
+    "TicketIconPath": "Assets/Art_Out/UI/Texture/Icon/Coin/Icon_Currency_08.png"
+  },
+  {
+    "Id": 44008,
+    "PoolId": 44008,
+    "SingleCost": {
+      "Id": 2,
+      "Count": 120
+    },
+    "LimitSingleCost": {
+      "Id": 2,
+      "Count": 120
+    },
+    "DailyFreeCount": 0,
+    "LimitOneCount": 0,
+    "BtnDisplay": [
+      1,
+      10
+    ],
+    "MaxCount": 0,
+    "LimitTenCount": 0,
+    "TicketItemID": 1110001,
+    "TenTicketItemID": 1110101,
+    "PoolEndConvertPatioCoin": 0,
+    "PatioCoin": 1120002,
+    "PatioPrice": 150,
+    "PatioItemList": [
+      100007,
+      100008,
+      100096
+    ],
+    "RoleTest": [
+      1
+    ],
+    "Magnifiers": [
+      {
+        "x": 100008,
+        "y": -155,
+        "z": -115
+      }
+    ],
+    "SortID": 2,
+    "GachaType": "Gacha_Type_04",
+    "GachaGroup": 2,
+    "NameKey": "Gacha_Name_44008",
+    "PriceId": [
+      1110002,
+      1110001,
+      2,
+      11
+    ],
+    "bannerPicPath": "Assets/Art_Out/UI/Texture/DrawPannelNew/DrawPanelBanner/UI_Button_Job_A00008.png",
+    "PicPath": "Poster_Job_A00008.json",
+    "TicketIconPath": "Assets/Art_Out/UI/Texture/Icon/Coin/Icon_Currency_08.png"
+  },
+  {
+    "Id": 42082,
+    "PoolId": 42082,
+    "SingleCost": {
+      "Id": 2,
+      "Count": 120
+    },
+    "LimitSingleCost": {
+      "Id": 2,
+      "Count": 120
+    },
+    "DailyFreeCount": 0,
+    "LimitOneCount": 0,
+    "BtnDisplay": [
+      1,
+      10
+    ],
+    "MaxCount": 0,
+    "LimitTenCount": 0,
+    "TicketItemID": 1110001,
+    "TenTicketItemID": 1110101,
+    "PoolEndConvertPatioCoin": 0,
+    "PatioCoin": 1120002,
+    "PatioPrice": 150,
+    "PatioItemList": [
+      100010,
+      100029,
+      100082,
+      100095
+    ],
+    "RoleTest": [
+      1
+    ],
+    "Magnifiers": [
+      {
+        "x": 100082,
+        "y": -155,
+        "z": -115
+      }
+    ],
+    "SortID": 2,
+    "GachaType": "Gacha_Type_04",
+    "GachaGroup": 2,
+    "NameKey": "Gacha_Name_42082",
+    "PriceId": [
+      1110002,
+      1110001,
+      2,
+      11
+    ],
+    "bannerPicPath": "Assets/Art_Out/UI/Texture/DrawPannelNew/DrawPanelBanner/UI_Button_Job_A00082.png",
+    "PicPath": "Poster_Job_A00082.json",
+    "TicketIconPath": "Assets/Art_Out/UI/Texture/Icon/Coin/Icon_Currency_08.png"
+  },
+  {
+    "Id": 41026,
+    "PoolId": 41026,
+    "SingleCost": {
+      "Id": 2,
+      "Count": 120
+    },
+    "LimitSingleCost": {
+      "Id": 2,
+      "Count": 120
+    },
+    "DailyFreeCount": 0,
+    "LimitOneCount": 0,
+    "BtnDisplay": [
+      1,
+      10
+    ],
+    "MaxCount": 0,
+    "LimitTenCount": 0,
+    "TicketItemID": 1110001,
+    "TenTicketItemID": 1110101,
+    "PoolEndConvertPatioCoin": 0,
+    "PatioCoin": 1120002,
+    "PatioPrice": 150,
+    "PatioItemList": [
+      100001,
+      100006,
+      100025,
+      100026,
+      100031,
+      100084,
+      100093
+    ],
+    "RoleTest": [
+      1
+    ],
+    "Magnifiers": [
+      {
+        "x": 100026,
+        "y": -155,
+        "z": -115
+      }
+    ],
+    "SortID": 2,
+    "GachaType": "Gacha_Type_04",
+    "GachaGroup": 2,
+    "NameKey": "Gacha_Name_41026",
+    "PriceId": [
+      1110002,
+      1110001,
+      2,
+      11
+    ],
+    "bannerPicPath": "Assets/Art_Out/UI/Texture/DrawPannelNew/DrawPanelBanner/UI_Button_Job_A00026.png",
+    "PicPath": "Poster_Job_A00026.json",
+    "TicketIconPath": "Assets/Art_Out/UI/Texture/Icon/Coin/Icon_Currency_08.png"
+  },
+  {
+    "Id": 43085,
+    "PoolId": 43085,
+    "SingleCost": {
+      "Id": 2,
+      "Count": 120
+    },
+    "LimitSingleCost": {
+      "Id": 2,
+      "Count": 120
+    },
+    "DailyFreeCount": 0,
+    "LimitOneCount": 0,
+    "BtnDisplay": [
+      1,
+      10
+    ],
+    "MaxCount": 0,
+    "LimitTenCount": 0,
+    "TicketItemID": 1110001,
+    "TenTicketItemID": 1110101,
+    "PoolEndConvertPatioCoin": 0,
+    "PatioCoin": 1120002,
+    "PatioPrice": 150,
+    "PatioItemList": [
+      100012,
+      100021,
+      100030,
+      100085,
+      100094
+    ],
+    "RoleTest": [
+      1
+    ],
+    "Magnifiers": [
+      {
+        "x": 100085,
+        "y": -155,
+        "z": -115
+      }
+    ],
+    "SortID": 2,
+    "GachaType": "Gacha_Type_04",
+    "GachaGroup": 2,
+    "NameKey": "Gacha_Name_43085",
+    "PriceId": [
+      1110002,
+      1110001,
+      2,
+      11
+    ],
+    "bannerPicPath": "Assets/Art_Out/UI/Texture/DrawPannelNew/DrawPanelBanner/UI_Button_Job_A00085.png",
+    "PicPath": "Poster_Job_A00085.json",
+    "TicketIconPath": "Assets/Art_Out/UI/Texture/Icon/Coin/Icon_Currency_08.png"
+  },
+  {
+    "Id": 45054,
+    "PoolId": 45054,
+    "SingleCost": {
+      "Id": 2,
+      "Count": 120
+    },
+    "LimitSingleCost": {
+      "Id": 2,
+      "Count": 120
+    },
+    "DailyFreeCount": 0,
+    "LimitOneCount": 0,
+    "BtnDisplay": [
+      1,
+      10
+    ],
+    "MaxCount": 0,
+    "LimitTenCount": 0,
+    "TicketItemID": 1110001,
+    "TenTicketItemID": 1110101,
+    "PoolEndConvertPatioCoin": 0,
+    "PatioCoin": 1120002,
+    "PatioPrice": 150,
+    "PatioItemList": [
+      100009,
+      100047,
+      100054,
+      100088,
+      100098
+    ],
+    "RoleTest": [
+      1
+    ],
+    "Magnifiers": [
+      {
+        "x": 100054,
+        "y": -155,
+        "z": -115
+      }
+    ],
+    "SortID": 2,
+    "GachaType": "Gacha_Type_04",
+    "GachaGroup": 2,
+    "NameKey": "Gacha_Name_45054",
+    "PriceId": [
+      1110002,
+      1110001,
+      2,
+      11
+    ],
+    "bannerPicPath": "Assets/Art_Out/UI/Texture/DrawPannelNew/DrawPanelBanner/UI_Button_Job_A00054.png",
+    "PicPath": "Poster_Job_A00054.json",
+    "TicketIconPath": "Assets/Art_Out/UI/Texture/Icon/Coin/Icon_Currency_08.png"
+  },
+  {
+    "Id": 44007,
+    "PoolId": 44007,
+    "SingleCost": {
+      "Id": 2,
+      "Count": 120
+    },
+    "LimitSingleCost": {
+      "Id": 2,
+      "Count": 120
+    },
+    "DailyFreeCount": 0,
+    "LimitOneCount": 0,
+    "BtnDisplay": [
+      1,
+      10
+    ],
+    "MaxCount": 0,
+    "LimitTenCount": 0,
+    "TicketItemID": 1110001,
+    "TenTicketItemID": 1110101,
+    "PoolEndConvertPatioCoin": 0,
+    "PatioCoin": 1120002,
+    "PatioPrice": 150,
+    "PatioItemList": [
+      100007,
+      100008,
+      100096
+    ],
+    "RoleTest": [
+      1
+    ],
+    "Magnifiers": [
+      {
+        "x": 100007,
+        "y": -155,
+        "z": -115
+      }
+    ],
+    "SortID": 2,
+    "GachaType": "Gacha_Type_04",
+    "GachaGroup": 2,
+    "NameKey": "Gacha_Name_44007",
+    "PriceId": [
+      1110002,
+      1110001,
+      2,
+      11
+    ],
+    "bannerPicPath": "Assets/Art_Out/UI/Texture/DrawPannelNew/DrawPanelBanner/UI_Button_Job_A00007.png",
+    "PicPath": "Poster_Job_A00007.json",
+    "TicketIconPath": "Assets/Art_Out/UI/Texture/Icon/Coin/Icon_Currency_08.png"
+  },
+  {
+    "Id": 51010,
+    "PoolId": 51010,
+    "SingleCost": {
+      "Id": 2,
+      "Count": 120
+    },
+    "LimitSingleCost": {
+      "Id": 2,
+      "Count": 120
+    },
+    "DailyFreeCount": 0,
+    "LimitOneCount": 0,
+    "BtnDisplay": [
+      1,
+      10
+    ],
+    "MaxCount": 0,
+    "LimitTenCount": 0,
+    "TicketItemID": 1110001,
+    "TenTicketItemID": 1110101,
+    "PoolEndConvertPatioCoin": 0,
+    "PatioCoin": 1120003,
+    "PatioPrice": 150,
+    "PatioItemList": [
+      100001,
+      100006,
+      100007,
+      100008,
+      100009,
+      100010,
+      100012
+    ],
+    "RoleTest": [
+      1
+    ],
+    "Magnifiers": [
+      {
+        "x": 100010,
+        "y": -155,
+        "z": -115
+      }
+    ],
+    "SortID": 3,
+    "GachaType": "Gacha_Type_05",
+    "GachaGroup": 3,
+    "NameKey": "Gacha_Name_51010",
+    "PriceId": [
+      1110002,
+      1110001,
+      2,
+      11
+    ],
+    "bannerPicPath": "Assets/Art_Out/UI/Texture/DrawPannelNew/DrawPanelBanner/UI_Button_Faction_A00010.png",
+    "PicPath": "Poster_Faction_A00010.json",
+    "TicketIconPath": "Assets/Art_Out/UI/Texture/Icon/Coin/Icon_Currency_08.png"
+  },
+  {
+    "Id": 55093,
+    "PoolId": 55093,
+    "SingleCost": {
+      "Id": 2,
+      "Count": 120
+    },
+    "LimitSingleCost": {
+      "Id": 2,
+      "Count": 120
+    },
+    "DailyFreeCount": 0,
+    "LimitOneCount": 0,
+    "BtnDisplay": [
+      1,
+      10
+    ],
+    "MaxCount": 0,
+    "LimitTenCount": 0,
+    "TicketItemID": 1110001,
+    "TenTicketItemID": 1110101,
+    "PoolEndConvertPatioCoin": 0,
+    "PatioCoin": 1120003,
+    "PatioPrice": 150,
+    "PatioItemList": [
+      100082,
+      100084,
+      100093,
+      100094,
+      100096,
+      100098
+    ],
+    "RoleTest": [
+      1
+    ],
+    "Magnifiers": [
+      {
+        "x": 100093,
+        "y": -155,
+        "z": -115
+      }
+    ],
+    "SortID": 3,
+    "GachaType": "Gacha_Type_05",
+    "GachaGroup": 3,
+    "NameKey": "Gacha_Name_55093",
+    "PriceId": [
+      1110002,
+      1110001,
+      2,
+      11
+    ],
+    "bannerPicPath": "Assets/Art_Out/UI/Texture/DrawPannelNew/DrawPanelBanner/UI_Button_Faction_A00093.png",
+    "PicPath": "Poster_Faction_A00093.json",
+    "TicketIconPath": "Assets/Art_Out/UI/Texture/Icon/Coin/Icon_Currency_08.png"
+  },
+  {
+    "Id": 52054,
+    "PoolId": 52054,
+    "SingleCost": {
+      "Id": 2,
+      "Count": 120
+    },
+    "LimitSingleCost": {
+      "Id": 2,
+      "Count": 120
+    },
+    "DailyFreeCount": 0,
+    "LimitOneCount": 0,
+    "BtnDisplay": [
+      1,
+      10
+    ],
+    "MaxCount": 0,
+    "LimitTenCount": 0,
+    "TicketItemID": 1110001,
+    "TenTicketItemID": 1110101,
+    "PoolEndConvertPatioCoin": 0,
+    "PatioCoin": 1120003,
+    "PatioPrice": 150,
+    "PatioItemList": [
+      100021,
+      100025,
+      100026,
+      100029,
+      100030,
+      100054
+    ],
+    "RoleTest": [
+      1
+    ],
+    "Magnifiers": [
+      {
+        "x": 100054,
+        "y": -155,
+        "z": -115
+      }
+    ],
+    "SortID": 3,
+    "GachaType": "Gacha_Type_05",
+    "GachaGroup": 3,
+    "NameKey": "Gacha_Name_52054",
+    "PriceId": [
+      1110002,
+      1110001,
+      2,
+      11
+    ],
+    "bannerPicPath": "Assets/Art_Out/UI/Texture/DrawPannelNew/DrawPanelBanner/UI_Button_Faction_A00054.png",
+    "PicPath": "Poster_Faction_A00054.json",
+    "TicketIconPath": "Assets/Art_Out/UI/Texture/Icon/Coin/Icon_Currency_08.png"
+  },
+  {
+    "Id": 54047,
+    "PoolId": 54047,
+    "SingleCost": {
+      "Id": 2,
+      "Count": 120
+    },
+    "LimitSingleCost": {
+      "Id": 2,
+      "Count": 120
+    },
+    "DailyFreeCount": 0,
+    "LimitOneCount": 0,
+    "BtnDisplay": [
+      1,
+      10
+    ],
+    "MaxCount": 0,
+    "LimitTenCount": 0,
+    "TicketItemID": 1110001,
+    "TenTicketItemID": 1110101,
+    "PoolEndConvertPatioCoin": 0,
+    "PatioCoin": 1120003,
+    "PatioPrice": 150,
+    "PatioItemList": [
+      100031,
+      100047
+    ],
+    "RoleTest": [
+      1
+    ],
+    "Magnifiers": [
+      {
+        "x": 100047,
+        "y": -155,
+        "z": -115
+      }
+    ],
+    "SortID": 3,
+    "GachaType": "Gacha_Type_05",
+    "GachaGroup": 3,
+    "NameKey": "Gacha_Name_54047",
+    "PriceId": [
+      1110002,
+      1110001,
+      2,
+      11
+    ],
+    "bannerPicPath": "Assets/Art_Out/UI/Texture/DrawPannelNew/DrawPanelBanner/UI_Button_Faction_A00047.png",
+    "PicPath": "Poster_Faction_A00047.json",
+    "TicketIconPath": "Assets/Art_Out/UI/Texture/Icon/Coin/Icon_Currency_08.png"
+  },
+  {
+    "Id": 51008,
+    "PoolId": 51008,
+    "SingleCost": {
+      "Id": 2,
+      "Count": 120
+    },
+    "LimitSingleCost": {
+      "Id": 2,
+      "Count": 120
+    },
+    "DailyFreeCount": 0,
+    "LimitOneCount": 0,
+    "BtnDisplay": [
+      1,
+      10
+    ],
+    "MaxCount": 0,
+    "LimitTenCount": 0,
+    "TicketItemID": 1110001,
+    "TenTicketItemID": 1110101,
+    "PoolEndConvertPatioCoin": 0,
+    "PatioCoin": 1120003,
+    "PatioPrice": 150,
+    "PatioItemList": [
+      100001,
+      100006,
+      100007,
+      100008,
+      100009,
+      100010,
+      100012,
+      100088
+    ],
+    "RoleTest": [
+      1
+    ],
+    "Magnifiers": [
+      {
+        "x": 100008,
+        "y": -155,
+        "z": -115
+      }
+    ],
+    "SortID": 3,
+    "GachaType": "Gacha_Type_05",
+    "GachaGroup": 3,
+    "NameKey": "Gacha_Name_51008",
+    "PriceId": [
+      1110002,
+      1110001,
+      2,
+      11
+    ],
+    "bannerPicPath": "Assets/Art_Out/UI/Texture/DrawPannelNew/DrawPanelBanner/UI_Button_Faction_A00008.png",
+    "PicPath": "Poster_Faction_A00008.json",
+    "TicketIconPath": "Assets/Art_Out/UI/Texture/Icon/Coin/Icon_Currency_08.png"
+  },
+  {
+    "Id": 55082,
+    "PoolId": 55082,
+    "SingleCost": {
+      "Id": 2,
+      "Count": 120
+    },
+    "LimitSingleCost": {
+      "Id": 2,
+      "Count": 120
+    },
+    "DailyFreeCount": 0,
+    "LimitOneCount": 0,
+    "BtnDisplay": [
+      1,
+      10
+    ],
+    "MaxCount": 0,
+    "LimitTenCount": 0,
+    "TicketItemID": 1110001,
+    "TenTicketItemID": 1110101,
+    "PoolEndConvertPatioCoin": 0,
+    "PatioCoin": 1120003,
+    "PatioPrice": 150,
+    "PatioItemList": [
+      100082,
+      100084,
+      100093,
+      100094,
+      100095,
+      100096,
+      100098
+    ],
+    "RoleTest": [
+      1
+    ],
+    "Magnifiers": [
+      {
+        "x": 100082,
+        "y": -155,
+        "z": -115
+      }
+    ],
+    "SortID": 3,
+    "GachaType": "Gacha_Type_05",
+    "GachaGroup": 3,
+    "NameKey": "Gacha_Name_55082",
+    "PriceId": [
+      1110002,
+      1110001,
+      2,
+      11
+    ],
+    "bannerPicPath": "Assets/Art_Out/UI/Texture/DrawPannelNew/DrawPanelBanner/UI_Button_Faction_A00082.png",
+    "PicPath": "Poster_Faction_A00082.json",
+    "TicketIconPath": "Assets/Art_Out/UI/Texture/Icon/Coin/Icon_Currency_08.png"
+  },
+  {
+    "Id": 52029,
+    "PoolId": 52029,
+    "SingleCost": {
+      "Id": 2,
+      "Count": 120
+    },
+    "LimitSingleCost": {
+      "Id": 2,
+      "Count": 120
+    },
+    "DailyFreeCount": 0,
+    "LimitOneCount": 0,
+    "BtnDisplay": [
+      1,
+      10
+    ],
+    "MaxCount": 0,
+    "LimitTenCount": 0,
+    "TicketItemID": 1110001,
+    "TenTicketItemID": 1110101,
+    "PoolEndConvertPatioCoin": 0,
+    "PatioCoin": 1120003,
+    "PatioPrice": 150,
+    "PatioItemList": [
+      100021,
+      100025,
+      100026,
+      100029,
+      100030,
+      100054
+    ],
+    "RoleTest": [
+      1
+    ],
+    "Magnifiers": [
+      {
+        "x": 100029,
+        "y": -155,
+        "z": -115
+      }
+    ],
+    "SortID": 3,
+    "GachaType": "Gacha_Type_05",
+    "GachaGroup": 3,
+    "NameKey": "Gacha_Name_52029",
+    "PriceId": [
+      1110002,
+      1110001,
+      2,
+      11
+    ],
+    "bannerPicPath": "Assets/Art_Out/UI/Texture/DrawPannelNew/DrawPanelBanner/UI_Button_Faction_A00029.png",
+    "PicPath": "Poster_Faction_A00029.json",
+    "TicketIconPath": "Assets/Art_Out/UI/Texture/Icon/Coin/Icon_Currency_08.png"
+  },
+  {
+    "Id": 54031,
+    "PoolId": 54031,
+    "SingleCost": {
+      "Id": 2,
+      "Count": 120
+    },
+    "LimitSingleCost": {
+      "Id": 2,
+      "Count": 120
+    },
+    "DailyFreeCount": 0,
+    "LimitOneCount": 0,
+    "BtnDisplay": [
+      1,
+      10
+    ],
+    "MaxCount": 0,
+    "LimitTenCount": 0,
+    "TicketItemID": 1110001,
+    "TenTicketItemID": 1110101,
+    "PoolEndConvertPatioCoin": 0,
+    "PatioCoin": 1120003,
+    "PatioPrice": 150,
+    "PatioItemList": [
+      100031,
+      100047
+    ],
+    "RoleTest": [
+      1
+    ],
+    "Magnifiers": [
+      {
+        "x": 100031,
+        "y": -155,
+        "z": -115
+      }
+    ],
+    "SortID": 3,
+    "GachaType": "Gacha_Type_05",
+    "GachaGroup": 3,
+    "NameKey": "Gacha_Name_54031",
+    "PriceId": [
+      1110002,
+      1110001,
+      2,
+      11
+    ],
+    "bannerPicPath": "Assets/Art_Out/UI/Texture/DrawPannelNew/DrawPanelBanner/UI_Button_Faction_A00031.png",
+    "PicPath": "Poster_Faction_A00031.json",
+    "TicketIconPath": "Assets/Art_Out/UI/Texture/Icon/Coin/Icon_Currency_08.png"
+  },
+  {
+    "Id": 51006,
+    "PoolId": 51006,
+    "SingleCost": {
+      "Id": 2,
+      "Count": 120
+    },
+    "LimitSingleCost": {
+      "Id": 2,
+      "Count": 120
+    },
+    "DailyFreeCount": 0,
+    "LimitOneCount": 0,
+    "BtnDisplay": [
+      1,
+      10
+    ],
+    "MaxCount": 0,
+    "LimitTenCount": 0,
+    "TicketItemID": 1110001,
+    "TenTicketItemID": 1110101,
+    "PoolEndConvertPatioCoin": 0,
+    "PatioCoin": 1120003,
+    "PatioPrice": 150,
+    "PatioItemList": [
+      100001,
+      100006,
+      100007,
+      100008,
+      100009,
+      100010,
+      100012,
+      100088
+    ],
+    "RoleTest": [
+      1
+    ],
+    "Magnifiers": [
+      {
+        "x": 100006,
+        "y": -155,
+        "z": -115
+      }
+    ],
+    "SortID": 3,
+    "GachaType": "Gacha_Type_05",
+    "GachaGroup": 3,
+    "NameKey": "Gacha_Name_51006",
+    "PriceId": [
+      1110002,
+      1110001,
+      2,
+      11
+    ],
+    "bannerPicPath": "Assets/Art_Out/UI/Texture/DrawPannelNew/DrawPanelBanner/UI_Button_Faction_A00006.png",
+    "PicPath": "Poster_Faction_A00006.json",
+    "TicketIconPath": "Assets/Art_Out/UI/Texture/Icon/Coin/Icon_Currency_08.png"
+  },
+  {
+    "Id": 55098,
+    "PoolId": 55098,
+    "SingleCost": {
+      "Id": 2,
+      "Count": 120
+    },
+    "LimitSingleCost": {
+      "Id": 2,
+      "Count": 120
+    },
+    "DailyFreeCount": 0,
+    "LimitOneCount": 0,
+    "BtnDisplay": [
+      1,
+      10
+    ],
+    "MaxCount": 0,
+    "LimitTenCount": 0,
+    "TicketItemID": 1110001,
+    "TenTicketItemID": 1110101,
+    "PoolEndConvertPatioCoin": 0,
+    "PatioCoin": 1120003,
+    "PatioPrice": 150,
+    "PatioItemList": [
+      100082,
+      100084,
+      100093,
+      100094,
+      100095,
+      100096,
+      100098
+    ],
+    "RoleTest": [
+      1
+    ],
+    "Magnifiers": [
+      {
+        "x": 100098,
+        "y": -155,
+        "z": -115
+      }
+    ],
+    "SortID": 3,
+    "GachaType": "Gacha_Type_05",
+    "GachaGroup": 3,
+    "NameKey": "Gacha_Name_55098",
+    "PriceId": [
+      1110002,
+      1110001,
+      2,
+      11
+    ],
+    "bannerPicPath": "Assets/Art_Out/UI/Texture/DrawPannelNew/DrawPanelBanner/UI_Button_Faction_A00098.png",
+    "PicPath": "Poster_Faction_A00098.json",
+    "TicketIconPath": "Assets/Art_Out/UI/Texture/Icon/Coin/Icon_Currency_08.png"
+  },
+  {
+    "Id": 52030,
+    "PoolId": 52030,
+    "SingleCost": {
+      "Id": 2,
+      "Count": 120
+    },
+    "LimitSingleCost": {
+      "Id": 2,
+      "Count": 120
+    },
+    "DailyFreeCount": 0,
+    "LimitOneCount": 0,
+    "BtnDisplay": [
+      1,
+      10
+    ],
+    "MaxCount": 0,
+    "LimitTenCount": 0,
+    "TicketItemID": 1110001,
+    "TenTicketItemID": 1110101,
+    "PoolEndConvertPatioCoin": 0,
+    "PatioCoin": 1120003,
+    "PatioPrice": 150,
+    "PatioItemList": [
+      100021,
+      100025,
+      100026,
+      100029,
+      100030,
+      100054
+    ],
+    "RoleTest": [
+      1
+    ],
+    "Magnifiers": [
+      {
+        "x": 100030,
+        "y": -155,
+        "z": -115
+      }
+    ],
+    "SortID": 3,
+    "GachaType": "Gacha_Type_05",
+    "GachaGroup": 3,
+    "NameKey": "Gacha_Name_52030",
+    "PriceId": [
+      1110002,
+      1110001,
+      2,
+      11
+    ],
+    "bannerPicPath": "Assets/Art_Out/UI/Texture/DrawPannelNew/DrawPanelBanner/UI_Button_Faction_A00030.png",
+    "PicPath": "Poster_Faction_A00030.json",
+    "TicketIconPath": "Assets/Art_Out/UI/Texture/Icon/Coin/Icon_Currency_08.png"
+  },
+  {
+    "Id": 540472,
+    "PoolId": 540472,
+    "SingleCost": {
+      "Id": 2,
+      "Count": 120
+    },
+    "LimitSingleCost": {
+      "Id": 2,
+      "Count": 120
+    },
+    "DailyFreeCount": 0,
+    "LimitOneCount": 0,
+    "BtnDisplay": [
+      1,
+      10
+    ],
+    "MaxCount": 0,
+    "LimitTenCount": 0,
+    "TicketItemID": 1110001,
+    "TenTicketItemID": 1110101,
+    "PoolEndConvertPatioCoin": 0,
+    "PatioCoin": 1120003,
+    "PatioPrice": 150,
+    "PatioItemList": [
+      100031,
+      100047
+    ],
+    "RoleTest": [
+      1
+    ],
+    "Magnifiers": [
+      {
+        "x": 100047,
+        "y": -155,
+        "z": -115
+      }
+    ],
+    "SortID": 3,
+    "GachaType": "Gacha_Type_05",
+    "GachaGroup": 3,
+    "NameKey": "Gacha_Name_540472",
+    "PriceId": [
+      1110002,
+      1110001,
+      2,
+      11
+    ],
+    "bannerPicPath": "Assets/Art_Out/UI/Texture/DrawPannelNew/DrawPanelBanner/UI_Button_Faction_A00047.png",
+    "PicPath": "Poster_Faction_A00047.json",
+    "TicketIconPath": "Assets/Art_Out/UI/Texture/Icon/Coin/Icon_Currency_08.png"
+  },
+  {
+    "Id": 510102,
+    "PoolId": 510102,
+    "SingleCost": {
+      "Id": 2,
+      "Count": 120
+    },
+    "LimitSingleCost": {
+      "Id": 2,
+      "Count": 120
+    },
+    "DailyFreeCount": 0,
+    "LimitOneCount": 0,
+    "BtnDisplay": [
+      1,
+      10
+    ],
+    "MaxCount": 0,
+    "LimitTenCount": 0,
+    "TicketItemID": 1110001,
+    "TenTicketItemID": 1110101,
+    "PoolEndConvertPatioCoin": 0,
+    "PatioCoin": 1120003,
+    "PatioPrice": 150,
+    "PatioItemList": [
+      100001,
+      100006,
+      100007,
+      100008,
+      100009,
+      100010,
+      100012,
+      100088
+    ],
+    "RoleTest": [
+      1
+    ],
+    "Magnifiers": [
+      {
+        "x": 100010,
+        "y": -155,
+        "z": -115
+      }
+    ],
+    "SortID": 3,
+    "GachaType": "Gacha_Type_05",
+    "GachaGroup": 3,
+    "NameKey": "Gacha_Name_510102",
+    "PriceId": [
+      1110002,
+      1110001,
+      2,
+      11
+    ],
+    "bannerPicPath": "Assets/Art_Out/UI/Texture/DrawPannelNew/DrawPanelBanner/UI_Button_Faction_A00010.png",
+    "PicPath": "Poster_Faction_A00010.json",
+    "TicketIconPath": "Assets/Art_Out/UI/Texture/Icon/Coin/Icon_Currency_08.png"
+  },
+  {
+    "Id": 55094,
+    "PoolId": 55094,
+    "SingleCost": {
+      "Id": 2,
+      "Count": 120
+    },
+    "LimitSingleCost": {
+      "Id": 2,
+      "Count": 120
+    },
+    "DailyFreeCount": 0,
+    "LimitOneCount": 0,
+    "BtnDisplay": [
+      1,
+      10
+    ],
+    "MaxCount": 0,
+    "LimitTenCount": 0,
+    "TicketItemID": 1110001,
+    "TenTicketItemID": 1110101,
+    "PoolEndConvertPatioCoin": 0,
+    "PatioCoin": 1120003,
+    "PatioPrice": 150,
+    "PatioItemList": [
+      100082,
+      100084,
+      100085,
+      100093,
+      100094,
+      100095,
+      100096,
+      100098
+    ],
+    "RoleTest": [
+      1
+    ],
+    "Magnifiers": [
+      {
+        "x": 100094,
+        "y": -155,
+        "z": -115
+      }
+    ],
+    "SortID": 3,
+    "GachaType": "Gacha_Type_05",
+    "GachaGroup": 3,
+    "NameKey": "Gacha_Name_55094",
+    "PriceId": [
+      1110002,
+      1110001,
+      2,
+      11
+    ],
+    "bannerPicPath": "Assets/Art_Out/UI/Texture/DrawPannelNew/DrawPanelBanner/UI_Button_Faction_A00094.png",
+    "PicPath": "Poster_Faction_A00094.json",
+    "TicketIconPath": "Assets/Art_Out/UI/Texture/Icon/Coin/Icon_Currency_08.png"
+  },
+  {
+    "Id": 71406,
+    "PoolId": 71406,
+    "SingleCost": {
+      "Id": 2,
+      "Count": 120
+    },
+    "LimitSingleCost": {
+      "Id": 2,
+      "Count": 120
+    },
+    "DailyFreeCount": 0,
+    "LimitOneCount": 0,
+    "BtnDisplay": [
+      1,
+      10
+    ],
+    "MaxCount": 0,
+    "LimitTenCount": 0,
+    "TicketItemID": 1110002,
+    "TenTicketItemID": 0,
+    "PoolEndConvertPatioCoin": 0,
+    "PatioCoin": 1120004,
+    "PatioPrice": 200,
+    "PatioItemList": [
+      100406,
+      100407
+    ],
+    "RoleTest": [
+      1
+    ],
+    "Magnifiers": [
+      {
+        "x": 100406,
+        "y": -155,
+        "z": -115
+      }
+    ],
+    "SortID": 1,
+    "GachaType": "Gacha_Type_03",
+    "GachaGroup": 5,
+    "NameKey": "Gacha_Name_71406",
+    "PriceId": [
+      1110002,
+      1110001,
+      2,
+      11
+    ],
+    "bannerPicPath": "Assets/Art_Out/UI/Texture/DrawPannelNew/DrawPanelBanner/UI_Button_Solarflare_AA01006.png",
+    "PicPath": "Poster_Flare_AA00006.json",
+    "TicketIconPath": "Assets/Art_Out/UI/Texture/Icon/Coin/Icon_Currency_09.png"
+  },
+  {
+    "Id": 71409,
+    "PoolId": 71409,
+    "SingleCost": {
+      "Id": 2,
+      "Count": 120
+    },
+    "LimitSingleCost": {
+      "Id": 2,
+      "Count": 120
+    },
+    "DailyFreeCount": 0,
+    "LimitOneCount": 0,
+    "BtnDisplay": [
+      1,
+      10
+    ],
+    "MaxCount": 0,
+    "LimitTenCount": 0,
+    "TicketItemID": 1110002,
+    "TenTicketItemID": 0,
+    "PoolEndConvertPatioCoin": 0,
+    "PatioCoin": 1120004,
+    "PatioPrice": 200,
+    "PatioItemList": [
+      100409,
+      100407
+    ],
+    "RoleTest": [
+      1
+    ],
+    "Magnifiers": [
+      {
+        "x": 100409,
+        "y": -155,
+        "z": -115
+      }
+    ],
+    "SortID": 1,
+    "GachaType": "Gacha_Type_03",
+    "GachaGroup": 5,
+    "NameKey": "Gacha_Name_71409",
+    "PriceId": [
+      1110002,
+      1110001,
+      2,
+      11
+    ],
+    "bannerPicPath": "Assets/Art_Out/UI/Texture/DrawPannelNew/DrawPanelBanner/UI_Button_Solarflare_AA01009.png",
+    "PicPath": "Poster_Flare_AA00009.json",
+    "TicketIconPath": "Assets/Art_Out/UI/Texture/Icon/Coin/Icon_Currency_09.png"
+  },
+  {
+    "Id": 71408,
+    "PoolId": 71408,
+    "SingleCost": {
+      "Id": 2,
+      "Count": 120
+    },
+    "LimitSingleCost": {
+      "Id": 2,
+      "Count": 120
+    },
+    "DailyFreeCount": 0,
+    "LimitOneCount": 0,
+    "BtnDisplay": [
+      1,
+      10
+    ],
+    "MaxCount": 0,
+    "LimitTenCount": 0,
+    "TicketItemID": 1110002,
+    "TenTicketItemID": 0,
+    "PoolEndConvertPatioCoin": 0,
+    "PatioCoin": 1120004,
+    "PatioPrice": 200,
+    "PatioItemList": [
+      100408,
+      100407
+    ],
+    "RoleTest": [
+      1
+    ],
+    "Magnifiers": [
+      {
+        "x": 100408,
+        "y": -155,
+        "z": -115
+      }
+    ],
+    "SortID": 1,
+    "GachaType": "Gacha_Type_03",
+    "GachaGroup": 5,
+    "NameKey": "Gacha_Name_71408",
+    "PriceId": [
+      1110002,
+      1110001,
+      2,
+      11
+    ],
+    "bannerPicPath": "Assets/Art_Out/UI/Texture/DrawPannelNew/DrawPanelBanner/UI_Button_Solarflare_AA01008.png",
+    "PicPath": "Poster_Flare_AA00008.json",
+    "TicketIconPath": "Assets/Art_Out/UI/Texture/Icon/Coin/Icon_Currency_09.png"
+  },
+  {
+    "Id": 71410,
+    "PoolId": 71410,
+    "SingleCost": {
+      "Id": 2,
+      "Count": 120
+    },
+    "LimitSingleCost": {
+      "Id": 2,
+      "Count": 120
+    },
+    "DailyFreeCount": 0,
+    "LimitOneCount": 0,
+    "BtnDisplay": [
+      1,
+      10
+    ],
+    "MaxCount": 0,
+    "LimitTenCount": 0,
+    "TicketItemID": 1110002,
+    "TenTicketItemID": 0,
+    "PoolEndConvertPatioCoin": 0,
+    "PatioCoin": 1120004,
+    "PatioPrice": 200,
+    "PatioItemList": [
+      100410,
+      100407
+    ],
+    "RoleTest": [
+      1
+    ],
+    "Magnifiers": [
+      {
+        "x": 100410,
+        "y": -155,
+        "z": -115
+      }
+    ],
+    "SortID": 1,
+    "GachaType": "Gacha_Type_03",
+    "GachaGroup": 5,
+    "NameKey": "Gacha_Name_71410",
+    "PriceId": [
+      1110002,
+      1110001,
+      2,
+      11
+    ],
+    "bannerPicPath": "Assets/Art_Out/UI/Texture/DrawPannelNew/DrawPanelBanner/UI_Button_Solarflare_AA01010.png",
+    "PicPath": "Poster_Flare_AA00010.json",
+    "TicketIconPath": "Assets/Art_Out/UI/Texture/Icon/Coin/Icon_Currency_09.png"
+  }
+]

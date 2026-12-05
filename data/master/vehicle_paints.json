@@ -1,0 +1,2204 @@
+[
+  {
+    "PaintID": 1000,
+    "ItemID": 21,
+    "PaintName": "丛林猎手",
+    "PaintType": 3,
+    "HostVehicle": 300000,
+    "Damage": 10,
+    "Defense": 0,
+    "HP": 0,
+    "ScaleForHuman": 5,
+    "ScaleForVehicle": 0,
+    "CriticalRate": 0,
+    "CriticalScale": 0,
+    "UnlockType": 4,
+    "PaintCost": [],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 2000,
+    "ItemID": 22,
+    "PaintName": "毒藤",
+    "PaintType": 1,
+    "HostVehicle": 300000,
+    "Damage": 0,
+    "Defense": 0,
+    "HP": 0,
+    "ScaleForHuman": 5,
+    "ScaleForVehicle": 0,
+    "CriticalRate": 0,
+    "CriticalScale": 0,
+    "UnlockType": 4,
+    "PaintCost": [],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 3000,
+    "ItemID": 23,
+    "PaintName": "丛林伪装",
+    "PaintType": 2,
+    "HostVehicle": 300000,
+    "Damage": 2,
+    "Defense": 0,
+    "HP": 0,
+    "ScaleForHuman": 0,
+    "ScaleForVehicle": 0,
+    "CriticalRate": 0,
+    "CriticalScale": 0,
+    "UnlockType": 4,
+    "PaintCost": [],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 1001,
+    "ItemID": 24,
+    "PaintName": "圣诞狂欢",
+    "PaintType": 3,
+    "HostVehicle": 300001,
+    "Damage": 0,
+    "Defense": 0,
+    "HP": 0,
+    "ScaleForHuman": 0,
+    "ScaleForVehicle": 6,
+    "CriticalRate": 0,
+    "CriticalScale": 11,
+    "UnlockType": 4,
+    "PaintCost": [],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 2001,
+    "ItemID": 25,
+    "PaintName": "糖果Pro",
+    "PaintType": 1,
+    "HostVehicle": 300001,
+    "Damage": 0,
+    "Defense": 0,
+    "HP": 0,
+    "ScaleForHuman": 0,
+    "ScaleForVehicle": 4,
+    "CriticalRate": 0,
+    "CriticalScale": 0,
+    "UnlockType": 4,
+    "PaintCost": [],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 3001,
+    "ItemID": 26,
+    "PaintName": "麋鹿奔跑",
+    "PaintType": 2,
+    "HostVehicle": 300001,
+    "Damage": 0,
+    "Defense": 0,
+    "HP": 0,
+    "ScaleForHuman": 0,
+    "ScaleForVehicle": 0,
+    "CriticalRate": 0,
+    "CriticalScale": 5,
+    "UnlockType": 4,
+    "PaintCost": [],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 1002,
+    "ItemID": 27,
+    "PaintName": "次元穿梭",
+    "PaintType": 3,
+    "HostVehicle": 300002,
+    "Damage": 8,
+    "Defense": 0,
+    "HP": 0,
+    "ScaleForHuman": 5,
+    "ScaleForVehicle": 0,
+    "CriticalRate": 0,
+    "CriticalScale": 0,
+    "UnlockType": 2,
+    "PaintCost": [
+      {
+        "Id": 9,
+        "Count": 188
+      }
+    ],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 2002,
+    "ItemID": 28,
+    "PaintName": "极光炮",
+    "PaintType": 1,
+    "HostVehicle": 300002,
+    "Damage": 0,
+    "Defense": 0,
+    "HP": 0,
+    "ScaleForHuman": 5,
+    "ScaleForVehicle": 0,
+    "CriticalRate": 0,
+    "CriticalScale": 0,
+    "UnlockType": 2,
+    "PaintCost": [
+      {
+        "Id": 9,
+        "Count": 88
+      }
+    ],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 3002,
+    "ItemID": 29,
+    "PaintName": "棱镜履带",
+    "PaintType": 2,
+    "HostVehicle": 300002,
+    "Damage": 2,
+    "Defense": 0,
+    "HP": 0,
+    "ScaleForHuman": 0,
+    "ScaleForVehicle": 0,
+    "CriticalRate": 0,
+    "CriticalScale": 0,
+    "UnlockType": 2,
+    "PaintCost": [
+      {
+        "Id": 9,
+        "Count": 128
+      }
+    ],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 1003,
+    "ItemID": 30,
+    "PaintName": "风暴裁决者",
+    "PaintType": 3,
+    "HostVehicle": 300056,
+    "Damage": 0,
+    "Defense": 0,
+    "HP": 0,
+    "ScaleForHuman": 0,
+    "ScaleForVehicle": 8,
+    "CriticalRate": 0,
+    "CriticalScale": 13,
+    "UnlockType": 3,
+    "PaintCost": [
+      {
+        "Id": 100,
+        "Count": 88
+      }
+    ],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 2003,
+    "ItemID": 31,
+    "PaintName": "风暴怒焰炮",
+    "PaintType": 1,
+    "HostVehicle": 300056,
+    "Damage": 0,
+    "Defense": 0,
+    "HP": 0,
+    "ScaleForHuman": 0,
+    "ScaleForVehicle": 4,
+    "CriticalRate": 0,
+    "CriticalScale": 0,
+    "UnlockType": 3,
+    "PaintCost": [
+      {
+        "Id": 100,
+        "Count": 28
+      }
+    ],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 3003,
+    "ItemID": 32,
+    "PaintName": "风者疾行",
+    "PaintType": 2,
+    "HostVehicle": 300056,
+    "Damage": 0,
+    "Defense": 0,
+    "HP": 0,
+    "ScaleForHuman": 0,
+    "ScaleForVehicle": 0,
+    "CriticalRate": 0,
+    "CriticalScale": 4,
+    "UnlockType": 3,
+    "PaintCost": [
+      {
+        "Id": 100,
+        "Count": 38
+      }
+    ],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 1004,
+    "ItemID": 33,
+    "PaintName": "暗夜将军",
+    "PaintType": 3,
+    "HostVehicle": 300004,
+    "Damage": 6,
+    "Defense": 0,
+    "HP": 0,
+    "ScaleForHuman": 0,
+    "ScaleForVehicle": 0,
+    "CriticalRate": 0,
+    "CriticalScale": 0,
+    "UnlockType": 1,
+    "PaintCost": [
+      {
+        "Id": 2,
+        "Count": 888
+      }
+    ],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 2004,
+    "ItemID": 34,
+    "PaintName": "夜刃",
+    "PaintType": 1,
+    "HostVehicle": 300004,
+    "Damage": 1,
+    "Defense": 0,
+    "HP": 0,
+    "ScaleForHuman": 0,
+    "ScaleForVehicle": 0,
+    "CriticalRate": 0,
+    "CriticalScale": 0,
+    "UnlockType": 1,
+    "PaintCost": [
+      {
+        "Id": 2,
+        "Count": 388
+      }
+    ],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 3004,
+    "ItemID": 35,
+    "PaintName": "幽影",
+    "PaintType": 2,
+    "HostVehicle": 300004,
+    "Damage": 2,
+    "Defense": 0,
+    "HP": 0,
+    "ScaleForHuman": 0,
+    "ScaleForVehicle": 0,
+    "CriticalRate": 0,
+    "CriticalScale": 0,
+    "UnlockType": 1,
+    "PaintCost": [
+      {
+        "Id": 2,
+        "Count": 488
+      }
+    ],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 1005,
+    "ItemID": 36,
+    "PaintName": "炽焰凤凰",
+    "PaintType": 3,
+    "HostVehicle": 300005,
+    "Damage": 7,
+    "Defense": 0,
+    "HP": 0,
+    "ScaleForHuman": 0,
+    "ScaleForVehicle": 10,
+    "CriticalRate": 0,
+    "CriticalScale": 20,
+    "UnlockType": 1,
+    "PaintCost": [
+      {
+        "Id": 21,
+        "Count": 888
+      }
+    ],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 2005,
+    "ItemID": 37,
+    "PaintName": "天火",
+    "PaintType": 1,
+    "HostVehicle": 300005,
+    "Damage": 0,
+    "Defense": 0,
+    "HP": 0,
+    "ScaleForHuman": 0,
+    "ScaleForVehicle": 1,
+    "CriticalRate": 0,
+    "CriticalScale": 0,
+    "UnlockType": 1,
+    "PaintCost": [
+      {
+        "Id": 2,
+        "Count": 788
+      }
+    ],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 3005,
+    "ItemID": 38,
+    "PaintName": "燃烬",
+    "PaintType": 2,
+    "HostVehicle": 300005,
+    "Damage": 0,
+    "Defense": 0,
+    "HP": 0,
+    "ScaleForHuman": 0,
+    "ScaleForVehicle": 0,
+    "CriticalRate": 0,
+    "CriticalScale": 7,
+    "UnlockType": 1,
+    "PaintCost": [
+      {
+        "Id": 2,
+        "Count": 988
+      }
+    ],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 1006,
+    "ItemID": 39,
+    "PaintName": "极地霜狼",
+    "PaintType": 3,
+    "HostVehicle": 300006,
+    "Damage": 0,
+    "Defense": 0,
+    "HP": 20,
+    "ScaleForHuman": 0,
+    "ScaleForVehicle": 0,
+    "CriticalRate": 0,
+    "CriticalScale": 0,
+    "UnlockType": 1,
+    "PaintCost": [
+      {
+        "Id": 2,
+        "Count": 888
+      }
+    ],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 2006,
+    "ItemID": 40,
+    "PaintName": "霜狼冰寒",
+    "PaintType": 1,
+    "HostVehicle": 300006,
+    "Damage": 0,
+    "Defense": 0,
+    "HP": 0,
+    "ScaleForHuman": 0,
+    "ScaleForVehicle": 2,
+    "CriticalRate": 0,
+    "CriticalScale": 0,
+    "UnlockType": 1,
+    "PaintCost": [
+      {
+        "Id": 2,
+        "Count": 388
+      }
+    ],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 3006,
+    "ItemID": 41,
+    "PaintName": "霜狼踏雪",
+    "PaintType": 2,
+    "HostVehicle": 300006,
+    "Damage": 0,
+    "Defense": 0,
+    "HP": 10,
+    "ScaleForHuman": 0,
+    "ScaleForVehicle": 0,
+    "CriticalRate": 0,
+    "CriticalScale": 0,
+    "UnlockType": 1,
+    "PaintCost": [
+      {
+        "Id": 2,
+        "Count": 488
+      }
+    ],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 1007,
+    "ItemID": 42,
+    "PaintName": "吾久—59式",
+    "PaintType": 3,
+    "HostVehicle": 300007,
+    "Damage": 10,
+    "Defense": 0,
+    "HP": 0,
+    "ScaleForHuman": 5,
+    "ScaleForVehicle": 0,
+    "CriticalRate": 0,
+    "CriticalScale": 0,
+    "UnlockType": 2,
+    "PaintCost": [
+      {
+        "Id": 2,
+        "Count": 588
+      }
+    ],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 1008,
+    "ItemID": 43,
+    "PaintName": "122TM",
+    "PaintType": 3,
+    "HostVehicle": 300008,
+    "Damage": 0,
+    "Defense": 0,
+    "HP": 0,
+    "ScaleForHuman": 5,
+    "ScaleForVehicle": 0,
+    "CriticalRate": 0,
+    "CriticalScale": 0,
+    "UnlockType": 2,
+    "PaintCost": [
+      {
+        "Id": 2,
+        "Count": 688
+      }
+    ],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 1009,
+    "ItemID": 44,
+    "PaintName": "猛虎利爪WZ114",
+    "PaintType": 3,
+    "HostVehicle": 300009,
+    "Damage": 2,
+    "Defense": 0,
+    "HP": 0,
+    "ScaleForHuman": 0,
+    "ScaleForVehicle": 0,
+    "CriticalRate": 0,
+    "CriticalScale": 0,
+    "UnlockType": 2,
+    "PaintCost": [
+      {
+        "Id": 2,
+        "Count": 788
+      }
+    ],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 1010,
+    "ItemID": 45,
+    "PaintName": "破冰者121",
+    "PaintType": 3,
+    "HostVehicle": 300010,
+    "Damage": 0,
+    "Defense": 0,
+    "HP": 0,
+    "ScaleForHuman": 0,
+    "ScaleForVehicle": 6,
+    "CriticalRate": 0,
+    "CriticalScale": 11,
+    "UnlockType": 3,
+    "PaintCost": [
+      {
+        "Id": 2,
+        "Count": 888
+      }
+    ],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 1011,
+    "ItemID": 46,
+    "PaintName": " 无血无泪",
+    "PaintType": 3,
+    "HostVehicle": 300011,
+    "Damage": 0,
+    "Defense": 0,
+    "HP": 0,
+    "ScaleForHuman": 0,
+    "ScaleForVehicle": 4,
+    "CriticalRate": 0,
+    "CriticalScale": 0,
+    "UnlockType": 2,
+    "PaintCost": [
+      {
+        "Id": 2,
+        "Count": 988
+      }
+    ],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 1012,
+    "ItemID": 47,
+    "PaintName": " 尖矛",
+    "PaintType": 3,
+    "HostVehicle": 300057,
+    "Damage": 0,
+    "Defense": 0,
+    "HP": 0,
+    "ScaleForHuman": 0,
+    "ScaleForVehicle": 0,
+    "CriticalRate": 0,
+    "CriticalScale": 5,
+    "UnlockType": 2,
+    "PaintCost": [
+      {
+        "Id": 21,
+        "Count": 88
+      }
+    ],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 1013,
+    "ItemID": 48,
+    "PaintName": " 尊严",
+    "PaintType": 3,
+    "HostVehicle": 300013,
+    "Damage": 8,
+    "Defense": 0,
+    "HP": 0,
+    "ScaleForHuman": 5,
+    "ScaleForVehicle": 0,
+    "CriticalRate": 0,
+    "CriticalScale": 0,
+    "UnlockType": 2,
+    "PaintCost": [
+      {
+        "Id": 21,
+        "Count": 188
+      }
+    ],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 1014,
+    "ItemID": 49,
+    "PaintName": " 冠龙",
+    "PaintType": 3,
+    "HostVehicle": 300014,
+    "Damage": 0,
+    "Defense": 0,
+    "HP": 0,
+    "ScaleForHuman": 5,
+    "ScaleForVehicle": 0,
+    "CriticalRate": 0,
+    "CriticalScale": 0,
+    "UnlockType": 3,
+    "PaintCost": [
+      {
+        "Id": 21,
+        "Count": 288
+      }
+    ],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 1015,
+    "ItemID": 50,
+    "PaintName": " 棘龙",
+    "PaintType": 3,
+    "HostVehicle": 300015,
+    "Damage": 2,
+    "Defense": 0,
+    "HP": 0,
+    "ScaleForHuman": 0,
+    "ScaleForVehicle": 0,
+    "CriticalRate": 0,
+    "CriticalScale": 0,
+    "UnlockType": 2,
+    "PaintCost": [
+      {
+        "Id": 21,
+        "Count": 388
+      }
+    ],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 1016,
+    "ItemID": 51,
+    "PaintName": " 甲龙",
+    "PaintType": 3,
+    "HostVehicle": 300017,
+    "Damage": 0,
+    "Defense": 0,
+    "HP": 0,
+    "ScaleForHuman": 0,
+    "ScaleForVehicle": 8,
+    "CriticalRate": 0,
+    "CriticalScale": 13,
+    "UnlockType": 2,
+    "PaintCost": [
+      {
+        "Id": 21,
+        "Count": 488
+      }
+    ],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 1017,
+    "ItemID": 52,
+    "PaintName": " 剑龙",
+    "PaintType": 3,
+    "HostVehicle": 300018,
+    "Damage": 0,
+    "Defense": 0,
+    "HP": 0,
+    "ScaleForHuman": 0,
+    "ScaleForVehicle": 4,
+    "CriticalRate": 0,
+    "CriticalScale": 0,
+    "UnlockType": 2,
+    "PaintCost": [
+      {
+        "Id": 21,
+        "Count": 588
+      }
+    ],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 1018,
+    "ItemID": 53,
+    "PaintName": " 锯齿怪兽",
+    "PaintType": 3,
+    "HostVehicle": 300055,
+    "Damage": 0,
+    "Defense": 0,
+    "HP": 0,
+    "ScaleForHuman": 0,
+    "ScaleForVehicle": 0,
+    "CriticalRate": 0,
+    "CriticalScale": 4,
+    "UnlockType": 3,
+    "PaintCost": [
+      {
+        "Id": 21,
+        "Count": 688
+      }
+    ],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 1019,
+    "ItemID": 54,
+    "PaintName": " 准则",
+    "PaintType": 3,
+    "HostVehicle": 300058,
+    "Damage": 6,
+    "Defense": 0,
+    "HP": 0,
+    "ScaleForHuman": 0,
+    "ScaleForVehicle": 0,
+    "CriticalRate": 0,
+    "CriticalScale": 0,
+    "UnlockType": 2,
+    "PaintCost": [
+      {
+        "Id": 21,
+        "Count": 788
+      }
+    ],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 1020,
+    "ItemID": 55,
+    "PaintName": " 搜寻者",
+    "PaintType": 3,
+    "HostVehicle": 300021,
+    "Damage": 1,
+    "Defense": 0,
+    "HP": 0,
+    "ScaleForHuman": 0,
+    "ScaleForVehicle": 0,
+    "CriticalRate": 0,
+    "CriticalScale": 0,
+    "UnlockType": 2,
+    "PaintCost": [
+      {
+        "Id": 21,
+        "Count": 888
+      }
+    ],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 1021,
+    "ItemID": 56,
+    "PaintName": " 屏障",
+    "PaintType": 3,
+    "HostVehicle": 300020,
+    "Damage": 2,
+    "Defense": 0,
+    "HP": 0,
+    "ScaleForHuman": 0,
+    "ScaleForVehicle": 0,
+    "CriticalRate": 0,
+    "CriticalScale": 0,
+    "UnlockType": 2,
+    "PaintCost": [
+      {
+        "Id": 21,
+        "Count": 988
+      }
+    ],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 1022,
+    "ItemID": 57,
+    "PaintName": " 顶点",
+    "PaintType": 3,
+    "HostVehicle": 300025,
+    "Damage": 7,
+    "Defense": 0,
+    "HP": 0,
+    "ScaleForHuman": 0,
+    "ScaleForVehicle": 10,
+    "CriticalRate": 0,
+    "CriticalScale": 20,
+    "UnlockType": 3,
+    "PaintCost": [
+      {
+        "Id": 22,
+        "Count": 88
+      }
+    ],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 1023,
+    "ItemID": 58,
+    "PaintName": " 斗士",
+    "PaintType": 3,
+    "HostVehicle": 300012,
+    "Damage": 0,
+    "Defense": 0,
+    "HP": 0,
+    "ScaleForHuman": 0,
+    "ScaleForVehicle": 1,
+    "CriticalRate": 0,
+    "CriticalScale": 0,
+    "UnlockType": 2,
+    "PaintCost": [
+      {
+        "Id": 22,
+        "Count": 188
+      }
+    ],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 1024,
+    "ItemID": 59,
+    "PaintName": " 海盗船",
+    "PaintType": 3,
+    "HostVehicle": 300022,
+    "Damage": 0,
+    "Defense": 0,
+    "HP": 0,
+    "ScaleForHuman": 0,
+    "ScaleForVehicle": 0,
+    "CriticalRate": 0,
+    "CriticalScale": 7,
+    "UnlockType": 2,
+    "PaintCost": [
+      {
+        "Id": 22,
+        "Count": 288
+      }
+    ],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 1025,
+    "ItemID": 60,
+    "PaintName": " 机动战士",
+    "PaintType": 3,
+    "HostVehicle": 300060,
+    "Damage": 0,
+    "Defense": 0,
+    "HP": 20,
+    "ScaleForHuman": 0,
+    "ScaleForVehicle": 0,
+    "CriticalRate": 0,
+    "CriticalScale": 0,
+    "UnlockType": 2,
+    "PaintCost": [
+      {
+        "Id": 22,
+        "Count": 388
+      }
+    ],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 1026,
+    "ItemID": 61,
+    "PaintName": " 传承",
+    "PaintType": 3,
+    "HostVehicle": 300019,
+    "Damage": 0,
+    "Defense": 0,
+    "HP": 0,
+    "ScaleForHuman": 0,
+    "ScaleForVehicle": 2,
+    "CriticalRate": 0,
+    "CriticalScale": 0,
+    "UnlockType": 3,
+    "PaintCost": [
+      {
+        "Id": 22,
+        "Count": 488
+      }
+    ],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 1027,
+    "ItemID": 62,
+    "PaintName": " 海王鲨",
+    "PaintType": 3,
+    "HostVehicle": 300053,
+    "Damage": 0,
+    "Defense": 0,
+    "HP": 10,
+    "ScaleForHuman": 0,
+    "ScaleForVehicle": 0,
+    "CriticalRate": 0,
+    "CriticalScale": 0,
+    "UnlockType": 2,
+    "PaintCost": [
+      {
+        "Id": 22,
+        "Count": 588
+      }
+    ],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 1028,
+    "ItemID": 63,
+    "PaintName": " ral7028暗黄",
+    "PaintType": 3,
+    "HostVehicle": 300026,
+    "Damage": 10,
+    "Defense": 0,
+    "HP": 0,
+    "ScaleForHuman": 5,
+    "ScaleForVehicle": 0,
+    "CriticalRate": 0,
+    "CriticalScale": 0,
+    "UnlockType": 2,
+    "PaintCost": [
+      {
+        "Id": 22,
+        "Count": 688
+      }
+    ],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 1029,
+    "ItemID": 64,
+    "PaintName": " ral6003橄榄",
+    "PaintType": 3,
+    "HostVehicle": 300035,
+    "Damage": 0,
+    "Defense": 0,
+    "HP": 0,
+    "ScaleForHuman": 5,
+    "ScaleForVehicle": 0,
+    "CriticalRate": 0,
+    "CriticalScale": 0,
+    "UnlockType": 2,
+    "PaintCost": [
+      {
+        "Id": 22,
+        "Count": 788
+      }
+    ],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 1030,
+    "ItemID": 65,
+    "PaintName": " ral8017红褐色",
+    "PaintType": 3,
+    "HostVehicle": 300031,
+    "Damage": 2,
+    "Defense": 0,
+    "HP": 0,
+    "ScaleForHuman": 0,
+    "ScaleForVehicle": 0,
+    "CriticalRate": 0,
+    "CriticalScale": 0,
+    "UnlockType": 3,
+    "PaintCost": [
+      {
+        "Id": 22,
+        "Count": 888
+      }
+    ],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 2007,
+    "ItemID": 66,
+    "PaintName": " 4BO橄榄绿",
+    "PaintType": 1,
+    "HostVehicle": 300007,
+    "Damage": 0,
+    "Defense": 0,
+    "HP": 0,
+    "ScaleForHuman": 0,
+    "ScaleForVehicle": 6,
+    "CriticalRate": 0,
+    "CriticalScale": 11,
+    "UnlockType": 2,
+    "PaintCost": [
+      {
+        "Id": 22,
+        "Count": 988
+      }
+    ],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 2008,
+    "ItemID": 67,
+    "PaintName": " 法老",
+    "PaintType": 1,
+    "HostVehicle": 300008,
+    "Damage": 0,
+    "Defense": 0,
+    "HP": 0,
+    "ScaleForHuman": 0,
+    "ScaleForVehicle": 4,
+    "CriticalRate": 0,
+    "CriticalScale": 0,
+    "UnlockType": 2,
+    "PaintCost": [
+      {
+        "Id": 23,
+        "Count": 88
+      }
+    ],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 2009,
+    "ItemID": 68,
+    "PaintName": "环蛇—121B",
+    "PaintType": 1,
+    "HostVehicle": 300009,
+    "Damage": 0,
+    "Defense": 0,
+    "HP": 0,
+    "ScaleForHuman": 0,
+    "ScaleForVehicle": 0,
+    "CriticalRate": 0,
+    "CriticalScale": 5,
+    "UnlockType": 2,
+    "PaintCost": [
+      {
+        "Id": 23,
+        "Count": 188
+      }
+    ],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 2010,
+    "ItemID": 69,
+    "PaintName": " 狂热派对",
+    "PaintType": 1,
+    "HostVehicle": 300010,
+    "Damage": 8,
+    "Defense": 0,
+    "HP": 0,
+    "ScaleForHuman": 5,
+    "ScaleForVehicle": 0,
+    "CriticalRate": 0,
+    "CriticalScale": 0,
+    "UnlockType": 3,
+    "PaintCost": [
+      {
+        "Id": 23,
+        "Count": 288
+      }
+    ],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 2011,
+    "ItemID": 70,
+    "PaintName": " 元祖战甲",
+    "PaintType": 1,
+    "HostVehicle": 300011,
+    "Damage": 0,
+    "Defense": 0,
+    "HP": 0,
+    "ScaleForHuman": 5,
+    "ScaleForVehicle": 0,
+    "CriticalRate": 0,
+    "CriticalScale": 0,
+    "UnlockType": 2,
+    "PaintCost": [
+      {
+        "Id": 23,
+        "Count": 388
+      }
+    ],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 2012,
+    "ItemID": 71,
+    "PaintName": " 远古遗迹",
+    "PaintType": 1,
+    "HostVehicle": 300057,
+    "Damage": 2,
+    "Defense": 0,
+    "HP": 0,
+    "ScaleForHuman": 0,
+    "ScaleForVehicle": 0,
+    "CriticalRate": 0,
+    "CriticalScale": 0,
+    "UnlockType": 2,
+    "PaintCost": [
+      {
+        "Id": 23,
+        "Count": 488
+      }
+    ],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 2013,
+    "ItemID": 72,
+    "PaintName": " 花旗",
+    "PaintType": 1,
+    "HostVehicle": 300013,
+    "Damage": 0,
+    "Defense": 0,
+    "HP": 0,
+    "ScaleForHuman": 0,
+    "ScaleForVehicle": 8,
+    "CriticalRate": 0,
+    "CriticalScale": 13,
+    "UnlockType": 2,
+    "PaintCost": [
+      {
+        "Id": 23,
+        "Count": 588
+      }
+    ],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 2014,
+    "ItemID": 73,
+    "PaintName": " 蒙面车手",
+    "PaintType": 1,
+    "HostVehicle": 300014,
+    "Damage": 0,
+    "Defense": 0,
+    "HP": 0,
+    "ScaleForHuman": 0,
+    "ScaleForVehicle": 4,
+    "CriticalRate": 0,
+    "CriticalScale": 0,
+    "UnlockType": 3,
+    "PaintCost": [
+      {
+        "Id": 23,
+        "Count": 688
+      }
+    ],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 2015,
+    "ItemID": 74,
+    "PaintName": " 醒狮",
+    "PaintType": 1,
+    "HostVehicle": 300015,
+    "Damage": 0,
+    "Defense": 0,
+    "HP": 0,
+    "ScaleForHuman": 0,
+    "ScaleForVehicle": 0,
+    "CriticalRate": 0,
+    "CriticalScale": 4,
+    "UnlockType": 2,
+    "PaintCost": [
+      {
+        "Id": 23,
+        "Count": 788
+      }
+    ],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 2016,
+    "ItemID": 75,
+    "PaintName": " 魔术师",
+    "PaintType": 1,
+    "HostVehicle": 300017,
+    "Damage": 6,
+    "Defense": 0,
+    "HP": 0,
+    "ScaleForHuman": 0,
+    "ScaleForVehicle": 0,
+    "CriticalRate": 0,
+    "CriticalScale": 0,
+    "UnlockType": 2,
+    "PaintCost": [
+      {
+        "Id": 23,
+        "Count": 888
+      }
+    ],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 2017,
+    "ItemID": 76,
+    "PaintName": " 蜘蛛网",
+    "PaintType": 1,
+    "HostVehicle": 300018,
+    "Damage": 1,
+    "Defense": 0,
+    "HP": 0,
+    "ScaleForHuman": 0,
+    "ScaleForVehicle": 0,
+    "CriticalRate": 0,
+    "CriticalScale": 0,
+    "UnlockType": 2,
+    "PaintCost": [
+      {
+        "Id": 23,
+        "Count": 988
+      }
+    ],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 2018,
+    "ItemID": 77,
+    "PaintName": " 巨浪",
+    "PaintType": 1,
+    "HostVehicle": 300055,
+    "Damage": 2,
+    "Defense": 0,
+    "HP": 0,
+    "ScaleForHuman": 0,
+    "ScaleForVehicle": 0,
+    "CriticalRate": 0,
+    "CriticalScale": 0,
+    "UnlockType": 3,
+    "PaintCost": [
+      {
+        "Id": 24,
+        "Count": 88
+      }
+    ],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 2019,
+    "ItemID": 78,
+    "PaintName": " 剑鱼",
+    "PaintType": 1,
+    "HostVehicle": 300058,
+    "Damage": 7,
+    "Defense": 0,
+    "HP": 0,
+    "ScaleForHuman": 0,
+    "ScaleForVehicle": 10,
+    "CriticalRate": 0,
+    "CriticalScale": 20,
+    "UnlockType": 2,
+    "PaintCost": [
+      {
+        "Id": 24,
+        "Count": 188
+      }
+    ],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 2020,
+    "ItemID": 79,
+    "PaintName": " 福尔图娜",
+    "PaintType": 1,
+    "HostVehicle": 300021,
+    "Damage": 0,
+    "Defense": 0,
+    "HP": 0,
+    "ScaleForHuman": 0,
+    "ScaleForVehicle": 1,
+    "CriticalRate": 0,
+    "CriticalScale": 0,
+    "UnlockType": 2,
+    "PaintCost": [
+      {
+        "Id": 24,
+        "Count": 288
+      }
+    ],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 2021,
+    "ItemID": 80,
+    "PaintName": " 晴空",
+    "PaintType": 1,
+    "HostVehicle": 300020,
+    "Damage": 0,
+    "Defense": 0,
+    "HP": 0,
+    "ScaleForHuman": 0,
+    "ScaleForVehicle": 0,
+    "CriticalRate": 0,
+    "CriticalScale": 7,
+    "UnlockType": 2,
+    "PaintCost": [
+      {
+        "Id": 24,
+        "Count": 388
+      }
+    ],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 2022,
+    "ItemID": 81,
+    "PaintName": " 无血无泪",
+    "PaintType": 1,
+    "HostVehicle": 300025,
+    "Damage": 0,
+    "Defense": 0,
+    "HP": 20,
+    "ScaleForHuman": 0,
+    "ScaleForVehicle": 0,
+    "CriticalRate": 0,
+    "CriticalScale": 0,
+    "UnlockType": 3,
+    "PaintCost": [
+      {
+        "Id": 24,
+        "Count": 488
+      }
+    ],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 2023,
+    "ItemID": 82,
+    "PaintName": " 尖矛",
+    "PaintType": 1,
+    "HostVehicle": 300012,
+    "Damage": 0,
+    "Defense": 0,
+    "HP": 0,
+    "ScaleForHuman": 0,
+    "ScaleForVehicle": 2,
+    "CriticalRate": 0,
+    "CriticalScale": 0,
+    "UnlockType": 2,
+    "PaintCost": [
+      {
+        "Id": 24,
+        "Count": 588
+      }
+    ],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 2024,
+    "ItemID": 83,
+    "PaintName": " 尊严",
+    "PaintType": 1,
+    "HostVehicle": 300022,
+    "Damage": 0,
+    "Defense": 0,
+    "HP": 10,
+    "ScaleForHuman": 0,
+    "ScaleForVehicle": 0,
+    "CriticalRate": 0,
+    "CriticalScale": 0,
+    "UnlockType": 2,
+    "PaintCost": [
+      {
+        "Id": 24,
+        "Count": 688
+      }
+    ],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 2025,
+    "ItemID": 84,
+    "PaintName": " 冠龙",
+    "PaintType": 1,
+    "HostVehicle": 300060,
+    "Damage": 10,
+    "Defense": 0,
+    "HP": 0,
+    "ScaleForHuman": 5,
+    "ScaleForVehicle": 0,
+    "CriticalRate": 0,
+    "CriticalScale": 0,
+    "UnlockType": 2,
+    "PaintCost": [
+      {
+        "Id": 24,
+        "Count": 788
+      }
+    ],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 2026,
+    "ItemID": 85,
+    "PaintName": " 棘龙",
+    "PaintType": 1,
+    "HostVehicle": 300019,
+    "Damage": 0,
+    "Defense": 0,
+    "HP": 0,
+    "ScaleForHuman": 5,
+    "ScaleForVehicle": 0,
+    "CriticalRate": 0,
+    "CriticalScale": 0,
+    "UnlockType": 3,
+    "PaintCost": [
+      {
+        "Id": 24,
+        "Count": 888
+      }
+    ],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 2027,
+    "ItemID": 86,
+    "PaintName": " 甲龙",
+    "PaintType": 1,
+    "HostVehicle": 300053,
+    "Damage": 2,
+    "Defense": 0,
+    "HP": 0,
+    "ScaleForHuman": 0,
+    "ScaleForVehicle": 0,
+    "CriticalRate": 0,
+    "CriticalScale": 0,
+    "UnlockType": 2,
+    "PaintCost": [
+      {
+        "Id": 24,
+        "Count": 988
+      }
+    ],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 2028,
+    "ItemID": 87,
+    "PaintName": " 剑龙",
+    "PaintType": 1,
+    "HostVehicle": 300026,
+    "Damage": 0,
+    "Defense": 0,
+    "HP": 0,
+    "ScaleForHuman": 0,
+    "ScaleForVehicle": 6,
+    "CriticalRate": 0,
+    "CriticalScale": 11,
+    "UnlockType": 2,
+    "PaintCost": [
+      {
+        "Id": 25,
+        "Count": 88
+      }
+    ],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 2029,
+    "ItemID": 88,
+    "PaintName": " 锯齿怪兽",
+    "PaintType": 1,
+    "HostVehicle": 300035,
+    "Damage": 0,
+    "Defense": 0,
+    "HP": 0,
+    "ScaleForHuman": 0,
+    "ScaleForVehicle": 4,
+    "CriticalRate": 0,
+    "CriticalScale": 0,
+    "UnlockType": 2,
+    "PaintCost": [
+      {
+        "Id": 25,
+        "Count": 188
+      }
+    ],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 2030,
+    "ItemID": 89,
+    "PaintName": " 准则",
+    "PaintType": 1,
+    "HostVehicle": 300031,
+    "Damage": 0,
+    "Defense": 0,
+    "HP": 0,
+    "ScaleForHuman": 0,
+    "ScaleForVehicle": 0,
+    "CriticalRate": 0,
+    "CriticalScale": 5,
+    "UnlockType": 3,
+    "PaintCost": [
+      {
+        "Id": 25,
+        "Count": 288
+      }
+    ],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 3007,
+    "ItemID": 90,
+    "PaintName": " 搜寻者",
+    "PaintType": 2,
+    "HostVehicle": 300007,
+    "Damage": 8,
+    "Defense": 0,
+    "HP": 0,
+    "ScaleForHuman": 5,
+    "ScaleForVehicle": 0,
+    "CriticalRate": 0,
+    "CriticalScale": 0,
+    "UnlockType": 2,
+    "PaintCost": [
+      {
+        "Id": 25,
+        "Count": 388
+      }
+    ],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 3008,
+    "ItemID": 91,
+    "PaintName": " 屏障",
+    "PaintType": 2,
+    "HostVehicle": 300008,
+    "Damage": 0,
+    "Defense": 0,
+    "HP": 0,
+    "ScaleForHuman": 5,
+    "ScaleForVehicle": 0,
+    "CriticalRate": 0,
+    "CriticalScale": 0,
+    "UnlockType": 2,
+    "PaintCost": [
+      {
+        "Id": 25,
+        "Count": 488
+      }
+    ],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 3009,
+    "ItemID": 92,
+    "PaintName": " 顶点",
+    "PaintType": 2,
+    "HostVehicle": 300009,
+    "Damage": 2,
+    "Defense": 0,
+    "HP": 0,
+    "ScaleForHuman": 0,
+    "ScaleForVehicle": 0,
+    "CriticalRate": 0,
+    "CriticalScale": 0,
+    "UnlockType": 2,
+    "PaintCost": [
+      {
+        "Id": 25,
+        "Count": 588
+      }
+    ],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 3010,
+    "ItemID": 93,
+    "PaintName": " 斗士",
+    "PaintType": 2,
+    "HostVehicle": 300010,
+    "Damage": 0,
+    "Defense": 0,
+    "HP": 0,
+    "ScaleForHuman": 0,
+    "ScaleForVehicle": 8,
+    "CriticalRate": 0,
+    "CriticalScale": 13,
+    "UnlockType": 3,
+    "PaintCost": [
+      {
+        "Id": 25,
+        "Count": 688
+      }
+    ],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 3011,
+    "ItemID": 94,
+    "PaintName": " 海盗船",
+    "PaintType": 2,
+    "HostVehicle": 300011,
+    "Damage": 0,
+    "Defense": 0,
+    "HP": 0,
+    "ScaleForHuman": 0,
+    "ScaleForVehicle": 4,
+    "CriticalRate": 0,
+    "CriticalScale": 0,
+    "UnlockType": 2,
+    "PaintCost": [
+      {
+        "Id": 25,
+        "Count": 788
+      }
+    ],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 3012,
+    "ItemID": 95,
+    "PaintName": " 机动战士",
+    "PaintType": 2,
+    "HostVehicle": 300057,
+    "Damage": 0,
+    "Defense": 0,
+    "HP": 0,
+    "ScaleForHuman": 0,
+    "ScaleForVehicle": 0,
+    "CriticalRate": 0,
+    "CriticalScale": 4,
+    "UnlockType": 2,
+    "PaintCost": [
+      {
+        "Id": 25,
+        "Count": 888
+      }
+    ],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 3013,
+    "ItemID": 96,
+    "PaintName": " 传承",
+    "PaintType": 2,
+    "HostVehicle": 300013,
+    "Damage": 6,
+    "Defense": 0,
+    "HP": 0,
+    "ScaleForHuman": 0,
+    "ScaleForVehicle": 0,
+    "CriticalRate": 0,
+    "CriticalScale": 0,
+    "UnlockType": 2,
+    "PaintCost": [
+      {
+        "Id": 25,
+        "Count": 988
+      }
+    ],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 3014,
+    "ItemID": 97,
+    "PaintName": " 海王鲨",
+    "PaintType": 2,
+    "HostVehicle": 300014,
+    "Damage": 1,
+    "Defense": 0,
+    "HP": 0,
+    "ScaleForHuman": 0,
+    "ScaleForVehicle": 0,
+    "CriticalRate": 0,
+    "CriticalScale": 0,
+    "UnlockType": 3,
+    "PaintCost": [
+      {
+        "Id": 26,
+        "Count": 88
+      }
+    ],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 3015,
+    "ItemID": 98,
+    "PaintName": " 星辰大海",
+    "PaintType": 2,
+    "HostVehicle": 300015,
+    "Damage": 2,
+    "Defense": 0,
+    "HP": 0,
+    "ScaleForHuman": 0,
+    "ScaleForVehicle": 0,
+    "CriticalRate": 0,
+    "CriticalScale": 0,
+    "UnlockType": 2,
+    "PaintCost": [
+      {
+        "Id": 26,
+        "Count": 188
+      }
+    ],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 3016,
+    "ItemID": 99,
+    "PaintName": " 烈焰熔岩",
+    "PaintType": 2,
+    "HostVehicle": 300017,
+    "Damage": 7,
+    "Defense": 0,
+    "HP": 0,
+    "ScaleForHuman": 0,
+    "ScaleForVehicle": 10,
+    "CriticalRate": 0,
+    "CriticalScale": 20,
+    "UnlockType": 2,
+    "PaintCost": [
+      {
+        "Id": 26,
+        "Count": 288
+      }
+    ],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 3017,
+    "ItemID": 100,
+    "PaintName": " 极光战狼",
+    "PaintType": 2,
+    "HostVehicle": 300018,
+    "Damage": 0,
+    "Defense": 0,
+    "HP": 0,
+    "ScaleForHuman": 0,
+    "ScaleForVehicle": 1,
+    "CriticalRate": 0,
+    "CriticalScale": 0,
+    "UnlockType": 2,
+    "PaintCost": [
+      {
+        "Id": 26,
+        "Count": 388
+      }
+    ],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 3018,
+    "ItemID": 101,
+    "PaintName": " 丛林迷彩",
+    "PaintType": 2,
+    "HostVehicle": 300055,
+    "Damage": 0,
+    "Defense": 0,
+    "HP": 0,
+    "ScaleForHuman": 0,
+    "ScaleForVehicle": 0,
+    "CriticalRate": 0,
+    "CriticalScale": 7,
+    "UnlockType": 3,
+    "PaintCost": [
+      {
+        "Id": 26,
+        "Count": 488
+      }
+    ],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 3019,
+    "ItemID": 102,
+    "PaintName": " 沙漠风暴",
+    "PaintType": 2,
+    "HostVehicle": 300058,
+    "Damage": 0,
+    "Defense": 0,
+    "HP": 20,
+    "ScaleForHuman": 0,
+    "ScaleForVehicle": 0,
+    "CriticalRate": 0,
+    "CriticalScale": 0,
+    "UnlockType": 2,
+    "PaintCost": [
+      {
+        "Id": 26,
+        "Count": 588
+      }
+    ],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 3020,
+    "ItemID": 103,
+    "PaintName": " 冰雪极地",
+    "PaintType": 2,
+    "HostVehicle": 300021,
+    "Damage": 0,
+    "Defense": 0,
+    "HP": 0,
+    "ScaleForHuman": 0,
+    "ScaleForVehicle": 2,
+    "CriticalRate": 0,
+    "CriticalScale": 0,
+    "UnlockType": 2,
+    "PaintCost": [
+      {
+        "Id": 26,
+        "Count": 688
+      }
+    ],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 3021,
+    "ItemID": 104,
+    "PaintName": " 城市战",
+    "PaintType": 2,
+    "HostVehicle": 300020,
+    "Damage": 0,
+    "Defense": 0,
+    "HP": 10,
+    "ScaleForHuman": 0,
+    "ScaleForVehicle": 0,
+    "CriticalRate": 0,
+    "CriticalScale": 0,
+    "UnlockType": 2,
+    "PaintCost": [
+      {
+        "Id": 26,
+        "Count": 788
+      }
+    ],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 3022,
+    "ItemID": 105,
+    "PaintName": " 夜间作战",
+    "PaintType": 2,
+    "HostVehicle": 300025,
+    "Damage": 10,
+    "Defense": 0,
+    "HP": 0,
+    "ScaleForHuman": 5,
+    "ScaleForVehicle": 0,
+    "CriticalRate": 0,
+    "CriticalScale": 0,
+    "UnlockType": 3,
+    "PaintCost": [
+      {
+        "Id": 26,
+        "Count": 888
+      }
+    ],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 3023,
+    "ItemID": 106,
+    "PaintName": " 虎纹",
+    "PaintType": 2,
+    "HostVehicle": 300012,
+    "Damage": 0,
+    "Defense": 0,
+    "HP": 0,
+    "ScaleForHuman": 5,
+    "ScaleForVehicle": 0,
+    "CriticalRate": 0,
+    "CriticalScale": 0,
+    "UnlockType": 2,
+    "PaintCost": [
+      {
+        "Id": 26,
+        "Count": 988
+      }
+    ],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 3024,
+    "ItemID": 107,
+    "PaintName": " 豹纹",
+    "PaintType": 2,
+    "HostVehicle": 300022,
+    "Damage": 2,
+    "Defense": 0,
+    "HP": 0,
+    "ScaleForHuman": 0,
+    "ScaleForVehicle": 0,
+    "CriticalRate": 0,
+    "CriticalScale": 0,
+    "UnlockType": 2,
+    "PaintCost": [
+      {
+        "Id": 27,
+        "Count": 88
+      }
+    ],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 3025,
+    "ItemID": 108,
+    "PaintName": " 斑马纹",
+    "PaintType": 2,
+    "HostVehicle": 300060,
+    "Damage": 0,
+    "Defense": 0,
+    "HP": 0,
+    "ScaleForHuman": 0,
+    "ScaleForVehicle": 6,
+    "CriticalRate": 0,
+    "CriticalScale": 11,
+    "UnlockType": 2,
+    "PaintCost": [
+      {
+        "Id": 27,
+        "Count": 188
+      }
+    ],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 3026,
+    "ItemID": 109,
+    "PaintName": "钝头蝰蛇—T-100 LT",
+    "PaintType": 2,
+    "HostVehicle": 300019,
+    "Damage": 0,
+    "Defense": 0,
+    "HP": 0,
+    "ScaleForHuman": 0,
+    "ScaleForVehicle": 4,
+    "CriticalRate": 0,
+    "CriticalScale": 0,
+    "UnlockType": 3,
+    "PaintCost": [
+      {
+        "Id": 27,
+        "Count": 288
+      }
+    ],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 3027,
+    "ItemID": 110,
+    "PaintName": "北极熊—705工程A",
+    "PaintType": 2,
+    "HostVehicle": 300053,
+    "Damage": 0,
+    "Defense": 0,
+    "HP": 0,
+    "ScaleForHuman": 0,
+    "ScaleForVehicle": 0,
+    "CriticalRate": 0,
+    "CriticalScale": 5,
+    "UnlockType": 2,
+    "PaintCost": [
+      {
+        "Id": 27,
+        "Count": 388
+      }
+    ],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 3028,
+    "ItemID": 111,
+    "PaintName": "恶犬—430工程U",
+    "PaintType": 2,
+    "HostVehicle": 300026,
+    "Damage": 8,
+    "Defense": 0,
+    "HP": 0,
+    "ScaleForHuman": 5,
+    "ScaleForVehicle": 0,
+    "CriticalRate": 0,
+    "CriticalScale": 0,
+    "UnlockType": 2,
+    "PaintCost": [
+      {
+        "Id": 27,
+        "Count": 488
+      }
+    ],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 3029,
+    "ItemID": 112,
+    "PaintName": "收割之镰",
+    "PaintType": 2,
+    "HostVehicle": 300035,
+    "Damage": 0,
+    "Defense": 0,
+    "HP": 0,
+    "ScaleForHuman": 5,
+    "ScaleForVehicle": 0,
+    "CriticalRate": 0,
+    "CriticalScale": 0,
+    "UnlockType": 2,
+    "PaintCost": [
+      {
+        "Id": 27,
+        "Count": 588
+      }
+    ],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  },
+  {
+    "PaintID": 3030,
+    "ItemID": 113,
+    "PaintName": "绯红军团—KV-2",
+    "PaintType": 2,
+    "HostVehicle": 300031,
+    "Damage": 2,
+    "Defense": 0,
+    "HP": 0,
+    "ScaleForHuman": 0,
+    "ScaleForVehicle": 0,
+    "CriticalRate": 0,
+    "CriticalScale": 0,
+    "UnlockType": 3,
+    "PaintCost": [
+      {
+        "Id": 27,
+        "Count": 688
+      }
+    ],
+    "IconPath": "Assets/Art_Out/UI/Texture/Interface_Vehicle/UI_TempVehicle.png",
+    "MaterialPath": "",
+    "BatteryID": 0
+  }
+]

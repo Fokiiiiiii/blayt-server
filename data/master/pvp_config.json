@@ -1,0 +1,247 @@
+[
+  {
+    "ID": 100,
+    "PvpSeasonRankRange_1": 100,
+    "PvpSeasonRankRange_2": 1000,
+    "PvpSeasonRankRange_3": 8000,
+    "PvpRankRanges": [
+      1,
+      10,
+      11,
+      20,
+      21,
+      50,
+      51,
+      100,
+      101,
+      500
+    ],
+    "PvpDailyCount": 5,
+    "PVPLevelID": 350101,
+    "PvpFrontRow": [
+      245,
+      270,
+      295
+    ],
+    "PvpMidRow": [
+      246,
+      271,
+      296
+    ],
+    "PvpBcakRow": [
+      247,
+      272,
+      297
+    ]
+  },
+  {
+    "ID": 101,
+    "PvpSeasonRankRange_1": 100,
+    "PvpSeasonRankRange_2": 1000,
+    "PvpSeasonRankRange_3": 8000,
+    "PvpRankRanges": [
+      1,
+      10,
+      11,
+      20,
+      21,
+      50,
+      51,
+      100,
+      101,
+      500
+    ],
+    "PvpDailyCount": 5,
+    "PVPLevelID": 350101,
+    "PvpFrontRow": [
+      245,
+      270,
+      295
+    ],
+    "PvpMidRow": [
+      246,
+      271,
+      296
+    ],
+    "PvpBcakRow": [
+      247,
+      272,
+      297
+    ]
+  },
+  {
+    "ID": 102,
+    "PvpSeasonRankRange_1": 100,
+    "PvpSeasonRankRange_2": 1000,
+    "PvpSeasonRankRange_3": 8000,
+    "PvpRankRanges": [
+      1,
+      10,
+      11,
+      20,
+      21,
+      50,
+      51,
+      100,
+      101,
+      500
+    ],
+    "PvpDailyCount": 5,
+    "PVPLevelID": 350101,
+    "PvpFrontRow": [
+      245,
+      270,
+      295
+    ],
+    "PvpMidRow": [
+      246,
+      271,
+      296
+    ],
+    "PvpBcakRow": [
+      247,
+      272,
+      297
+    ]
+  },
+  {
+    "ID": 103,
+    "PvpSeasonRankRange_1": 100,
+    "PvpSeasonRankRange_2": 1000,
+    "PvpSeasonRankRange_3": 8000,
+    "PvpRankRanges": [
+      1,
+      10,
+      11,
+      20,
+      21,
+      50,
+      51,
+      100,
+      101,
+      500
+    ],
+    "PvpDailyCount": 5,
+    "PVPLevelID": 350102,
+    "PvpFrontRow": [
+      344,
+      320,
+      294
+    ],
+    "PvpMidRow": [
+      345,
+      321,
+      295
+    ],
+    "PvpBcakRow": [
+      346,
+      322,
+      296
+    ]
+  },
+  {
+    "ID": 104,
+    "PvpSeasonRankRange_1": 100,
+    "PvpSeasonRankRange_2": 1000,
+    "PvpSeasonRankRange_3": 8000,
+    "PvpRankRanges": [
+      1,
+      10,
+      11,
+      20,
+      21,
+      50,
+      51,
+      100,
+      101,
+      500
+    ],
+    "PvpDailyCount": 5,
+    "PVPLevelID": 350102,
+    "PvpFrontRow": [
+      344,
+      320,
+      294
+    ],
+    "PvpMidRow": [
+      345,
+      321,
+      295
+    ],
+    "PvpBcakRow": [
+      346,
+      322,
+      296
+    ]
+  },
+  {
+    "ID": 105,
+    "PvpSeasonRankRange_1": 100,
+    "PvpSeasonRankRange_2": 1000,
+    "PvpSeasonRankRange_3": 8000,
+    "PvpRankRanges": [
+      1,
+      10,
+      11,
+      20,
+      21,
+      50,
+      51,
+      100,
+      101,
+      500
+    ],
+    "PvpDailyCount": 5,
+    "PVPLevelID": 350102,
+    "PvpFrontRow": [
+      344,
+      320,
+      294
+    ],
+    "PvpMidRow": [
+      345,
+      321,
+      295
+    ],
+    "PvpBcakRow": [
+      346,
+      322,
+      296
+    ]
+  },
+  {
+    "ID": 106,
+    "PvpSeasonRankRange_1": 100,
+    "PvpSeasonRankRange_2": 1000,
+    "PvpSeasonRankRange_3": 8000,
+    "PvpRankRanges": [
+      1,
+      10,
+      11,
+      20,
+      21,
+      50,
+      51,
+      100,
+      101,
+      500
+    ],
+    "PvpDailyCount": 5,
+    "PVPLevelID": 350102,
+    "PvpFrontRow": [
+      344,
+      320,
+      294
+    ],
+    "PvpMidRow": [
+      345,
+      321,
+      295
+    ],
+    "PvpBcakRow": [
+      346,
+      322,
+      296
+    ]
+  }
+]

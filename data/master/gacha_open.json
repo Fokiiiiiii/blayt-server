@@ -1,0 +1,202 @@
+[
+  {
+    "Id": 320001,
+    "OpenType": 1,
+    "DayCount": 0,
+    "ActivityID": 0,
+    "DiscountActivityID": 0,
+    "RaffleTotal": 0
+  },
+  {
+    "Id": 41025,
+    "OpenType": 3,
+    "DayCount": 0,
+    "ActivityID": 0,
+    "DiscountActivityID": 0,
+    "RaffleTotal": 0
+  },
+  {
+    "Id": 43094,
+    "OpenType": 3,
+    "DayCount": 0,
+    "ActivityID": 0,
+    "DiscountActivityID": 0,
+    "RaffleTotal": 0
+  },
+  {
+    "Id": 45088,
+    "OpenType": 3,
+    "DayCount": 0,
+    "ActivityID": 0,
+    "DiscountActivityID": 0,
+    "RaffleTotal": 0
+  },
+  {
+    "Id": 44096,
+    "OpenType": 3,
+    "DayCount": 0,
+    "ActivityID": 0,
+    "DiscountActivityID": 0,
+    "RaffleTotal": 0
+  },
+  {
+    "Id": 42095,
+    "OpenType": 3,
+    "DayCount": 0,
+    "ActivityID": 0,
+    "DiscountActivityID": 0,
+    "RaffleTotal": 0
+  },
+  {
+    "Id": 41084,
+    "OpenType": 3,
+    "DayCount": 0,
+    "ActivityID": 0,
+    "DiscountActivityID": 0,
+    "RaffleTotal": 0
+  },
+  {
+    "Id": 43021,
+    "OpenType": 3,
+    "DayCount": 0,
+    "ActivityID": 0,
+    "DiscountActivityID": 0,
+    "RaffleTotal": 0
+  },
+  {
+    "Id": 45009,
+    "OpenType": 3,
+    "DayCount": 0,
+    "ActivityID": 0,
+    "DiscountActivityID": 0,
+    "RaffleTotal": 0
+  },
+  {
+    "Id": 44008,
+    "OpenType": 3,
+    "DayCount": 0,
+    "ActivityID": 0,
+    "DiscountActivityID": 0,
+    "RaffleTotal": 0
+  },
+  {
+    "Id": 42082,
+    "OpenType": 3,
+    "DayCount": 0,
+    "ActivityID": 0,
+    "DiscountActivityID": 0,
+    "RaffleTotal": 0
+  },
+  {
+    "Id": 51010,
+    "OpenType": 3,
+    "DayCount": 0,
+    "ActivityID": 0,
+    "DiscountActivityID": 0,
+    "RaffleTotal": 0
+  },
+  {
+    "Id": 55093,
+    "OpenType": 3,
+    "DayCount": 0,
+    "ActivityID": 0,
+    "DiscountActivityID": 0,
+    "RaffleTotal": 0
+  },
+  {
+    "Id": 52054,
+    "OpenType": 3,
+    "DayCount": 0,
+    "ActivityID": 0,
+    "DiscountActivityID": 0,
+    "RaffleTotal": 0
+  },
+  {
+    "Id": 54047,
+    "OpenType": 3,
+    "DayCount": 0,
+    "ActivityID": 0,
+    "DiscountActivityID": 0,
+    "RaffleTotal": 0
+  },
+  {
+    "Id": 51008,
+    "OpenType": 3,
+    "DayCount": 0,
+    "ActivityID": 0,
+    "DiscountActivityID": 0,
+    "RaffleTotal": 0
+  },
+  {
+    "Id": 55082,
+    "OpenType": 3,
+    "DayCount": 0,
+    "ActivityID": 0,
+    "DiscountActivityID": 0,
+    "RaffleTotal": 0
+  },
+  {
+    "Id": 52029,
+    "OpenType": 3,
+    "DayCount": 0,
+    "ActivityID": 0,
+    "DiscountActivityID": 0,
+    "RaffleTotal": 0
+  },
+  {
+    "Id": 54031,
+    "OpenType": 3,
+    "DayCount": 0,
+    "ActivityID": 0,
+    "DiscountActivityID": 0,
+    "RaffleTotal": 0
+  },
+  {
+    "Id": 51006,
+    "OpenType": 3,
+    "DayCount": 0,
+    "ActivityID": 0,
+    "DiscountActivityID": 0,
+    "RaffleTotal": 0
+  },
+  {
+    "Id": 55098,
+    "OpenType": 3,
+    "DayCount": 0,
+    "ActivityID": 0,
+    "DiscountActivityID": 0,
+    "RaffleTotal": 0
+  },
+  {
+    "Id": 71406,
+    "OpenType": 0,
+    "DayCount": 0,
+    "ActivityID": 20006,
+    "DiscountActivityID": 0,
+    "RaffleTotal": 0
+  },
+  {
+    "Id": 71409,
+    "OpenType": 0,
+    "DayCount": 0,
+    "ActivityID": 20010,
+    "DiscountActivityID": 0,
+    "RaffleTotal": 0
+  },
+  {
+    "Id": 71408,
+    "OpenType": 0,
+    "DayCount": 0,
+    "ActivityID": 20011,
+    "DiscountActivityID": 0,
+    "RaffleTotal": 0
+  },
+  {
+    "Id": 71410,
+    "OpenType": 0,
+    "DayCount": 0,
+    "ActivityID": 20012,
+    "DiscountActivityID": 0,
+    "RaffleTotal": 0
+  }
+]

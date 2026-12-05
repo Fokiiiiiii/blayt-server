@@ -1,0 +1,20 @@
+[package]
+name = "blayt-server"
+version = "0.1.0"
+edition = "2024"
+
+[workspace]
+members = ["sdk"]
+resolver = "3"
+
+[dependencies]
+axum = { version = "0.8", features = ["json"] }
+blayt-sdk = { path = "sdk", default-features = false }
+redb = "4"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tokio = { version = "1", features = ["macros", "rt-multi-thread", "net"] }
+
+[dev-dependencies]
+blayt-sdk = { path = "sdk", default-features = false, features = ["client"] }
+tokio = { version = "1", features = ["sync"] }

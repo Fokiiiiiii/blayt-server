@@ -1,0 +1,221 @@
+[
+  {
+    "ID": 40001,
+    "WeekExpMax": 1600,
+    "PointItem": 1220001,
+    "MaxLevel": 70,
+    "SpecialItemLevel": 30,
+    "VehicleID": 0,
+    "SpecialItemID": [
+      100006,
+      3
+    ],
+    "AdvancedPassPrice": [
+      8100101,
+      8100102,
+      8100103
+    ],
+    "AdvancedPassIcon": [
+      "Assets/Art_Out/UI/Texture/BattlePass/Icon_BattlePass_Sliver.png",
+      "Assets/Art_Out/UI/Texture/BattlePass/Icon_BattlePass_Gold.png"
+    ],
+    "AdvancedPassExtraRewards": [
+      21020101,
+      21020102,
+      21020103
+    ],
+    "DailyMissionGroup": [
+      5101101,
+      5101102,
+      5101103,
+      5101104,
+      5101105
+    ],
+    "WeeklyMissionGroup": [
+      5101201,
+      5101202,
+      5101203,
+      5101204,
+      5101205,
+      5101206,
+      5101207
+    ],
+    "SeasonMissionGroup": [
+      5101301,
+      5101302,
+      5101303,
+      5101304,
+      5101305,
+      5101306,
+      5101307,
+      5101308,
+      5101309,
+      5101310
+    ],
+    "MailID": 3000005,
+    "SpecialRewardLevel": [
+      5,
+      10,
+      15,
+      20,
+      25,
+      30,
+      35,
+      40,
+      45,
+      50,
+      55,
+      60,
+      65,
+      70
+    ],
+    "ProductPath": "Assets/Art_Out/UI/Texture/ALLBG/BattlePassBg/101/BG_02.png",
+    "BuyProductPath": "Assets/Art_Out/UI/Texture/ALLBG/BattlePassBg/101/BG_01.png",
+    "ProductNamePath": "Assets/Art_Out/UI/Texture/BattlePass/101/UI_BattlePass_font.png"
+  },
+  {
+    "ID": 40002,
+    "WeekExpMax": 1600,
+    "PointItem": 1220001,
+    "MaxLevel": 70,
+    "SpecialItemLevel": 30,
+    "VehicleID": 300085,
+    "SpecialItemID": [],
+    "AdvancedPassPrice": [
+      8100101,
+      8100102,
+      8100103
+    ],
+    "AdvancedPassIcon": [
+      "Assets/Art_Out/UI/Texture/BattlePass/Icon_BattlePass_Sliver.png",
+      "Assets/Art_Out/UI/Texture/BattlePass/Icon_BattlePass_Gold.png"
+    ],
+    "AdvancedPassExtraRewards": [
+      21020101,
+      21020102,
+      21020103
+    ],
+    "DailyMissionGroup": [
+      5102101,
+      5102102,
+      5102103,
+      5102104,
+      5102105
+    ],
+    "WeeklyMissionGroup": [
+      5102201,
+      5102202,
+      5102203,
+      5102204,
+      5102205,
+      5102206,
+      5102207
+    ],
+    "SeasonMissionGroup": [
+      5102301,
+      5102302,
+      5102303,
+      5102304,
+      5102305,
+      5102306,
+      5102307,
+      5102308,
+      5102309,
+      5102310
+    ],
+    "MailID": 3000005,
+    "SpecialRewardLevel": [
+      5,
+      10,
+      15,
+      20,
+      25,
+      30,
+      35,
+      40,
+      45,
+      50,
+      55,
+      60,
+      65,
+      70
+    ],
+    "ProductPath": "Assets/Art_Out/UI/Texture/ALLBG/BattlePassBg/102/BG_02.png",
+    "BuyProductPath": "Assets/Art_Out/UI/Texture/ALLBG/BattlePassBg/102/BG_01.png",
+    "ProductNamePath": "Assets/Art_Out/UI/Texture/BattlePass/102/UI_BattlePass_font.png"
+  },
+  {
+    "ID": 40003,
+    "WeekExpMax": 1600,
+    "PointItem": 1220001,
+    "MaxLevel": 70,
+    "SpecialItemLevel": 30,
+    "VehicleID": 0,
+    "SpecialItemID": [
+      100025,
+      3
+    ],
+    "AdvancedPassPrice": [
+      8100101,
+      8100102,
+      8100103
+    ],
+    "AdvancedPassIcon": [
+      "Assets/Art_Out/UI/Texture/BattlePass/Icon_BattlePass_Sliver.png",
+      "Assets/Art_Out/UI/Texture/BattlePass/Icon_BattlePass_Gold.png"
+    ],
+    "AdvancedPassExtraRewards": [
+      21020101,
+      21020102,
+      21020103
+    ],
+    "DailyMissionGroup": [
+      5103101,
+      5103102,
+      5103103,
+      5103104,
+      5103105
+    ],
+    "WeeklyMissionGroup": [
+      5103201,
+      5103202,
+      5103203,
+      5103204,
+      5103205,
+      5103206,
+      5103207
+    ],
+    "SeasonMissionGroup": [
+      5103301,
+      5103302,
+      5103303,
+      5103304,
+      5103305,
+      5103306,
+      5103307,
+      5103308,
+      5103309,
+      5103310
+    ],
+    "MailID": 3000005,
+    "SpecialRewardLevel": [
+      5,
+      10,
+      15,
+      20,
+      25,
+      30,
+      35,
+      40,
+      45,
+      50,
+      55,
+      60,
+      65,
+      70
+    ],
+    "ProductPath": "Assets/Art_Out/UI/Texture/ALLBG/BattlePassBg/103/BG_02.png",
+    "BuyProductPath": "Assets/Art_Out/UI/Texture/ALLBG/BattlePassBg/103/BG_01.png",
+    "ProductNamePath": "Assets/Art_Out/UI/Texture/BattlePass/103/UI_BattlePass_font.png"
+  }
+]

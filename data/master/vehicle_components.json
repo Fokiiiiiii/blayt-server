@@ -1,0 +1,7452 @@
+[
+  {
+    "ComponentID": 3000000101,
+    "ComponentName": "7.62mm SGMB",
+    "VehicleID": 300056,
+    "ComponentType": 1,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 739,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 60
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_05.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000000201,
+    "ComponentName": "SGMB架座",
+    "VehicleID": 300056,
+    "ComponentType": 2,
+    "AttributeGroup": [
+      [
+        3,
+        2500
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 985,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 50
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_03.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000000301,
+    "ComponentName": "10-RT-12",
+    "VehicleID": 300056,
+    "ComponentType": 3,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 677,
+    "SkillPropModifyList": [
+      31005610
+    ],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 50
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_02.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000000401,
+    "ComponentName": "GAZ-40PB6",
+    "VehicleID": 300056,
+    "ComponentType": 4,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.2
+      ]
+    ],
+    "PowerScore": 800,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 40
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_01.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000000501,
+    "ComponentName": "BRDM-1悬挂",
+    "VehicleID": 300056,
+    "ComponentType": 5,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.1
+      ]
+    ],
+    "PowerScore": 862,
+    "SkillPropModifyList": [
+      0
+    ],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 40
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_04.png",
+    "SupperAdjustTerrain": [
+      3
+    ]
+  },
+  {
+    "ComponentID": 3000010101,
+    "ComponentName": "30mm榴弹发射器",
+    "VehicleID": 300001,
+    "ComponentType": 1,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 1417,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 880
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_05.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000010201,
+    "ComponentName": "榴弹发射器架座",
+    "VehicleID": 300001,
+    "ComponentType": 2,
+    "AttributeGroup": [
+      [
+        3,
+        4130
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 1890,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 740
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_03.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000010301,
+    "ComponentName": "R-173",
+    "VehicleID": 300001,
+    "ComponentType": 3,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 1299,
+    "SkillPropModifyList": [
+      31000110
+    ],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 700
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_02.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000010401,
+    "ComponentName": "KAMAZ-7403",
+    "VehicleID": 300001,
+    "ComponentType": 4,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.4
+      ]
+    ],
+    "PowerScore": 1536,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 520
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_01.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000010501,
+    "ComponentName": "云雀",
+    "VehicleID": 300001,
+    "ComponentType": 5,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.2
+      ]
+    ],
+    "PowerScore": 1654,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 520
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_04.png",
+    "SupperAdjustTerrain": [
+      0
+    ]
+  },
+  {
+    "ComponentID": 3000030101,
+    "ComponentName": "TOW×2",
+    "VehicleID": 300003,
+    "ComponentType": 1,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 1975,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 1560
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_05.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000030201,
+    "ComponentName": "M-27",
+    "VehicleID": 300003,
+    "ComponentType": 2,
+    "AttributeGroup": [
+      [
+        3,
+        4750
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 2634,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 1300
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_03.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000030301,
+    "ComponentName": "RT-1523D",
+    "VehicleID": 300003,
+    "ComponentType": 3,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 1811,
+    "SkillPropModifyList": [
+      31000310
+    ],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 1230
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_02.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000030401,
+    "ComponentName": "6CTA",
+    "VehicleID": 300003,
+    "ComponentType": 4,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.4
+      ]
+    ],
+    "PowerScore": 2140,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 920
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_01.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000030501,
+    "ComponentName": "LAV-300 AT",
+    "VehicleID": 300003,
+    "ComponentType": 5,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.2
+      ]
+    ],
+    "PowerScore": 2304,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 920
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_04.png",
+    "SupperAdjustTerrain": [
+      3
+    ]
+  },
+  {
+    "ComponentID": 3000040101,
+    "ComponentName": "2a28",
+    "VehicleID": 300004,
+    "ComponentType": 1,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 1673,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 1140
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_05.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000040201,
+    "ComponentName": "苏霍夫炮塔",
+    "VehicleID": 300004,
+    "ComponentType": 2,
+    "AttributeGroup": [
+      [
+        3,
+        2880
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 2231,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 950
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_03.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000040301,
+    "ComponentName": "R-173",
+    "VehicleID": 300004,
+    "ComponentType": 3,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 1533,
+    "SkillPropModifyList": [
+      31000410
+    ],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 900
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_02.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000040401,
+    "ComponentName": "KAMAZ-7403",
+    "VehicleID": 300004,
+    "ComponentType": 4,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.4
+      ]
+    ],
+    "PowerScore": 1812,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 620
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_01.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000040501,
+    "ComponentName": "苏霍夫",
+    "VehicleID": 300004,
+    "ComponentType": 5,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.2
+      ]
+    ],
+    "PowerScore": 1952,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 620
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_04.png",
+    "SupperAdjustTerrain": [
+      0
+    ]
+  },
+  {
+    "ComponentID": 3000080101,
+    "ComponentName": "12.7mm NSVT",
+    "VehicleID": 300008,
+    "ComponentType": 1,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 732,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 60
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_05.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000080201,
+    "ComponentName": "NSVT架座",
+    "VehicleID": 300008,
+    "ComponentType": 2,
+    "AttributeGroup": [
+      [
+        3,
+        1720
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 976,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 50
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_03.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000080301,
+    "ComponentName": "10-RT-12",
+    "VehicleID": 300008,
+    "ComponentType": 3,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 671,
+    "SkillPropModifyList": [
+      31000810
+    ],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 50
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_02.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000080401,
+    "ComponentName": "ZIL-130",
+    "VehicleID": 300008,
+    "ComponentType": 4,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.2
+      ]
+    ],
+    "PowerScore": 793,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 40
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_01.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000080501,
+    "ComponentName": "ZIL-4906",
+    "VehicleID": 300008,
+    "ComponentType": 5,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.1
+      ]
+    ],
+    "PowerScore": 854,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 40
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_04.png",
+    "SupperAdjustTerrain": [
+      0
+    ]
+  },
+  {
+    "ComponentID": 3000090101,
+    "ComponentName": "14.5mm KPVT",
+    "VehicleID": 300009,
+    "ComponentType": 1,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 725,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 0
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_05.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000090201,
+    "ComponentName": "BTR-70",
+    "VehicleID": 300009,
+    "ComponentType": 2,
+    "AttributeGroup": [
+      [
+        3,
+        1980
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 967,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 0
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_03.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000090301,
+    "ComponentName": "R-123M",
+    "VehicleID": 300009,
+    "ComponentType": 3,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 665,
+    "SkillPropModifyList": [
+      31000910,
+      31000911
+    ],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 0
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_02.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000090401,
+    "ComponentName": "GAZ-49Bx2",
+    "VehicleID": 300009,
+    "ComponentType": 4,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.4
+      ]
+    ],
+    "PowerScore": 786,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 0
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_01.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000090501,
+    "ComponentName": "BTR-70 Группа \"8\"",
+    "VehicleID": 300009,
+    "ComponentType": 5,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.2
+      ]
+    ],
+    "PowerScore": 846,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 0
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_04.png",
+    "SupperAdjustTerrain": [
+      3
+    ]
+  },
+  {
+    "ComponentID": 3000100101,
+    "ComponentName": "7.62mm PKMB",
+    "VehicleID": 300010,
+    "ComponentType": 1,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 1236,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 330
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_05.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000100201,
+    "ComponentName": "PKMB架座",
+    "VehicleID": 300010,
+    "ComponentType": 2,
+    "AttributeGroup": [
+      [
+        3,
+        2720
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 1648,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 280
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_03.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000100301,
+    "ComponentName": "RT-524/VRC",
+    "VehicleID": 300010,
+    "ComponentType": 3,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 1133,
+    "SkillPropModifyList": [
+      31001010
+    ],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 270
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_02.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000100401,
+    "ComponentName": "依维柯2.5Ｌ",
+    "VehicleID": 300010,
+    "ComponentType": 4,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.2
+      ]
+    ],
+    "PowerScore": 1339,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 200
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_01.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000100501,
+    "ComponentName": "SKORPION-3悬挂",
+    "VehicleID": 300010,
+    "ComponentType": 5,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.1
+      ]
+    ],
+    "PowerScore": 1442,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 200
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_04.png",
+    "SupperAdjustTerrain": [
+      0
+    ]
+  },
+  {
+    "ComponentID": 3000110101,
+    "ComponentName": "14.5mm KPVT",
+    "VehicleID": 300011,
+    "ComponentType": 1,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 1081,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 330
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_05.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000110201,
+    "ComponentName": "BTR-60炮塔",
+    "VehicleID": 300011,
+    "ComponentType": 2,
+    "AttributeGroup": [
+      [
+        3,
+        3400
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 1442,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 280
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_03.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000110301,
+    "ComponentName": "R-113",
+    "VehicleID": 300011,
+    "ComponentType": 3,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 991,
+    "SkillPropModifyList": [
+      31001110
+    ],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 270
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_02.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000110401,
+    "ComponentName": "GAZ-40Px2",
+    "VehicleID": 300011,
+    "ComponentType": 4,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.2
+      ]
+    ],
+    "PowerScore": 1172,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 200
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_01.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000110402,
+    "ComponentName": "GAZ-49Bx2",
+    "VehicleID": 300011,
+    "ComponentType": 4,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.2
+      ]
+    ],
+    "PowerScore": 1172,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 200
+      }
+    ],
+    "Unlocks": "VehicleComponent(3000110401)",
+    "Icon": "Icon_VehiclePart_01.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000110501,
+    "ComponentName": "BTR-60悬挂",
+    "VehicleID": 300011,
+    "ComponentType": 5,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.1
+      ]
+    ],
+    "PowerScore": 1262,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 200
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_04.png",
+    "SupperAdjustTerrain": [
+      3
+    ]
+  },
+  {
+    "ComponentID": 3000120101,
+    "ComponentName": "12.7mm M2HB",
+    "VehicleID": 300012,
+    "ComponentType": 1,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 1975,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 880
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_05.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000120201,
+    "ComponentName": "M2HB架座",
+    "VehicleID": 300012,
+    "ComponentType": 2,
+    "AttributeGroup": [
+      [
+        3,
+        4710
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 2634,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 740
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_03.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000120301,
+    "ComponentName": "AN/VRC-92",
+    "VehicleID": 300012,
+    "ComponentType": 3,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 1811,
+    "SkillPropModifyList": [
+      31001210
+    ],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 700
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_02.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000120401,
+    "ComponentName": "通用6.5L V8",
+    "VehicleID": 300012,
+    "ComponentType": 4,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.2
+      ]
+    ],
+    "PowerScore": 2140,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 520
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_01.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000120501,
+    "ComponentName": "HUMVEE M1151",
+    "VehicleID": 300012,
+    "ComponentType": 5,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.1
+      ]
+    ],
+    "PowerScore": 2304,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 520
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_04.png",
+    "SupperAdjustTerrain": [
+      3
+    ]
+  },
+  {
+    "ComponentID": 3000130101,
+    "ComponentName": "25mm M242",
+    "VehicleID": 300013,
+    "ComponentType": 1,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 1236,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 880
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_05.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000130201,
+    "ComponentName": "LAV-25炮塔",
+    "VehicleID": 300013,
+    "ComponentType": 2,
+    "AttributeGroup": [
+      [
+        3,
+        3810
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 1648,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 740
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_03.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000130301,
+    "ComponentName": "RT-1523D",
+    "VehicleID": 300013,
+    "ComponentType": 3,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 1133,
+    "SkillPropModifyList": [
+      31001310
+    ],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 700
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_02.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000130401,
+    "ComponentName": "6V53T",
+    "VehicleID": 300013,
+    "ComponentType": 4,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.4
+      ]
+    ],
+    "PowerScore": 1339,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 520
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_01.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000130501,
+    "ComponentName": "LAV-25",
+    "VehicleID": 300013,
+    "ComponentType": 5,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.2
+      ]
+    ],
+    "PowerScore": 1442,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 520
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_04.png",
+    "SupperAdjustTerrain": [
+      3
+    ]
+  },
+  {
+    "ComponentID": 3000170101,
+    "ComponentName": "12.7mm M2HB",
+    "VehicleID": 300017,
+    "ComponentType": 1,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 1081,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 330
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_05.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000170201,
+    "ComponentName": "M2HB架座",
+    "VehicleID": 300017,
+    "ComponentType": 2,
+    "AttributeGroup": [
+      [
+        3,
+        2450
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 1442,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 280
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_03.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000170301,
+    "ComponentName": "RT-1523D",
+    "VehicleID": 300017,
+    "ComponentType": 3,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 991,
+    "SkillPropModifyList": [
+      31001710,
+      31001711
+    ],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 270
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_02.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000170401,
+    "ComponentName": "6CTA",
+    "VehicleID": 300017,
+    "ComponentType": 4,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.4
+      ]
+    ],
+    "PowerScore": 1172,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 200
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_01.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000170501,
+    "ComponentName": "LAV-300 LOG",
+    "VehicleID": 300017,
+    "ComponentType": 5,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.2
+      ]
+    ],
+    "PowerScore": 1262,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 200
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_04.png",
+    "SupperAdjustTerrain": [
+      3
+    ]
+  },
+  {
+    "ComponentID": 3000190101,
+    "ComponentName": "14.5mm KPVT",
+    "VehicleID": 300019,
+    "ComponentType": 1,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 1417,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 880
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_05.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000190201,
+    "ComponentName": "SKOT-2A炮塔",
+    "VehicleID": 300019,
+    "ComponentType": 2,
+    "AttributeGroup": [
+      [
+        3,
+        3530
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 1890,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 740
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_03.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000190301,
+    "ComponentName": "R-113",
+    "VehicleID": 300019,
+    "ComponentType": 3,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 1299,
+    "SkillPropModifyList": [
+      31001910
+    ],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 700
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_02.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000190401,
+    "ComponentName": "T-928-14 V-8",
+    "VehicleID": 300019,
+    "ComponentType": 4,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.4
+      ]
+    ],
+    "PowerScore": 1536,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 520
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_01.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000190501,
+    "ComponentName": "SKOT-2A",
+    "VehicleID": 300019,
+    "ComponentType": 5,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.2
+      ]
+    ],
+    "PowerScore": 1654,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 520
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_04.png",
+    "SupperAdjustTerrain": [
+      3
+    ]
+  },
+  {
+    "ComponentID": 3000200101,
+    "ComponentName": "TOW",
+    "VehicleID": 300020,
+    "ComponentType": 1,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 1417,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 1560
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_05.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000200201,
+    "ComponentName": "TOW架座",
+    "VehicleID": 300020,
+    "ComponentType": 2,
+    "AttributeGroup": [
+      [
+        3,
+        6120
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 1890,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 1300
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_03.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000200301,
+    "ComponentName": "RT-524/VRC",
+    "VehicleID": 300020,
+    "ComponentType": 3,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 1299,
+    "SkillPropModifyList": [
+      31002010
+    ],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 1230
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_02.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000200401,
+    "ComponentName": "通用6.5L V8",
+    "VehicleID": 300020,
+    "ComponentType": 4,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.2
+      ]
+    ],
+    "PowerScore": 1536,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 920
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_01.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000200501,
+    "ComponentName": "HUMVEE(TOW)",
+    "VehicleID": 300020,
+    "ComponentType": 5,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.1
+      ]
+    ],
+    "PowerScore": 1654,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 920
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_04.png",
+    "SupperAdjustTerrain": [
+      3
+    ]
+  },
+  {
+    "ComponentID": 3000210101,
+    "ComponentName": "75mm XM274",
+    "VehicleID": 300021,
+    "ComponentType": 1,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 739,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 0
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_05.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000210201,
+    "ComponentName": "ARES 75mm",
+    "VehicleID": 300021,
+    "ComponentType": 2,
+    "AttributeGroup": [
+      [
+        3,
+        2380
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 985,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 0
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_03.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000210301,
+    "ComponentName": "RT-1523D",
+    "VehicleID": 300021,
+    "ComponentType": 3,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 677,
+    "SkillPropModifyList": [
+      31002110
+    ],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 0
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_02.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000210401,
+    "ComponentName": "6V53T",
+    "VehicleID": 300021,
+    "ComponentType": 4,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.4
+      ]
+    ],
+    "PowerScore": 800,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 0
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_01.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000210501,
+    "ComponentName": "PIRANHA ARES",
+    "VehicleID": 300021,
+    "ComponentType": 5,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.2
+      ]
+    ],
+    "PowerScore": 862,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 0
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_04.png",
+    "SupperAdjustTerrain": [
+      0
+    ]
+  },
+  {
+    "ComponentID": 3000220101,
+    "ComponentName": "TOW×2",
+    "VehicleID": 300022,
+    "ComponentType": 1,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 2331,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 1560
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_05.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000220201,
+    "ComponentName": "M27",
+    "VehicleID": 300022,
+    "ComponentType": 2,
+    "AttributeGroup": [
+      [
+        3,
+        5510
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 3109,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 1300
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_03.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000220301,
+    "ComponentName": "RT-1523D",
+    "VehicleID": 300022,
+    "ComponentType": 3,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 2137,
+    "SkillPropModifyList": [
+      31002210
+    ],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 1230
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_02.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000220401,
+    "ComponentName": "6V53T",
+    "VehicleID": 300022,
+    "ComponentType": 4,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.4
+      ]
+    ],
+    "PowerScore": 2526,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 920
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_01.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000220501,
+    "ComponentName": "LAV-25 AT",
+    "VehicleID": 300022,
+    "ComponentType": 5,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.2
+      ]
+    ],
+    "PowerScore": 2720,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 920
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_04.png",
+    "SupperAdjustTerrain": [
+      1
+    ]
+  },
+  {
+    "ComponentID": 3000230101,
+    "ComponentName": "GAU-12/U 25 mm",
+    "VehicleID": 300023,
+    "ComponentType": 1,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 3118,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 2450
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_05.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000230102,
+    "ComponentName": "Hydra-70火箭弹",
+    "VehicleID": 300023,
+    "ComponentType": 1,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 3118,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 2450
+      }
+    ],
+    "Unlocks": "VehicleComponent(3000230101)",
+    "Icon": "Icon_VehiclePart_05.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000230103,
+    "ComponentName": "毒刺",
+    "VehicleID": 300023,
+    "ComponentType": 1,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 3118,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 2450
+      }
+    ],
+    "Unlocks": "VehicleComponent(3000230102)",
+    "Icon": "Icon_VehiclePart_05.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000230201,
+    "ComponentName": "Blazer 炮塔",
+    "VehicleID": 300023,
+    "ComponentType": 2,
+    "AttributeGroup": [
+      [
+        3,
+        7160
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 4157,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 2040
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_03.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000230301,
+    "ComponentName": "RT-1523D",
+    "VehicleID": 300023,
+    "ComponentType": 3,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 2858,
+    "SkillPropModifyList": [
+      31002310
+    ],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 1940
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_02.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000230401,
+    "ComponentName": "6V53T",
+    "VehicleID": 300023,
+    "ComponentType": 4,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.4
+      ]
+    ],
+    "PowerScore": 3377,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 1440
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_01.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000230501,
+    "ComponentName": "LAV-25 AD",
+    "VehicleID": 300023,
+    "ComponentType": 5,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.2
+      ]
+    ],
+    "PowerScore": 3637,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 1440
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_04.png",
+    "SupperAdjustTerrain": [
+      1
+    ]
+  },
+  {
+    "ComponentID": 3000240101,
+    "ComponentName": "105mm XM35",
+    "VehicleID": 300024,
+    "ComponentType": 1,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 2755,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 2450
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_05.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000240201,
+    "ComponentName": "黄貂鱼炮塔",
+    "VehicleID": 300024,
+    "ComponentType": 2,
+    "AttributeGroup": [
+      [
+        3,
+        7160
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 3673,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 2040
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_03.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000240301,
+    "ComponentName": "RT-1523D",
+    "VehicleID": 300024,
+    "ComponentType": 3,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 2525,
+    "SkillPropModifyList": [
+      31002410
+    ],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 1940
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_02.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000240401,
+    "ComponentName": "6V53T",
+    "VehicleID": 300024,
+    "ComponentType": 4,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.4
+      ]
+    ],
+    "PowerScore": 2984,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 1440
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_01.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000240501,
+    "ComponentName": "lav-ag105",
+    "VehicleID": 300024,
+    "ComponentType": 5,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.2
+      ]
+    ],
+    "PowerScore": 3214,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 1440
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_04.png",
+    "SupperAdjustTerrain": [
+      1
+    ]
+  },
+  {
+    "ComponentID": 3000250101,
+    "ComponentName": "7.62mm M240E",
+    "VehicleID": 300025,
+    "ComponentType": 1,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 1673,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 330
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_05.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000250201,
+    "ComponentName": "M240E架座",
+    "VehicleID": 300025,
+    "ComponentType": 2,
+    "AttributeGroup": [
+      [
+        3,
+        2880
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 2231,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 280
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_03.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000250301,
+    "ComponentName": "VHF无线电",
+    "VehicleID": 300025,
+    "ComponentType": 3,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 1533,
+    "SkillPropModifyList": [
+      31002510
+    ],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 270
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_02.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000250302,
+    "ComponentName": "UHF无线电",
+    "VehicleID": 300025,
+    "ComponentType": 3,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 1533,
+    "SkillPropModifyList": [
+      32002510
+    ],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 270
+      }
+    ],
+    "Unlocks": "VehicleComponent(3000250301)",
+    "Icon": "Icon_VehiclePart_02.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000250303,
+    "ComponentName": "HF无线电",
+    "VehicleID": 300025,
+    "ComponentType": 3,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 1533,
+    "SkillPropModifyList": [
+      33002510
+    ],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 270
+      }
+    ],
+    "Unlocks": "VehicleComponent(3000250302)",
+    "Icon": "Icon_VehiclePart_02.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000250401,
+    "ComponentName": "6V53T",
+    "VehicleID": 300025,
+    "ComponentType": 4,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.4
+      ]
+    ],
+    "PowerScore": 1812,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 200
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_01.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000250501,
+    "ComponentName": "LAV-C2",
+    "VehicleID": 300025,
+    "ComponentType": 5,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.2
+      ]
+    ],
+    "PowerScore": 1952,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 200
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_04.png",
+    "SupperAdjustTerrain": [
+      1
+    ]
+  },
+  {
+    "ComponentID": 3000260101,
+    "ComponentName": "12.7mm DShK",
+    "VehicleID": 300026,
+    "ComponentType": 1,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 1081,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 330
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_05.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000260201,
+    "ComponentName": "DShK架座",
+    "VehicleID": 300026,
+    "ComponentType": 2,
+    "AttributeGroup": [
+      [
+        3,
+        3000
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 1442,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 280
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_03.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000260301,
+    "ComponentName": "R-113",
+    "VehicleID": 300026,
+    "ComponentType": 3,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 991,
+    "SkillPropModifyList": [
+      31002610
+    ],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 270
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_02.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000260401,
+    "ComponentName": "YaAZ-206",
+    "VehicleID": 300026,
+    "ComponentType": 4,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.2
+      ]
+    ],
+    "PowerScore": 1172,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 200
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_01.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000260402,
+    "ComponentName": "GAZ-40Px2",
+    "VehicleID": 300026,
+    "ComponentType": 4,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.2
+      ]
+    ],
+    "PowerScore": 1172,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 200
+      }
+    ],
+    "Unlocks": "VehicleComponent(3000260401)",
+    "Icon": "Icon_VehiclePart_01.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000260501,
+    "ComponentName": "BTR-60PA",
+    "VehicleID": 300026,
+    "ComponentType": 5,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.1
+      ]
+    ],
+    "PowerScore": 1262,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 200
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_04.png",
+    "SupperAdjustTerrain": [
+      1
+    ]
+  },
+  {
+    "ComponentID": 3000270101,
+    "ComponentName": "25mm M242",
+    "VehicleID": 300027,
+    "ComponentType": 1,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 1975,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 880
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_05.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000270102,
+    "ComponentName": "7.62mm M240E1",
+    "VehicleID": 300027,
+    "ComponentType": 1,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 1975,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 880
+      }
+    ],
+    "Unlocks": "VehicleComponent(3000270101)",
+    "Icon": "Icon_VehiclePart_05.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000270201,
+    "ComponentName": "LAV并列炮塔",
+    "VehicleID": 300027,
+    "ComponentType": 2,
+    "AttributeGroup": [
+      [
+        3,
+        3530
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 2634,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 740
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_03.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000270301,
+    "ComponentName": "RT-1523D",
+    "VehicleID": 300027,
+    "ComponentType": 3,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 1811,
+    "SkillPropModifyList": [
+      31002710
+    ],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 700
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_02.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000270401,
+    "ComponentName": "6CTA8.3L",
+    "VehicleID": 300027,
+    "ComponentType": 4,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.4
+      ]
+    ],
+    "PowerScore": 2140,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 520
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_01.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000270501,
+    "ComponentName": "LAV-300 12.7mm",
+    "VehicleID": 300027,
+    "ComponentType": 5,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.2
+      ]
+    ],
+    "PowerScore": 2304,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 520
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_04.png",
+    "SupperAdjustTerrain": [
+      1
+    ]
+  },
+  {
+    "ComponentID": 3000280101,
+    "ComponentName": "40mm 大毒蛇IV",
+    "VehicleID": 300028,
+    "ComponentType": 1,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 3118,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 2450
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_05.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000280201,
+    "ComponentName": "单人炮塔",
+    "VehicleID": 300028,
+    "ComponentType": 2,
+    "AttributeGroup": [
+      [
+        3,
+        7010
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 4157,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 2040
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_03.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000280301,
+    "ComponentName": "RT-1523D",
+    "VehicleID": 300028,
+    "ComponentType": 3,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 2858,
+    "SkillPropModifyList": [
+      31002810
+    ],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 1940
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_02.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000280401,
+    "ComponentName": "QSC8.3L",
+    "VehicleID": 300028,
+    "ComponentType": 4,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.4
+      ]
+    ],
+    "PowerScore": 3377,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 1440
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_01.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000280501,
+    "ComponentName": "LAV-300 25mm",
+    "VehicleID": 300028,
+    "ComponentType": 5,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.2
+      ]
+    ],
+    "PowerScore": 3637,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 1440
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_04.png",
+    "SupperAdjustTerrain": [
+      1
+    ]
+  },
+  {
+    "ComponentID": 3000290101,
+    "ComponentName": "76.2mm D-56T",
+    "VehicleID": 300029,
+    "ComponentType": 1,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 1975,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 1560
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_05.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000290201,
+    "ComponentName": "pt76炮塔",
+    "VehicleID": 300029,
+    "ComponentType": 2,
+    "AttributeGroup": [
+      [
+        3,
+        4990
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 2634,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 1300
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_03.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000290301,
+    "ComponentName": "10-RT-26",
+    "VehicleID": 300029,
+    "ComponentType": 3,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 1811,
+    "SkillPropModifyList": [
+      31002910
+    ],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 1230
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_02.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000290401,
+    "ComponentName": "GAZ-40Px2",
+    "VehicleID": 300029,
+    "ComponentType": 4,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.4
+      ]
+    ],
+    "PowerScore": 2140,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 920
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_01.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000290402,
+    "ComponentName": "GAZ-49Bx2",
+    "VehicleID": 300029,
+    "ComponentType": 4,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.4
+      ]
+    ],
+    "PowerScore": 2140,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 920
+      }
+    ],
+    "Unlocks": "VehicleComponent(3000290401)",
+    "Icon": "Icon_VehiclePart_01.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000290501,
+    "ComponentName": "BTR-60P",
+    "VehicleID": 300029,
+    "ComponentType": 5,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.2
+      ]
+    ],
+    "PowerScore": 2304,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 920
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_04.png",
+    "SupperAdjustTerrain": [
+      1
+    ]
+  },
+  {
+    "ComponentID": 3000300101,
+    "ComponentName": "85mm 2A62",
+    "VehicleID": 300030,
+    "ComponentType": 1,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 2755,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 2450
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_05.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000300201,
+    "ComponentName": "2A62炮塔",
+    "VehicleID": 300030,
+    "ComponentType": 2,
+    "AttributeGroup": [
+      [
+        3,
+        6850
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 3673,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 2040
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_03.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000300301,
+    "ComponentName": "R-123M",
+    "VehicleID": 300030,
+    "ComponentType": 3,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 2525,
+    "SkillPropModifyList": [
+      31003010
+    ],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 1940
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_02.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000300401,
+    "ComponentName": "ZMZ-4905x2",
+    "VehicleID": 300030,
+    "ComponentType": 4,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.4
+      ]
+    ],
+    "PowerScore": 2984,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 1440
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_01.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000300501,
+    "ComponentName": "2S14 Zhalo-S",
+    "VehicleID": 300030,
+    "ComponentType": 5,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.2
+      ]
+    ],
+    "PowerScore": 3214,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 1440
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_04.png",
+    "SupperAdjustTerrain": [
+      1
+    ]
+  },
+  {
+    "ComponentID": 3000310101,
+    "ComponentName": "12.7mm DShK",
+    "VehicleID": 300031,
+    "ComponentType": 1,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 1975,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 0
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_05.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000310201,
+    "ComponentName": "MBP炮塔",
+    "VehicleID": 300031,
+    "ComponentType": 2,
+    "AttributeGroup": [
+      [
+        3,
+        1870
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 2634,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 0
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_03.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000310301,
+    "ComponentName": "R-123M",
+    "VehicleID": 300031,
+    "ComponentType": 3,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 1811,
+    "SkillPropModifyList": [
+      31003110
+    ],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 0
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_02.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000310401,
+    "ComponentName": "GAZ-49Bx2",
+    "VehicleID": 300031,
+    "ComponentType": 4,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.4
+      ]
+    ],
+    "PowerScore": 2140,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 0
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_01.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000310501,
+    "ComponentName": "BTR-70 MBP",
+    "VehicleID": 300031,
+    "ComponentType": 5,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.2
+      ]
+    ],
+    "PowerScore": 2304,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 0
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_04.png",
+    "SupperAdjustTerrain": [
+      0
+    ]
+  },
+  {
+    "ComponentID": 3000320101,
+    "ComponentName": "30mm 2A72",
+    "VehicleID": 300032,
+    "ComponentType": 1,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 1155,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 0
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_05.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000320102,
+    "ComponentName": "R-2导弹",
+    "VehicleID": 300032,
+    "ComponentType": 1,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 1155,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 0
+      }
+    ],
+    "Unlocks": "VehicleComponent(3000320101)",
+    "Icon": "Icon_VehiclePart_05.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000320201,
+    "ComponentName": "BM GROM",
+    "VehicleID": 300032,
+    "ComponentType": 2,
+    "AttributeGroup": [
+      [
+        3,
+        2390
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 1541,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 0
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_03.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000320301,
+    "ComponentName": "R-123M",
+    "VehicleID": 300032,
+    "ComponentType": 3,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 1059,
+    "SkillPropModifyList": [
+      31003210
+    ],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 0
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_02.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000320401,
+    "ComponentName": "GAZ-49Bx2",
+    "VehicleID": 300032,
+    "ComponentType": 4,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.4
+      ]
+    ],
+    "PowerScore": 1252,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 0
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_01.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000320501,
+    "ComponentName": "BTR-70 Гром",
+    "VehicleID": 300032,
+    "ComponentType": 5,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.2
+      ]
+    ],
+    "PowerScore": 1348,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 0
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_04.png",
+    "SupperAdjustTerrain": [
+      0
+    ]
+  },
+  {
+    "ComponentID": 3000350101,
+    "ComponentName": "14.5mm KPVT",
+    "VehicleID": 300035,
+    "ComponentType": 1,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 1673,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 880
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_05.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000350201,
+    "ComponentName": "BTR-70",
+    "VehicleID": 300035,
+    "ComponentType": 2,
+    "AttributeGroup": [
+      [
+        3,
+        3870
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 2231,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 740
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_03.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000350301,
+    "ComponentName": "R-111",
+    "VehicleID": 300035,
+    "ComponentType": 3,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 1533,
+    "SkillPropModifyList": [
+      31003510
+    ],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 700
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_02.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000350302,
+    "ComponentName": "R-130M",
+    "VehicleID": 300035,
+    "ComponentType": 3,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 1533,
+    "SkillPropModifyList": [
+      32003510
+    ],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 700
+      }
+    ],
+    "Unlocks": "VehicleComponent(3000350301)",
+    "Icon": "Icon_VehiclePart_02.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000350303,
+    "ComponentName": "R-123M",
+    "VehicleID": 300035,
+    "ComponentType": 3,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 1533,
+    "SkillPropModifyList": [
+      33003510
+    ],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 700
+      }
+    ],
+    "Unlocks": "VehicleComponent(3000350302)",
+    "Icon": "Icon_VehiclePart_02.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000350401,
+    "ComponentName": "GAZ-49Bx2",
+    "VehicleID": 300035,
+    "ComponentType": 4,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.4
+      ]
+    ],
+    "PowerScore": 1812,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 520
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_01.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000350402,
+    "ComponentName": "ZMZ-4905x2",
+    "VehicleID": 300035,
+    "ComponentType": 4,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.4
+      ]
+    ],
+    "PowerScore": 1812,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 520
+      }
+    ],
+    "Unlocks": "VehicleComponent(3000350401)",
+    "Icon": "Icon_VehiclePart_01.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000350501,
+    "ComponentName": "BTR-70 KShM",
+    "VehicleID": 300035,
+    "ComponentType": 5,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.2
+      ]
+    ],
+    "PowerScore": 1952,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 520
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_04.png",
+    "SupperAdjustTerrain": [
+      1
+    ]
+  },
+  {
+    "ComponentID": 3000360101,
+    "ComponentName": " 2a28  lv1",
+    "VehicleID": 300036,
+    "ComponentType": 1,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 2331,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 1560
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_05.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000360102,
+    "ComponentName": "2a28  lv2",
+    "VehicleID": 300036,
+    "ComponentType": 1,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 2331,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 1560
+      }
+    ],
+    "Unlocks": "VehicleComponent(3000360101)",
+    "Icon": "Icon_VehiclePart_05.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000360103,
+    "ComponentName": "9M14导弹",
+    "VehicleID": 300036,
+    "ComponentType": 1,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 2331,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 1560
+      }
+    ],
+    "Unlocks": "VehicleComponent(3000360102)",
+    "Icon": "Icon_VehiclePart_05.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000360201,
+    "ComponentName": "2a28炮塔",
+    "VehicleID": 300036,
+    "ComponentType": 2,
+    "AttributeGroup": [
+      [
+        3,
+        4990
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 3109,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 1300
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_03.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000360301,
+    "ComponentName": "R-123M",
+    "VehicleID": 300036,
+    "ComponentType": 3,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 2137,
+    "SkillPropModifyList": [
+      31003610
+    ],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 1230
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_02.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000360401,
+    "ComponentName": "GAZ-49Bx2",
+    "VehicleID": 300036,
+    "ComponentType": 4,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.4
+      ]
+    ],
+    "PowerScore": 2526,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 920
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_01.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000360402,
+    "ComponentName": "ZMZ-4905x2",
+    "VehicleID": 300036,
+    "ComponentType": 4,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.4
+      ]
+    ],
+    "PowerScore": 2526,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 920
+      }
+    ],
+    "Unlocks": "VehicleComponent(3000360401)",
+    "Icon": "Icon_VehiclePart_01.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000360501,
+    "ComponentName": "GAZ-50",
+    "VehicleID": 300036,
+    "ComponentType": 5,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.2
+      ]
+    ],
+    "PowerScore": 2720,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 920
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_04.png",
+    "SupperAdjustTerrain": [
+      1
+    ]
+  },
+  {
+    "ComponentID": 3000370101,
+    "ComponentName": "14.5mm KPVT",
+    "VehicleID": 300037,
+    "ComponentType": 1,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 1417,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 0
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_05.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000370201,
+    "ComponentName": "TAB-77炮塔",
+    "VehicleID": 300037,
+    "ComponentType": 2,
+    "AttributeGroup": [
+      [
+        3,
+        1930
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 1890,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 0
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_03.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000370301,
+    "ComponentName": "R-123M",
+    "VehicleID": 300037,
+    "ComponentType": 3,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 1299,
+    "SkillPropModifyList": [
+      31003710
+    ],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 0
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_02.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000370401,
+    "ComponentName": "Gsaviem 797-05M1x2",
+    "VehicleID": 300037,
+    "ComponentType": 4,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.4
+      ]
+    ],
+    "PowerScore": 1536,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 0
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_01.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000370501,
+    "ComponentName": "TAB-77",
+    "VehicleID": 300037,
+    "ComponentType": 5,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.2
+      ]
+    ],
+    "PowerScore": 1654,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 0
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_04.png",
+    "SupperAdjustTerrain": [
+      0
+    ]
+  },
+  {
+    "ComponentID": 3000380101,
+    "ComponentName": "120mm 2А60",
+    "VehicleID": 300038,
+    "ComponentType": 1,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 739,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 0
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_05.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000380201,
+    "ComponentName": "Nona-S",
+    "VehicleID": 300038,
+    "ComponentType": 2,
+    "AttributeGroup": [
+      [
+        3,
+        3170
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 985,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 0
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_03.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000380301,
+    "ComponentName": "R-173",
+    "VehicleID": 300038,
+    "ComponentType": 3,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 677,
+    "SkillPropModifyList": [
+      31003810
+    ],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 0
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_02.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000380401,
+    "ComponentName": "KAMAZ-7403",
+    "VehicleID": 300038,
+    "ComponentType": 4,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.4
+      ]
+    ],
+    "PowerScore": 800,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 0
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_01.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000380501,
+    "ComponentName": "2С23 Nona-SVK",
+    "VehicleID": 300038,
+    "ComponentType": 5,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.2
+      ]
+    ],
+    "PowerScore": 862,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 0
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_04.png",
+    "SupperAdjustTerrain": [
+      0
+    ]
+  },
+  {
+    "ComponentID": 3000390101,
+    "ComponentName": "7.62mm PKT",
+    "VehicleID": 300039,
+    "ComponentType": 1,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 1417,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 880
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_05.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000390201,
+    "ComponentName": "PKT架座",
+    "VehicleID": 300039,
+    "ComponentType": 2,
+    "AttributeGroup": [
+      [
+        3,
+        3870
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 1890,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 740
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_03.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000390301,
+    "ComponentName": "R-123M",
+    "VehicleID": 300039,
+    "ComponentType": 3,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 1299,
+    "SkillPropModifyList": [
+      31003910
+    ],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 700
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_02.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000390302,
+    "ComponentName": "R-159",
+    "VehicleID": 300039,
+    "ComponentType": 3,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 1299,
+    "SkillPropModifyList": [
+      32003910
+    ],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 700
+      }
+    ],
+    "Unlocks": "VehicleComponent(3000390301)",
+    "Icon": "Icon_VehiclePart_02.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000390401,
+    "ComponentName": "GAZ-40Px2",
+    "VehicleID": 300039,
+    "ComponentType": 4,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.4
+      ]
+    ],
+    "PowerScore": 1536,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 520
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_01.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000390402,
+    "ComponentName": "GAZ-49Bx2",
+    "VehicleID": 300039,
+    "ComponentType": 4,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.4
+      ]
+    ],
+    "PowerScore": 1536,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 520
+      }
+    ],
+    "Unlocks": "VehicleComponent(3000390401)",
+    "Icon": "Icon_VehiclePart_01.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000390501,
+    "ComponentName": "1В18",
+    "VehicleID": 300039,
+    "ComponentType": 5,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.2
+      ]
+    ],
+    "PowerScore": 1654,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 520
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_04.png",
+    "SupperAdjustTerrain": [
+      0
+    ]
+  },
+  {
+    "ComponentID": 3000420101,
+    "ComponentName": "2a28  lv1",
+    "VehicleID": 300042,
+    "ComponentType": 1,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 1975,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 1560
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_05.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000420102,
+    "ComponentName": "2a28  lv2",
+    "VehicleID": 300042,
+    "ComponentType": 1,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 1975,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 1560
+      }
+    ],
+    "Unlocks": "VehicleComponent(3000420101)",
+    "Icon": "Icon_VehiclePart_05.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000420103,
+    "ComponentName": "9M14导弹",
+    "VehicleID": 300042,
+    "ComponentType": 1,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 1975,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 1560
+      }
+    ],
+    "Unlocks": "VehicleComponent(3000420102)",
+    "Icon": "Icon_VehiclePart_05.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000420201,
+    "ComponentName": "2a28炮塔",
+    "VehicleID": 300042,
+    "ComponentType": 2,
+    "AttributeGroup": [
+      [
+        3,
+        6430
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 2634,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 1300
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_03.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000420301,
+    "ComponentName": "R-113",
+    "VehicleID": 300042,
+    "ComponentType": 3,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 1811,
+    "SkillPropModifyList": [
+      31004210
+    ],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 1230
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_02.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000420401,
+    "ComponentName": "GAZ-40Px2",
+    "VehicleID": 300042,
+    "ComponentType": 4,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.2
+      ]
+    ],
+    "PowerScore": 2140,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 920
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_01.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000420402,
+    "ComponentName": "GAZ-49Bx2",
+    "VehicleID": 300042,
+    "ComponentType": 4,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.2
+      ]
+    ],
+    "PowerScore": 2140,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 920
+      }
+    ],
+    "Unlocks": "VehicleComponent(3000420401)",
+    "Icon": "Icon_VehiclePart_01.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000420501,
+    "ComponentName": "Heidar-6",
+    "VehicleID": 300042,
+    "ComponentType": 5,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.1
+      ]
+    ],
+    "PowerScore": 2304,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 920
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_04.png",
+    "SupperAdjustTerrain": [
+      0
+    ]
+  },
+  {
+    "ComponentID": 3000430101,
+    "ComponentName": "14.5mm KPVT",
+    "VehicleID": 300062,
+    "ComponentType": 1,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 739,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 60
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_05.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000430201,
+    "ComponentName": "Bmt-2炮塔",
+    "VehicleID": 300062,
+    "ComponentType": 2,
+    "AttributeGroup": [
+      [
+        3,
+        2020
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 985,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 50
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_03.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000430301,
+    "ComponentName": "R-113",
+    "VehicleID": 300062,
+    "ComponentType": 3,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 677,
+    "SkillPropModifyList": [
+      31006210
+    ],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 50
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_02.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000430401,
+    "ComponentName": "BF-6L913",
+    "VehicleID": 300062,
+    "ComponentType": 4,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.4
+      ]
+    ],
+    "PowerScore": 800,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 40
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_01.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000430501,
+    "ComponentName": "Bmt-2",
+    "VehicleID": 300062,
+    "ComponentType": 5,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.2
+      ]
+    ],
+    "PowerScore": 862,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 40
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_04.png",
+    "SupperAdjustTerrain": [
+      0
+    ]
+  },
+  {
+    "ComponentID": 3000440101,
+    "ComponentName": "14.5mm KPVT",
+    "VehicleID": 300041,
+    "ComponentType": 1,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 1081,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 330
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_05.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000440201,
+    "ComponentName": "Heidar-7炮塔",
+    "VehicleID": 300041,
+    "ComponentType": 2,
+    "AttributeGroup": [
+      [
+        3,
+        3060
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 1442,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 280
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_03.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000440301,
+    "ComponentName": "R-113",
+    "VehicleID": 300041,
+    "ComponentType": 3,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 991,
+    "SkillPropModifyList": [
+      31004110
+    ],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 270
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_02.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000440401,
+    "ComponentName": "GAZ-40Px2",
+    "VehicleID": 300041,
+    "ComponentType": 4,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.4
+      ]
+    ],
+    "PowerScore": 1172,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 200
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_01.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000440402,
+    "ComponentName": "GAZ-49Bx2",
+    "VehicleID": 300041,
+    "ComponentType": 4,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.4
+      ]
+    ],
+    "PowerScore": 1172,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 200
+      }
+    ],
+    "Unlocks": "VehicleComponent(3000440401)",
+    "Icon": "Icon_VehiclePart_01.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000440501,
+    "ComponentName": "Heidar-7",
+    "VehicleID": 300041,
+    "ComponentType": 5,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.2
+      ]
+    ],
+    "PowerScore": 1262,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 200
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_04.png",
+    "SupperAdjustTerrain": [
+      0
+    ]
+  },
+  {
+    "ComponentID": 3000450101,
+    "ComponentName": "90mm d921",
+    "VehicleID": 300040,
+    "ComponentType": 1,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 1417,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 880
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_05.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000450201,
+    "ComponentName": "AML-90turret",
+    "VehicleID": 300040,
+    "ComponentType": 2,
+    "AttributeGroup": [
+      [
+        3,
+        4020
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 1890,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 740
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_03.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000450301,
+    "ComponentName": "R-113",
+    "VehicleID": 300040,
+    "ComponentType": 3,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 1299,
+    "SkillPropModifyList": [
+      31004010
+    ],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 700
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_02.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000450401,
+    "ComponentName": "GAZ-40Px2",
+    "VehicleID": 300040,
+    "ComponentType": 4,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.4
+      ]
+    ],
+    "PowerScore": 1536,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 520
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_01.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000450402,
+    "ComponentName": "GAZ-49Bx2",
+    "VehicleID": 300040,
+    "ComponentType": 4,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.4
+      ]
+    ],
+    "PowerScore": 1536,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 520
+      }
+    ],
+    "Unlocks": "VehicleComponent(3000450401)",
+    "Icon": "Icon_VehiclePart_01.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000450501,
+    "ComponentName": "BTR60",
+    "VehicleID": 300040,
+    "ComponentType": 5,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.2
+      ]
+    ],
+    "PowerScore": 1654,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 520
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_04.png",
+    "SupperAdjustTerrain": [
+      0
+    ]
+  },
+  {
+    "ComponentID": 3000480101,
+    "ComponentName": "30mm 2A42",
+    "VehicleID": 300048,
+    "ComponentType": 1,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 2755,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 2450
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_05.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000480102,
+    "ComponentName": "9M113导弹",
+    "VehicleID": 300048,
+    "ComponentType": 1,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 2755,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 2450
+      }
+    ],
+    "Unlocks": "VehicleComponent(3000480101)",
+    "Icon": "Icon_VehiclePart_05.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000480201,
+    "ComponentName": "Cobra炮塔",
+    "VehicleID": 300048,
+    "ComponentType": 2,
+    "AttributeGroup": [
+      [
+        3,
+        7390
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 3673,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 2040
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_03.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000480301,
+    "ComponentName": "R-123M",
+    "VehicleID": 300048,
+    "ComponentType": 3,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 2525,
+    "SkillPropModifyList": [
+      31004810
+    ],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 1940
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_02.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000480401,
+    "ComponentName": "T-928-14",
+    "VehicleID": 300048,
+    "ComponentType": 4,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.4
+      ]
+    ],
+    "PowerScore": 2984,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 1440
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_01.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000480501,
+    "ComponentName": "OT-64 Cobra",
+    "VehicleID": 300048,
+    "ComponentType": 5,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.2
+      ]
+    ],
+    "PowerScore": 3214,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 1440
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_04.png",
+    "SupperAdjustTerrain": [
+      0
+    ]
+  },
+  {
+    "ComponentID": 3000500101,
+    "ComponentName": "14.5mm KPVT",
+    "VehicleID": 300050,
+    "ComponentType": 1,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 2331,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 1560
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_05.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000500102,
+    "ComponentName": "9M14导弹",
+    "VehicleID": 300050,
+    "ComponentType": 1,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 2331,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 1560
+      }
+    ],
+    "Unlocks": "VehicleComponent(3000500101)",
+    "Icon": "Icon_VehiclePart_05.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000500201,
+    "ComponentName": "SKOT-2AM炮塔",
+    "VehicleID": 300050,
+    "ComponentType": 2,
+    "AttributeGroup": [
+      [
+        3,
+        5280
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 3109,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 1300
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_03.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000500301,
+    "ComponentName": "R-123M",
+    "VehicleID": 300050,
+    "ComponentType": 3,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 2137,
+    "SkillPropModifyList": [
+      31005010
+    ],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 1230
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_02.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000500401,
+    "ComponentName": "T-928-14",
+    "VehicleID": 300050,
+    "ComponentType": 4,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.4
+      ]
+    ],
+    "PowerScore": 2526,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 920
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_01.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000500501,
+    "ComponentName": "SKOT-2AM",
+    "VehicleID": 300050,
+    "ComponentType": 5,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.2
+      ]
+    ],
+    "PowerScore": 2720,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 920
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_04.png",
+    "SupperAdjustTerrain": [
+      0
+    ]
+  },
+  {
+    "ComponentID": 3000530101,
+    "ComponentName": "90mm Cockerill",
+    "VehicleID": 300064,
+    "ComponentType": 1,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 1417,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 880
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_05.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000530201,
+    "ComponentName": "双人电动炮塔",
+    "VehicleID": 300064,
+    "ComponentType": 2,
+    "AttributeGroup": [
+      [
+        3,
+        3170
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 1890,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 740
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_03.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000530301,
+    "ComponentName": "RT-1523D",
+    "VehicleID": 300064,
+    "ComponentType": 3,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 1299,
+    "SkillPropModifyList": [
+      31006410
+    ],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 700
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_02.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000530401,
+    "ComponentName": "6CTA",
+    "VehicleID": 300064,
+    "ComponentType": 4,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.4
+      ]
+    ],
+    "PowerScore": 1536,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 520
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_01.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000530501,
+    "ComponentName": "LAV-300 90mm",
+    "VehicleID": 300064,
+    "ComponentType": 5,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.2
+      ]
+    ],
+    "PowerScore": 1654,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 520
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_04.png",
+    "SupperAdjustTerrain": [
+      0
+    ]
+  },
+  {
+    "ComponentID": 3000540101,
+    "ComponentName": "25mm M242",
+    "VehicleID": 300065,
+    "ComponentType": 1,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 1673,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 1560
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_05.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000540201,
+    "ComponentName": "M242炮塔",
+    "VehicleID": 300065,
+    "ComponentType": 2,
+    "AttributeGroup": [
+      [
+        3,
+        4750
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 2231,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 1300
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_03.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000540301,
+    "ComponentName": "RT-1523D",
+    "VehicleID": 300065,
+    "ComponentType": 3,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 1533,
+    "SkillPropModifyList": [
+      31006510
+    ],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 1230
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_02.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000540401,
+    "ComponentName": "6CTA",
+    "VehicleID": 300065,
+    "ComponentType": 4,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.4
+      ]
+    ],
+    "PowerScore": 1812,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 920
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_01.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000540501,
+    "ComponentName": "LAV-300大毒蛇",
+    "VehicleID": 300065,
+    "ComponentType": 5,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.2
+      ]
+    ],
+    "PowerScore": 1952,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 920
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_04.png",
+    "SupperAdjustTerrain": [
+      0
+    ]
+  },
+  {
+    "ComponentID": 3000550101,
+    "ComponentName": "14.5mm KPVT",
+    "VehicleID": 300058,
+    "ComponentType": 1,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 1236,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 330
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_05.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000550201,
+    "ComponentName": "KPVT架座",
+    "VehicleID": 300058,
+    "ComponentType": 2,
+    "AttributeGroup": [
+      [
+        3,
+        2450
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 1648,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 280
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_03.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000550301,
+    "ComponentName": "R-113",
+    "VehicleID": 300058,
+    "ComponentType": 3,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 1133,
+    "SkillPropModifyList": [
+      31005810
+    ],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 270
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_02.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000550401,
+    "ComponentName": "T-928-14",
+    "VehicleID": 300058,
+    "ComponentType": 4,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.4
+      ]
+    ],
+    "PowerScore": 1339,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 200
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_01.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000550501,
+    "ComponentName": "SKOT-1",
+    "VehicleID": 300058,
+    "ComponentType": 5,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.2
+      ]
+    ],
+    "PowerScore": 1442,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 200
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_04.png",
+    "SupperAdjustTerrain": [
+      0
+    ]
+  },
+  {
+    "ComponentID": 3000560101,
+    "ComponentName": "14.5mm KPVT",
+    "VehicleID": 300061,
+    "ComponentType": 1,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 739,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 60
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_05.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000560201,
+    "ComponentName": "BRDM-2炮塔",
+    "VehicleID": 300061,
+    "ComponentType": 2,
+    "AttributeGroup": [
+      [
+        3,
+        1750
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 985,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 50
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_03.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000560301,
+    "ComponentName": "10-RT-12",
+    "VehicleID": 300061,
+    "ComponentType": 3,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 677,
+    "SkillPropModifyList": [
+      31006110
+    ],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 50
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_02.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000560401,
+    "ComponentName": "GAZ-41汽油V-8",
+    "VehicleID": 300061,
+    "ComponentType": 4,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.4
+      ]
+    ],
+    "PowerScore": 800,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 40
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_01.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000560501,
+    "ComponentName": "BRDM-2",
+    "VehicleID": 300061,
+    "ComponentType": 5,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.2
+      ]
+    ],
+    "PowerScore": 862,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 40
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_04.png",
+    "SupperAdjustTerrain": [
+      0
+    ]
+  },
+  {
+    "ComponentID": 3000570101,
+    "ComponentName": "7.62mm M37x2",
+    "VehicleID": 300057,
+    "ComponentType": 1,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 739,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 60
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_05.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000570201,
+    "ComponentName": "T-60炮塔",
+    "VehicleID": 300057,
+    "ComponentType": 2,
+    "AttributeGroup": [
+      [
+        3,
+        1880
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 985,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 50
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_03.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000570301,
+    "ComponentName": "RT-524/VRC",
+    "VehicleID": 300057,
+    "ComponentType": 3,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 677,
+    "SkillPropModifyList": [
+      31005710
+    ],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 50
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_02.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000570401,
+    "ComponentName": "克莱斯勒361",
+    "VehicleID": 300057,
+    "ComponentType": 4,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.4
+      ]
+    ],
+    "PowerScore": 800,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 40
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_01.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000570501,
+    "ComponentName": "V-100",
+    "VehicleID": 300057,
+    "ComponentType": 5,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.2
+      ]
+    ],
+    "PowerScore": 862,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 40
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_04.png",
+    "SupperAdjustTerrain": [
+      0
+    ]
+  },
+  {
+    "ComponentID": 3000580101,
+    "ComponentName": "7.62mm M60D",
+    "VehicleID": 300054,
+    "ComponentType": 1,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 1081,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 330
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_05.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000580201,
+    "ComponentName": "M60D架座",
+    "VehicleID": 300054,
+    "ComponentType": 2,
+    "AttributeGroup": [
+      [
+        3,
+        3200
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 1442,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 280
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_03.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000580301,
+    "ComponentName": "RT-524/VRC",
+    "VehicleID": 300054,
+    "ComponentType": 3,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 991,
+    "SkillPropModifyList": [
+      31005410
+    ],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 270
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_02.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000580401,
+    "ComponentName": "通用6.2L V8",
+    "VehicleID": 300054,
+    "ComponentType": 4,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.2
+      ]
+    ],
+    "PowerScore": 1172,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 200
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_01.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000580501,
+    "ComponentName": "HUMVEE",
+    "VehicleID": 300054,
+    "ComponentType": 5,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.1
+      ]
+    ],
+    "PowerScore": 1262,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 200
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_04.png",
+    "SupperAdjustTerrain": [
+      0
+    ]
+  },
+  {
+    "ComponentID": 3000600101,
+    "ComponentName": "7.62mm PKT",
+    "VehicleID": 300053,
+    "ComponentType": 1,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 739,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 60
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_05.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000600201,
+    "ComponentName": "PKT架座",
+    "VehicleID": 300053,
+    "ComponentType": 2,
+    "AttributeGroup": [
+      [
+        3,
+        2010
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 985,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 50
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_03.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000600301,
+    "ComponentName": "R-113",
+    "VehicleID": 300053,
+    "ComponentType": 3,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 677,
+    "SkillPropModifyList": [
+      31005310
+    ],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 50
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_02.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000600401,
+    "ComponentName": "YaAZ-206",
+    "VehicleID": 300053,
+    "ComponentType": 4,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.2
+      ]
+    ],
+    "PowerScore": 800,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 40
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_01.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000600501,
+    "ComponentName": "GAZ-49",
+    "VehicleID": 300053,
+    "ComponentType": 5,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.1
+      ]
+    ],
+    "PowerScore": 862,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 40
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_04.png",
+    "SupperAdjustTerrain": [
+      0
+    ]
+  },
+  {
+    "ComponentID": 3000630101,
+    "ComponentName": "105mm M-68",
+    "VehicleID": 300063,
+    "ComponentType": 1,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 2755,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 2450
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_05.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000630201,
+    "ComponentName": "黄貂鱼炮塔",
+    "VehicleID": 300063,
+    "ComponentType": 2,
+    "AttributeGroup": [
+      [
+        3,
+        7010
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 3673,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 2040
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_03.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000630301,
+    "ComponentName": "RT-1523D",
+    "VehicleID": 300063,
+    "ComponentType": 3,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 2525,
+    "SkillPropModifyList": [
+      31006310
+    ],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 1940
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_02.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000630401,
+    "ComponentName": "QSC8.3L",
+    "VehicleID": 300063,
+    "ComponentType": 4,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.4
+      ]
+    ],
+    "PowerScore": 2984,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 1440
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_01.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000630501,
+    "ComponentName": "LAV-600",
+    "VehicleID": 300063,
+    "ComponentType": 5,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.2
+      ]
+    ],
+    "PowerScore": 3214,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 1440
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_04.png",
+    "SupperAdjustTerrain": [
+      0
+    ]
+  },
+  {
+    "ComponentID": 3000660101,
+    "ComponentName": "M36 90mm",
+    "VehicleID": 300066,
+    "ComponentType": 1,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 2755,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 2450
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_05.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000660201,
+    "ComponentName": "m47炮塔",
+    "VehicleID": 300066,
+    "ComponentType": 2,
+    "AttributeGroup": [
+      [
+        3,
+        7480
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 3673,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 2040
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_03.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000660301,
+    "ComponentName": "R-113",
+    "VehicleID": 300066,
+    "ComponentType": 3,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 2525,
+    "SkillPropModifyList": [
+      31006610
+    ],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 1940
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_02.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000660401,
+    "ComponentName": "GAZ-49Bx2",
+    "VehicleID": 300066,
+    "ComponentType": 4,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.4
+      ]
+    ],
+    "PowerScore": 2984,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 1440
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_01.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000660501,
+    "ComponentName": "aqareb",
+    "VehicleID": 300066,
+    "ComponentType": 5,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.2
+      ]
+    ],
+    "PowerScore": 3214,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 1440
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_04.png",
+    "SupperAdjustTerrain": [
+      0
+    ]
+  },
+  {
+    "ComponentID": 3000510101,
+    "ComponentName": "73mm 2a28",
+    "VehicleID": 300051,
+    "ComponentType": 1,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 2720,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 0
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_05.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000510201,
+    "ComponentName": "BRM-1K",
+    "VehicleID": 300051,
+    "ComponentType": 2,
+    "AttributeGroup": [
+      [
+        3,
+        7640
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 2720,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 0
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_03.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000510301,
+    "ComponentName": "R-123M",
+    "VehicleID": 300051,
+    "ComponentType": 3,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 2720,
+    "SkillPropModifyList": [
+      31005110
+    ],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 0
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_02.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000510302,
+    "ComponentName": "IMP-１地雷探测器",
+    "VehicleID": 300051,
+    "ComponentType": 3,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 2720,
+    "SkillPropModifyList": [
+      32005110
+    ],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 0
+      }
+    ],
+    "Unlocks": "VehicleComponent(3000510301)",
+    "Icon": "Icon_VehiclePart_02.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000510401,
+    "ComponentName": "UTD-20",
+    "VehicleID": 300051,
+    "ComponentType": 4,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        1.1
+      ]
+    ],
+    "PowerScore": 2720,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 0
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_01.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000510501,
+    "ComponentName": "BRM-1K",
+    "VehicleID": 300051,
+    "ComponentType": 5,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.55
+      ]
+    ],
+    "PowerScore": 2720,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 0
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_04.png",
+    "SupperAdjustTerrain": [
+      0
+    ]
+  },
+  {
+    "ComponentID": 3000670101,
+    "ComponentName": "12.7 mm M2HB",
+    "VehicleID": 300044,
+    "ComponentType": 1,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 3214,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 1230
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_05.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000670201,
+    "ComponentName": "SAMM",
+    "VehicleID": 300044,
+    "ComponentType": 2,
+    "AttributeGroup": [
+      [
+        3,
+        3420
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 3214,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 1300
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_03.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000670301,
+    "ComponentName": "SEM 70",
+    "VehicleID": 300044,
+    "ComponentType": 3,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 3214,
+    "SkillPropModifyList": [
+      31004410
+    ],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 920
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_02.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000670401,
+    "ComponentName": "VW 2.1L 5-Zyl. Turbo-Diesel",
+    "VehicleID": 300044,
+    "ComponentType": 4,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        1.1
+      ]
+    ],
+    "PowerScore": 3214,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 920
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_01.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000670501,
+    "ComponentName": "Wiesel-1",
+    "VehicleID": 300044,
+    "ComponentType": 5,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.55
+      ]
+    ],
+    "PowerScore": 3214,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 770
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_04.png",
+    "SupperAdjustTerrain": [
+      0
+    ]
+  },
+  {
+    "ComponentID": 3000670302,
+    "ComponentName": "SEM 90",
+    "VehicleID": 300044,
+    "ComponentType": 3,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 3214,
+    "SkillPropModifyList": [
+      32004410
+    ],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 920
+      }
+    ],
+    "Unlocks": "VehicleComponent(3000670301)",
+    "Icon": "Icon_VehiclePart_02.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000850101,
+    "ComponentName": "73mm 2a28",
+    "VehicleID": 300085,
+    "ComponentType": 1,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 3214,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 0
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_05.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000850201,
+    "ComponentName": "BMP-1",
+    "VehicleID": 300085,
+    "ComponentType": 2,
+    "AttributeGroup": [
+      [
+        3,
+        5780
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 3214,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 0
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_03.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000850301,
+    "ComponentName": "R-123",
+    "VehicleID": 300085,
+    "ComponentType": 3,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 3214,
+    "SkillPropModifyList": [
+      31008510
+    ],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 0
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_02.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000850401,
+    "ComponentName": "UTD-20",
+    "VehicleID": 300085,
+    "ComponentType": 4,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        1.1
+      ]
+    ],
+    "PowerScore": 3214,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 0
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_01.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000850501,
+    "ComponentName": "BMP-1",
+    "VehicleID": 300085,
+    "ComponentType": 5,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.55
+      ]
+    ],
+    "PowerScore": 3214,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 0
+      }
+    ],
+    "Unlocks": "",
+    "Icon": "Icon_VehiclePart_04.png",
+    "SupperAdjustTerrain": [
+      0
+    ]
+  },
+  {
+    "ComponentID": 3000850302,
+    "ComponentName": "R-173",
+    "VehicleID": 300085,
+    "ComponentType": 3,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "PowerScore": 3214,
+    "SkillPropModifyList": [
+      32008510
+    ],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 0
+      }
+    ],
+    "Unlocks": "VehicleComponent(3000850301)",
+    "Icon": "Icon_VehiclePart_02.png",
+    "SupperAdjustTerrain": []
+  },
+  {
+    "ComponentID": 3000850502,
+    "ComponentName": "BMP-1P",
+    "VehicleID": 300085,
+    "ComponentType": 5,
+    "AttributeGroup": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        0.55
+      ]
+    ],
+    "PowerScore": 3214,
+    "SkillPropModifyList": [],
+    "UpgradeCost": [
+      {
+        "Id": 12,
+        "Count": 0
+      }
+    ],
+    "Unlocks": "VehicleComponent(3000850501)",
+    "Icon": "Icon_VehiclePart_04.png",
+    "SupperAdjustTerrain": [
+      0
+    ]
+  }
+]
