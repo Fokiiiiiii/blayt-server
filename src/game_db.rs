@@ -1764,6 +1764,22 @@ impl GameDb {
                 if count == 0 {
                     return Err("item use count must be positive".into());
                 }
+                if let Some(skin) = master.skin(id).or_else(|| master.skin_by_item(id)) {
+                    player.unlocked_skins.insert(skin.id);
+                    player.unlocked_avatars.insert(skin.id);
+                    if let Ok(head_id) = i32::try_from(skin.id)
+                        && !player.unlocked_heads.contains(&head_id)
+                    {
+                        player.unlocked_heads.push(head_id);
+                    }
+                    if let Some(character) = player.characters.get_mut(&skin.role_id) {
+                        character.skin_id = skin.skin_id;
+                    }
+                    if player.item_count(id) == 0 {
+                        player.set_item_count(id, 1);
+                    }
+                    continue;
+                }
                 let item_def = master.item(id).ok_or("item config not found")?;
                 if item_def.max_use_count > 0 && count > item_def.max_use_count {
                     return Err("item use count exceeds limit".into());
@@ -3908,6 +3924,10 @@ mod tests {
                     .iter()
                     .any(|&c| c > 0)
             );
+            db.cedar_use_item_with_param(10000103, 1, 0).unwrap();
+            let after_skin = db.read().unwrap();
+            assert_eq!(after_skin.characters[&100001].skin_id, 3);
+            assert_eq!(after_skin.item_count(10000103), 1);
         }
         std::fs::remove_file(path).unwrap();
     }

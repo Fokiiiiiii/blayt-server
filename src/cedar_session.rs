@@ -98,6 +98,9 @@ impl CedarSession {
 
     fn dispatch(&mut self, id: u16, body: &[u8]) -> Result<Vec<Vec<u8>>, String> {
         use crate::cedar_proto::messages::*;
+        if id != msg_id::CLT_GT_HEARTBEAT {
+            eprintln!("RECV msg_id={id} len={}", body.len());
+        }
         let db = &self.db;
         if id != msg_id::CLT_GT_HANDSHAKE
             && id != msg_id::CLT_GT_HEARTBEAT
