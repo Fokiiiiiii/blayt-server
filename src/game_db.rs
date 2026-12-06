@@ -1577,6 +1577,12 @@ impl GameDb {
             }
             for skin in &master.skins {
                 player.unlocked_skins.insert(skin.id);
+                player.unlocked_avatars.insert(skin.id);
+                if let Ok(head_id) = i32::try_from(skin.id)
+                    && !player.unlocked_heads.contains(&head_id)
+                {
+                    player.unlocked_heads.push(head_id);
+                }
                 if skin.item_id > 0 && player.item_count(skin.item_id) == 0 {
                     player.set_item_count(skin.item_id, 1);
                 }
@@ -3876,6 +3882,18 @@ mod tests {
             let after_all = db.read().unwrap();
             assert_eq!(after_all.vehicles.len(), master.vehicles.len());
             assert_eq!(after_all.unlocked_skins.len(), master.skins.len());
+            assert!(
+                master
+                    .skins
+                    .iter()
+                    .all(|s| after_all.unlocked_avatars.contains(&s.id))
+            );
+            assert!(
+                master
+                    .skins
+                    .iter()
+                    .all(|s| after_all.unlocked_heads.contains(&(s.id as i32)))
+            );
             assert!(
                 after_all.vehicles[&300056]
                     .components
