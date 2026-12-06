@@ -44,6 +44,7 @@ async fn main() -> Result<(), Box<dyn std::error::Error + Send + Sync>> {
     let db = GameDb::open(path)?;
     if env::var("BLAYT_GRANT_ALL_MAXED").as_deref() == Ok("1") {
         db.cedar_grant_all_characters_maxed()?;
+        db.cedar_grant_all_vehicles_weapons_and_skins()?;
     }
     tokio::try_join!(
         axum::serve(listener, api::router(db.clone())),

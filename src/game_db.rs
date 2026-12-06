@@ -1541,6 +1541,62 @@ impl GameDb {
         })
     }
 
+    pub fn cedar_grant_all_vehicles_weapons_and_skins(&self) -> DbResult<(usize, usize, usize)> {
+        let master = crate::master_data::MasterData::global();
+        self.update(|player| {
+            for vehicle in &master.vehicles {
+                let entry = player
+                    .vehicles
+                    .entry(vehicle.id)
+                    .or_insert_with(|| VehicleRecord {
+                        components: [0; 4],
+                        paint_set: Vec::new(),
+                    });
+                let comp_set = player.vehicle_components.entry(vehicle.id).or_default();
+                for comp in &master.vehicle_components {
+                    if comp.vehicle_id == vehicle.id {
+                        comp_set.insert(comp.component_id);
+                        let slot = comp.component_type.saturating_sub(1) as usize;
+                        if slot < 4 && comp.component_id > entry.components[slot] {
+                            entry.components[slot] = comp.component_id;
+                        }
+                    }
+                }
+                for paint in &master.vehicle_paints {
+                    if (paint.host_vehicle == 0 || paint.host_vehicle == vehicle.id)
+                        && !entry.paint_set.contains(&paint.paint_id)
+                    {
+                        entry.paint_set.push(paint.paint_id);
+                    }
+                }
+            }
+            for paint in &master.vehicle_paints {
+                if paint.item_id > 0 && player.item_count(paint.item_id) == 0 {
+                    player.set_item_count(paint.item_id, 1);
+                }
+            }
+            for skin in &master.skins {
+                player.unlocked_skins.insert(skin.id);
+                if skin.item_id > 0 && player.item_count(skin.item_id) == 0 {
+                    player.set_item_count(skin.item_id, 1);
+                }
+            }
+            for item in &master.items {
+                if matches!(item.item_type, 6 | 7) && player.item_count(item.id) == 0 {
+                    player.set_item_count(item.id, 1);
+                }
+            }
+            for skill in &master.player_skills {
+                player.player_skills.entry(skill.id).or_insert(1);
+            }
+            (
+                master.vehicles.len(),
+                master.vehicle_components.len(),
+                master.skins.len(),
+            )
+        })
+    }
+
     pub fn verify_login_key(&self, login_key: &str) -> DbResult<bool> {
         let player = self.read()?;
         Ok(player.login_key.is_empty() || player.login_key == login_key)
@@ -3811,6 +3867,20 @@ mod tests {
                     skill_index: 0,
                 })
                 .is_err()
+            );
+
+            let (v_cnt, c_cnt, s_cnt) = db.cedar_grant_all_vehicles_weapons_and_skins().unwrap();
+            assert_eq!(v_cnt, master.vehicles.len());
+            assert_eq!(c_cnt, master.vehicle_components.len());
+            assert_eq!(s_cnt, master.skins.len());
+            let after_all = db.read().unwrap();
+            assert_eq!(after_all.vehicles.len(), master.vehicles.len());
+            assert_eq!(after_all.unlocked_skins.len(), master.skins.len());
+            assert!(
+                after_all.vehicles[&300056]
+                    .components
+                    .iter()
+                    .any(|&c| c > 0)
             );
         }
         std::fs::remove_file(path).unwrap();
