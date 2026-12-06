@@ -1207,6 +1207,26 @@ impl GameDb {
         })
     }
 
+    pub fn cedar_grant_all_characters_maxed(&self) -> DbResult<usize> {
+        let master = crate::master_data::MasterData::global();
+        self.update(|player| {
+            for character in &master.characters {
+                let role_id = character.role_id;
+                let default_skin = master.default_skin_for_character(role_id);
+                let entry = player.characters.entry(role_id).or_default();
+                entry.level = entry.level.max(60);
+                entry.break_level = entry.break_level.max(4);
+                entry.awake_level = entry.awake_level.max(4);
+                entry.likely_level = entry.likely_level.max(1);
+                entry.skill_level = [8, 8, 8];
+                if entry.skin_id == 0 {
+                    entry.skin_id = default_skin;
+                }
+            }
+            master.characters.len()
+        })
+    }
+
     pub fn verify_login_key(&self, login_key: &str) -> DbResult<bool> {
         let player = self.read()?;
         Ok(player.login_key.is_empty() || player.login_key == login_key)
@@ -2969,6 +2989,17 @@ mod tests {
                 db.cedar_iap_purchase("tx-once-2", &[(2, 60)], &[], Some(9030001), 1, None)
                     .is_err()
             );
+
+            let granted_count = db.cedar_grant_all_characters_maxed().unwrap();
+            assert_eq!(granted_count, 68);
+            let after_max = db.read().unwrap();
+            assert_eq!(after_max.characters.len(), 68);
+            for c in after_max.characters.values() {
+                assert_eq!(c.awake_level, 4);
+                assert_eq!(c.break_level, 4);
+                assert_eq!(c.level, 60);
+                assert_eq!(c.skill_level, [8, 8, 8]);
+            }
         }
         std::fs::remove_file(path).unwrap();
     }

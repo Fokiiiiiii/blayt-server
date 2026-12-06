@@ -42,6 +42,9 @@ async fn main() -> Result<(), Box<dyn std::error::Error + Send + Sync>> {
     let listener = api::listen_addr(http_addr).await?;
     let (_, tcp_listener) = tcp_server::listen_addr(tcp_addr).await?;
     let db = GameDb::open(path)?;
+    if env::var("BLAYT_GRANT_ALL_MAXED").as_deref() == Ok("1") {
+        db.cedar_grant_all_characters_maxed()?;
+    }
     tokio::try_join!(
         axum::serve(listener, api::router(db.clone())),
         tcp_server::run(tcp_listener, db)
