@@ -99,6 +99,23 @@ pub struct RaffleLogRecord {
 }
 
 #[derive(Clone, Debug, Default, Deserialize, Serialize, PartialEq, Eq)]
+pub struct PvpFightRecordData {
+    pub actor_id: u32,
+    pub nickname: String,
+    pub head_icon: u32,
+    pub level: u32,
+    pub win: u32,
+    pub score_change: i32,
+    pub time: u32,
+    pub medal_gold: u32,
+    pub medal_silver: u32,
+    pub medal_copper: u32,
+    pub self_fight_power: u32,
+    pub rank_change: i32,
+    pub is_attack: u32,
+}
+
+#[derive(Clone, Debug, Default, Deserialize, Serialize, PartialEq, Eq)]
 pub struct MailRecord {
     pub id: u64,
     pub title: String,
@@ -364,6 +381,34 @@ struct PlayerState {
     battle_pass_claimed_paid: BTreeSet<u32>,
     #[serde(default = "BTreeSet::new")]
     bought_albums: BTreeSet<u32>,
+    #[serde(default = "u32::default")]
+    last_enter_team_index: u32,
+    #[serde(default = "u32::default")]
+    last_shop_reset_day: u32,
+    #[serde(default = "u32::default")]
+    last_shop_reset_week: u32,
+    #[serde(default = "u32::default")]
+    last_task_reset_day: u32,
+    #[serde(default = "u32::default")]
+    last_task_reset_week: u32,
+    #[serde(default = "Option::default")]
+    training_team: Option<CedarTeamRecord>,
+    #[serde(default = "u32::default")]
+    pvp_commander_id: u32,
+    #[serde(default = "Vec::new")]
+    pvp_player_skills: Vec<u32>,
+    #[serde(default = "Option::default")]
+    pvp_team_data: Option<CedarTeamRecord>,
+    #[serde(default = "Vec::new")]
+    pvp_records: Vec<PvpFightRecordData>,
+    #[serde(default = "u32::default")]
+    energy_purchase_day: u32,
+    #[serde(default = "u32::default")]
+    energy_purchase_count: u32,
+    #[serde(default = "u32::default")]
+    battle_pass_week: u32,
+    #[serde(default = "u32::default")]
+    battle_pass_week_exp: u32,
 }
 
 fn default_pvp_score() -> u32 {
@@ -440,6 +485,20 @@ impl Default for PlayerState {
             battle_pass_claimed_free: BTreeSet::new(),
             battle_pass_claimed_paid: BTreeSet::new(),
             bought_albums: BTreeSet::new(),
+            last_enter_team_index: 0,
+            last_shop_reset_day: 0,
+            last_shop_reset_week: 0,
+            last_task_reset_day: 0,
+            last_task_reset_week: 0,
+            training_team: None,
+            pvp_commander_id: 0,
+            pvp_player_skills: Vec::new(),
+            pvp_team_data: None,
+            pvp_records: Vec::new(),
+            energy_purchase_day: 0,
+            energy_purchase_count: 0,
+            battle_pass_week: 0,
+            battle_pass_week_exp: 0,
         }
     }
 }
@@ -524,6 +583,56 @@ impl PlayerState {
             self.apply_actor_exp(count);
             return Ok(());
         }
+        let bp_point_item = master
+            .battle_pass(40001)
+            .map(|bp| bp.point_item)
+            .unwrap_or(1_220_001);
+        if id == bp_point_item {
+            let max_level = master
+                .battle_pass(40001)
+                .map(|bp| bp.max_level)
+                .unwrap_or(70)
+                .max(1);
+            let week_cap = master
+                .battle_pass(40001)
+                .map(|bp| bp.week_exp_max)
+                .unwrap_or(1600);
+            let req = master
+                .global_config
+                .battle_pass_level_up_requirement
+                .max(100);
+            let addable = if week_cap > 0 {
+                count.min(week_cap.saturating_sub(self.battle_pass_week_exp))
+            } else {
+                count
+            };
+            self.battle_pass_week_exp = self.battle_pass_week_exp.saturating_add(addable);
+            self.battle_pass_exp = self.battle_pass_exp.saturating_add(addable);
+            while self.battle_pass_level < max_level && self.battle_pass_exp >= req {
+                self.battle_pass_exp -= req;
+                self.battle_pass_level += 1;
+            }
+            if self.battle_pass_level >= max_level {
+                self.battle_pass_exp = 0;
+            }
+            return Ok(());
+        }
+        if master
+            .global_config
+            .battle_pass_purchase_item_id
+            .contains(&id)
+            || matches!(id, 1_220_002..=1_220_004)
+        {
+            self.battle_pass_is_advanced = true;
+            if matches!(id, 1_220_003 | 1_220_004) {
+                let max_level = master
+                    .battle_pass(40001)
+                    .map(|bp| bp.max_level)
+                    .unwrap_or(70);
+                self.battle_pass_level = self.battle_pass_level.saturating_add(10).min(max_level);
+            }
+            return Ok(());
+        }
         if let Some(character_def) = master.character(id) {
             if let std::collections::btree_map::Entry::Vacant(entry) = self.characters.entry(id) {
                 entry.insert(CharacterRecord {
@@ -572,6 +681,109 @@ impl PlayerState {
             .ok_or("item count overflow")?;
         self.set_item_count(id, total);
         Ok(())
+    }
+
+    fn sync_daily_weekly_resets(&mut self, now: u32) {
+        let master = crate::master_data::MasterData::global();
+        let change_hour = master.daily_change_hour();
+        let day = business_day(now, change_hour);
+        let week = business_week(now, change_hour);
+        if self.last_shop_reset_day == 0 {
+            self.last_shop_reset_day = day;
+        }
+        if self.last_shop_reset_week == 0 {
+            self.last_shop_reset_week = week;
+        }
+        if self.last_task_reset_day == 0 {
+            self.last_task_reset_day = day;
+        }
+        if self.last_task_reset_week == 0 {
+            self.last_task_reset_week = week;
+        }
+        if self.energy_purchase_day != day {
+            self.energy_purchase_day = day;
+            self.energy_purchase_count = 0;
+        }
+        if self.battle_pass_week != week {
+            self.battle_pass_week = week;
+            self.battle_pass_week_exp = 0;
+        }
+        let shop_day_changed = self.last_shop_reset_day != day;
+        let shop_week_changed = self.last_shop_reset_week != week;
+        if shop_day_changed || shop_week_changed {
+            for good in &master.shop_goods {
+                let should_reset = (shop_day_changed && good.refresh_type == 1)
+                    || (shop_week_changed && good.refresh_type == 2);
+                if should_reset {
+                    self.purchased_shop_counts.remove(&good.id);
+                }
+            }
+            for shop in &master.shops {
+                let should_reset = (shop_day_changed && shop.refresh_type == 1)
+                    || (shop_week_changed && shop.refresh_type == 2);
+                if should_reset {
+                    self.shop_refresh_counts.remove(&shop.id);
+                }
+            }
+            self.last_shop_reset_day = day;
+            self.last_shop_reset_week = week;
+        }
+        let task_day_changed = self.last_task_reset_day != day;
+        let task_week_changed = self.last_task_reset_week != week;
+        if task_day_changed || task_week_changed {
+            for task in &master.tasks {
+                let should_reset = (task_day_changed && task.task_refresh_type == 1)
+                    || (task_week_changed && task.task_refresh_type == 2);
+                if should_reset {
+                    self.tasks
+                        .insert(task.id, crate::cedar_proto::task_status::NEW_TASK);
+                    if task.count_id > 0 {
+                        self.task_event_counts.remove(&task.count_id);
+                    }
+                }
+            }
+            self.last_task_reset_day = day;
+            self.last_task_reset_week = week;
+        }
+    }
+
+    fn apply_character_likability_exp(
+        &mut self,
+        role_id: u32,
+        gain: u32,
+    ) -> DbResult<Vec<(u32, u32)>> {
+        if gain == 0 {
+            return Ok(Vec::new());
+        }
+        let master = crate::master_data::MasterData::global();
+        let Some(character) = self.characters.get_mut(&role_id) else {
+            return Ok(Vec::new());
+        };
+        character.likely_exp = character
+            .likely_exp
+            .checked_add(gain)
+            .ok_or("character likely experience overflow")?;
+        let mut rewards = Vec::new();
+        while character.likely_level < 10 {
+            let next_level = character.likely_level + 1;
+            let Some(def) = master.character_likability(role_id, next_level) else {
+                break;
+            };
+            if def.likability_exp == 0 || character.likely_exp < def.likability_exp {
+                break;
+            }
+            character.likely_exp -= def.likability_exp;
+            character.likely_level = next_level;
+            for r in &def.reward_items {
+                if r.id > 0 && r.count > 0 {
+                    rewards.push((r.id, r.count));
+                }
+            }
+        }
+        for &(id, count) in &rewards {
+            self.grant_unit_reward(id, count)?;
+        }
+        Ok(rewards)
     }
 
     fn sync_task_statuses(&mut self) {
@@ -656,6 +868,14 @@ fn now_unix_seconds() -> u32 {
         .unwrap_or_default()
 }
 
+fn business_day(now: u32, change_hour: u32) -> u32 {
+    now.saturating_sub(change_hour.saturating_mul(3600)) / 86_400
+}
+
+fn business_week(now: u32, change_hour: u32) -> u32 {
+    (business_day(now, change_hour).saturating_add(3)) / 7
+}
+
 impl GameDb {
     pub fn open(path: impl AsRef<Path>) -> DbResult<Self> {
         let db = if path.as_ref().try_exists()? {
@@ -699,9 +919,19 @@ impl GameDb {
 
     pub fn build_game_login_snapshot(&self, login_key: &str) -> DbResult<GameLoginSnapshot> {
         use crate::cedar_proto::{messages::*, msg_id};
-        let mut player = self.read()?;
         let now = now_unix_seconds();
-        player.recover_stamina(now);
+        let player = self.update(|player| {
+            player.recover_stamina(now);
+            player.sync_daily_weekly_resets(now);
+            for d in player.dispatches.values_mut() {
+                if d.status == crate::cedar_proto::dispatch_status::DSTATUS_RUNING
+                    && d.finish_time <= u64::from(now)
+                {
+                    d.status = crate::cedar_proto::dispatch_status::DSTATUS_FINISH;
+                }
+            }
+            player.clone()
+        })?;
         let mut frames = Vec::new();
         macro_rules! push {
             ($id:ident, $value:expr) => {
@@ -910,6 +1140,32 @@ impl GameDb {
             crate::cedar_proto::logic_id::BATTLE_PASS_IS_ADVANCED,
             u32::from(player.battle_pass_is_advanced),
         );
+        logic_vars.insert(
+            crate::cedar_proto::logic_id::EXCHANGE_ITEM_COUNT,
+            player.energy_purchase_count,
+        );
+        logic_vars.insert(
+            crate::cedar_proto::logic_id::BATTLE_PASS_WEEK_EXP_LIMIT,
+            player.battle_pass_week_exp,
+        );
+        logic_vars.insert(
+            crate::cedar_proto::logic_id::BATTLE_PASS_REWARD_LEVEL,
+            player
+                .battle_pass_claimed_free
+                .iter()
+                .copied()
+                .max()
+                .unwrap_or(0),
+        );
+        logic_vars.insert(
+            crate::cedar_proto::logic_id::BATTLE_PASS_ADVANCED_REWARD_LEVEL,
+            player
+                .battle_pass_claimed_paid
+                .iter()
+                .copied()
+                .max()
+                .unwrap_or(0),
+        );
         push!(
             G_CLT_ACTOR_LOGIC,
             GCltActorLogic {
@@ -927,16 +1183,32 @@ impl GameDb {
             G_CLT_ACTOR_PVP,
             GCltActorPvp {
                 datas: MsgPvpDefenceData {
-                    commander: player.pvp_defence_team.first().copied().unwrap_or_default(),
+                    commander: if player.pvp_commander_id > 0 {
+                        player.pvp_commander_id
+                    } else {
+                        player.pvp_defence_team.first().copied().unwrap_or_default()
+                    },
                     unit_ids: player.pvp_defence_team.clone(),
-                    player_skills: player.player_skills.keys().copied().collect(),
+                    player_skills: if !player.pvp_player_skills.is_empty() {
+                        player.pvp_player_skills.clone()
+                    } else {
+                        player.player_skills.keys().copied().collect()
+                    },
                     ..Default::default()
                 }
                 .encode(),
                 atk_data: MsgPvpAtkData {
-                    commander: player.pvp_attack_team.first().copied().unwrap_or_default(),
+                    commander: if player.pvp_commander_id > 0 {
+                        player.pvp_commander_id
+                    } else {
+                        player.pvp_attack_team.first().copied().unwrap_or_default()
+                    },
                     unit_ids: player.pvp_attack_team.clone(),
-                    player_skills: player.player_skills.keys().copied().collect(),
+                    player_skills: if !player.pvp_player_skills.is_empty() {
+                        player.pvp_player_skills.clone()
+                    } else {
+                        player.player_skills.keys().copied().collect()
+                    },
                     ..Default::default()
                 }
                 .encode(),
@@ -944,7 +1216,10 @@ impl GameDb {
                 ..Default::default()
             }
         );
-        let today_day = now_unix_seconds() / 86_400;
+        let today_day = business_day(
+            now,
+            crate::master_data::MasterData::global().daily_change_hour(),
+        );
         push!(
             G_CLT_ACTOR_LEVEL,
             GCltActorLevel {
@@ -1014,7 +1289,36 @@ impl GameDb {
                 ..Default::default()
             }
         );
-        push!(G_CLT_ACTOR_ACTIVITY, GCltActorActivity::default());
+        let sign_days = player
+            .logic_vars
+            .get(&crate::cedar_proto::logic_id::SIGN_COUNT)
+            .copied()
+            .unwrap_or(0);
+        let login_days = player.logic_vars.get(&208).copied().unwrap_or(1);
+        let activities = crate::master_data::MasterData::global()
+            .activities
+            .iter()
+            .map(|act| MsgActorActivity {
+                id: act.id,
+                start_time: now.saturating_sub(86_400),
+                end_time: now.saturating_add(30 * 86_400),
+                status: 1,
+                activity_sign: (act.activity_type == 1).then_some(MsgActivitySign {
+                    sign_day: sign_days,
+                    login_day: login_days,
+                }),
+                activity_task: (act.activity_type == 2)
+                    .then_some(MsgActivityTask { reward_index: 0 }),
+                first_time_recharge: None,
+            })
+            .collect();
+        push!(
+            G_CLT_ACTOR_ACTIVITY,
+            GCltActorActivity {
+                is_all: true,
+                activities,
+            }
+        );
         push!(
             G_CLT_ACTOR_MUSIC_BOX,
             GCltActorMusicBox {
@@ -1194,7 +1498,16 @@ impl GameDb {
     }
 
     pub fn cedar_use_item(&self, id: u32, count: u32) -> DbResult<Vec<(u32, u32)>> {
-        self.cedar_use_item_batch(&[(id, count)])
+        self.cedar_use_item_batch(&[(id, count, 0)])
+    }
+
+    pub fn cedar_use_item_with_param(
+        &self,
+        id: u32,
+        count: u32,
+        param: u32,
+    ) -> DbResult<Vec<(u32, u32)>> {
+        self.cedar_use_item_batch(&[(id, count, param)])
     }
 
     pub fn cedar_set_purchase_age_tier(&self, age_tier: i32) -> DbResult<bool> {
@@ -1242,6 +1555,30 @@ impl GameDb {
         max_count: u32,
         monthly_pass_id: Option<u32>,
     ) -> DbResult<bool> {
+        self.cedar_iap_purchase_qty(
+            transaction_id,
+            rewards,
+            extra_rewards,
+            purchase_id,
+            max_count,
+            monthly_pass_id,
+            1,
+        )
+    }
+
+    #[allow(clippy::too_many_arguments)]
+    pub fn cedar_iap_purchase_qty(
+        &self,
+        transaction_id: &str,
+        rewards: &[(u32, u32)],
+        extra_rewards: &[(u32, u32)],
+        purchase_id: Option<u32>,
+        max_count: u32,
+        monthly_pass_id: Option<u32>,
+        quantity: u32,
+    ) -> DbResult<bool> {
+        let quantity = quantity.max(1);
+        let master = crate::master_data::MasterData::global();
         self.update_result(|player| {
             if !transaction_id.is_empty()
                 && !player
@@ -1253,11 +1590,14 @@ impl GameDb {
             let prev_count = purchase_id
                 .and_then(|id| player.purchased_shop_counts.get(&id).copied())
                 .unwrap_or(0);
-            if max_count > 0 && prev_count >= max_count {
+            let next_count = prev_count
+                .checked_add(quantity)
+                .ok_or("purchase count overflow")?;
+            if max_count > 0 && next_count > max_count {
                 return Err("purchase max count limit".into());
             }
             for &(item_id, count) in rewards {
-                player.grant_unit_reward(item_id, count)?;
+                player.grant_unit_reward(item_id, count.saturating_mul(quantity))?;
             }
             if prev_count == 0 {
                 for &(item_id, count) in extra_rewards {
@@ -1265,15 +1605,23 @@ impl GameDb {
                 }
             }
             if let Some(id) = purchase_id {
-                player
-                    .purchased_shop_counts
-                    .insert(id, prev_count.saturating_add(1));
+                player.purchased_shop_counts.insert(id, next_count);
             }
             if let Some(pass_id) = monthly_pass_id {
                 let now = now_unix_seconds();
+                let max_days = master.global_config.monthly_pass_max_time.max(180);
+                let max_end = now.saturating_add(max_days.saturating_mul(86_400));
                 let entry = player.monthly_passes.entry(pass_id).or_default();
                 let base = entry.expires_at.max(now);
-                entry.expires_at = base.saturating_add(30 * 86_400);
+                entry.expires_at = base
+                    .saturating_add(quantity.saturating_mul(30 * 86_400))
+                    .min(max_end);
+                if let Some(pass_def) = master.monthly_pass(pass_id) {
+                    for reward in &pass_def.directly_extra_rewards {
+                        player
+                            .grant_unit_reward(reward.id, reward.count.saturating_mul(quantity))?;
+                    }
+                }
             }
             Ok(true)
         })
@@ -1336,13 +1684,13 @@ impl GameDb {
         })
     }
 
-    fn cedar_use_item_batch(&self, items: &[(u32, u32)]) -> DbResult<Vec<(u32, u32)>> {
+    fn cedar_use_item_batch(&self, items: &[(u32, u32, u32)]) -> DbResult<Vec<(u32, u32)>> {
         let master = crate::master_data::MasterData::global();
         let now = now_unix_seconds();
         self.update_result(|player| {
             player.recover_stamina(now);
             let mut granted = Vec::new();
-            for &(id, count) in items {
+            for &(id, count, param) in items {
                 if count == 0 {
                     return Err("item use count must be positive".into());
                 }
@@ -1355,7 +1703,27 @@ impl GameDb {
                     .checked_sub(count)
                     .ok_or("insufficient item count")?;
                 player.set_item_count(id, remaining);
-                if item_def.param2 > 0 && item_def.param3 > 0 {
+                if item_def.item_type == 5 && item_def.param1 == 3 {
+                    let sel = item_def
+                        .selections
+                        .get(param as usize)
+                        .or_else(|| item_def.selections.iter().find(|s| s.id == param))
+                        .or_else(|| item_def.selections.first())
+                        .ok_or("selection reward not found")?;
+                    let reward_count = sel.count.saturating_mul(count);
+                    player.grant_unit_reward(sel.id, reward_count)?;
+                    granted.push((sel.id, reward_count));
+                } else if item_def.item_type == 5 && item_def.param1 == 2 && item_def.param2 > 0 {
+                    let reward_id = item_def.param2 as u32;
+                    let unit_count = if item_def.param3 > 0 {
+                        item_def.param3 as u32
+                    } else {
+                        1
+                    };
+                    let reward_count = unit_count.saturating_mul(count);
+                    player.grant_unit_reward(reward_id, reward_count)?;
+                    granted.push((reward_id, reward_count));
+                } else if item_def.param2 > 0 && item_def.param3 > 0 {
                     let reward_id = item_def.param2 as u32;
                     let reward_count = (item_def.param3 as u32).saturating_mul(count);
                     player.grant_unit_reward(reward_id, reward_count)?;
@@ -1369,11 +1737,15 @@ impl GameDb {
                             granted.push((reward_id, total_count));
                         }
                     }
-                } else if let Some(first_sel) = item_def.selections.first() {
-                    let reward_id = first_sel.id;
-                    let reward_count = first_sel.count.saturating_mul(count);
-                    player.grant_unit_reward(reward_id, reward_count)?;
-                    granted.push((reward_id, reward_count));
+                } else if let Some(sel) = item_def
+                    .selections
+                    .get(param as usize)
+                    .or_else(|| item_def.selections.iter().find(|s| s.id == param))
+                    .or_else(|| item_def.selections.first())
+                {
+                    let reward_count = sel.count.saturating_mul(count);
+                    player.grant_unit_reward(sel.id, reward_count)?;
+                    granted.push((sel.id, reward_count));
                 }
             }
             Ok(granted)
@@ -1442,13 +1814,19 @@ impl GameDb {
     pub fn cedar_enter_level(
         &self,
         level_id: u32,
-        _team_index: u32,
+        team_index: u32,
     ) -> DbResult<Vec<(u16, Vec<u8>)>> {
-        let master_level = crate::master_data::MasterData::global().level(level_id);
+        let master = crate::master_data::MasterData::global();
+        let master_level = master.level(level_id);
         let parent_id = master_level.map(|level| level.parent_level_id).unwrap_or(0);
         let cost = master_level
-            .and_then(|level| level.cost_items.first())
-            .map(|item| (item.id, item.count))
+            .map(|level| {
+                level
+                    .cost_items
+                    .first()
+                    .map(|item| (item.id, item.count))
+                    .unwrap_or((4, 0))
+            })
             .unwrap_or((4, 10));
         let now = now_unix_seconds();
         self.update_result(|player| {
@@ -1461,13 +1839,28 @@ impl GameDb {
             {
                 return Err("prerequisite level not cleared".into());
             }
-            let balance = player
-                .item_count(cost.0)
-                .checked_sub(cost.1)
-                .ok_or("insufficient stamina")?;
-            player.set_item_count(cost.0, balance);
+            if let Some(lvl) = master_level
+                && !lvl.unlocks.trim().is_empty()
+            {
+                let cleared: BTreeSet<u32> = player
+                    .levels
+                    .iter()
+                    .filter_map(|(id, r)| (r.clear_count > 0 || r.stars > 0).then_some(*id))
+                    .collect();
+                if !master.check_unlock(&lvl.unlocks, player.level, &cleared) {
+                    return Err("level unlock condition not met".into());
+                }
+            }
+            if cost.1 > 0 {
+                let balance = player
+                    .item_count(cost.0)
+                    .checked_sub(cost.1)
+                    .ok_or("insufficient stamina")?;
+                player.set_item_count(cost.0, balance);
+            }
             player.last_enter_id = level_id;
             player.last_enter_time = now;
+            player.last_enter_team_index = team_index;
             Ok(())
         })?;
         let snapshot = self.build_game_login_snapshot("")?;
@@ -1506,9 +1899,12 @@ impl GameDb {
             level.clear_count = level.clear_count.saturating_add(1);
             let stars = star_index.iter().filter(|star| **star != 0).count() as u32;
             level.stars = level.stars.max(stars);
-            if star_index.len() > level.best_star_index.len()
-                || stars > level.best_star_index.len() as u32
-            {
+            let old_stars = level
+                .best_star_index
+                .iter()
+                .filter(|star| **star != 0)
+                .count() as u32;
+            if stars >= old_stars {
                 level.best_star_index = star_index.to_vec();
             }
             if let Some(stage_id) = level_id_to_stage(level_id) {
@@ -1547,16 +1943,14 @@ impl GameDb {
                 if first_clear && master_level.settle_likability > 0 {
                     let members = player
                         .teams
-                        .get(&0)
+                        .get(&player.last_enter_team_index)
+                        .or_else(|| player.teams.get(&0))
                         .map(|team| team.member_ids.clone())
                         .unwrap_or_default();
                     for id in members {
-                        if let Some(character) = player.characters.get_mut(&id) {
-                            character.likely_exp = character
-                                .likely_exp
-                                .checked_add(master_level.settle_likability)
-                                .ok_or("character likely experience overflow")?;
-                        }
+                        let extra = player
+                            .apply_character_likability_exp(id, master_level.settle_likability)?;
+                        rewards.extend(extra);
                     }
                 }
             }
@@ -1627,10 +2021,92 @@ impl GameDb {
         &self,
         req: &crate::cedar_proto::messages::CltGCharacterUpgrade,
     ) -> DbResult<Vec<(u16, Vec<u8>)>> {
-        let tx = self.0.begin_write()?;
-        {
-            let mut table = tx.open_table(PLAYER_STATE)?;
-            let mut player = load(&table)?;
+        let master = crate::master_data::MasterData::global();
+        self.update_result(|player| {
+            let mut costs: Vec<(u32, u32)> = Vec::new();
+            {
+                let character = player
+                    .characters
+                    .get(&req.character_id)
+                    .ok_or("character not found")?;
+                match req.upgrade_type {
+                    crate::cedar_proto::upgrade_type::UT_LEVEL => {
+                        if req.target_level <= character.level {
+                            return Err("target level must exceed current level".into());
+                        }
+                        let level_limit = master
+                            .character_break(req.character_id, character.break_level)
+                            .map(|b| b.level_limit)
+                            .unwrap_or(60);
+                        if req.target_level > level_limit {
+                            return Err("character level exceeds break limit".into());
+                        }
+                        let template_id = master
+                            .character(req.character_id)
+                            .map(|c| c.start_star)
+                            .unwrap_or(1);
+                        let mut total_gold = 0u32;
+                        for lvl in (character.level + 1)..=req.target_level {
+                            if let Some(def) = master.character_level(template_id, lvl) {
+                                total_gold = total_gold.saturating_add(def.gold);
+                            }
+                        }
+                        if total_gold > 0 {
+                            costs.push((1, total_gold));
+                        }
+                    }
+                    crate::cedar_proto::upgrade_type::UT_BREAK => {
+                        if req.target_level <= character.break_level {
+                            return Err("target break level must exceed current".into());
+                        }
+                        if let Some(def) =
+                            master.character_break(req.character_id, req.target_level)
+                        {
+                            for c in &def.cost_items {
+                                costs.push((c.id, c.count));
+                            }
+                        }
+                    }
+                    crate::cedar_proto::upgrade_type::UT_ULTRA_SKILL => {
+                        let current_skill = *character
+                            .skill_level
+                            .get(req.skill_index as usize)
+                            .ok_or("skill index out of range")?;
+                        if req.target_level <= current_skill {
+                            return Err("target skill level must exceed current".into());
+                        }
+                        if let Some(def) = master.character_skill(
+                            req.character_id,
+                            req.skill_index,
+                            req.target_level,
+                        ) {
+                            for c in &def.cost_items {
+                                costs.push((c.id, c.count));
+                            }
+                        }
+                    }
+                    crate::cedar_proto::upgrade_type::UT_AWAKE => {
+                        if req.target_level <= character.awake_level {
+                            return Err("target awake level must exceed current".into());
+                        }
+                        if let Some(def) =
+                            master.character_awake(req.character_id, req.target_level)
+                        {
+                            for c in &def.cost_items {
+                                costs.push((c.id, c.count));
+                            }
+                        }
+                    }
+                    _ => return Err("unsupported character upgrade type".into()),
+                }
+            }
+            for &(id, count) in &costs {
+                let balance = player
+                    .item_count(id)
+                    .checked_sub(count)
+                    .ok_or("insufficient upgrade material")?;
+                player.set_item_count(id, balance);
+            }
             let character = player
                 .characters
                 .get_mut(&req.character_id)
@@ -1650,11 +2126,10 @@ impl GameDb {
                 crate::cedar_proto::upgrade_type::UT_AWAKE => {
                     character.awake_level = req.target_level
                 }
-                _ => return Err("unsupported character upgrade type".into()),
+                _ => unreachable!(),
             }
-            table.insert(LOCAL, serde_json::to_vec(&player)?.as_slice())?;
-        }
-        tx.commit()?;
+            Ok(())
+        })?;
         let snapshot = self.build_game_login_snapshot("")?;
         Ok(snapshot
             .frames
@@ -1748,6 +2223,12 @@ impl GameDb {
                     timestamp: u64::from(now_unix_seconds()),
                 });
             }
+            if let Some(gacha) = crate::master_data::MasterData::global().gacha(req.id)
+                && gacha.patio_coin > 0
+                && req.count > 0
+            {
+                player.grant_unit_reward(gacha.patio_coin, req.count)?;
+            }
             let count = player.raffle_counts.entry(req.id).or_default();
             *count = count
                 .checked_add(req.count)
@@ -1760,13 +2241,17 @@ impl GameDb {
         if count == 0 {
             return Err("sweep count must be positive".into());
         }
-        let master_level = crate::master_data::MasterData::global()
-            .level(level_id)
-            .cloned();
+        let master = crate::master_data::MasterData::global();
+        let master_level = master.level(level_id).cloned();
         let cost = master_level
             .as_ref()
-            .and_then(|level| level.cost_items.first())
-            .map(|item| (item.id, item.count))
+            .map(|level| {
+                level
+                    .cost_items
+                    .first()
+                    .map(|item| (item.id, item.count))
+                    .unwrap_or((4, 0))
+            })
             .unwrap_or((4, 10));
         let max_sweep = master_level
             .as_ref()
@@ -1777,7 +2262,7 @@ impl GameDb {
             .checked_mul(count)
             .ok_or("sweep stamina cost overflow")?;
         let now = now_unix_seconds();
-        let today = now / 86_400;
+        let today = business_day(now, master.daily_change_hour());
         self.update_result(|player| {
             player.recover_stamina(now);
             let stage_id = level_id_to_stage(level_id);
@@ -1953,14 +2438,27 @@ impl GameDb {
 
     pub fn cedar_buy_battle_pass_level(&self, levels: u32) -> DbResult<u32> {
         let levels = levels.max(1);
+        let master = crate::master_data::MasterData::global();
+        let max_level = master
+            .battle_pass(40001)
+            .map(|bp| bp.max_level)
+            .unwrap_or(70);
+        let (price_id, unit_price) = master.battle_pass_level_purchase_price();
         self.update_result(|player| {
-            let cost = 150u32.saturating_mul(levels);
+            if player.battle_pass_level >= max_level {
+                return Err("battle pass already at max level".into());
+            }
+            let actual_levels = levels.min(max_level - player.battle_pass_level);
+            let cost = unit_price.saturating_mul(actual_levels);
             let balance = player
-                .item_count(2)
+                .item_count(price_id)
                 .checked_sub(cost)
                 .ok_or("insufficient diamonds")?;
-            player.set_item_count(2, balance);
-            player.battle_pass_level = player.battle_pass_level.saturating_add(levels).min(70);
+            player.set_item_count(price_id, balance);
+            player.battle_pass_level = player
+                .battle_pass_level
+                .saturating_add(actual_levels)
+                .min(max_level);
             Ok(player.battle_pass_level)
         })
     }
@@ -1997,26 +2495,81 @@ impl GameDb {
     }
 
     pub fn cedar_vehicle_dev(&self, vehicle_id: u32, component_id: u32) -> DbResult<()> {
+        self.cedar_vehicle_dev_batch(vehicle_id, &[component_id])
+    }
+
+    pub fn cedar_vehicle_dev_batch(&self, vehicle_id: u32, component_ids: &[u32]) -> DbResult<()> {
         let master = crate::master_data::MasterData::global();
-        let comp = master.vehicle_component(component_id);
         self.update_result(|player| {
             if !player.vehicles.contains_key(&vehicle_id) {
                 return Err("vehicle not found".into());
             }
-            if let Some(comp) = comp {
-                for cost in &comp.upgrade_cost {
+            for &component_id in component_ids {
+                if let Some(comp) = master.vehicle_component(component_id) {
+                    if comp.vehicle_id != 0 && comp.vehicle_id != vehicle_id {
+                        return Err("component does not belong to vehicle".into());
+                    }
+                    for cost in &comp.upgrade_cost {
+                        let balance = player
+                            .item_count(cost.id)
+                            .checked_sub(cost.count)
+                            .ok_or("insufficient vehicle component cost")?;
+                        player.set_item_count(cost.id, balance);
+                    }
+                }
+                player
+                    .vehicle_components
+                    .entry(vehicle_id)
+                    .or_default()
+                    .insert(component_id);
+                if let Some(vehicle) = player.vehicles.get_mut(&vehicle_id) {
+                    let slot = master
+                        .vehicle_component(component_id)
+                        .map(|c| c.component_type.saturating_sub(1) as usize)
+                        .unwrap_or(0)
+                        .min(3);
+                    vehicle.components[slot] = component_id;
+                }
+            }
+            Ok(())
+        })
+    }
+
+    pub fn cedar_vehicle_buy_paint(&self, vehicle_id: u32, paint_id: u32) -> DbResult<()> {
+        let master = crate::master_data::MasterData::global();
+        let paint = master.vehicle_paint(paint_id);
+        self.update_result(|player| {
+            if !player.vehicles.contains_key(&vehicle_id) {
+                return Err("vehicle not found".into());
+            }
+            if let Some(paint) = paint {
+                if paint.host_vehicle != 0 && paint.host_vehicle != vehicle_id {
+                    return Err("paint does not belong to vehicle".into());
+                }
+                for cost in &paint.paint_cost {
                     let balance = player
                         .item_count(cost.id)
                         .checked_sub(cost.count)
-                        .ok_or("insufficient vehicle component cost")?;
+                        .ok_or("insufficient paint cost")?;
                     player.set_item_count(cost.id, balance);
                 }
             }
-            player
-                .vehicle_components
-                .entry(vehicle_id)
-                .or_default()
-                .insert(component_id);
+            if let Some(vehicle) = player.vehicles.get_mut(&vehicle_id)
+                && !vehicle.paint_set.contains(&paint_id)
+            {
+                vehicle.paint_set.push(paint_id);
+            }
+            Ok(())
+        })
+    }
+
+    pub fn cedar_vehicle_set_paint(&self, vehicle_id: u32, paint_ids: &[u32]) -> DbResult<()> {
+        self.update_result(|player| {
+            let vehicle = player
+                .vehicles
+                .get_mut(&vehicle_id)
+                .ok_or("vehicle not found")?;
+            vehicle.paint_set = paint_ids.to_vec();
             Ok(())
         })
     }
@@ -2070,10 +2623,41 @@ impl GameDb {
     }
 
     pub fn cedar_refresh_shop(&self, shop_id: u32) -> DbResult<u32> {
-        self.update(|player| {
-            let count = player.shop_refresh_counts.entry(shop_id).or_default();
-            *count = count.saturating_add(1);
-            *count
+        let master = crate::master_data::MasterData::global();
+        let shop = master.shop(shop_id);
+        let good_ids: Vec<u32> = master.shop_goods(shop_id).iter().map(|g| g.id).collect();
+        self.update_result(|player| {
+            let current = player
+                .shop_refresh_counts
+                .get(&shop_id)
+                .copied()
+                .unwrap_or(0);
+            if let Some(shop) = shop {
+                if shop.hand_refresh == 0 {
+                    return Err("shop cannot be manually refreshed".into());
+                }
+                if !shop.shop_refresh_cost_list.is_empty() && shop.shop_refresh_item_id > 0 {
+                    let cost = shop
+                        .shop_refresh_cost_list
+                        .get(current as usize)
+                        .copied()
+                        .or_else(|| shop.shop_refresh_cost_list.last().copied())
+                        .unwrap_or(0);
+                    if cost > 0 {
+                        let balance = player
+                            .item_count(shop.shop_refresh_item_id)
+                            .checked_sub(cost)
+                            .ok_or("insufficient shop refresh currency")?;
+                        player.set_item_count(shop.shop_refresh_item_id, balance);
+                    }
+                }
+            }
+            for good_id in &good_ids {
+                player.purchased_shop_counts.remove(good_id);
+            }
+            let next = current.saturating_add(1);
+            player.shop_refresh_counts.insert(shop_id, next);
+            Ok(next)
         })
     }
 
@@ -2110,26 +2694,42 @@ impl GameDb {
     }
 
     pub fn cedar_claim_all_tasks(&self) -> DbResult<u32> {
+        self.cedar_claim_all_tasks_filtered(0, &[])
+    }
+
+    pub fn cedar_claim_all_tasks_filtered(
+        &self,
+        task_type: u32,
+        task_types: &[u32],
+    ) -> DbResult<u32> {
+        let master = crate::master_data::MasterData::global();
         self.update_result(|player| {
             player.sync_task_statuses();
             let task_ids = player
                 .tasks
                 .iter()
                 .filter_map(|(id, status)| {
-                    (*status == crate::cedar_proto::task_status::DONE).then_some(*id)
+                    if *status != crate::cedar_proto::task_status::DONE {
+                        return None;
+                    }
+                    if task_type == 0 && task_types.is_empty() {
+                        return Some(*id);
+                    }
+                    let func_type = master.task(*id).map(|t| t.function_type).unwrap_or(0);
+                    let matches = (task_type != 0 && func_type == task_type)
+                        || task_types.contains(&func_type);
+                    matches.then_some(*id)
                 })
                 .collect::<Vec<_>>();
             for id in &task_ids {
                 player
                     .tasks
                     .insert(*id, crate::cedar_proto::task_status::TSCLAIMED);
-                let reward_ids = crate::master_data::MasterData::global()
+                let reward_ids = master
                     .task(*id)
                     .map(|task| task.reward_id.clone())
                     .unwrap_or_default();
-                for (item_id, count) in
-                    crate::master_data::MasterData::global().resolve_rewards(&reward_ids)
-                {
+                for (item_id, count) in master.resolve_rewards(&reward_ids) {
                     player.grant_unit_reward(item_id, count)?;
                 }
             }
@@ -2214,7 +2814,136 @@ impl GameDb {
     }
 
     pub fn cedar_buy_album(&self, id: u32) -> DbResult<bool> {
-        self.update(|player| player.bought_albums.insert(id))
+        let master = crate::master_data::MasterData::global();
+        let album = master.music_album(id);
+        self.update_result(|player| {
+            if !player.bought_albums.insert(id) {
+                return Ok(false);
+            }
+            if let Some(album) = album {
+                for cost in &album.cost_items {
+                    let balance = player
+                        .item_count(cost.id)
+                        .checked_sub(cost.count)
+                        .ok_or("insufficient album currency")?;
+                    player.set_item_count(cost.id, balance);
+                }
+                if album.item_id > 0 {
+                    player.grant_unit_reward(album.item_id, 1)?;
+                }
+            }
+            Ok(true)
+        })
+    }
+
+    pub fn cedar_exchange_energy(&self, count: u32) -> DbResult<(u32, u32)> {
+        let count = count.max(1);
+        let master = crate::master_data::MasterData::global();
+        let now = now_unix_seconds();
+        let day = business_day(now, master.daily_change_hour());
+        let daily_limit = master.global_config.energy_daily_purchase_limit.max(5);
+        self.update_result(|player| {
+            player.recover_stamina(now);
+            if player.energy_purchase_day != day {
+                player.energy_purchase_day = day;
+                player.energy_purchase_count = 0;
+            }
+            let next_count = player
+                .energy_purchase_count
+                .checked_add(count)
+                .ok_or("energy purchase overflow")?;
+            if next_count > daily_limit {
+                return Err("daily energy purchase limit reached".into());
+            }
+            let mut total_energy = 0u32;
+            for step in (player.energy_purchase_count + 1)..=next_count {
+                let def = master
+                    .energy_purchase(step)
+                    .ok_or("energy purchase config not found")?;
+                let balance = player
+                    .item_count(def.purchase_item)
+                    .checked_sub(def.price)
+                    .ok_or("insufficient currency for energy purchase")?;
+                player.set_item_count(def.purchase_item, balance);
+                total_energy = total_energy.saturating_add(def.energy_point_get);
+            }
+            let energy_id = master.global_config.energy_point_id.max(4);
+            player.grant_unit_reward(energy_id, total_energy)?;
+            player.energy_purchase_count = next_count;
+            Ok((next_count, total_energy))
+        })
+    }
+
+    pub fn cedar_create_training_team(
+        &self,
+        commander: u32,
+        member_ids: Vec<u32>,
+        player_skills: Vec<u32>,
+    ) -> DbResult<()> {
+        self.update(|player| {
+            player.training_team = Some(CedarTeamRecord {
+                name: "Training".to_owned(),
+                icon: 0,
+                commander_id: commander,
+                member_ids,
+                player_skills,
+                vehicle_id: None,
+            });
+        })
+    }
+
+    pub fn cedar_set_pvp_team(
+        &self,
+        commander: u32,
+        unit_ids: Vec<u32>,
+        player_skills: Vec<u32>,
+    ) -> DbResult<()> {
+        self.update(|player| {
+            player.pvp_commander_id = commander;
+            player.pvp_attack_team = unit_ids.clone();
+            player.pvp_defence_team = unit_ids.clone();
+            player.pvp_player_skills = player_skills.clone();
+            player.pvp_team_data = Some(CedarTeamRecord {
+                name: "PvP".to_owned(),
+                icon: 0,
+                commander_id: commander,
+                member_ids: unit_ids,
+                player_skills,
+                vehicle_id: None,
+            });
+        })
+    }
+
+    pub fn cedar_record_pvp_result(&self, rival_id: u32, is_win: bool) -> DbResult<(u32, i32)> {
+        let now = now_unix_seconds();
+        self.update(|player| {
+            let delta: i32 = if is_win { 25 } else { -15 };
+            if delta >= 0 {
+                player.pvp_score = player.pvp_score.saturating_add(delta as u32);
+            } else {
+                player.pvp_score = player.pvp_score.saturating_sub(delta.unsigned_abs());
+            }
+            player.pvp_records.push(PvpFightRecordData {
+                actor_id: rival_id,
+                nickname: format!("Rival_{rival_id}"),
+                head_icon: 10_000_101,
+                level: player.level,
+                win: u32::from(is_win),
+                score_change: delta,
+                time: now,
+                medal_gold: 0,
+                medal_silver: 0,
+                medal_copper: 0,
+                self_fight_power: 1000,
+                rank_change: if is_win { 1 } else { -1 },
+                is_attack: 1,
+            });
+            (player.pvp_score, delta)
+        })
+    }
+
+    pub fn cedar_get_pvp_records(&self) -> DbResult<Vec<PvpFightRecordData>> {
+        Ok(self.read()?.pvp_records)
     }
 
     pub fn cedar_pvp_info(&self) -> DbResult<u32> {
@@ -2284,6 +3013,10 @@ impl GameDb {
     }
 
     pub fn cedar_dispatch_claim(&self, id: u32) -> DbResult<bool> {
+        self.cedar_dispatch_claim_rewards(id).map(|_| true)
+    }
+
+    pub fn cedar_dispatch_claim_rewards(&self, id: u32) -> DbResult<Vec<(u32, u32)>> {
         let dispatch_def = crate::master_data::MasterData::global()
             .dispatch(id)
             .cloned();
@@ -2300,6 +3033,7 @@ impl GameDb {
             let is_first = !dispatch.first_claimed;
             dispatch.status = crate::cedar_proto::dispatch_status::DSTATUS_CLAIM;
             dispatch.first_claimed = true;
+            let mut granted = Vec::new();
             if let Some(def) = &dispatch_def {
                 let mut reward_ids = Vec::new();
                 if is_first {
@@ -2311,9 +3045,10 @@ impl GameDb {
                     crate::master_data::MasterData::global().resolve_rewards(&reward_ids)
                 {
                     player.grant_unit_reward(item_id, count)?;
+                    granted.push((item_id, count));
                 }
             }
-            Ok(true)
+            Ok(granted)
         })
     }
 
@@ -2371,6 +3106,7 @@ impl GameDb {
             .iter()
             .copied()
             .zip(req.counts.iter().copied())
+            .map(|(id, count)| (id, count, 0))
             .collect();
         self.cedar_use_item_batch(&pairs)
     }
@@ -2835,7 +3571,7 @@ mod tests {
         {
             let db = GameDb::open(&path).unwrap();
             let player = db.read().unwrap();
-            assert_eq!(player.item_count(1), 4984);
+            assert_eq!(player.item_count(1), 4384);
             assert_eq!(player.item_count(777), 2);
             assert_eq!(player.purchased_shop_counts[&777], 2);
             assert_eq!(player.raffle_counts[&9], 1);
@@ -3003,6 +3739,79 @@ mod tests {
                 assert_eq!(c.likely_exp, 3910);
                 assert_eq!(c.skill_level, [8, 8, 8]);
             }
+        }
+        std::fs::remove_file(path).unwrap();
+    }
+
+    #[test]
+    fn audit_phase2_and_3_fixes_hold() {
+        let path = std::env::temp_dir().join(format!("blayt-audit23-{}.redb", std::process::id()));
+        let _ = std::fs::remove_file(&path);
+        {
+            let db = GameDb::open(&path).unwrap();
+            let master = crate::master_data::MasterData::global();
+            assert!(!master.check_unlock("ActorLevel(99)", 1, &BTreeSet::new()));
+            assert!(master.check_unlock(
+                "ActorLevel(10)|LevelPass(100001)",
+                10,
+                &BTreeSet::from([100001])
+            ));
+            for (_, count) in master.resolve_rewards(&[9000011]) {
+                assert!(count > 0);
+            }
+
+            db.cedar_grant_items(&[(2, 2000), (1, 100_000)], None)
+                .unwrap();
+
+            let bp_lvl = db.cedar_buy_battle_pass_level(2).unwrap();
+            assert_eq!(bp_lvl, 3);
+            assert_eq!(db.read().unwrap().item_count(2), 1800);
+
+            db.cedar_grant_items(&[(1_220_001, 250), (1_220_002, 1)], None)
+                .unwrap();
+            {
+                let mut p = db.read().unwrap();
+                p.grant_unit_reward(1_220_001, 250).unwrap();
+                p.grant_unit_reward(1_220_002, 1).unwrap();
+                assert!(p.battle_pass_is_advanced);
+                assert!(p.battle_pass_level >= 3);
+            }
+
+            let (_, energy_gained) = db.cedar_exchange_energy(1).unwrap();
+            assert_eq!(energy_gained, 50);
+
+            db.cedar_vehicle_set_paint(300008, &[1]).unwrap();
+            assert_eq!(db.read().unwrap().vehicles[&300008].paint_set, vec![1]);
+
+            db.cedar_set_pvp_team(100001, vec![100001, 100002], vec![911])
+                .unwrap();
+            let (score, delta) = db.cedar_record_pvp_result(900001, true).unwrap();
+            assert_eq!(score, 1025);
+            assert_eq!(delta, 25);
+            assert_eq!(db.cedar_get_pvp_records().unwrap().len(), 1);
+
+            assert!(
+                db.cedar_iap_purchase_qty(
+                    "tx-qty-over",
+                    &[(2, 60)],
+                    &[],
+                    Some(9030002),
+                    1,
+                    None,
+                    2,
+                )
+                .is_err()
+            );
+
+            assert!(
+                db.cedar_character_upgrade(&crate::cedar_proto::messages::CltGCharacterUpgrade {
+                    character_id: 100001,
+                    upgrade_type: crate::cedar_proto::upgrade_type::UT_LEVEL,
+                    target_level: 1,
+                    skill_index: 0,
+                })
+                .is_err()
+            );
         }
         std::fs::remove_file(path).unwrap();
     }

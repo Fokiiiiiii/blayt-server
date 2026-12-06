@@ -50,7 +50,12 @@ fn assert_player_updates(db: &GameDb, name: &str, encoded_balance: &[u8]) {
 
     let frames = db.cedar_player_updates().unwrap();
     let (profile, rest) = next_frame(&frames).unwrap();
-    let expected_name = [vec![0x2a, name.len() as u8], name.as_bytes().to_vec()].concat();
+    let expected_base = blayt_server::cedar_proto::messages::GCltActorBase {
+        sprop_id: vec![blayt_server::cedar_proto::actor_prop::NICKNAME],
+        sprop_value: vec![name.to_owned()],
+        ..Default::default()
+    };
+    let expected_name = blayt_server::cedar_proto::messages::ProtoMessage::encode(&expected_base);
     assert_eq!(
         split_server_message(profile).unwrap(),
         (11, expected_name.as_slice())

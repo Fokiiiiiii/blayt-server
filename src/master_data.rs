@@ -1,6 +1,6 @@
 use serde::Deserialize;
 use std::{
-    collections::{BTreeMap, HashMap},
+    collections::{BTreeMap, BTreeSet, HashMap},
     fs,
     path::{Path, PathBuf},
     sync::OnceLock,
@@ -121,6 +121,8 @@ pub struct LevelDef {
     pub id: u32,
     #[serde(rename = "ParentLevelId")]
     pub parent_level_id: u32,
+    #[serde(rename = "Unlocks")]
+    pub unlocks: String,
     #[serde(rename = "MaxSweepingNumbert")]
     pub max_sweeping_number: u32,
     #[serde(rename = "CostItems")]
@@ -176,6 +178,8 @@ pub struct RewardDef {
 pub struct TaskDef {
     #[serde(rename = "ID")]
     pub id: u32,
+    #[serde(rename = "FunctionType")]
+    pub function_type: u32,
     #[serde(rename = "TaskRefreshType")]
     pub task_refresh_type: u32,
     #[serde(rename = "CountID")]
@@ -361,12 +365,152 @@ pub struct BattlePassRewardDef {
 #[derive(Debug, Clone, Default, Deserialize)]
 #[serde(default)]
 pub struct GlobalConfigDef {
+    #[serde(rename = "DailyChangeHour")]
+    pub daily_change_hour: u32,
     #[serde(rename = "EnergyPointID")]
     pub energy_point_id: u32,
+    #[serde(rename = "EnergyDailyPurchaseLimit")]
+    pub energy_daily_purchase_limit: u32,
     #[serde(rename = "EnergyPointRecoverTime")]
     pub energy_point_recover_time: u32,
+    #[serde(rename = "BattlePassLevelUpRequirement")]
+    pub battle_pass_level_up_requirement: u32,
+    #[serde(rename = "BattlePassLevelPurchasePrice")]
+    pub battle_pass_level_purchase_price: Vec<u32>,
+    #[serde(rename = "BattlePassPurchaseItemID")]
+    pub battle_pass_purchase_item_id: Vec<u32>,
+    #[serde(rename = "MonthlyPassMaxTime")]
+    pub monthly_pass_max_time: u32,
     #[serde(rename = "DEFAULT_SKIN_ID")]
     pub default_skin_id: u32,
+}
+
+#[derive(Debug, Clone, Default, Deserialize)]
+#[serde(default)]
+pub struct CharacterLevelDef {
+    #[serde(rename = "TemplateID")]
+    pub template_id: u32,
+    #[serde(rename = "Level")]
+    pub level: u32,
+    #[serde(rename = "EXP")]
+    pub exp: u32,
+    #[serde(rename = "Gold")]
+    pub gold: u32,
+}
+
+#[derive(Debug, Clone, Default, Deserialize)]
+#[serde(default)]
+pub struct CharacterBreakDef {
+    #[serde(rename = "RoleID")]
+    pub role_id: u32,
+    #[serde(rename = "BreakLevel")]
+    pub break_level: u32,
+    #[serde(rename = "LevelLimit")]
+    pub level_limit: u32,
+    #[serde(rename = "CostItems")]
+    pub cost_items: Vec<CostDef>,
+}
+
+#[derive(Debug, Clone, Default, Deserialize)]
+#[serde(default)]
+pub struct CharacterAwakeDef {
+    #[serde(rename = "RoleID")]
+    pub role_id: u32,
+    #[serde(rename = "AwakingLevel")]
+    pub awaking_level: u32,
+    #[serde(rename = "CostItems")]
+    pub cost_items: Vec<CostDef>,
+}
+
+#[derive(Debug, Clone, Default, Deserialize)]
+#[serde(default)]
+pub struct CharacterSkillDef {
+    #[serde(rename = "RoleID")]
+    pub role_id: u32,
+    #[serde(rename = "SkillIndex")]
+    pub skill_index: u32,
+    #[serde(rename = "SkillLevel")]
+    pub skill_level: u32,
+    #[serde(rename = "CostItems")]
+    pub cost_items: Vec<CostDef>,
+}
+
+#[derive(Debug, Clone, Default, Deserialize)]
+#[serde(default)]
+pub struct CharacterLikabilityDef {
+    #[serde(rename = "RoleID")]
+    pub role_id: u32,
+    #[serde(rename = "LikabilityLevel")]
+    pub likability_level: u32,
+    #[serde(rename = "LikabilityExp")]
+    pub likability_exp: u32,
+    #[serde(rename = "RewardItems")]
+    pub reward_items: Vec<CostDef>,
+}
+
+#[derive(Debug, Clone, Default, Deserialize)]
+#[serde(default)]
+pub struct BattlePassDef {
+    #[serde(rename = "ID")]
+    pub id: u32,
+    #[serde(rename = "WeekExpMax")]
+    pub week_exp_max: u32,
+    #[serde(rename = "PointItem")]
+    pub point_item: u32,
+    #[serde(rename = "MaxLevel")]
+    pub max_level: u32,
+}
+
+#[derive(Debug, Clone, Default, Deserialize)]
+#[serde(default)]
+pub struct EnergyPurchaseDef {
+    #[serde(rename = "Count")]
+    pub count: u32,
+    #[serde(rename = "PurchaseItem")]
+    pub purchase_item: u32,
+    #[serde(rename = "Price")]
+    pub price: u32,
+    #[serde(rename = "EnergyPointGet")]
+    pub energy_point_get: u32,
+}
+
+#[derive(Debug, Clone, Default, Deserialize)]
+#[serde(default)]
+pub struct MusicAlbumDef {
+    #[serde(rename = "Id")]
+    pub id: u32,
+    #[serde(rename = "DefaultUnlock")]
+    pub default_unlock: bool,
+    #[serde(rename = "ItemID")]
+    pub item_id: u32,
+    #[serde(rename = "CostItems")]
+    pub cost_items: Vec<CostDef>,
+}
+
+#[derive(Debug, Clone, Default, Deserialize)]
+#[serde(default)]
+pub struct VehiclePaintDef {
+    #[serde(rename = "PaintID")]
+    pub paint_id: u32,
+    #[serde(rename = "ItemID")]
+    pub item_id: u32,
+    #[serde(rename = "PaintType")]
+    pub paint_type: u32,
+    #[serde(rename = "HostVehicle")]
+    pub host_vehicle: u32,
+    #[serde(rename = "UnlockType")]
+    pub unlock_type: u32,
+    #[serde(rename = "PaintCost")]
+    pub paint_cost: Vec<CostDef>,
+}
+
+#[derive(Debug, Clone, Default, Deserialize)]
+#[serde(default)]
+pub struct PlayerSkillDef {
+    #[serde(rename = "ID")]
+    pub id: u32,
+    #[serde(rename = "Unlock")]
+    pub unlock: String,
 }
 
 #[derive(Debug, Clone, Default, Deserialize)]
@@ -420,6 +564,16 @@ pub struct MasterData {
     pub vehicle_components: Vec<VehicleComponentDef>,
     pub training_levels: Vec<TrainingLevelDef>,
     pub battle_pass_rewards: Vec<BattlePassRewardDef>,
+    pub battle_passes: Vec<BattlePassDef>,
+    pub character_levels: Vec<CharacterLevelDef>,
+    pub character_breaks: Vec<CharacterBreakDef>,
+    pub character_awakes: Vec<CharacterAwakeDef>,
+    pub character_skills: Vec<CharacterSkillDef>,
+    pub character_likabilities: Vec<CharacterLikabilityDef>,
+    pub energy_purchases: Vec<EnergyPurchaseDef>,
+    pub music_albums: Vec<MusicAlbumDef>,
+    pub vehicle_paints: Vec<VehiclePaintDef>,
+    pub player_skills: Vec<PlayerSkillDef>,
     pub global_config: GlobalConfigDef,
     gacha_by_id: BTreeMap<u32, usize>,
     levels_by_id: BTreeMap<u32, usize>,
@@ -478,6 +632,17 @@ impl MasterData {
         let training_levels: Vec<TrainingLevelDef> = try_load_table(dir, "training_levels")?;
         let battle_pass_rewards: Vec<BattlePassRewardDef> =
             try_load_table(dir, "battle_pass_rewards")?;
+        let battle_passes: Vec<BattlePassDef> = try_load_table(dir, "battle_pass")?;
+        let character_levels: Vec<CharacterLevelDef> = try_load_table(dir, "character_levels")?;
+        let character_breaks: Vec<CharacterBreakDef> = try_load_table(dir, "character_break")?;
+        let character_awakes: Vec<CharacterAwakeDef> = try_load_table(dir, "character_awake")?;
+        let character_skills: Vec<CharacterSkillDef> = try_load_table(dir, "character_skills")?;
+        let character_likabilities: Vec<CharacterLikabilityDef> =
+            try_load_table(dir, "character_likability")?;
+        let energy_purchases: Vec<EnergyPurchaseDef> = try_load_table(dir, "energy_purchase")?;
+        let music_albums: Vec<MusicAlbumDef> = try_load_table(dir, "music_albums")?;
+        let vehicle_paints: Vec<VehiclePaintDef> = try_load_table(dir, "vehicle_paints")?;
+        let player_skills: Vec<PlayerSkillDef> = try_load_table(dir, "player_skills")?;
         let global_configs: Vec<GlobalConfigDef> = try_load_table(dir, "global_config")?;
         let global_config = global_configs.into_iter().next().unwrap_or_default();
         let gacha_rate_up_by_id = gacha_rate_up
@@ -544,6 +709,16 @@ impl MasterData {
             vehicle_components,
             training_levels,
             battle_pass_rewards,
+            battle_passes,
+            character_levels,
+            character_breaks,
+            character_awakes,
+            character_skills,
+            character_likabilities,
+            energy_purchases,
+            music_albums,
+            vehicle_paints,
+            player_skills,
             global_config,
             gacha_by_id,
             levels_by_id,
@@ -587,7 +762,14 @@ impl MasterData {
             .iter()
             .flat_map(|id| self.rewards_by_id.get(id).into_iter().flatten())
             .map(|i| &self.rewards[*i])
-            .map(|r| (r.item_id, r.min_count.max(1)))
+            .filter_map(|r| {
+                let count = if r.min_count > 0 {
+                    r.min_count
+                } else {
+                    r.max_count
+                };
+                (r.item_id > 0 && count > 0).then_some((r.item_id, count))
+            })
             .collect()
     }
     pub fn level(&self, id: u32) -> Option<&LevelDef> {
@@ -758,40 +940,175 @@ impl MasterData {
             .unwrap_or(120)
     }
 
+    pub fn character_level(&self, template_id: u32, level: u32) -> Option<&CharacterLevelDef> {
+        self.character_levels
+            .iter()
+            .find(|c| c.template_id == template_id && c.level == level)
+            .or_else(|| self.character_levels.iter().find(|c| c.level == level))
+    }
+
+    pub fn character_break(&self, role_id: u32, break_level: u32) -> Option<&CharacterBreakDef> {
+        self.character_breaks
+            .iter()
+            .find(|c| c.role_id == role_id && c.break_level == break_level)
+    }
+
+    pub fn character_awake(&self, role_id: u32, awake_level: u32) -> Option<&CharacterAwakeDef> {
+        self.character_awakes
+            .iter()
+            .find(|c| c.role_id == role_id && c.awaking_level == awake_level)
+    }
+
+    pub fn character_skill(
+        &self,
+        role_id: u32,
+        skill_index: u32,
+        skill_level: u32,
+    ) -> Option<&CharacterSkillDef> {
+        self.character_skills.iter().find(|c| {
+            c.role_id == role_id && c.skill_index == skill_index && c.skill_level == skill_level
+        })
+    }
+
+    pub fn character_likability(
+        &self,
+        role_id: u32,
+        level: u32,
+    ) -> Option<&CharacterLikabilityDef> {
+        self.character_likabilities
+            .iter()
+            .find(|c| c.role_id == role_id && c.likability_level == level)
+            .or_else(|| {
+                self.character_likabilities
+                    .iter()
+                    .find(|c| c.likability_level == level)
+            })
+    }
+
+    pub fn battle_pass(&self, id: u32) -> Option<&BattlePassDef> {
+        self.battle_passes.iter().find(|bp| id == 0 || bp.id == id)
+    }
+
+    pub fn energy_purchase(&self, count: u32) -> Option<&EnergyPurchaseDef> {
+        self.energy_purchases
+            .iter()
+            .find(|e| e.count == count)
+            .or_else(|| self.energy_purchases.last())
+    }
+
+    pub fn music_album(&self, id: u32) -> Option<&MusicAlbumDef> {
+        self.music_albums.iter().find(|a| a.id == id)
+    }
+
+    pub fn vehicle_paint(&self, paint_id: u32) -> Option<&VehiclePaintDef> {
+        self.vehicle_paints.iter().find(|p| p.paint_id == paint_id)
+    }
+
+    pub fn player_skill(&self, id: u32) -> Option<&PlayerSkillDef> {
+        self.player_skills.iter().find(|s| s.id == id)
+    }
+
+    pub fn daily_change_hour(&self) -> u32 {
+        if self.global_config.daily_change_hour >= 24 {
+            5
+        } else {
+            self.global_config.daily_change_hour
+        }
+    }
+
+    pub fn battle_pass_level_purchase_price(&self) -> (u32, u32) {
+        match self
+            .global_config
+            .battle_pass_level_purchase_price
+            .as_slice()
+        {
+            [id, count, ..] if *id > 0 && *count > 0 => (*id, *count),
+            _ => (2, 100),
+        }
+    }
+
+    pub fn check_unlock(
+        &self,
+        cond: &str,
+        player_level: u32,
+        cleared_levels: &BTreeSet<u32>,
+    ) -> bool {
+        let trimmed = cond.trim();
+        if trimmed.is_empty() {
+            return true;
+        }
+        trimmed.split('|').all(|part| {
+            let p = part.trim();
+            if p.is_empty() {
+                return true;
+            }
+            if let Some(inner) = p
+                .strip_prefix("ActorLevel(")
+                .and_then(|s| s.strip_suffix(')'))
+            {
+                if let Ok(req) = inner.trim().parse::<u32>() {
+                    return player_level >= req;
+                }
+            } else if let Some(inner) = p
+                .strip_prefix("LevelPass(")
+                .and_then(|s| s.strip_suffix(')'))
+                && let Ok(level_id) = inner.trim().parse::<u32>()
+            {
+                return cleared_levels.contains(&level_id);
+            }
+            true
+        })
+    }
+
     pub fn roll_gacha(&self, gacha_id: u32, count: u32, seed: u64) -> Vec<(u32, u32)> {
         let Some(gacha) = self.gacha(gacha_id) else {
             return Vec::new();
         };
         let from_rewards = self.resolve_rewards(&[gacha.pool_id]);
-        let pool: Vec<(u32, u32)> = if !from_rewards.is_empty() {
-            from_rewards
-        } else {
-            let mut candidates = Vec::new();
-            if let Some(rate_up) = self.gacha_rate_up_by_id.get(&gacha_id) {
-                for &char_id in &rate_up.list_character_id {
-                    if !candidates.contains(&char_id) {
-                        candidates.push(char_id);
-                    }
+        if !from_rewards.is_empty() {
+            return (0..count)
+                .map(|i| {
+                    let mut z = seed
+                        .wrapping_add(u64::from(gacha_id))
+                        .wrapping_add((u64::from(i) + 1).wrapping_mul(0x9E37_79B9_7F4A_7C15));
+                    z = (z ^ (z >> 30)).wrapping_mul(0xBF58_476D_1CE4_E5B9);
+                    z = (z ^ (z >> 27)).wrapping_mul(0x94D0_49BB_1331_11EB);
+                    z ^= z >> 31;
+                    from_rewards[(z as usize) % from_rewards.len()]
+                })
+                .collect();
+        }
+        let rate_up = self.gacha_rate_up_by_id.get(&gacha_id);
+        let rate_up_chars: &[u32] = rate_up
+            .map(|r| r.list_character_id.as_slice())
+            .unwrap_or(&[]);
+        let rate_up_bps = rate_up
+            .map(|r| (r.percentage.clamp(0.0, 1.0) * 10_000.0).round() as u64)
+            .unwrap_or(0);
+        let mut normal_candidates = Vec::new();
+        for &char_id in &gacha.patio_item_list {
+            if !normal_candidates.contains(&char_id) {
+                normal_candidates.push(char_id);
+            }
+        }
+        for c in &self.characters {
+            if c.start_star < 5 && !normal_candidates.contains(&c.role_id) {
+                normal_candidates.push(c.role_id);
+            }
+        }
+        if normal_candidates.is_empty() {
+            for &char_id in rate_up_chars {
+                if !normal_candidates.contains(&char_id) {
+                    normal_candidates.push(char_id);
                 }
             }
-            for &char_id in &gacha.patio_item_list {
-                if !candidates.contains(&char_id) {
-                    candidates.push(char_id);
-                }
-            }
+        }
+        if normal_candidates.is_empty() {
             for c in &self.characters {
-                if c.start_star < 5 && !candidates.contains(&c.role_id) {
-                    candidates.push(c.role_id);
-                }
+                normal_candidates.push(c.role_id);
             }
-            if candidates.is_empty() {
-                for c in &self.characters {
-                    candidates.push(c.role_id);
-                }
-            }
-            candidates.into_iter().map(|id| (id, 1)).collect()
-        };
-        if pool.is_empty() {
+        }
+        if normal_candidates.is_empty() && rate_up_chars.is_empty() {
             return Vec::new();
         }
         (0..count)
@@ -802,7 +1119,13 @@ impl MasterData {
                 z = (z ^ (z >> 30)).wrapping_mul(0xBF58_476D_1CE4_E5B9);
                 z = (z ^ (z >> 27)).wrapping_mul(0x94D0_49BB_1331_11EB);
                 z ^= z >> 31;
-                pool[(z as usize) % pool.len()]
+                if !rate_up_chars.is_empty() && rate_up_bps > 0 && (z % 10_000) < rate_up_bps {
+                    let pick = ((z >> 16) as usize) % rate_up_chars.len();
+                    (rate_up_chars[pick], 1)
+                } else {
+                    let pick = ((z >> 16) as usize) % normal_candidates.len();
+                    (normal_candidates[pick], 1)
+                }
             })
             .collect()
     }

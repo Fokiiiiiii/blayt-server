@@ -22,6 +22,7 @@ pub struct CedarSession {
     peer_ip: String,
     cipher: Rc4Cipher,
     buffer: Vec<u8>,
+    pending_error: Option<String>,
     login_key: String,
     phase: SessionPhase,
     active_level_id: Option<u32>,
@@ -35,6 +36,7 @@ impl CedarSession {
             peer_ip,
             cipher: Rc4Cipher::new(&INITIAL_RC4_KEY),
             buffer: Vec::new(),
+            pending_error: None,
             login_key: FALLBACK_LOGIN_KEY.to_owned(),
             phase: SessionPhase::AwaitingHandshake,
             active_level_id: None,
@@ -47,6 +49,9 @@ impl CedarSession {
     }
 
     pub fn feed_bytes(&mut self, bytes: &[u8]) -> Result<Vec<Vec<u8>>, String> {
+        if let Some(err) = self.pending_error.take() {
+            return Err(err);
+        }
         self.buffer.extend_from_slice(bytes);
         let mut outgoing = Vec::new();
         loop {
@@ -55,7 +60,12 @@ impl CedarSession {
             }
             let frame_len = u32::from_le_bytes(self.buffer[..4].try_into().unwrap()) as usize;
             if frame_len > MAX_FRAME_LEN {
-                return Err(format!("Cedar frame exceeds {MAX_FRAME_LEN} bytes"));
+                let err = format!("Cedar frame exceeds {MAX_FRAME_LEN} bytes");
+                if outgoing.is_empty() {
+                    return Err(err);
+                }
+                self.pending_error = Some(err);
+                break;
             }
             let total_len = frame_len + 4;
             if self.buffer.len() < total_len {
@@ -64,10 +74,24 @@ impl CedarSession {
             let mut plain = self.buffer[4..total_len].to_vec();
             self.buffer.drain(..total_len);
             self.cipher.apply_keystream(&mut plain);
-            let message = cedar_wire::split_client_message(&plain)
-                .ok_or_else(|| "Cedar frame is shorter than its message header".to_owned())?;
-            let frames = self.dispatch(message.msg_id, message.body)?;
-            outgoing.extend(frames);
+            let Some(message) = cedar_wire::split_client_message(&plain) else {
+                let err = "Cedar frame is shorter than its message header".to_owned();
+                if outgoing.is_empty() {
+                    return Err(err);
+                }
+                self.pending_error = Some(err);
+                break;
+            };
+            match self.dispatch(message.msg_id, message.body) {
+                Ok(frames) => outgoing.extend(frames),
+                Err(err) => {
+                    if outgoing.is_empty() {
+                        return Err(err);
+                    }
+                    self.pending_error = Some(err);
+                    break;
+                }
+            }
         }
         Ok(outgoing)
     }
@@ -215,7 +239,11 @@ impl CedarSession {
                 with_op(db.cedar_create_team(&req).map_err(db_error)?, id)
             }
             msg_id::CLT_G_CREATE_TRAINING_TEAM => {
-                let _ = decode::<CltGCreateTrainingTeam>(body)?;
+                let req = decode::<CltGCreateTrainingTeam>(body)?;
+                let unit_ids: Vec<u32> = req.teams.iter().map(|t| t.unit_id).collect();
+                let commander = unit_ids.first().copied().unwrap_or(100_001);
+                db.cedar_create_training_team(commander, unit_ids, req.player_skill_id)
+                    .map_err(db_error)?;
                 encode_frames(vec![op_frame(id, op_result::OK)])
             }
             msg_id::CLT_G_ENTER_LEVEL => {
@@ -422,15 +450,22 @@ impl CedarSession {
             }
             msg_id::CLT_G_REFRESH_SHOP => {
                 let req = decode::<CltGRefreshShop>(body)?;
-                db.cedar_refresh_shop(req.shop_id).map_err(db_error)?;
-                let purchases = db.cedar_get_shop_list().map_err(db_error)?;
-                let mut frames = vec![player_delta(db, msg_id::G_CLT_ACTOR_ITEM)?];
-                frames.push((
-                    msg_id::G_CLT_SHOP_DATAS,
-                    starter_shop_data(req.shop_id, &purchases).encode(),
-                ));
-                frames.push(op_frame(id, op_result::OK));
-                encode_frames(frames)
+                match db.cedar_refresh_shop(req.shop_id) {
+                    Ok(_) => {
+                        let purchases = db.cedar_get_shop_list().map_err(db_error)?;
+                        let mut frames = vec![player_delta(db, msg_id::G_CLT_ACTOR_ITEM)?];
+                        frames.push((
+                            msg_id::G_CLT_SHOP_DATAS,
+                            starter_shop_data(req.shop_id, &purchases).encode(),
+                        ));
+                        frames.push(op_frame(id, op_result::OK));
+                        encode_frames(frames)
+                    }
+                    Err(error) if error.to_string().contains("insufficient") => {
+                        encode_frames(vec![op_frame(id, op_result::SHOP_ITEM_NOT_ENOUGH)])
+                    }
+                    Err(_) => encode_frames(vec![op_frame(id, 1)]),
+                }
             }
             msg_id::CLT_ML_MAIL_REQUEST => {
                 let req = decode::<CltMlMailRequest>(body)?;
@@ -525,7 +560,13 @@ impl CedarSession {
             }
             msg_id::CLT_G_CHARACTER_UPGRADE => {
                 let req = decode::<CltGCharacterUpgrade>(body)?;
-                with_op(db.cedar_character_upgrade(&req).map_err(db_error)?, id)
+                match db.cedar_character_upgrade(&req) {
+                    Ok(frames) => with_op(frames, id),
+                    Err(error) if error.to_string().contains("insufficient") => {
+                        encode_frames(vec![op_frame(id, op_result::ITEM_NOT_ENOUGH)])
+                    }
+                    Err(_) => encode_frames(vec![op_frame(id, 1)]),
+                }
             }
             msg_id::CLT_G_CHECK_CHARACTER => {
                 let req = decode::<CltGCheckCharacter>(body)?;
@@ -563,6 +604,40 @@ impl CedarSession {
             }
             msg_id::CLT_G_PLAYER_SKILL_UPGRADE => {
                 let req = decode::<CltGPlayerSkillUpgrade>(body)?;
+                let master = crate::master_data::MasterData::global();
+                if let Some(skill_def) = master.player_skill(req.skill_id)
+                    && !skill_def.unlock.trim().is_empty()
+                {
+                    let snap = db.build_game_login_snapshot("").map_err(db_error)?;
+                    let player_level = snap
+                        .frames
+                        .iter()
+                        .find(|(fid, _)| *fid == msg_id::G_CLT_ACTOR_BASE)
+                        .and_then(|(_, b)| GCltActorBase::decode(b).ok())
+                        .and_then(|base| {
+                            base.prop_id
+                                .iter()
+                                .position(|&p| p == crate::cedar_proto::actor_prop::LEVEL)
+                                .and_then(|idx| base.prop_value.get(idx).copied())
+                        })
+                        .unwrap_or(1);
+                    let cleared: std::collections::BTreeSet<u32> = snap
+                        .frames
+                        .iter()
+                        .find(|(fid, _)| *fid == msg_id::G_CLT_ACTOR_LEVEL)
+                        .and_then(|(_, b)| GCltActorLevel::decode(b).ok())
+                        .map(|lvl| {
+                            lvl.infos
+                                .into_iter()
+                                .filter(|info| info.is_passed)
+                                .map(|info| info.id)
+                                .collect()
+                        })
+                        .unwrap_or_default();
+                    if !master.check_unlock(&skill_def.unlock, player_level, &cleared) {
+                        return encode_frames(vec![op_frame(id, 1)]);
+                    }
+                }
                 db.cedar_player_skill_upgrade(req.skill_id, req.level)
                     .map_err(db_error)?;
                 with_op(
@@ -572,24 +647,40 @@ impl CedarSession {
             }
             msg_id::CLT_G_VEHICLE_UPGRADE => {
                 let req = decode::<CltGVehicleUpgrade>(body)?;
-                db.cedar_vehicle_upgrade(&req).map_err(db_error)?;
-                with_op(vec![player_delta(db, msg_id::G_CLT_ACTOR_CHARACTER)?], id)
+                match db.cedar_vehicle_upgrade(&req) {
+                    Ok(()) => with_op(vec![player_delta(db, msg_id::G_CLT_ACTOR_CHARACTER)?], id),
+                    Err(error) if error.to_string().contains("insufficient") => {
+                        encode_frames(vec![op_frame(id, op_result::ITEM_NOT_ENOUGH)])
+                    }
+                    Err(_) => encode_frames(vec![op_frame(id, 1)]),
+                }
             }
             msg_id::CLT_G_VEHICLE_BUY_PAINT => {
                 let req = decode::<CltGVehicleBuyPaint>(body)?;
-                db.cedar_vehicle_dev(req.vehicle_id, req.paint_id)
-                    .map_err(db_error)?;
-                with_op(vec![player_delta(db, msg_id::G_CLT_ACTOR_CHARACTER)?], id)
+                match db.cedar_vehicle_buy_paint(req.vehicle_id, req.paint_id) {
+                    Ok(()) => with_op(
+                        vec![
+                            player_delta(db, msg_id::G_CLT_ACTOR_ITEM)?,
+                            player_delta(db, msg_id::G_CLT_ACTOR_CHARACTER)?,
+                        ],
+                        id,
+                    ),
+                    Err(error) if error.to_string().contains("insufficient") => {
+                        encode_frames(vec![op_frame(id, op_result::ITEM_NOT_ENOUGH)])
+                    }
+                    Err(_) => encode_frames(vec![op_frame(id, 1)]),
+                }
             }
             msg_id::CLT_G_VEHICLE_SET_PAINT => {
                 let req = decode::<CltGVehicleSetPaint>(body)?;
-                db.cedar_vehicle_dev(req.vehicle_id, req.paint_id)
-                    .map_err(db_error)?;
-                with_op(vec![player_delta(db, msg_id::G_CLT_ACTOR_CHARACTER)?], id)
+                match db.cedar_vehicle_set_paint(req.vehicle_id, &[req.paint_id]) {
+                    Ok(()) => with_op(vec![player_delta(db, msg_id::G_CLT_ACTOR_CHARACTER)?], id),
+                    Err(_) => encode_frames(vec![op_frame(id, 1)]),
+                }
             }
             msg_id::CLT_G_USE_ITEM => {
                 let req = decode::<CltGUseItem>(body)?;
-                match db.cedar_use_item(req.id, req.count) {
+                match db.cedar_use_item_with_param(req.id, req.count, req.param) {
                     Ok(rewards) => {
                         let mut frames = vec![
                             player_delta(db, msg_id::G_CLT_ACTOR_ITEM)?,
@@ -676,8 +767,12 @@ impl CedarSession {
                 )
             }
             msg_id::CLT_G_TASK_CLAIM_ALL => {
-                let _ = decode::<CltGTaskClaimAll>(body)?;
-                if db.cedar_claim_all_tasks().map_err(db_error)? == 0 {
+                let req = decode::<CltGTaskClaimAll>(body)?;
+                if db
+                    .cedar_claim_all_tasks_filtered(req.task_type, &req.task_types)
+                    .map_err(db_error)?
+                    == 0
+                {
                     return encode_frames(vec![op_frame(id, op_result::ITEM_CANNOT_USE)]);
                 }
                 with_op(
@@ -718,8 +813,19 @@ impl CedarSession {
             }
             msg_id::CLT_G_BUY_ALBUM => {
                 let req = decode::<CltGBuyAlbum>(body)?;
-                db.cedar_buy_album(req.id).map_err(db_error)?;
-                with_op(vec![player_delta(db, msg_id::G_CLT_ACTOR_MUSIC_BOX)?], id)
+                match db.cedar_buy_album(req.id) {
+                    Ok(_) => with_op(
+                        vec![
+                            player_delta(db, msg_id::G_CLT_ACTOR_ITEM)?,
+                            player_delta(db, msg_id::G_CLT_ACTOR_MUSIC_BOX)?,
+                        ],
+                        id,
+                    ),
+                    Err(error) if error.to_string().contains("insufficient") => {
+                        encode_frames(vec![op_frame(id, op_result::ITEM_NOT_ENOUGH)])
+                    }
+                    Err(_) => encode_frames(vec![op_frame(id, 1)]),
+                }
             }
             msg_id::CLT_G_GIFT_CODE => {
                 let req = decode::<CltGGiftCode>(body)?;
@@ -765,12 +871,53 @@ impl CedarSession {
                 let req = decode::<CltGExchangeItem>(body)?;
                 let count = req.count.max(1);
                 let master = crate::master_data::MasterData::global();
+                let energy_id = master.global_config.energy_point_id.max(4);
+                if req.id == energy_id || req.target_id == energy_id {
+                    match db.cedar_exchange_energy(count) {
+                        Ok((_, gained)) => {
+                            return with_op(
+                                vec![
+                                    player_delta(db, msg_id::G_CLT_ACTOR_ITEM)?,
+                                    player_delta(db, msg_id::G_CLT_ACTOR_LOGIC)?,
+                                    (
+                                        msg_id::G_CLT_ITEM_LIST,
+                                        GCltItemList {
+                                            item_source: item_source::EXCHANGE_ITEM,
+                                            source_id: req.id,
+                                            item_id: vec![energy_id],
+                                            item_count: vec![gained],
+                                            ..Default::default()
+                                        }
+                                        .encode(),
+                                    ),
+                                ],
+                                id,
+                            );
+                        }
+                        Err(error) if error.to_string().contains("limit") => {
+                            return encode_frames(vec![op_frame(
+                                id,
+                                op_result::EXCHANGE_ITEM_STAMINA_COUNT_LIMIT,
+                            )]);
+                        }
+                        Err(_) => {
+                            return encode_frames(vec![op_frame(id, op_result::ITEM_NOT_ENOUGH)]);
+                        }
+                    }
+                }
                 let mut rewards = Vec::new();
                 if let Some(item) = master.item(req.id)
                     && item.exchange_param.len() >= 2
                 {
-                    for pair in item.exchange_param.as_chunks::<2>().0 {
-                        rewards.push((pair[0], pair[1].saturating_mul(count)));
+                    if item.exchange_param.len() == 3 {
+                        rewards.push((
+                            item.exchange_param[0],
+                            item.exchange_param[1].saturating_mul(count),
+                        ));
+                    } else {
+                        for pair in item.exchange_param.as_chunks::<2>().0 {
+                            rewards.push((pair[0], pair[1].saturating_mul(count)));
+                        }
                     }
                 } else if req.target_id > 0 {
                     rewards.push((req.target_id, count));
@@ -861,13 +1008,36 @@ impl CedarSession {
             }
             msg_id::CLT_G_VEHICLE_DEVELOPMENT => {
                 let req = decode::<CltGVehicleDevelopment>(body)?;
+                let mut per_vehicle: std::collections::BTreeMap<u32, Vec<u32>> =
+                    std::collections::BTreeMap::new();
                 for (vehicle_id, component_id) in req.vehicle_ids.iter().zip(&req.component_ids) {
-                    let vehicle_id = u32::try_from(*vehicle_id).map_err(db_error)?;
-                    let component_id = u32::try_from(*component_id).map_err(db_error)?;
-                    db.cedar_vehicle_dev(vehicle_id, component_id)
-                        .map_err(db_error)?;
+                    let Ok(vehicle_id) = u32::try_from(*vehicle_id) else {
+                        return encode_frames(vec![op_frame(id, 1)]);
+                    };
+                    let Ok(component_id) = u32::try_from(*component_id) else {
+                        return encode_frames(vec![op_frame(id, 1)]);
+                    };
+                    per_vehicle
+                        .entry(vehicle_id)
+                        .or_default()
+                        .push(component_id);
                 }
-                with_op(vec![player_delta(db, msg_id::G_CLT_ACTOR_CHARACTER)?], id)
+                for (vehicle_id, comp_ids) in per_vehicle {
+                    match db.cedar_vehicle_dev_batch(vehicle_id, &comp_ids) {
+                        Ok(()) => {}
+                        Err(error) if error.to_string().contains("insufficient") => {
+                            return encode_frames(vec![op_frame(id, op_result::ITEM_NOT_ENOUGH)]);
+                        }
+                        Err(_) => return encode_frames(vec![op_frame(id, 1)]),
+                    }
+                }
+                with_op(
+                    vec![
+                        player_delta(db, msg_id::G_CLT_ACTOR_ITEM)?,
+                        player_delta(db, msg_id::G_CLT_ACTOR_CHARACTER)?,
+                    ],
+                    id,
+                )
             }
             msg_id::CLT_G_RAFFLE => {
                 let req = decode::<CltGRaffle>(body)?;
@@ -955,7 +1125,7 @@ impl CedarSession {
             }
             msg_id::CLT_G_SET_DEFENCE_TEAM_FOR_PVP => {
                 let req = decode::<CltGSetDefenceTeamForPvp>(body)?;
-                db.cedar_set_pvp_defence_team(&req.unit_ids)
+                db.cedar_set_pvp_team(req.commander, req.unit_ids, req.player_skills)
                     .map_err(db_error)?;
                 encode_frames(vec![
                     player_delta(db, msg_id::G_CLT_ACTOR_PVP)?,
@@ -965,7 +1135,7 @@ impl CedarSession {
             msg_id::CLT_G_SET_ATK_TEAM_FOR_PVP => {
                 let req = decode::<CltGSetAtkTeamForPvp>(body)?;
                 let data = req.data.unwrap_or_default();
-                db.cedar_set_pvp_attack_team(&data.unit_ids)
+                db.cedar_set_pvp_team(data.commander, data.unit_ids, data.player_skills)
                     .map_err(db_error)?;
                 encode_frames(vec![
                     player_delta(db, msg_id::G_CLT_ACTOR_PVP)?,
@@ -974,11 +1144,35 @@ impl CedarSession {
             }
             msg_id::CLT_G_PVP_INFORMATION => {
                 let score = db.cedar_pvp_info().map_err(db_error)?;
+                let rivals = (1..=3u32)
+                    .map(|idx| {
+                        let def = MsgPvpDefenceData {
+                            commander: 100_001,
+                            unit_ids: vec![100_001, 100_002, 100_003, 100_004],
+                            player_skills: vec![911],
+                            ..Default::default()
+                        };
+                        MsgPvpActor {
+                            actor_id: 900_000 + idx,
+                            nickname: format!("演習部隊{idx}"),
+                            socre: score.saturating_add(idx * 10),
+                            order: idx,
+                            level: 10 + idx * 2,
+                            defence_data: def.encode(),
+                            power_score: 1200 + idx * 150,
+                            head_icon: 10_000_101,
+                            avatar: 10_000_101,
+                            ..Default::default()
+                        }
+                    })
+                    .collect();
                 encode_frames(vec![
                     (
                         msg_id::G_CLT_PVP_INFORMATION,
                         GCltPvpInformation {
                             score,
+                            order: 1,
+                            rivals,
                             ..Default::default()
                         }
                         .encode(),
@@ -995,31 +1189,57 @@ impl CedarSession {
             }
             msg_id::CLT_G_PVP_RESULT => {
                 let req = decode::<CltGPvpResult>(body)?;
-                let score = db.cedar_pvp_info().map_err(db_error)?;
-                let next_score = if req.is_win {
-                    score.saturating_add(1)
-                } else {
-                    score.saturating_sub(1)
-                };
-                db.cedar_set_pvp_score(next_score).map_err(db_error)?;
+                db.cedar_record_pvp_result(req.key, req.is_win)
+                    .map_err(db_error)?;
                 encode_frames(vec![
                     player_delta(db, msg_id::G_CLT_ACTOR_PVP)?,
                     op_frame(id, op_result::OK),
                 ])
             }
-            msg_id::CLT_G_PVP_RECORDS => encode_frames(vec![
-                (
-                    msg_id::G_CLT_PVP_RECORDS,
-                    GCltPvpRecords::default().encode(),
-                ),
-                op_frame(id, op_result::OK),
-            ]),
+            msg_id::CLT_G_PVP_RECORDS => {
+                let datas = db
+                    .cedar_get_pvp_records()
+                    .map_err(db_error)?
+                    .into_iter()
+                    .map(|r| MsgPvpRecord {
+                        actor_id: r.actor_id,
+                        nickname: r.nickname,
+                        head_icon: r.head_icon,
+                        level: r.level,
+                        win: r.win,
+                        score_change: r.score_change,
+                        time: r.time,
+                        medal_gold: r.medal_gold,
+                        medal_silver: r.medal_silver,
+                        medal_copper: r.medal_copper,
+                        self_fight_power: r.self_fight_power,
+                        rank_change: r.rank_change,
+                        is_attack: r.is_attack,
+                    })
+                    .collect();
+                encode_frames(vec![
+                    (msg_id::G_CLT_PVP_RECORDS, GCltPvpRecords { datas }.encode()),
+                    op_frame(id, op_result::OK),
+                ])
+            }
             msg_id::CLT_MG_PVP_ORDER_LIST => {
                 let _ = decode::<CltMgPvpOrderList>(body)?;
+                let score = db.cedar_pvp_info().map_err(db_error)?;
                 encode_frames(vec![
                     (
                         msg_id::MG_CLT_PVP_ORDER_LIST_DATA,
-                        MgCltPvpOrderListData::default().encode(),
+                        MgCltPvpOrderListData {
+                            datas: vec![MsgPvpOrderData {
+                                actor_id: 1,
+                                nickname: "Commander".into(),
+                                score,
+                                level: 1,
+                                head_icon: 10_000_101,
+                                ..Default::default()
+                            }],
+                            ..Default::default()
+                        }
+                        .encode(),
                     ),
                     op_frame(id, op_result::OK),
                 ])
@@ -1048,14 +1268,28 @@ impl CedarSession {
             }
             msg_id::CLT_G_DISPATCH_CLAIM => {
                 let req = decode::<CltGDispatchClaim>(body)?;
-                match db.cedar_dispatch_claim(req.region_id) {
-                    Ok(_) => with_op(
-                        vec![
+                match db.cedar_dispatch_claim_rewards(req.region_id) {
+                    Ok(rewards) => {
+                        let mut frames = vec![
                             player_delta(db, msg_id::G_CLT_ACTOR_ITEM)?,
+                            player_delta(db, msg_id::G_CLT_ACTOR_CHARACTER)?,
                             player_delta(db, msg_id::G_CLT_ACTOR_DISPATCH)?,
-                        ],
-                        id,
-                    ),
+                        ];
+                        if !rewards.is_empty() {
+                            frames.push((
+                                msg_id::G_CLT_ITEM_LIST,
+                                GCltItemList {
+                                    item_source: item_source::DISPATCH_LEVEL,
+                                    source_id: req.region_id,
+                                    item_id: rewards.iter().map(|(i, _)| *i).collect(),
+                                    item_count: rewards.iter().map(|(_, c)| *c).collect(),
+                                    ..Default::default()
+                                }
+                                .encode(),
+                            ));
+                        }
+                        with_op(frames, id)
+                    }
                     Err(_) => encode_frames(vec![op_frame(id, op_result::DISPATCH_NOT_FINISH)]),
                 }
             }
@@ -1082,12 +1316,15 @@ impl CedarSession {
                     return encode_frames(vec![op_frame(id, op_result::PURCHASE_PRODUCT_IDERROR)]);
                 };
                 let count = req.product_count.max(1);
-                let rewards: Vec<(u32, u32)> = product
+                let unit_rewards: Vec<(u32, u32)> = product
                     .item_id
                     .iter()
                     .copied()
                     .zip(product.item_count.iter().copied())
-                    .map(|(item, qty)| (item, qty.saturating_mul(count)))
+                    .collect();
+                let rewards: Vec<(u32, u32)> = unit_rewards
+                    .iter()
+                    .map(|&(item, qty)| (item, qty.saturating_mul(count)))
                     .collect();
                 let extra_rewards: Vec<(u32, u32)> = if product.is_first_double > 0 {
                     product
@@ -1104,13 +1341,14 @@ impl CedarSession {
                     .or_else(|| master.monthly_pass(product.id))
                     .map(|p| p.id);
                 let tx_id = format!("local-tx-{}-{}", product.id, now_unix_millis());
-                match db.cedar_iap_purchase(
+                match db.cedar_iap_purchase_qty(
                     &tx_id,
-                    &rewards,
+                    &unit_rewards,
                     &extra_rewards,
                     Some(product.id),
                     product.max_count,
                     monthly_pass_id,
+                    count,
                 ) {
                     Ok(true) => encode_frames(vec![
                         player_delta(db, msg_id::G_CLT_ACTOR_ITEM)?,

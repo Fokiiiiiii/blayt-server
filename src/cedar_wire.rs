@@ -99,10 +99,15 @@ pub fn append_player_updates(
     training_materials_e: u32,
     team: Option<&blayt_sdk::Team>,
 ) -> Result<(), TryFromIntError> {
-    let mut profile = 11u16.to_le_bytes().to_vec();
-    profile.push(0x2a);
-    append_varint(&mut profile, display_name.len() as u64);
-    profile.extend_from_slice(display_name.as_bytes());
+    let base = crate::cedar_proto::messages::GCltActorBase {
+        sprop_id: vec![crate::cedar_proto::actor_prop::NICKNAME],
+        sprop_value: vec![display_name.to_owned()],
+        ..Default::default()
+    };
+    let mut profile = crate::cedar_proto::msg_id::G_CLT_ACTOR_BASE
+        .to_le_bytes()
+        .to_vec();
+    profile.extend_from_slice(&crate::cedar_proto::messages::ProtoMessage::encode(&base));
     append_frame(out, &profile)?;
     let mut item = vec![0x08, 3, 0x10];
     append_varint(&mut item, u64::from(training_materials_e));

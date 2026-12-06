@@ -116,7 +116,7 @@ async fn complete_mission(
             !(1..=64).contains(&unit.len())
                 || !unit
                     .bytes()
-                    .all(|b| b.is_ascii_alphanumeric() || b == b'-' || b == b'_')
+                    .all(|b| b.is_ascii_alphanumeric() || b == b'-' || b == b'_' || b == b':')
         })
     {
         return Err(error(StatusCode::BAD_REQUEST, "invalid_units"));
