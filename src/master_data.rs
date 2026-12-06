@@ -721,8 +721,8 @@ impl MasterData {
         self.skins
             .iter()
             .find(|s| s.role_id == role_id && s.skin_id == 1)
-            .map(|s| s.id)
-            .unwrap_or(role_id * 100 + 1)
+            .map(|s| s.skin_id)
+            .unwrap_or(1)
     }
 
     pub fn vehicle(&self, id: u32) -> Option<&VehicleDef> {

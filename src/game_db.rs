@@ -1219,7 +1219,7 @@ impl GameDb {
                 entry.awake_level = entry.awake_level.max(4);
                 entry.likely_level = entry.likely_level.max(1);
                 entry.skill_level = [8, 8, 8];
-                if entry.skin_id == 0 {
+                if entry.skin_id == 0 || entry.skin_id > 100 {
                     entry.skin_id = default_skin;
                 }
             }
