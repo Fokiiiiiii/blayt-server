@@ -1217,7 +1217,8 @@ impl GameDb {
                 entry.level = entry.level.max(60);
                 entry.break_level = entry.break_level.max(4);
                 entry.awake_level = entry.awake_level.max(4);
-                entry.likely_level = entry.likely_level.max(1);
+                entry.likely_level = entry.likely_level.max(10);
+                entry.likely_exp = entry.likely_exp.max(3910);
                 entry.skill_level = [8, 8, 8];
                 if entry.skin_id == 0 || entry.skin_id > 100 {
                     entry.skin_id = default_skin;
@@ -2998,6 +2999,8 @@ mod tests {
                 assert_eq!(c.awake_level, 4);
                 assert_eq!(c.break_level, 4);
                 assert_eq!(c.level, 60);
+                assert_eq!(c.likely_level, 10);
+                assert_eq!(c.likely_exp, 3910);
                 assert_eq!(c.skill_level, [8, 8, 8]);
             }
         }
