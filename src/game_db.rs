@@ -1436,9 +1436,17 @@ impl GameDb {
     }
 
     pub fn cedar_set_avatar(&self, id: u32) -> DbResult<()> {
+        let master = crate::master_data::MasterData::global();
+        let skin = master.skin(id).cloned();
         self.update(|player| {
             player.avatar = id;
             player.unlocked_avatars.insert(id);
+            if let Some(skin) = &skin {
+                player.unlocked_skins.insert(skin.id);
+                if let Some(character) = player.characters.get_mut(&skin.role_id) {
+                    character.skin_id = skin.skin_id;
+                }
+            }
         })
     }
 

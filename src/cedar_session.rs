@@ -215,7 +215,14 @@ impl CedarSession {
             msg_id::CLT_G_SET_AVATAR => {
                 let req = decode::<CltGSetAvatar>(body)?;
                 db.cedar_set_avatar(req.id).map_err(db_error)?;
-                with_op(vec![player_delta(db, msg_id::G_CLT_ACTOR_BASE)?], id)
+                with_op(
+                    vec![
+                        player_delta(db, msg_id::G_CLT_ACTOR_BASE)?,
+                        player_delta(db, msg_id::G_CLT_ACTOR_CHARACTER)?,
+                        player_delta(db, msg_id::G_CLT_ACTOR_AVATAR)?,
+                    ],
+                    id,
+                )
             }
             msg_id::CLT_G_SET_LOCK_STATUS => {
                 let req = decode::<CltGSetLockStatus>(body)?;
@@ -1670,7 +1677,10 @@ impl CedarSession {
                     op_frame(id, op_result::OK),
                 ])
             }
-            _ => encode_frames(vec![op_frame(id, op_result::OK)]),
+            _ => {
+                eprintln!("unhandled cedar msg_id={id} body_len={}", body.len());
+                encode_frames(vec![op_frame(id, op_result::OK)])
+            }
         }
     }
 
