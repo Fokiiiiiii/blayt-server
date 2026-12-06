@@ -235,7 +235,7 @@ async fn cedar_team_and_first_clear_are_visible_over_http() {
     assert_eq!(result.result, 0);
     assert!(!result.items.is_empty());
     let profile = client.me().await.unwrap();
-    assert_eq!(profile.training_materials_e, 1920);
+    assert_eq!(profile.training_materials_e, 2880);
     let progress = client.progress().await.unwrap();
     assert!(
         progress

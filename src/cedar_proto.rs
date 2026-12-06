@@ -886,6 +886,11 @@ pub mod login_result {
     pub const MAIL_ACCOUNT_EXIST: u32 = 20;
     pub const MAIL_ACCOUNT_NOT_EXIST: u32 = 21;
 }
+pub mod level_star_status {
+    pub const LSS_NONE: u32 = 0;
+    pub const LSS_DONE: u32 = 1;
+    pub const LSS_REWARDED: u32 = 2;
+}
 pub mod task_status {
     pub const TSINVALID: u32 = 0;
     pub const NEW_TASK: u32 = 1;

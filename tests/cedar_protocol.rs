@@ -577,10 +577,25 @@ async fn shop_purchase_raffle_character_upgrade_and_guide_progress_flows() {
         .encode(),
     )
     .await;
-    assert_eq!(
-        wait_op(&mut stream, msg_id::CLT_G_RAFFLE).await,
-        op_result::OK
-    );
+    let mut actor_raffle = None;
+    let raffle_op = loop {
+        let (id, body) = timeout(Duration::from_secs(5), cedar::read_message(&mut stream))
+            .await
+            .unwrap()
+            .unwrap();
+        if id == msg_id::G_CLT_ACTOR_RAFFLE {
+            actor_raffle =
+                Some(blayt_server::cedar_proto::messages::GCltActorRaffle::decode(&body).unwrap());
+        }
+        if id == msg_id::G_CLT_OP_RESULT {
+            let result = GCltOpResult::decode(&body).unwrap();
+            if result.msg_id == u32::from(msg_id::CLT_G_RAFFLE) {
+                break result.result;
+            }
+        }
+    };
+    assert_eq!(raffle_op, op_result::OK);
+    assert!(!actor_raffle.unwrap().gacha_list.is_empty());
     cedar::send(
         &mut stream,
         &mut cipher,
@@ -885,6 +900,18 @@ async fn iap_monthly_pass_and_activity_requests_return_rewards_and_success() {
     assert_eq!(
         wait_op(&mut stream, msg_id::CLT_G_SET_PURCHASE_AGE_TIER).await,
         op_result::PURCHASE_AGE_TIER_INVALID
+    );
+
+    cedar::send(
+        &mut stream,
+        &mut cipher,
+        msg_id::CLT_G_LEGION_PVE_BATTLE_DATA,
+        &blayt_server::cedar_proto::messages::CltGLegionPveBattleData::default().encode(),
+    )
+    .await;
+    assert_eq!(
+        wait_op(&mut stream, msg_id::CLT_G_LEGION_PVE_BATTLE_DATA).await,
+        op_result::OK
     );
 
     task.abort();

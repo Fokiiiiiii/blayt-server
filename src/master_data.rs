@@ -23,6 +23,18 @@ fn try_load_table<T: for<'de> Deserialize<'de>>(dir: &Path, name: &str) -> Resul
 pub struct ShopDef {
     #[serde(rename = "ID")]
     pub id: u32,
+    #[serde(rename = "RefreshType")]
+    pub refresh_type: u32,
+    #[serde(rename = "HandRefresh")]
+    pub hand_refresh: u32,
+    #[serde(rename = "ShopRefreshItemId")]
+    pub shop_refresh_item_id: u32,
+    #[serde(rename = "ShopRefreshCostList")]
+    pub shop_refresh_cost_list: Vec<u32>,
+    #[serde(rename = "SellOutHidden")]
+    pub sell_out_hidden: u32,
+    #[serde(rename = "NameLocal")]
+    pub name_local: String,
 }
 
 #[derive(Debug, Clone, Default, Deserialize)]
@@ -42,6 +54,12 @@ pub struct ShopGoodDef {
     pub max_purchase_count: i32,
     #[serde(rename = "CurrencyShopID")]
     pub currency_shop_id: u32,
+    #[serde(rename = "RefreshType")]
+    pub refresh_type: u32,
+    #[serde(rename = "SellOutHidden")]
+    pub sell_out_hidden: u32,
+    #[serde(rename = "NameLocal")]
+    pub name_local: String,
 }
 
 #[derive(Debug, Clone, Default, Deserialize)]
@@ -53,10 +71,20 @@ pub struct GachaDef {
     pub pool_id: u32,
     #[serde(rename = "TicketItemID")]
     pub ticket_item_id: u32,
+    #[serde(rename = "TenTicketItemID")]
+    pub ten_ticket_item_id: u32,
     #[serde(rename = "SingleCost")]
     pub single_cost: CostDef,
+    #[serde(rename = "PatioCoin")]
+    pub patio_coin: u32,
+    #[serde(rename = "PatioPrice")]
+    pub patio_price: u32,
     #[serde(rename = "PatioItemList")]
     pub patio_item_list: Vec<u32>,
+    #[serde(rename = "PriceId")]
+    pub price_id: Vec<u32>,
+    #[serde(rename = "MaxCount")]
+    pub max_count: u32,
 }
 
 #[derive(Debug, Clone, Default, Deserialize)]
@@ -111,6 +139,8 @@ pub struct LevelDef {
     pub settle_likability: u32,
     #[serde(rename = "levelGroupID")]
     pub level_group_id: u32,
+    #[serde(rename = "StarTaskId")]
+    pub star_task_id: Vec<u32>,
 }
 
 #[derive(Debug, Clone, Default, Deserialize)]
@@ -146,8 +176,16 @@ pub struct RewardDef {
 pub struct TaskDef {
     #[serde(rename = "ID")]
     pub id: u32,
+    #[serde(rename = "TaskRefreshType")]
+    pub task_refresh_type: u32,
+    #[serde(rename = "CountID")]
+    pub count_id: u32,
     #[serde(rename = "RewardID")]
     pub reward_id: Vec<u32>,
+    #[serde(rename = "PreTaskID")]
+    pub pre_task_id: u32,
+    #[serde(rename = "CheckParam1")]
+    pub check_param1: u32,
 }
 
 #[derive(Debug, Clone, Default, Deserialize)]
@@ -194,8 +232,18 @@ pub struct IapProductDef {
     pub item_id: Vec<u32>,
     #[serde(rename = "ItemCount")]
     pub item_count: Vec<u32>,
+    #[serde(rename = "IsFirstDouble")]
+    pub is_first_double: u32,
+    #[serde(rename = "ExtraItemCount")]
+    pub extra_item_count: Vec<u32>,
+    #[serde(rename = "MaxCount")]
+    pub max_count: u32,
+    #[serde(rename = "ShowInShop")]
+    pub show_in_shop: bool,
     #[serde(rename = "PhxhProductID")]
     pub phxh_product_id: String,
+    #[serde(rename = "NameLocal")]
+    pub name_local: String,
 }
 
 #[derive(Debug, Clone, Default, Deserialize)]
@@ -229,6 +277,96 @@ pub struct ItemDef {
     pub rarity: u32,
     #[serde(rename = "Type")]
     pub item_type: u32,
+    #[serde(rename = "StorageType")]
+    pub storage_type: u32,
+    #[serde(rename = "Param1")]
+    pub param1: i32,
+    #[serde(rename = "Param2")]
+    pub param2: i32,
+    #[serde(rename = "Param3")]
+    pub param3: i32,
+    #[serde(rename = "Selections")]
+    pub selections: Vec<CostDef>,
+    #[serde(rename = "ExchangeParam")]
+    pub exchange_param: Vec<u32>,
+    #[serde(rename = "DisassembleParam")]
+    pub disassemble_param: Vec<u32>,
+    #[serde(rename = "MaxUseCount")]
+    pub max_use_count: u32,
+}
+
+#[derive(Debug, Clone, Default, Deserialize)]
+#[serde(default)]
+pub struct SkinDef {
+    #[serde(rename = "ID")]
+    pub id: u32,
+    #[serde(rename = "SkinID")]
+    pub skin_id: u32,
+    #[serde(rename = "RoleID")]
+    pub role_id: u32,
+    #[serde(rename = "UnlockType")]
+    pub unlock_type: u32,
+    #[serde(rename = "ItemID")]
+    pub item_id: u32,
+}
+
+#[derive(Debug, Clone, Default, Deserialize)]
+#[serde(default)]
+pub struct VehicleDef {
+    #[serde(rename = "ID")]
+    pub id: u32,
+    #[serde(rename = "VehicleType")]
+    pub vehicle_type: u32,
+    #[serde(rename = "WeaponId")]
+    pub weapon_id: u32,
+}
+
+#[derive(Debug, Clone, Default, Deserialize)]
+#[serde(default)]
+pub struct VehicleComponentDef {
+    #[serde(rename = "ComponentID")]
+    pub component_id: u32,
+    #[serde(rename = "VehicleID")]
+    pub vehicle_id: u32,
+    #[serde(rename = "ComponentType")]
+    pub component_type: u32,
+    #[serde(rename = "UpgradeCost")]
+    pub upgrade_cost: Vec<CostDef>,
+}
+
+#[derive(Debug, Clone, Default, Deserialize)]
+#[serde(default)]
+pub struct TrainingLevelDef {
+    #[serde(rename = "Id")]
+    pub id: u32,
+    #[serde(rename = "LevelID")]
+    pub level_id: u32,
+    #[serde(rename = "SpecialRewardID")]
+    pub special_reward_id: Vec<u32>,
+}
+
+#[derive(Debug, Clone, Default, Deserialize)]
+#[serde(default)]
+pub struct BattlePassRewardDef {
+    #[serde(rename = "ID")]
+    pub id: u32,
+    #[serde(rename = "PassLevel")]
+    pub pass_level: u32,
+    #[serde(rename = "BasicReward")]
+    pub basic_reward: Vec<CostDef>,
+    #[serde(rename = "AdvancedReward")]
+    pub advanced_reward: Vec<CostDef>,
+}
+
+#[derive(Debug, Clone, Default, Deserialize)]
+#[serde(default)]
+pub struct GlobalConfigDef {
+    #[serde(rename = "EnergyPointID")]
+    pub energy_point_id: u32,
+    #[serde(rename = "EnergyPointRecoverTime")]
+    pub energy_point_recover_time: u32,
+    #[serde(rename = "DEFAULT_SKIN_ID")]
+    pub default_skin_id: u32,
 }
 
 #[derive(Debug, Clone, Default, Deserialize)]
@@ -277,6 +415,12 @@ pub struct MasterData {
     pub iap_products: Vec<IapProductDef>,
     pub monthly_passes: Vec<MonthlyPassDef>,
     pub activities: Vec<ActivityDef>,
+    pub skins: Vec<SkinDef>,
+    pub vehicles: Vec<VehicleDef>,
+    pub vehicle_components: Vec<VehicleComponentDef>,
+    pub training_levels: Vec<TrainingLevelDef>,
+    pub battle_pass_rewards: Vec<BattlePassRewardDef>,
+    pub global_config: GlobalConfigDef,
     gacha_by_id: BTreeMap<u32, usize>,
     levels_by_id: BTreeMap<u32, usize>,
     groups_by_id: BTreeMap<u32, usize>,
@@ -327,6 +471,15 @@ impl MasterData {
         let iap_products = try_load_table(dir, "iap_products")?;
         let monthly_passes = try_load_table(dir, "monthly_pass")?;
         let activities = try_load_table(dir, "activities")?;
+        let skins: Vec<SkinDef> = try_load_table(dir, "skins")?;
+        let vehicles: Vec<VehicleDef> = try_load_table(dir, "vehicles")?;
+        let vehicle_components: Vec<VehicleComponentDef> =
+            try_load_table(dir, "vehicle_components")?;
+        let training_levels: Vec<TrainingLevelDef> = try_load_table(dir, "training_levels")?;
+        let battle_pass_rewards: Vec<BattlePassRewardDef> =
+            try_load_table(dir, "battle_pass_rewards")?;
+        let global_configs: Vec<GlobalConfigDef> = try_load_table(dir, "global_config")?;
+        let global_config = global_configs.into_iter().next().unwrap_or_default();
         let gacha_rate_up_by_id = gacha_rate_up
             .into_iter()
             .map(|entry| (entry.id, entry))
@@ -386,6 +539,12 @@ impl MasterData {
             iap_products,
             monthly_passes,
             activities,
+            skins,
+            vehicles,
+            vehicle_components,
+            training_levels,
+            battle_pass_rewards,
+            global_config,
             gacha_by_id,
             levels_by_id,
             groups_by_id,
@@ -541,6 +700,111 @@ impl MasterData {
 
     pub fn actor_levels(&self) -> &[ActorLevelDef] {
         &self.actor_levels
+    }
+
+    pub fn shop(&self, id: u32) -> Option<&ShopDef> {
+        self.shops.iter().find(|shop| shop.id == id)
+    }
+
+    pub fn skin(&self, id: u32) -> Option<&SkinDef> {
+        self.skins.iter().find(|s| s.id == id)
+    }
+
+    pub fn skin_by_item(&self, item_id: u32) -> Option<&SkinDef> {
+        if item_id == 0 {
+            return None;
+        }
+        self.skins.iter().find(|s| s.item_id == item_id)
+    }
+
+    pub fn default_skin_for_character(&self, role_id: u32) -> u32 {
+        self.skins
+            .iter()
+            .find(|s| s.role_id == role_id && s.skin_id == 1)
+            .map(|s| s.id)
+            .unwrap_or(role_id * 100 + 1)
+    }
+
+    pub fn vehicle(&self, id: u32) -> Option<&VehicleDef> {
+        self.vehicles.iter().find(|v| v.id == id)
+    }
+
+    pub fn vehicle_component(&self, component_id: u32) -> Option<&VehicleComponentDef> {
+        self.vehicle_components
+            .iter()
+            .find(|c| c.component_id == component_id)
+    }
+
+    pub fn training_level(&self, id: u32) -> Option<&TrainingLevelDef> {
+        self.training_levels.iter().find(|t| t.id == id)
+    }
+
+    pub fn battle_pass_reward(&self, id: u32, level: u32) -> Option<&BattlePassRewardDef> {
+        self.battle_pass_rewards
+            .iter()
+            .find(|r| (id == 0 || r.id == id) && r.pass_level == level)
+    }
+
+    pub fn stamina_recover_interval_secs(&self) -> u32 {
+        self.global_config.energy_point_recover_time.max(1)
+    }
+
+    pub fn max_stamina_for_level(&self, level: u32) -> u32 {
+        self.actor_levels
+            .iter()
+            .find(|a| a.level == level)
+            .map(|a| a.max_energy)
+            .filter(|&e| e > 0)
+            .unwrap_or(120)
+    }
+
+    pub fn roll_gacha(&self, gacha_id: u32, count: u32, seed: u64) -> Vec<(u32, u32)> {
+        let Some(gacha) = self.gacha(gacha_id) else {
+            return Vec::new();
+        };
+        let from_rewards = self.resolve_rewards(&[gacha.pool_id]);
+        let pool: Vec<(u32, u32)> = if !from_rewards.is_empty() {
+            from_rewards
+        } else {
+            let mut candidates = Vec::new();
+            if let Some(rate_up) = self.gacha_rate_up_by_id.get(&gacha_id) {
+                for &char_id in &rate_up.list_character_id {
+                    if !candidates.contains(&char_id) {
+                        candidates.push(char_id);
+                    }
+                }
+            }
+            for &char_id in &gacha.patio_item_list {
+                if !candidates.contains(&char_id) {
+                    candidates.push(char_id);
+                }
+            }
+            for c in &self.characters {
+                if c.start_star < 5 && !candidates.contains(&c.role_id) {
+                    candidates.push(c.role_id);
+                }
+            }
+            if candidates.is_empty() {
+                for c in &self.characters {
+                    candidates.push(c.role_id);
+                }
+            }
+            candidates.into_iter().map(|id| (id, 1)).collect()
+        };
+        if pool.is_empty() {
+            return Vec::new();
+        }
+        (0..count)
+            .map(|i| {
+                let mut z = seed
+                    .wrapping_add(u64::from(gacha_id))
+                    .wrapping_add((u64::from(i) + 1).wrapping_mul(0x9E37_79B9_7F4A_7C15));
+                z = (z ^ (z >> 30)).wrapping_mul(0xBF58_476D_1CE4_E5B9);
+                z = (z ^ (z >> 27)).wrapping_mul(0x94D0_49BB_1331_11EB);
+                z ^= z >> 31;
+                pool[(z as usize) % pool.len()]
+            })
+            .collect()
     }
 }
 
