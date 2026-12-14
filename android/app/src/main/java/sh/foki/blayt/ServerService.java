@@ -5,6 +5,7 @@ import android.content.Context;
 import android.content.Intent;
 import android.content.SharedPreferences;
 import android.os.IBinder;
+import android.os.PowerManager;
 
 import java.io.File;
 import java.io.IOException;
@@ -34,6 +35,7 @@ public final class ServerService extends Service {
     private volatile boolean cancelled;
     private boolean started;
     private Process process;
+    private PowerManager.WakeLock wakeLock;
 
     @Override public IBinder onBind(Intent intent) { return null; }
 
@@ -41,6 +43,11 @@ public final class ServerService extends Service {
         if (!started) {
             started = true;
             state = ProgressSteps.BOOT;
+            PowerManager pm = getSystemService(PowerManager.class);
+            if (pm != null && wakeLock == null) {
+                wakeLock = pm.newWakeLock(PowerManager.PARTIAL_WAKE_LOCK, "blayt:server");
+                wakeLock.acquire();
+            }
             ServiceNotice.start(this, 1, "server", R.string.server_service);
             WORKER.execute(this::supervise);
         }
@@ -224,6 +231,10 @@ public final class ServerService extends Service {
     @Override public synchronized void onDestroy() {
         cancelled = true;
         if (process != null) process.destroyForcibly();
+        if (wakeLock != null && wakeLock.isHeld()) {
+            wakeLock.release();
+        }
+        wakeLock = null;
         state = ProgressSteps.OFF;
         stopForeground(STOP_FOREGROUND_REMOVE);
         super.onDestroy();
