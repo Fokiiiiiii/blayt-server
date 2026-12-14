@@ -1612,6 +1612,36 @@ impl GameDb {
         })
     }
 
+    pub fn cedar_max_rank_and_clear_all_levels(&self) -> DbResult<(u32, usize)> {
+        let master = crate::master_data::MasterData::global();
+        let (max_level, max_exp, max_energy) = master
+            .actor_levels()
+            .iter()
+            .max_by_key(|entry| entry.level)
+            .map(|entry| (entry.level, entry.exp, entry.max_energy))
+            .unwrap_or((60, 58070, 500));
+        self.update(|player| {
+            player.level = player.level.max(max_level);
+            player.exp = player.exp.max(max_exp);
+            if player.item_count(4) < max_energy {
+                player.set_item_count(4, max_energy);
+            }
+            player.last_enter_id = 0;
+            for level_def in &master.levels {
+                let has_stars = !level_def.star_task_id.is_empty();
+                let entry = player.levels.entry(level_def.id).or_default();
+                entry.clear_count = entry.clear_count.max(1);
+                if has_stars {
+                    entry.stars = 3;
+                    entry.best_star_index = vec![1, 1, 1];
+                } else {
+                    entry.best_star_index = vec![0, 0, 0];
+                }
+            }
+            (player.level, player.levels.len())
+        })
+    }
+
     pub fn verify_login_key(&self, login_key: &str) -> DbResult<bool> {
         let player = self.read()?;
         Ok(player.login_key.is_empty() || player.login_key == login_key)
@@ -3929,6 +3959,17 @@ mod tests {
             let after_skin = db.read().unwrap();
             assert_eq!(after_skin.characters[&100001].skin_id, 3);
             assert_eq!(after_skin.item_count(10000103), 1);
+
+            let (max_rank, cleared_levels) = db.cedar_max_rank_and_clear_all_levels().unwrap();
+            assert_eq!(max_rank, 60);
+            assert_eq!(cleared_levels, master.levels.len());
+            let after_clear = db.read().unwrap();
+            assert_eq!(after_clear.level, 60);
+            assert_eq!(after_clear.exp, 58070);
+            assert_eq!(after_clear.levels[&100001].stars, 3);
+            assert_eq!(after_clear.levels[&100001].best_star_index, vec![1, 1, 1]);
+            assert!(after_clear.levels[&300002].clear_count >= 1);
+            assert_eq!(after_clear.levels[&300002].stars, 0);
         }
         std::fs::remove_file(path).unwrap();
     }
