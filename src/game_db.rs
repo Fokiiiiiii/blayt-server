@@ -1405,14 +1405,15 @@ impl GameDb {
 
     pub fn cedar_set_nickname(&self, nickname: &str) -> DbResult<Vec<(u16, Vec<u8>)>> {
         use crate::cedar_proto::messages::ProtoMessage;
+        let set_nick_time = now_unix_seconds();
         self.update(|player| {
             player.display_name = nickname.to_owned();
-            player.set_nick_time = now_unix_seconds();
+            player.set_nick_time = set_nick_time;
         })?;
         let message = crate::cedar_proto::messages::GCltActorBase {
             is_all: false,
-            prop_id: Vec::new(),
-            prop_value: Vec::new(),
+            prop_id: vec![crate::cedar_proto::actor_prop::SET_NICK_TIME],
+            prop_value: vec![set_nick_time],
             sprop_id: vec![crate::cedar_proto::actor_prop::NICKNAME],
             sprop_value: vec![nickname.to_owned()],
         };
