@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Blayt</string>
+    <string name="status_running">稼働中</string>
+    <string name="status_starting">起動中</string>
+    <string name="status_stopped">停止</string>
+    <string name="status_error">エラー</string>
+    <string name="game_missing">コールサイン - KEDR が入っていません</string>
+    <string name="game_detected">コールサイン - KEDR を検出 · %1$s</string>
+    <string name="play">PLAY</string>
+    <string name="stop">停止</string>
+    <string name="grant_all_maxed">全キャラ・車両・塗装・スキンを最大で付与</string>
+    <string name="auto_update_data">GitHub からマスターデータを自動更新</string>
+    <string name="check_data_update">マスターデータを今すぐ更新</string>
+    <string name="server_service">ローカルサーバー</string>
+    <string name="vpn_service">ゲーム用 VPN</string>
+    <string name="log_tail">サーバーログ</string>
+    <string name="log_empty">サーバーログはまだありません。</string>
+    <string name="err_server_timeout">サーバーが起動しませんでした。ログを確認してください。</string>
+    <string name="err_vpn">ゲーム用 VPN に接続できませんでした。</string>
+    <string name="err_launch">ゲームを起動できませんでした。</string>
+</resources>

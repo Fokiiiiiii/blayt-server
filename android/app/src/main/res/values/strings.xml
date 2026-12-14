@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Blayt</string>
+    <string name="status_running">Running</string>
+    <string name="status_starting">Starting</string>
+    <string name="status_stopped">Stopped</string>
+    <string name="status_error">Error</string>
+    <string name="game_missing">Cedar is not installed</string>
+    <string name="game_detected">Cedar detected · %1$s</string>
+    <string name="play">PLAY</string>
+    <string name="stop">Stop</string>
+    <string name="grant_all_maxed">Grant all characters, vehicles &amp; skins maxed</string>
+    <string name="auto_update_data">Auto-update master data from GitHub</string>
+    <string name="check_data_update">Update master data now</string>
+    <string name="server_service">Local Cedar server</string>
+    <string name="vpn_service">Cedar VPN</string>
+    <string name="log_tail">Recent server log</string>
+    <string name="log_empty">No server log yet.</string>
+    <string name="err_server_timeout">The server did not start. Check the server log.</string>
+    <string name="err_vpn">The game VPN could not connect.</string>
+    <string name="err_launch">Could not open Cedar.</string>
+</resources>
